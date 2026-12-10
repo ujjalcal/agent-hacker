@@ -37,7 +37,7 @@ a{color:inherit}
 /* ---------- Masthead ---------- */
 .masthead{padding:6px 2px 22px;border-bottom:2px solid var(--navy)}
 .brand{font-family:"Archivo",sans-serif;font-size:clamp(2rem,4.4vw,3rem);font-weight:900;letter-spacing:-.02em;line-height:1.02;color:var(--navy-deep);margin:0}
-.tagline{margin:10px 0 0;font-size:clamp(1rem,1.6vw,1.13rem);line-height:1.5;color:var(--ink);max-width:62ch}
+.tagline{margin:10px 0 0;font-size:clamp(.68rem,1.5vw,1.13rem);line-height:1.5;color:var(--ink);max-width:none;white-space:nowrap}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0}
 .chip{display:inline-flex;align-items:center;gap:7px;background:var(--paper);border:1px solid var(--line);border-radius:999px;font:inherit;font-size:13.5px;font-weight:600;color:var(--navy);cursor:pointer;padding:8px 16px;min-height:40px;transition:border-color .15s ease,background .15s ease,color .15s ease}
 .chip .n{font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;color:var(--muted);background:var(--cream);border-radius:999px;padding:1px 8px}
@@ -119,6 +119,7 @@ a{color:inherit}
   .feed-controls{justify-content:flex-start}
   #synthBody>ul:first-of-type{grid-template-columns:1fr}
   .synthpos{white-space:normal}
+  .tagline{white-space:normal;font-size:1rem}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

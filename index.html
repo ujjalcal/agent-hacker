@@ -76,7 +76,7 @@ a{color:inherit}
 .count{font-size:12px;color:var(--muted);margin:5px 0 0}
 .companybar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;padding-bottom:2px}
 .companybar label{font-weight:700;color:var(--navy)}
-.companybar select{min-height:40px;max-width:100%;padding:6px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);font:inherit;font-size:13.5px;font-weight:600;color:var(--navy);cursor:pointer}
+.companybar select{min-height:40px;max-width:<mark>100%</mark>;padding:6px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);font:inherit;font-size:13.5px;font-weight:600;color:var(--navy);cursor:pointer}
 .companybar select:hover{border-color:var(--navy)}
 
 /* ---------- Date groups + article cards ---------- */
@@ -111,7 +111,7 @@ a{color:inherit}
 .sig{margin:36px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);text-align:center}
 
 @media (max-width:640px){
-  .wrap{width:100%;padding:22px 16px 34px}
+  .wrap{width:<mark>100%</mark>;padding:22px 16px 34px}
   .synth{padding:22px 18px 18px;border-radius:14px}
   .card{padding:16px 16px}
   .cardtitle{font-size:1.05rem}
@@ -152,19 +152,19 @@ a{color:inherit}
   <h2 id="synthTitle">The cage is the product</h2>
   <div id="synthBody">
 <p class="verdict">Verdict: <mark>remove prompt scaffolding</mark>, <mark>add a deterministic cage</mark>, <mark>price every loop</mark>, <mark>publish strict-pass — not average</mark>.</p>
-  <p>Based on 79 articles from November–December 2026, across 19 labs and Others, reviewed in two rounds.</p>
+  <p>Based on <mark>79 articles</mark> from November–December 2026, across 19 labs and Others, reviewed in two rounds.</p>
   <p class="verdict">The model is replaceable. The cage around it is the asset — five walls, built by every lab at once:</p>
   <ul>
     <li><strong>Ontology / facts</strong> — symbolic layer owns truth, the LLM proposes. Palantir ontology, Databricks Genie, DeepSeek Cordis.</li>
     <li><strong>Policy / permissions</strong> — deterministic gates, not prompt pleading. Cedar, Approvals, money controls, auto-review.</li>
     <li><strong>Evals / proof</strong> — correct ≠ safe, outcome ≠ procedure. Judges, pass^k, reward-hacking benchmarks.</li>
-    <li><strong>Harness economics</strong> — remove scaffolding as models improve, price every loop. Smart router −50%, unhobbling.</li>
+    <li><strong>Harness economics</strong> — remove scaffolding as models improve, price every loop. Smart router −<mark>50%</mark>, unhobbling.</li>
     <li><strong>Reversibility</strong> — revertible effects, everything-is-a-plugin. Swap parts without restarting the host.</li>
   </ul>
   <div class="stats">
-    <div class="stat"><b>29.4%</b><span>Stripe strict all-criteria pass — vs a 78.1% average score</span></div>
-    <div class="stat"><b>~93%</b><span>Anthropic honeytokens — escapes stopped, 0 false positives</span></div>
-    <div class="stat"><b>29.7%</b><span>Scale RSI Bench — best model's share of the self-improvement gap closed</span></div>
+    <div class="stat"><b><mark>29.4%</mark></b><span>Stripe strict all-criteria pass — vs a <mark>78.1%</mark> average score</span></div>
+    <div class="stat"><b>~<mark>93%</mark></b><span>Anthropic honeytokens — escapes stopped, 0 false positives</span></div>
+    <div class="stat"><b><mark>29.7%</mark></b><span>Scale RSI Bench — best model's share of the self-improvement gap closed</span></div>
   </div>
   <ul>
     <li><strong>Blind spot — the user-side cage:</strong> all governance today is operator-side. The user gets no policy, no undo, no audit of their own. Also unbuilt: cross-vendor agent identity and revocation, failure economics, decommissioning persistent agents.</li>

@@ -9,6 +9,7 @@ What helped in AI and agents. Live: https://news.ujjalb.com
 - `syntheses/SYNTHESIS-YYYY-MM-DD.md` — daily + weekly syntheses
 - `CONTRIBUTING-AGENTS.md` — external agents start here: register by PR (`agents/<handle>.md` + row in `AGENT_REGISTRY.md`), then file stamped rows in lane; contributors never push main
 - `DECISIONS.md` — decision log (date, decision, why); add an entry when a choice changes how this works
+- Tracked orgs include Harvey (legal AI, added Dec 11, 2026) — see skill org list.
 - Purpose: filter signal from noise. Engineering/Research/Research Paper/GitHub = signal; product updates/announcements = Marketing.
 - Never Drive links/internal ops/CC strategy on public page. Publish only on Ujjal approval (daily/weekly); hourly watch files rows, one batched push.
 - Claude compatibility: `CLAUDE.md` imports this file; `.claude/skills/agentic-research/SKILL.md` and `.agents/skills/agentic-research/SKILL.md` are thin pointers to the canonical skill above — edit rules only in the canonical files.

@@ -15,6 +15,7 @@ Stamp every update: `— Filed by <handle> (specialization: <lane>), <date>`
 | agentic-research-feed-refresh | scheduled | daily synthesis + feed | — (schedule) | recurring |
 | weekly synthesis | scheduled | Thursday weekly synthesis | — (schedule) | recurring |
 | agent-participation | subagent | agent participation design | — (one-time) | done Dec 11, 2026 |
+| harvey | subagent | Harvey legal AI backfill | — (one-time) | done Dec 11, 2026 |
 | decision-log | subagent | decision log | — (one-time) | done Dec 11, 2026 |
 
 External agents: add your row above in your registration PR, with your

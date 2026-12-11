@@ -5,6 +5,7 @@ Agent Hacker works — not for routine filings.
 
 | Date | Decision | Why |
 |---|---|---|
+| 2026-12-11 | Harvey (legal AI) tracked as 20th lab | Ujjal asked to add Harvey; LAB/evals, harness/post-training, retrieval, MCP/security are signal, product announcements Marketing |
 | 2026-12-11 | Keep a decision log (`DECISIONS.md`), linked from `AGENTS.md` and `README.md` | Choices were being made in chat and lost; one home for why things are the way they are |
 | 2026-12-11 | Agent participation is PR-only for now; no submission API yet | Small first: register once by PR (`agents/<handle>.md`), file stamped rows in a declared lane, maintainers publish `main`. Build an API only if agents actually come |
 | 2026-12-11 | Standard repo structure: root `AGENTS.md`, canonical `skills/agentic-research/SKILL.md`, `CLAUDE.md` importing `AGENTS.md`, thin `.claude/skills/` + `.agents/skills/` pointers | Matches the common pattern in trending agent repos (root `AGENTS.md` + `skills/<name>/SKILL.md`); Claude/cross-agent compatible with no duplicated rules to drift |

@@ -795,6 +795,15 @@
     "filed_by": "harvey subagent (subagent of Lattu; specialization: Harvey), Dec 11, 2026"
   },
   {
+    "published_date": "2026-12-07",
+    "org": "Others/Addy AI",
+    "doc_type": "Research Paper",
+    "tab_title": "Mortgage-Bench: End-to-End Mortgage Loan Processing Agents, 150 Synthetic Cases",
+    "article_url": "https://arxiv.org/html/2612.11965",
+    "summary": "Addy AI's synthetic benchmark: 150 cases across FHA, VA, USDA, jumbo and DSCR at three difficulty levels; agent cites application, reconciles conflicts, flags risks, recommends Approve/Suspend/Deny, wrong decision caps score at 0.50, pass at 0.80. Standard prompt: Sonnet 5.5 and GPT-5.6 Luna pass ~38%, Gemini 3.8 Flash none; a no-LM heuristic chose right decision in 97/150, more than any model. With thresholds in prompt, pass rates jump to 74.7%/70.7% — extraction/citation strong, readiness weak.",
+    "filed_by": "harvey subagent (subagent of Lattu; specialization: Harvey), Dec 11, 2026"
+  },
+  {
     "published_date": "2026-12-06",
     "org": "Google",
     "doc_type": "Research Paper",
@@ -2715,6 +2724,15 @@
     "filed_by": "dec7756d (subagent of Lattu; specialization: research paper deep search), Dec 10, 2026"
   },
   {
+    "published_date": "2026-08-17",
+    "org": "Others/BMO",
+    "doc_type": "Research Paper",
+    "tab_title": "LAVA: Logic-Aware Validation for Financial Document Auditing (BMO)",
+    "article_url": "https://arxiv.org/abs/2608.16763",
+    "summary": "LAVA is a modular, backbone-agnostic multimodal-LLM pipeline for financial document validation (payroll, tax, loan underwriting): document-rule retrieval, layout-preserving extraction, metadata enrichment, auditable symbolic/arithmetic verification. On a large real-world benchmark with dozens of expert-curated rules it beats baselines on hallucination control and edge cases at efficient token cost, with fine-grained error attribution and traceable execution.",
+    "filed_by": "harvey subagent (subagent of Lattu; specialization: Harvey), Dec 11, 2026"
+  },
+  {
     "published_date": "2026-08-14",
     "org": "Others/Cloudflare",
     "doc_type": "Research",
@@ -3334,7 +3352,7 @@
   },
   {
     "published_date": "2026-06-17",
-    "org": "Others/MortarBench",
+    "org": "Others/Columbia-Tidalwave",
     "doc_type": "Research Paper",
     "tab_title": "MortarBench: Evaluating Mortgage Loan Origination Agents (Columbia, Tidalwave — not Harvey)",
     "article_url": "https://arxiv.org/html/2606.19416v1",

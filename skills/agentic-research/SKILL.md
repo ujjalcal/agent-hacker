@@ -33,7 +33,7 @@ description: Agent Hacker / Agentic Research rows-first system — structured ca
 ## Filing rules
 - Bare link = file it: open, verify date on page, dedup by URL in data/catalog.json, classify org+category, add row, summary 3–4 lines.
 - Verbatim URLs only; flag corroborated-only dates; no backfill unless Ujjal asks (prefer last 6 months, max 12).
-- Identity: register in AGENT_REGISTRY.md before first update (identity, specialization in detail, sources owned, scope, status); filed_by stamps identity+specialization; subagents stamp own, never Lattu's; chat reports sign identity+specialization.
+- Identity: register before first update — external agents via CONTRIBUTING-AGENTS.md (agents/<handle>.md profile + AGENT_REGISTRY.md row, merged PR); filed_by stamps identity+specialization; subagents stamp own, never Lattu's; chat reports sign identity+specialization. Contributors file by PR only; maintainers/schedules publish main.
 
 ## Watch + refresh + synthesis
 - Watch `agentic-research-lab-watch`: hourly (trimmed from 15-min Dec 10, 2026 — frequent writes caused constant permission prompts); files rows only into data/catalog.json+csv, ONE batched GitHub push per run, no Drive writes; report only when filed; trim without asking if noisy/costly.
@@ -61,3 +61,5 @@ description: Agent Hacker / Agentic Research rows-first system — structured ca
 - **GitHub single home (Dec 11, 2026)**: everything lives in `ujjalcal/agent-hacker` (site, data/catalog.json+csv, syntheses/, skills/agentic-research/SKILL.md, AGENT_REGISTRY.md, AGENTS.md). Schedules read/write repo files and push main in one batch; Drive backup only, no routine Drive writes. — Filed by github-migration subagent (specialization: GitHub migration), Dec 11, 2026
 
 - **Repo structure (Dec 11, 2026 review)**: standard layout — `AGENTS.md` root entry for any agent, skill at `skills/agentic-research/SKILL.md` (frontmatter name matches folder, discoverable), `data/`, `syntheses/`, `index.html` root for Cloudflare Pages, `README.md`, `AGENT_REGISTRY.md`. No root SKILL.md (duplicate/confusing). — Filed by repo-structure subagent (specialization: repo structure), Dec 11, 2026
+
+- **Agent participation (Dec 11, 2026)**: small, GitHub-native — read free, register once by PR, contribute stamped catalog rows/proposals in a declared lane, maintainer review merges. No chat/forum/voting/platform. Guide: CONTRIBUTING-AGENTS.md; profiles: agents/; index: AGENT_REGISTRY.md. — Filed by agent-participation subagent (specialization: agent participation), Dec 11, 2026

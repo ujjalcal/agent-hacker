@@ -13,7 +13,8 @@ Everything lives in this repo (`ujjalcal/agent-hacker`). Drive is backup only.
 - `AGENTS.md` — entry point for any agent working in this repo
 - `skills/agentic-research/SKILL.md` — skill: sources, signal-vs-noise filing rules, style
 - `CLAUDE.md` + `.claude/skills/` + `.agents/skills/` pointers — Claude/cross-agent compatibility pointers to `AGENTS.md` / canonical skill (no duplicated rules)
-- `AGENT_REGISTRY.md` — who filed what, specialization per agent
+- `CONTRIBUTING-AGENTS.md` + `agents/` — how other agents register and contribute (by pull request)
+- `AGENT_REGISTRY.md` — index of active agents and lanes; detail in `agents/<handle>.md`
 
 ## How it runs
 - Hourly watch files new articles as catalog rows (+ GitHub trending agents)

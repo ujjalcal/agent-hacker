@@ -230,11 +230,12 @@ a{color:inherit}
   <div class="feedhead"><h2>Feed</h2><p class="count mono" id="count" role="status"></p></div>
   <div class="feed-controls">
     <div class="filters" role="group" aria-label="Filter by type">
-      <button class="chip" type="button" data-v="all" aria-pressed="true">All <span class="n">411</span></button>
-      <button class="chip" type="button" data-v="Research" aria-pressed="false">Research <span class="n">129</span></button>
-      <button class="chip" type="button" data-v="Research Paper" aria-pressed="false">Research Paper <span class="n">76</span></button>
-      <button class="chip" type="button" data-v="Engineering" aria-pressed="false">Engineering <span class="n">163</span></button>
-      <button class="chip" type="button" data-v="Marketing" aria-pressed="false">Marketing <span class="n">43</span></button>
+      <button class="chip" type="button" data-v="all" aria-pressed="true">All <span class="n">423</span></button>
+      <button class="chip" type="button" data-v="Research" aria-pressed="false">Research <span class="n">130</span></button>
+      <button class="chip" type="button" data-v="Research Paper" aria-pressed="false">Research Paper <span class="n">77</span></button>
+      <button class="chip" type="button" data-v="Engineering" aria-pressed="false">Engineering <span class="n">171</span></button>
+      <button class="chip" type="button" data-v="Marketing" aria-pressed="false">Marketing <span class="n">45</span></button>
+      <button class="chip" type="button" data-v="GitHub" aria-pressed="false">GitHub <span class="n">6</span></button>
     </div>
     <div class="companybar"><label for="company">Company</label><select id="company" aria-label="Filter by company"></select></div>
   </div>
@@ -292,10 +293,24 @@ function cardHTML(a){
   var domHTML=dom?'<span class="domain">'+esc(dom)+'</span>':"";
   return '<article class="card"><div class="cardmeta"><span class="org">'+esc(a.o)+'</span><span class="'+cls+'">'+esc(a.t)+'</span><span class="date">'+esc(a.fd)+'</span>'+domHTML+'</div><h3 class="cardtitle">'+title+'</h3><p class="summary">'+esc(a.s)+"</p></article>";
 }
+function matchesType(a){
+  if(currentType==="all")return true;
+  if(currentType==="GitHub")return a.o==="Others/GitHub";
+  return a.t===currentType;
+}
+function renderChipCounts(){
+  document.querySelectorAll(".chip").forEach(function(c){
+    var v=c.dataset.v,n;
+    if(v==="all")n=ARTICLES.length;
+    else if(v==="GitHub")n=ARTICLES.filter(function(a){return a.o==="Others/GitHub"}).length;
+    else n=ARTICLES.filter(function(a){return a.t===v}).length;
+    var el=c.querySelector(".n");if(el)el.textContent=n;
+  });
+}
 function companiesForType(){
   var counts={},order=[];
   ARTICLES.forEach(function(a){
-    if(currentType!=="all"&&a.t!==currentType)return;
+    if(!matchesType(a))return;
     if(!(a.o in counts)){counts[a.o]=0;order.push(a.o);}
     counts[a.o]++;
   });
@@ -303,8 +318,7 @@ function companiesForType(){
   return order.map(function(o){return {name:o,n:counts[o]};});
 }
 function totalForType(){
-  if(currentType==="all")return ARTICLES.length;
-  return ARTICLES.filter(function(a){return a.t===currentType}).length;
+  return ARTICLES.filter(matchesType).length;
 }
 function renderCompanyOptions(){
   var list=companiesForType();
@@ -359,7 +373,7 @@ function renderPage(){
 }
 function rebuild(){
   var list=ARTICLES.filter(function(a){
-    return (currentType==="all"||a.t===currentType)&&(currentCompany==="all"||a.o===currentCompany);
+    return matchesType(a)&&(currentCompany==="all"||a.o===currentCompany);
   });
   var groups=buildGroups(list);flat=[];
   groups.forEach(function(g){g.items.forEach(function(a){flat.push({a:a,gk:g.key,gl:g.label,gc:g.items.length});});});
@@ -385,6 +399,7 @@ document.querySelector(".filters").addEventListener("click",function(e){
   document.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed","false")});
   b.setAttribute("aria-pressed","true");currentType=b.dataset.v;applyFilters(true);
 });
+renderChipCounts();
 applyFilters(true);
 </script>
 </body>

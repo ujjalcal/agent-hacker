@@ -161,3 +161,4 @@ Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library
 - Status: done Dec 11, 2026.
 
 - repo-structure subagent (specialization: repo structure) — Dec 11, 2026: standard layout review; skill moved to skills/agentic-research/SKILL.md, AGENTS.md added, root SKILL.md removed.
+- claude-compat subagent (specialization: Claude compat) — Dec 11, 2026: added CLAUDE.md (@AGENTS.md import) + .claude/skills/agentic-research/SKILL.md thin pointer to canonical skills/agentic-research/SKILL.md; no duplicated rules.

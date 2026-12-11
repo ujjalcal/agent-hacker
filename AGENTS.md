@@ -10,3 +10,4 @@ What helped in AI and agents. Live: https://news.ujjalb.com
 - `AGENT_REGISTRY.md` — register identity+specialization before first update
 - Purpose: filter signal from noise. Engineering/Research/Research Paper/GitHub = signal; product updates/announcements = Marketing.
 - Never Drive links/internal ops/CC strategy on public page. Publish only on Ujjal approval (daily/weekly); hourly watch files rows, one batched push.
+- Claude compatibility: `CLAUDE.md` imports this file; `.claude/skills/agentic-research/SKILL.md` is a thin pointer to the canonical skill above — edit rules only in the canonical files.

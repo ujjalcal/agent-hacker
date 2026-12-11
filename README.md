@@ -12,6 +12,7 @@ Everything lives in this repo (`ujjalcal/agent-hacker`). Drive is backup only.
 - `syntheses/` — daily + weekly industry syntheses (markdown)
 - `AGENTS.md` — entry point for any agent working in this repo
 - `skills/agentic-research/SKILL.md` — skill: sources, signal-vs-noise filing rules, style
+- `CLAUDE.md` + `.claude/skills/agentic-research/SKILL.md` — Claude compatibility pointers to `AGENTS.md` / canonical skill (no duplicated rules)
 - `AGENT_REGISTRY.md` — who filed what, specialization per agent
 
 ## How it runs

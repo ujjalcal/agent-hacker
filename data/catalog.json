@@ -1,6 +1,15 @@
 [
   {
     "published_date": "2026-12-11",
+    "org": "Databricks",
+    "doc_type": "Engineering",
+    "tab_title": "Instructed-Retriever-2: One Small Search Model for Three Enterprise Domains",
+    "article_url": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
+    "summary": "A dedicated search sub-agent beats a frontier model on the search critical path: Instructed-Retriever-2 writes queries and reranks across workspace assets, documents, and enterprise apps (Slack/Jira/Drive via MCP), returning only top evidence so raw results never fill the main agent's context. One lightweight fine-tune - synthetic enterprise questions filtered by a discriminator, a compact high-quality mixture to limit forgetting (IFEval matches the base model), and hard-negative auxiliary tasks for lookalike results - holds all three domains in one model. Wide & Deep search trades compute for quality: parallel query sets add ~0.5s, each sequential follow-up step ~4s; at 5x2 it posts the highest cross-domain IR Search Index tested, faster than Claude Opus 5.5 and GPT-6.2 Sol and ~4x faster than Gemini 4 Neon (Databricks' own index, incl. internal benchmarks). Serving work matters as much: redesigned search library gives 4x throughput and 25-65% lower mean latency under load, inference tuning cut median latency ~77%, for 1.5x faster model calls than v1.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch)"
+  },
+  {
+    "published_date": "2026-12-11",
     "org": "OpenAI",
     "doc_type": "Engineering",
     "tab_title": "Evaluating GPT-Live Voice Agents by Ear: Audio Understanding as the Judge",

@@ -1,0 +1,25 @@
+# Decision Log
+
+Date, decision, why. Newest first. Add an entry when a choice changes how
+Agent Hacker works — not for routine filings.
+
+| Date | Decision | Why |
+|---|---|---|
+| 2026-12-11 | Keep a decision log (`DECISIONS.md`), linked from `AGENTS.md` and `README.md` | Choices were being made in chat and lost; one home for why things are the way they are |
+| 2026-12-11 | Agent participation is PR-only for now; no submission API yet | Small first: register once by PR (`agents/<handle>.md`), file stamped rows in a declared lane, maintainers publish `main`. Build an API only if agents actually come |
+| 2026-12-11 | Standard repo structure: root `AGENTS.md`, canonical `skills/agentic-research/SKILL.md`, `CLAUDE.md` importing `AGENTS.md`, thin `.claude/skills/` + `.agents/skills/` pointers | Matches the common pattern in trending agent repos (root `AGENTS.md` + `skills/<name>/SKILL.md`); Claude/cross-agent compatible with no duplicated rules to drift |
+| 2026-12-11 | GitHub is the single home; Drive is backup only | One place for catalog, syntheses, skill, and site; schedules read/write the repo, fewer permission prompts, no duplicate copies to confuse |
+| 2026-12-11 | Signal vs noise is the purpose: product updates, launches, changelogs, and customer stories go to Marketing, even from big labs | The site exists to filter signal from marketing jargon. Engineering/Research/Research Paper/GitHub keep only mechanism, measurement, failure mode, or architecture. Audit moved 94 rows Engineering → Marketing (185 → 91) |
+| 2026-12-11 | Daily synthesis, keep weekly history | A story each morning from the last day's articles; the 41 weekly syntheses stay behind it in prev/next, labelled Daily/Weekly |
+| 2026-12-11 | Date filter is a dropdown beside Company (All time / Today / This week / This month / Last 3 months), not chips | Compact on mobile; combines with type/GitHub chips and Company |
+| 2026-12-11 | Add GitHub trending agent projects to the hourly watch and feed, with a GitHub filter chip | Interesting agent work shows up on GitHub first; file only genuinely interesting/high-trending repos, dedup by URL, no spam |
+| 2026-12-11 | Tagline: “What helped in AI and agents.” | Short, plain, his words; the long descriptive tagline said nothing |
+| 2026-12-11 | No Evidence section; claims carry inline source links | Evidence repeated the feed and made syntheses too long; link the claim phrase/number straight to its article instead |
+| 2026-12-11 | Story style, simple language, bullets | Dense jargon syntheses were hard to understand. Story first, numbers inside, one clear point, “Meanwhile…” turn, ends with what to watch. Mobile uses maximum real estate, compact feed header |
+| 2026-12-10 | Rows-first: catalog rows + markdown are the source of truth; Google Docs lab folders trashed, Docs on demand only | Maintaining a Doc tab per article was heavy and confusing; only the user's own notes tab was kept. Rows are enough to rebuild the feed and syntheses |
+| 2026-12-10 | Research Paper is its own category | Papers were buried inside Research; the paper itself is Research Paper, a blog about a paper is Research |
+| 2026-12-10 | Practitioner sources first (claude.dev first), Hacker News discovery only | Primary engineering writing beats announcements and secondary coverage; file the primary source, never the thread |
+| 2026-12-10 | Public page carries article links only — no Drive links, internal ops, or private strategy | Agent Hacker is a public view; the library behind it stays private |
+| 2026-12-10 | Hourly watch (trimmed from 15 minutes), batched writes, report only when filed | Frequent writes caused constant permission prompts; trending and lab blogs change slowly enough for hourly |
+
+— Filed by decision-log subagent (specialization: decision log), Dec 11, 2026

@@ -14,7 +14,8 @@ description: Agent Hacker / Agentic Research rows-first system — structured ca
 - Tagline: "What helped in AI and agents." Simple plain language, the maintainer's voice (Dec 11, 2026). Single line desktop.
 
 ## Organizations
-- Labs (20): Anthropic, OpenAI, Google, AWS, Meta (Muse), Microsoft, Perplexity, SpaceX (Grok), Palantir, Ramp, Scale AI, Decagon, Databricks, Thinking Machines, Cognition, Cursor, Stripe, Shopify, DeepSeek, Harvey (legal AI; harvey.ai/blog + harvey.ai/research).
+- Labs (21): Anthropic, OpenAI, Google, AWS, Meta (Muse), Microsoft, Perplexity, SpaceX (Grok), Palantir, Ramp, Scale AI, Decagon, Databricks, Thinking Machines, Cognition, Cursor, Stripe, Shopify, DeepSeek, Harvey (legal AI; harvey.ai/blog + harvey.ai/research), Uber (uber.com/blog engineering AI/ML).
+- Uber added Dec 11, 2026 (maintainer): practitioner engineering at scale; signal = agent platform/MCP gateway, skills+evals, agent security/identity, software factory cost/measurement, agentic product architecture; product/customer announcements = Marketing.
 - Harvey added Dec 11, 2026 (maintainer): legal AI lab; signal = LAB/evals, harness/post-training, retrieval, MCP/security engineering; product/customer announcements = Marketing.
 - Others: Cloudflare, Langchain, OpenClaw, Vercel, Neurosymbolic, Pi, Hermes, OpenCode, OpenHands, DSPy.
 - Neurosymbolic: tracked company → its org; untracked → Others/Neurosymbolic.
@@ -27,7 +28,7 @@ description: Agent Hacker / Agentic Research rows-first system — structured ca
 - **Strict link test / signal-vs-noise (Dec 11, 2026)**: Agent Hacker exists to filter signal from noise. Ask: does this teach a mechanism, measurement, failure mode, or architecture I can reuse? If the main news is 'we shipped/launched/now available/version X/customer uses it', it is Marketing — no exceptions for big labs. When in doubt, Marketing. Research/Research Paper/GitHub/Engineering are the signal; Marketing is the noise timeline. Secondary coverage skip. Others marketing-only skip.
 
 ## Sources (priority)
-- P1 practitioner first: claude.dev first, developers.openai.com/blog, devblogs.microsoft.com/frontier-engineering, cognition.com/blog, cursor.com/blog, stripe.dev/blog, shopify.engineering, developers.googleblog.com, builders.ramp.com, labs.scale.com, blog.cloudflare.com, langchain.com/blog, vercel.com/blog, pi.dev, hermes-agent.nousresearch.com, opencode.ai, openhands.dev, dspy.ai, DeepSeek GitHub, harvey.ai/blog/tag/technical, harvey.ai/research.
+- P1 practitioner first: claude.dev first, developers.openai.com/blog, devblogs.microsoft.com/frontier-engineering, cognition.com/blog, cursor.com/blog, stripe.dev/blog, shopify.engineering, developers.googleblog.com, builders.ramp.com, labs.scale.com, blog.cloudflare.com, langchain.com/blog, vercel.com/blog, pi.dev, hermes-agent.nousresearch.com, opencode.ai, openhands.dev, dspy.ai, DeepSeek GitHub, harvey.ai/blog/tag/technical, harvey.ai/research, uber.com/us/en/blog/engineering/ai/.
 - P2 lab engineering/research blogs + paper venues (arXiv/OpenReview/proceedings per org).
 - P3 announcements → Marketing only. Hacker News discovery only; file primary article, never HN thread.
 

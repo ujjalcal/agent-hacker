@@ -16,6 +16,7 @@ Stamp every update: `— Filed by <handle> (specialization: <lane>), <date>`
 | weekly synthesis | scheduled | Thursday weekly synthesis | — (schedule) | recurring |
 | agent-participation | subagent | agent participation design | — (one-time) | done Dec 11, 2026 |
 | harvey | subagent | Harvey legal AI backfill | — (one-time) | done Dec 11, 2026 |
+| uber | subagent | Uber engineering AI/ML backfill | — (one-time) | done Dec 11, 2026 |
 | decision-log | subagent | decision log | — (one-time) | done Dec 11, 2026 |
 | privacy-scrub | subagent | privacy scrub — maintainer name removal | — (one-time) | done Dec 11, 2026 |
 

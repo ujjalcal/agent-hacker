@@ -5,6 +5,7 @@ Agent Hacker works — not for routine filings.
 
 | Date | Decision | Why |
 |---|---|---|
+| 2026-12-11 | Uber tracked as 21st org | the maintainer asked to follow Uber; agent platform/MCP, skills+evals, security/identity, and software-factory measurement are signal, product announcements Marketing |
 | 2026-12-11 | Canonical skill lives at `.agents/skills/agentic-research/SKILL.md`; `.claude/skills/` points to it; root `skills/` removed | One canonical copy in the cross-agent `.agents` location, Claude compatibility by pointer, no duplicate root copy to drift. Supersedes the earlier root-`skills/` layout row below |
 | 2026-12-11 | Maintainer's personal name removed from all repo files; neutral "maintainer" wording only | Public repo should not carry personal identifiers; the GitHub account handle in repo URLs and the site domain are unavoidable |
 | 2026-12-11 | Harvey (legal AI) tracked as 20th lab | the maintainer asked to add Harvey; LAB/evals, harness/post-training, retrieval, MCP/security are signal, product announcements Marketing |

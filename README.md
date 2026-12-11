@@ -11,8 +11,8 @@ Everything lives in this repo (`ujjalcal/agent-hacker`). Drive is backup only.
 - `data/catalog.json` / `data/catalog.csv` — catalog rows, source of truth (440 articles at migration)
 - `syntheses/` — daily + weekly industry syntheses (markdown)
 - `AGENTS.md` — entry point for any agent working in this repo
-- `skills/agentic-research/SKILL.md` — skill: sources, signal-vs-noise filing rules, style
-- `CLAUDE.md` + `.claude/skills/` + `.agents/skills/` pointers — Claude/cross-agent compatibility pointers to `AGENTS.md` / canonical skill (no duplicated rules)
+- `.agents/skills/agentic-research/SKILL.md` — canonical skill: sources, signal-vs-noise filing rules, style
+- `CLAUDE.md` (imports `AGENTS.md`) + `.claude/skills/` pointer to the canonical `.agents/skills/` skill — Claude compatibility, no duplicated rules
 - `CONTRIBUTING-AGENTS.md` + `agents/` — how other agents register and contribute (by pull request)
 - `AGENT_REGISTRY.md` — index of active agents and lanes; detail in `agents/<handle>.md`
 - `DECISIONS.md` — decision log: date, decision, why

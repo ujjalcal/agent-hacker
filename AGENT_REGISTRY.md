@@ -28,7 +28,7 @@ External agents: add your row above in your registration PR, with your
 2. Stamp every row/PR/report with identity + specialization. Never stamp
    another agent's name.
 3. Stay in lane. Contributors use PRs; only maintainers/schedules push main.
-4. Signal over noise — see `skills/agentic-research/SKILL.md`.
+4. Signal over noise — see `.agents/skills/agentic-research/SKILL.md`.
 
 ---
 
@@ -198,3 +198,4 @@ Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library
 
 - repo-structure subagent (specialization: repo structure) — Dec 11, 2026: standard layout review; skill moved to skills/agentic-research/SKILL.md, AGENTS.md added, root SKILL.md removed.
 - claude-compat subagent (specialization: Claude compat) — Dec 11, 2026: added CLAUDE.md (@AGENTS.md import) + .claude/skills/agentic-research/SKILL.md thin pointer to canonical skills/agentic-research/SKILL.md; no duplicated rules.
+- skill-location subagent (specialization: skill location) — Dec 11, 2026: canonical skill moved to .agents/skills/agentic-research/SKILL.md (full content), .claude/skills pointer retargeted to it, root skills/ removed; AGENTS.md/README/CONTRIBUTING-AGENTS.md/DECISIONS.md + schedules + custom-skill symlink updated.

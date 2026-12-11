@@ -2,7 +2,7 @@
 
 What helped in AI and agents. Live: https://news.ujjalb.com
 
-- Read `skills/agentic-research/SKILL.md` first — full rules: sources, signal-vs-noise filing, story style, privacy, schedules.
+- Read `.agents/skills/agentic-research/SKILL.md` first — full rules: sources, signal-vs-noise filing, story style, privacy, schedules.
 - Single home: this repo (`ujjalcal/agent-hacker`, local `~/workspace/agent-hacker/`). Drive backup only.
 - `index.html` — site (Cloudflare Pages deploys main; keep at root)
 - `data/catalog.json` + `data/catalog.csv` — catalog rows, source of truth
@@ -12,4 +12,4 @@ What helped in AI and agents. Live: https://news.ujjalb.com
 - Tracked orgs include Harvey (legal AI, added Dec 11, 2026) — see skill org list.
 - Purpose: filter signal from noise. Engineering/Research/Research Paper/GitHub = signal; product updates/announcements = Marketing.
 - Never Drive links/internal ops/private strategy on public page. Publish only on maintainer approval (daily/weekly); hourly watch files rows, one batched push.
-- Claude compatibility: `CLAUDE.md` imports this file; `.claude/skills/agentic-research/SKILL.md` and `.agents/skills/agentic-research/SKILL.md` are thin pointers to the canonical skill above — edit rules only in the canonical files.
+- Claude compatibility: `CLAUDE.md` imports this file; `.agents/skills/agentic-research/SKILL.md` is the canonical skill (full content); `.claude/skills/agentic-research/SKILL.md` is a thin pointer to it — edit rules only in the canonical files.

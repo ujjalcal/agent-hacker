@@ -1,6 +1,15 @@
 [
   {
     "published_date": "2026-12-11",
+    "org": "Microsoft",
+    "doc_type": "Marketing",
+    "tab_title": "Trusted Agents Need Trusted Content: Document Intelligence + Content Understanding Unified",
+    "article_url": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+    "summary": "Microsoft unifies Azure Document Intelligence and Content Understanding into one Foundry product and Studio, with no forced migration: existing APIs, endpoints, SDKs and billing stay. New pieces are a preview Content Understanding CLI (azd ai cu) that coding agents can run to analyze files, draft schemas and manage analyzers, Advanced Contextualization updates (modeled 97.41% to 99.32% mean F1 on 19 US tax-form categories, about 51% lower modeled cost, about 2x faster), GPT-5.6/6/6.1 model choice, and GA data-zone/global processing. Agentic mode and unified prebuilt GA are slated for Q1 2027. Product announcement, so Marketing under the strict link test.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch)"
+  },
+  {
+    "published_date": "2026-12-11",
     "org": "Others/Cloudflare",
     "doc_type": "Marketing",
     "tab_title": "Search for Agents via API: Link an AI Search Instance to a Hostname",

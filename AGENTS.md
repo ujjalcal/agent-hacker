@@ -1,0 +1,12 @@
+# Agent Hacker — AGENTS.md
+
+What helped in AI and agents. Live: https://news.ujjalb.com
+
+- Read `skills/agentic-research/SKILL.md` first — full rules: sources, signal-vs-noise filing, story style, privacy, schedules.
+- Single home: this repo (`ujjalcal/agent-hacker`, local `~/workspace/agent-hacker/`). Drive backup only.
+- `index.html` — site (Cloudflare Pages deploys main; keep at root)
+- `data/catalog.json` + `data/catalog.csv` — catalog rows, source of truth
+- `syntheses/SYNTHESIS-YYYY-MM-DD.md` — daily + weekly syntheses
+- `AGENT_REGISTRY.md` — register identity+specialization before first update
+- Purpose: filter signal from noise. Engineering/Research/Research Paper/GitHub = signal; product updates/announcements = Marketing.
+- Never Drive links/internal ops/CC strategy on public page. Publish only on Ujjal approval (daily/weekly); hourly watch files rows, one batched push.

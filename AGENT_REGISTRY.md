@@ -159,3 +159,5 @@ Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library
 - Specialization: GitHub migration — moved Agent Hacker to single home ujjalcal/agent-hacker (data/, syntheses/, SKILL.md, registry, README); Drive backup only; schedules updated to repo read/write.
 - Scope: repo files + schedule bodies; site content unchanged.
 - Status: done Dec 11, 2026.
+
+- repo-structure subagent (specialization: repo structure) — Dec 11, 2026: standard layout review; skill moved to skills/agentic-research/SKILL.md, AGENTS.md added, root SKILL.md removed.

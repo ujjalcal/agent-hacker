@@ -10,7 +10,8 @@ Everything lives in this repo (`ujjalcal/agent-hacker`). Drive is backup only.
 - `index.html` — the site (Cloudflare Pages deploys main)
 - `data/catalog.json` / `data/catalog.csv` — catalog rows, source of truth (440 articles at migration)
 - `syntheses/` — daily + weekly industry syntheses (markdown)
-- `SKILL.md` — agent instructions: sources, signal-vs-noise filing rules, style
+- `AGENTS.md` — entry point for any agent working in this repo
+- `skills/agentic-research/SKILL.md` — skill: sources, signal-vs-noise filing rules, style
 - `AGENT_REGISTRY.md` — who filed what, specialization per agent
 
 ## How it runs

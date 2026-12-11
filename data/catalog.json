@@ -1,6 +1,15 @@
 [
   {
     "published_date": "2026-12-11",
+    "org": "OpenAI",
+    "doc_type": "Engineering",
+    "tab_title": "Evaluating GPT-Live Voice Agents by Ear: Audio Understanding as the Judge",
+    "article_url": "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
+    "summary": "Transcripts hide voice failures - mispronounced names, wrong regional accent, dialect drift mid-call - so OpenAI uses Audio Understanding via the Responses API to judge recordings against a rubric (pronunciation, naturalness/pacing, speaker consistency, language policy, regional fit) with timestamps for replay. Worked loops: a session-instruction pronunciation cue fixed both mentions of Lakshmi in Hindi; scoring regional fit separately from naturalness (all voices tied 4/5 natural) moved a Spanish voice from 1.3/5 to 5/5 for Madrid fit via Codex-automated rounds revising the voice description; synthetic 5+ turn calls checked Gulf Arabic held against Egyptian/Levantine callers (10/10 replies passed). Reusable pattern: change one variable at a time (voice vs session instructions, 2x2), blind-compare takes, calibrate the model judge against human listeners in that language, and automate with a goal/stopping rule (e.g. stop after ten rounds or all Full pass).",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch)"
+  },
+  {
+    "published_date": "2026-12-11",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Giving Defenders the Advantage: Six Steps Before Agents Red-Team Everything",
@@ -5008,5 +5017,95 @@
     "doc_id": "1k2t52a3gdkmfJvhjygOEnV-lcNmqYZOPcH3neUjDuIc",
     "tab_id": "t.no8tfmgsuzww",
     "drive_tab_link": "https://docs.google.com/document/d/1k2t52a3gdkmfJvhjygOEnV-lcNmqYZOPcH3neUjDuIc/edit?tab=t.no8tfmgsuzww"
+  },
+  {
+    "published_date": "2026-12-10",
+    "org": "Uber",
+    "doc_type": "Engineering",
+    "tab_title": "From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber",
+    "article_url": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+    "summary": "Vibe is Uber's internal app platform built on an MCP server plus agent skills: an employee prompts, the agent plans, builds, verifies in a staging slot with a headless browser, and deploys behind employee identity. Apps hold no credential; every call goes through the MCP Gateway with the viewer's identity, destructive actions need human confirmation, and 30,000+ apps were created with 25,000+ users since April 2026. Agents also migrated 15,000 apps in a day.",
+    "filed_by": "uber subagent (subagent; specialization: Uber), Dec 11, 2026"
+  },
+  {
+    "published_date": "2026-11-23",
+    "org": "Uber",
+    "doc_type": "Engineering",
+    "tab_title": "How Uber Evals 1 Million Agent Skill Invocations a Month",
+    "article_url": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/",
+    "summary": "Uber's skills marketplace grew from 1 skill to 5,000+ in a year, invoked over 1 million times a month across Claude Code, Codex, OpenCode, and its internal agent. Skills live in a Git repo in three tiers (Domain, Core, Always-on), one CLI (aifx) installs them everywhere, and quality is measured with trajectory evals, ablation tests, a skill linter, and cost-per-invocation telemetry. Evals passing 70-90% of runs can beat 100% ones that miss meaningful change.",
+    "filed_by": "uber subagent (subagent; specialization: Uber), Dec 11, 2026"
+  },
+  {
+    "published_date": "2026-11-06",
+    "org": "Uber",
+    "doc_type": "Engineering",
+    "tab_title": "Securing AI Agents: Lessons From Real-World Deployment",
+    "article_url": "https://www.uber.com/us/en/blog/securing-ai-agents/",
+    "summary": "Authorization says who may act; Uber adds behavioral authorization: is this action consistent with the user's request, the agent's persona and permitted intents, and the session history? The framework spans provisioning validation (agent registry, Argus code analysis), runtime enforcement (AI Guard with small local models, prompt provenance and evidence chaining), and continuous assurance with traces, replay, and red teaming. Per-agent calibration replaces uniform thresholds to balance false blocks against false allows.",
+    "filed_by": "uber subagent (subagent; specialization: Uber), Dec 11, 2026"
+  },
+  {
+    "published_date": "2026-10-08",
+    "org": "Uber",
+    "doc_type": "Engineering",
+    "tab_title": "Scaling AI in Legal: Building Uber's Redlining Agent",
+    "article_url": "https://www.uber.com/us/en/blog/building-ubers-redlining-agent/",
+    "summary": "Uber's Legal Redlining Agent works inside Microsoft Word, flagging risky contract redlines and suggesting policy-aligned edits; it cut average review time over 20% at 91% decision accuracy. Plain RAG over playbooks failed on similarity, tone, and generalization; what worked was a granular lawyer-feedback store with similarity search, LLM filtering, exponential-decay weighting, a lawyer-owned tone prompt, and a rules database verified by a final LLM check.",
+    "filed_by": "uber subagent (subagent; specialization: Uber), Dec 11, 2026"
+  },
+  {
+    "published_date": "2026-10-01",
+    "org": "Uber",
+    "doc_type": "Engineering",
+    "tab_title": "Designing MCP Gateway: Uber's MCP Management Platform",
+    "article_url": "https://www.uber.com/us/en/blog/designing-mcp-gateway/",
+    "summary": "Uber's MCP Gateway is the single routing layer between agents and back-end services, hosting 800+ MCP servers and 5,000+ tools. AutoCrawler discovers APIs from the IDL registry and native MCP servers, generates tool definitions, and registers everything disabled-by-default until owners enable it. Omni MCP adds gradual discovery (discover, schema, invoke) and response projection to fight context bloat; Code Mode via aifx CLI is now the default for coding agents.",
+    "filed_by": "uber subagent (subagent; specialization: Uber), Dec 11, 2026"
+  },
+  {
+    "published_date": "2026-08-27",
+    "org": "Uber",
+    "doc_type": "Engineering",
+    "tab_title": "Running a Software Factory Efficiently at Uber Scale",
+    "article_url": "https://www.uber.com/us/en/blog/efficient-software-factory/",
+    "summary": "Over 70% of Uber pull requests come from local or cloud agents, with 3,600+ skills and 30K+ skill executions a day; weekly agentic users grew 7x Feb-Aug 2026 while unit costs fell (cost per 1,000 requests down ~34%, per session down 52%, model held fixed). Uber decomposes spend into users x sessions x turns x requests x tokens x price, then optimizes each term: Pareto model selection per managed agent, 400K compaction cap, cache TTL tuning, tool search, and code-mode batching.",
+    "filed_by": "uber subagent (subagent; specialization: Uber), Dec 11, 2026"
+  },
+  {
+    "published_date": "2026-06-16",
+    "org": "Uber",
+    "doc_type": "Engineering",
+    "tab_title": "Cart Assistant: Agentic Grocery Shopping on Uber Eats",
+    "article_url": "https://www.uber.com/us/en/blog/uber-cart-assistant/",
+    "summary": "Cart Assistant turns a prompt or photo into a draft grocery cart via a multi-prompt state graph: each LLM call owns one narrow job (plan, relevance judging, quantity reasoning) with structured output, while deterministic systems handle retrieval, pricing, constraints, and cart assembly. Guardrails run as graph stages, not a final pass, and evals combine strict deterministic checks with a calibrated LLM judge over synthetic and production-derived cases.",
+    "filed_by": "uber subagent (subagent; specialization: Uber), Dec 11, 2026"
+  },
+  {
+    "published_date": "2026-05-21",
+    "org": "Uber",
+    "doc_type": "Engineering",
+    "tab_title": "Solving the Identity Crisis for AI Agents",
+    "article_url": "https://www.uber.com/us/en/blog/solving-the-agent-identity-crisis/",
+    "summary": "Agents act on behalf of people across other agents and tools, but downstream systems only saw a generic service identity, dropping provenance. Uber extended Zero Trust: an Agent Registry, SPIRE workload identity, and a Security Token Service minting short-lived single-hop JWTs that carry the full attested actor chain (user to oncall agent to investigation agent) into the MCP Gateway, so every action can answer who did what, when, and why.",
+    "filed_by": "uber subagent (subagent; specialization: Uber), Dec 11, 2026"
+  },
+  {
+    "published_date": "2026-04-14",
+    "org": "Uber",
+    "doc_type": "Engineering",
+    "tab_title": "Open Source and In-House: How Uber Optimizes LLM Training",
+    "article_url": "https://www.uber.com/us/en/blog/open-source-and-in-house-how-uber-optimizes-llm-training/",
+    "summary": "Uber fine-tunes open models on domain knowledge (Eats tagging/search reached GPT-4-level quality at far higher traffic) on a Ray/Kubernetes/Michelangelo stack with PyTorch, DeepSpeed, and Flash Attention. CPU offload cut GPU memory at least 34% and raised Llama 2 70B throughput 2-3x; the bottleneck shifts between memory-bound and compute-bound by model size, so the optimization lever has to match.",
+    "filed_by": "uber subagent (subagent; specialization: Uber), Dec 11, 2026"
+  },
+  {
+    "published_date": "2026-03-11",
+    "org": "Uber",
+    "doc_type": "Engineering",
+    "tab_title": "How Uber Built an Agentic System to Automate Design Specs in Minutes",
+    "article_url": "https://www.uber.com/us/en/blog/automate-design-specs/",
+    "summary": "uSpec connects a Cursor agent to Figma through a local MCP bridge, crawling real component structure and tokens to generate finished design-system spec pages in minutes instead of weeks, across 7 implementation stacks. Each spec section is its own agent skill with schemas and validation; AI handles judgment, scripts handle precision, and nothing proprietary leaves the machine.",
+    "filed_by": "uber subagent (subagent; specialization: Uber), Dec 11, 2026"
   }
 ]

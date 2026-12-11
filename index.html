@@ -81,6 +81,7 @@ a{color:inherit}
 .feed-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:10px 18px}
 .feedhead h2{font-family:"Archivo",sans-serif;font-size:1.45rem;font-weight:900;letter-spacing:-.01em;color:var(--navy-deep);margin:0}
 .count{font-size:12px;color:var(--muted);margin:5px 0 0}
+.selectbars{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
 .companybar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;padding-bottom:2px}
 .companybar label{font-weight:700;color:var(--navy)}
 .companybar select{min-height:40px;max-width:100%;padding:6px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);font:inherit;font-size:13.5px;font-weight:600;color:var(--navy);cursor:pointer}
@@ -146,9 +147,11 @@ a{color:inherit}
   .filters::-webkit-scrollbar{display:none}
   .chip{padding:6px 10px;min-height:34px;font-size:12.5px;gap:5px;flex:0 0 auto;white-space:nowrap}
   .chip .n{padding:0 6px;font-size:10.5px}
-  .companybar{width:100%;flex-wrap:nowrap;gap:8px;font-size:12.5px;padding:0}
+  .selectbars{width:100%;flex-wrap:nowrap;gap:8px}
+  .companybar{flex:1 1 0;min-width:0;flex-wrap:nowrap;gap:6px;font-size:12.5px;padding:0}
+  .companybar.datebar{flex:0 1 42%}
   .companybar label{flex:0 0 auto}
-  .companybar select{flex:1 1 auto;min-width:0;width:auto;min-height:36px;padding:5px 10px;font-size:12.5px;border-radius:999px}
+  .companybar select{flex:1 1 auto;min-width:0;width:auto;min-height:36px;padding:5px 8px;font-size:12.5px;border-radius:999px}
   .grouphead{margin:22px 0 10px;padding:0 8px 8px}
   .card{padding:16px 14px;margin-bottom:8px;border-radius:10px}
   .cardtitle{font-size:1.13rem;line-height:1.32}
@@ -230,14 +233,15 @@ a{color:inherit}
   <div class="feedhead"><h2>Feed</h2><p class="count mono" id="count" role="status"></p></div>
   <div class="feed-controls">
     <div class="filters" role="group" aria-label="Filter by type">
-      <button class="chip" type="button" data-v="all" aria-pressed="true">All <span class="n">423</span></button>
-      <button class="chip" type="button" data-v="Research" aria-pressed="false">Research <span class="n">130</span></button>
-      <button class="chip" type="button" data-v="Research Paper" aria-pressed="false">Research Paper <span class="n">77</span></button>
-      <button class="chip" type="button" data-v="Engineering" aria-pressed="false">Engineering <span class="n">171</span></button>
-      <button class="chip" type="button" data-v="Marketing" aria-pressed="false">Marketing <span class="n">45</span></button>
-      <button class="chip" type="button" data-v="GitHub" aria-pressed="false">GitHub <span class="n">6</span></button>
+      <button class="chip" type="button" data-kind="type" data-v="all" aria-pressed="true">All <span class="n">423</span></button>
+      <button class="chip" type="button" data-kind="type" data-v="Research" aria-pressed="false">Research <span class="n">130</span></button>
+      <button class="chip" type="button" data-kind="type" data-v="Research Paper" aria-pressed="false">Research Paper <span class="n">77</span></button>
+      <button class="chip" type="button" data-kind="type" data-v="Engineering" aria-pressed="false">Engineering <span class="n">171</span></button>
+      <button class="chip" type="button" data-kind="type" data-v="Marketing" aria-pressed="false">Marketing <span class="n">45</span></button>
+      <button class="chip" type="button" data-kind="type" data-v="GitHub" aria-pressed="false">GitHub <span class="n">6</span></button>
     </div>
-    <div class="companybar"><label for="company">Company</label><select id="company" aria-label="Filter by company"></select></div>
+    <div class="selectbars"><div class="companybar datebar"><label for="datefilter">Date</label><select id="datefilter" aria-label="Filter by date"></select></div>
+    <div class="companybar"><label for="company">Company</label><select id="company" aria-label="Filter by company"></select></div></div>
   </div>
 </div>
 <main id="feed"></main>
@@ -282,8 +286,8 @@ function renderSynth(){
 synthPrev.addEventListener("click",function(){if(synthIdx>0){synthIdx--;renderSynth();}});
 synthNext.addEventListener("click",function(){if(synthIdx<SYNTHeses.length-1){synthIdx++;renderSynth();}});
 renderSynth();
-var feed=document.getElementById("feed"),count=document.getElementById("count"),empty=document.getElementById("empty"),companySel=document.getElementById("company"),pageinfo=document.getElementById("pageinfo"),pagination=document.getElementById("pagination");
-var PAGE_SIZE=20,flat=[],currentType="all",currentCompany="all",currentPage=1;
+var feed=document.getElementById("feed"),count=document.getElementById("count"),empty=document.getElementById("empty"),companySel=document.getElementById("company"),dateSel=document.getElementById("datefilter"),pageinfo=document.getElementById("pageinfo"),pagination=document.getElementById("pagination");
+var PAGE_SIZE=20,flat=[],currentType="all",currentCompany="all",currentDate="all",currentPage=1;
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
 function cardHTML(a){
   var cls=a.t==="Research"?"tag res":a.t==="Research Paper"?"tag paper":a.t==="Marketing"?"tag mkt":"tag eng";
@@ -293,24 +297,46 @@ function cardHTML(a){
   var domHTML=dom?'<span class="domain">'+esc(dom)+'</span>':"";
   return '<article class="card"><div class="cardmeta"><span class="org">'+esc(a.o)+'</span><span class="'+cls+'">'+esc(a.t)+'</span><span class="date">'+esc(a.fd)+'</span>'+domHTML+'</div><h3 class="cardtitle">'+title+'</h3><p class="summary">'+esc(a.s)+"</p></article>";
 }
-function matchesType(a){
-  if(currentType==="all")return true;
-  if(currentType==="GitHub")return a.o==="Others/GitHub";
-  return a.t===currentType;
+function matchesType(a,type){
+  type=type||currentType;
+  if(type==="all")return true;
+  if(type==="GitHub")return a.o==="Others/GitHub";
+  return a.t===type;
 }
+function dateStart(range){
+  if(range==="all")return "";
+  if(range==="today")return REF;
+  var p=REF.split("-"),d=new Date(Date.UTC(+p[0],+p[1]-1,+p[2]));
+  if(range==="week")d.setUTCDate(d.getUTCDate()-6);
+  else if(range==="month")return p[0]+"-"+p[1]+"-01";
+  else if(range==="3months")d.setUTCMonth(d.getUTCMonth()-3);
+  return d.toISOString().slice(0,10);
+}
+function matchesDate(a,range){
+  range=range||currentDate;
+  if(range==="all")return true;
+  return !!a.d&&a.d>=dateStart(range)&&a.d<=REF;
+}
+function matchesCompany(a){return currentCompany==="all"||a.o===currentCompany;}
 function renderChipCounts(){
   document.querySelectorAll(".chip").forEach(function(c){
-    var v=c.dataset.v,n;
-    if(v==="all")n=ARTICLES.length;
-    else if(v==="GitHub")n=ARTICLES.filter(function(a){return a.o==="Others/GitHub"}).length;
-    else n=ARTICLES.filter(function(a){return a.t===v}).length;
+    var v=c.dataset.v;
+    var n=ARTICLES.filter(function(a){return matchesType(a,v)&&matchesDate(a)&&matchesCompany(a)}).length;
     var el=c.querySelector(".n");if(el)el.textContent=n;
   });
+}
+var DATE_RANGES=[["all","All time"],["today","Today"],["week","This week"],["month","This month"],["3months","Last 3 months"]];
+function renderDateOptions(){
+  dateSel.innerHTML=DATE_RANGES.map(function(r){
+    var n=ARTICLES.filter(function(a){return matchesType(a)&&matchesCompany(a)&&matchesDate(a,r[0])}).length;
+    return '<option value="'+r[0]+'">'+r[1]+" ("+n+")</option>";
+  }).join("");
+  dateSel.value=currentDate;
 }
 function companiesForType(){
   var counts={},order=[];
   ARTICLES.forEach(function(a){
-    if(!matchesType(a))return;
+    if(!matchesType(a)||!matchesDate(a))return;
     if(!(a.o in counts)){counts[a.o]=0;order.push(a.o);}
     counts[a.o]++;
   });
@@ -318,7 +344,7 @@ function companiesForType(){
   return order.map(function(o){return {name:o,n:counts[o]};});
 }
 function totalForType(){
-  return ARTICLES.filter(matchesType).length;
+  return ARTICLES.filter(function(a){return matchesType(a)&&matchesDate(a)}).length;
 }
 function renderCompanyOptions(){
   var list=companiesForType();
@@ -373,7 +399,7 @@ function renderPage(){
 }
 function rebuild(){
   var list=ARTICLES.filter(function(a){
-    return matchesType(a)&&(currentCompany==="all"||a.o===currentCompany);
+    return matchesType(a)&&matchesDate(a)&&matchesCompany(a);
   });
   var groups=buildGroups(list);flat=[];
   groups.forEach(function(g){g.items.forEach(function(a){flat.push({a:a,gk:g.key,gl:g.label,gc:g.items.length});});});
@@ -382,9 +408,12 @@ function rebuild(){
 function applyFilters(resetPage){
   if(resetPage)currentPage=1;
   renderCompanyOptions();
+  renderChipCounts();
+  renderDateOptions();
   rebuild();
 }
 companySel.addEventListener("change",function(){currentCompany=companySel.value;applyFilters(true);});
+dateSel.addEventListener("change",function(){currentDate=dateSel.value;applyFilters(true);});
 pagination.addEventListener("click",function(e){
   var b=e.target.closest(".pgbtn");if(!b||b.disabled)return;
   var v=b.dataset.page,totalPages=Math.max(1,Math.ceil(flat.length/PAGE_SIZE));
@@ -399,7 +428,6 @@ document.querySelector(".filters").addEventListener("click",function(e){
   document.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed","false")});
   b.setAttribute("aria-pressed","true");currentType=b.dataset.v;applyFilters(true);
 });
-renderChipCounts();
 applyFilters(true);
 </script>
 </body>

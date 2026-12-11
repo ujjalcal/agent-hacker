@@ -1,6 +1,24 @@
 [
   {
     "published_date": "2026-12-11",
+    "org": "Anthropic",
+    "doc_type": "Research",
+    "tab_title": "Giving Defenders the Advantage: Six Steps Before Agents Red-Team Everything",
+    "article_url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+    "summary": "First in Anthropic's defender series: AI speeds attackers and defenders, but defense should win long-run because defenders know their systems and agents will red-team code pre-production, find/fix slipped flaws, and respond in real time. Evidence cited: Claude Mythos Preview built working exploits in 72.4% of trials (vs <1% Opus 4.6, known patched Firefox JS flaws, no full browser defenses), built exploits for 8 of 18 Firefox patches (first in under an hour), and a Claude Security attack-surface skill follows Frontier Red Team work finding 493 issues across 25 open-source projects. Six steps now: cut internet exposure, patch internet-facing criticals within 24 hours, phishing-resistant auth, cut standing app/key access, EDR everywhere with pre-authorized isolation, and log enough (>90 days) for agents to investigate read-only via API/MCP under their own identities.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch)"
+  },
+  {
+    "published_date": "2026-12-11",
+    "org": "OpenAI",
+    "doc_type": "Marketing",
+    "tab_title": "Mozilla + GPT-6 Cyber: 146 Firefox Bugs in Three Weeks (date corroborated-only)",
+    "article_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "summary": "Customer story, so Marketing under the strict link test, with a reusable verification pattern inside: Mozilla found 146 Firefox bugs (17 high-severity) in about three weeks on current code, and says discovery and fixes are each roughly 8x 2025. A thin Python wrapper around the Codex SDK orchestrates selected-code scans, commit scans, and known-bug pattern searches, targeted by docs/threat model and file-level risk; each target gets an agent in its own VM with source and fuzzing tools. Findings must pass a deterministic check (e.g. a crashing test case), then a second agent validates (including whether the first altered code to manufacture the crash) and rates severity - the two gates behind an 'extremely low false positive rate' - before engineers finalize patches for second review. Variant scanning from 198 targets based on 2023 high-severity fixes found 14 new bugs, 3 high-severity.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch)"
+  },
+  {
+    "published_date": "2026-12-11",
     "org": "Microsoft",
     "doc_type": "Marketing",
     "tab_title": "Trusted Agents Need Trusted Content: Document Intelligence + Content Understanding Unified",

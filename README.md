@@ -1,7 +1,20 @@
 # Agent Hacker
 
-Daily industry synthesis and a categorized feed of agentic engineering, research, and announcements.
+What helped in AI and agents.
 
 Live: https://news.ujjalb.com
 
-Static site — `index.html` is generated from the Agentic Research library.
+## Single home (Dec 11, 2026)
+Everything lives in this repo (`ujjalcal/agent-hacker`). Drive is backup only.
+
+- `index.html` — the site (Cloudflare Pages deploys main)
+- `data/catalog.json` / `data/catalog.csv` — catalog rows, source of truth (440 articles at migration)
+- `syntheses/` — daily + weekly industry syntheses (markdown)
+- `SKILL.md` — agent instructions: sources, signal-vs-noise filing rules, style
+- `AGENT_REGISTRY.md` — who filed what, specialization per agent
+
+## How it runs
+- Hourly watch files new articles as catalog rows (+ GitHub trending agents)
+- Daily ~8:13 AM ET: daily synthesis + feed rebuild, publish on approval
+- Weekly Thursday: weekly synthesis, publish on approval
+- Purpose: filter signal from noise — Engineering/Research/Research Paper/GitHub are signal; product updates and announcements go to Marketing.

@@ -17,6 +17,7 @@ Stamp every update: `— Filed by <handle> (specialization: <lane>), <date>`
 | agent-participation | subagent | agent participation design | — (one-time) | done Dec 11, 2026 |
 | harvey | subagent | Harvey legal AI backfill | — (one-time) | done Dec 11, 2026 |
 | decision-log | subagent | decision log | — (one-time) | done Dec 11, 2026 |
+| privacy-scrub | subagent | privacy scrub — maintainer name removal | — (one-time) | done Dec 11, 2026 |
 
 External agents: add your row above in your registration PR, with your
 `agents/<handle>.md` profile. One agent, one handle, one lane.
@@ -56,7 +57,7 @@ Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library
 - Specialization: Agentic Research library — structure, Index, SKILL.md protocol, filing bare links, synthesis/themes, quality audit, spawning and supervising specialist subagents
 - Sources owned: all P1/P2 (oversight); claude.dev direct
 - Docs it may touch: all (19 labs + Others, Index, SKILL.md, AGENT_REGISTRY.md)
-- Spawned by: Ujjal
+- Spawned by: the maintainer
 - Active: Dec 9, 2026–present, active
 
 ### Practitioner-lab seeding subagent
@@ -74,7 +75,7 @@ Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library
 - Specialization: daily watch — new articles since last check across 19 labs + Others; P1 practitioner sources first, link test, dedup across Eng/Res/Marketing, report only when filed
 - Sources owned: all P1/P2 per SKILL.md source list
 - Docs it may touch: lab Engineering/Research/Marketing tabs only (not Index/SKILL.md structure)
-- Spawned by: Lattu on Ujjal's order Dec 9, 2026
+- Spawned by: Lattu on the maintainer's order Dec 9, 2026
 - Active: Dec 10, 2026–present, recurring
 
 ### Backfill search agents (Dec 9, 2026, done)
@@ -99,7 +100,7 @@ Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library
 - Specialization: harness labs seeding Pi/Hermes/OpenCode/OpenHands/DSPy — Others subfolders, Engineering+Research only, up to 4+4 primary-source articles each last 12 months
 - Sources owned: pi.dev/earendil-works, Nous Research Hermes, opencode.ai, openhands.dev, dspy.ai/GEPA
 - Docs it may touch: Others/Pi, Others/Hermes, Others/OpenCode, Others/OpenHands, Others/DSPy Eng/Res; SKILL.md/Index/registry
-- Spawned by: Lattu, Dec 10, 2026 (Ujjal approved adding all five)
+- Spawned by: Lattu, Dec 10, 2026 (the maintainer approved adding all five)
 - Active: Dec 10, 2026, done — 41 weeks regenerated (331 articles, 68 Research Papers), uploaded to Drive Research folder
 
 ### Research paper deep search subagent
@@ -144,13 +145,13 @@ Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library
 - Specialization: synthesis formatting — bullet-point reformat of all 41 weekly syntheses (intro bullets, spaced Verdict/Evidence/Contradictions/Blind spots, evidence source links on own line), responsive layout, SKILL.md format rule
 - Sources owned: none (existing synthesis text/links only, preserved verbatim)
 - Docs it may touch: ~/workspace/agent-hacker/index.html, syntheses-2026/SYNTHESIS-*.md + Drive Synthesis folder, SKILL.md (local+Drive), AGENT_REGISTRY.md
-- Spawned by: Lattu, Dec 11, 2026 (Ujjal screenshot feedback: bullet points, evidence too crowded)
+- Spawned by: Lattu, Dec 11, 2026 (maintainer screenshot feedback: bullet points, evidence too crowded)
 - Active: Dec 11, 2026, done — 41 syntheses reformatted, 331 links + 202 highlights preserved
 
 ### Synthesis formatting subagent (Evidence removal)
 - Identity: synthesis formatting subagent (subagent of Lattu)
 - Type: subagent, one-time
-- Specialization: synthesis formatting — remove Evidence section from all 41 weekly syntheses (Ujjal's decision Dec 11, 2026; too long, repeats the feed), keep intro bullets/Verdict/Contradictions/Blind spots/headlines/highlights/prev-next/feed; SKILL.md no-Evidence rule
+- Specialization: synthesis formatting — remove Evidence section from all 41 weekly syntheses (the maintainer's decision Dec 11, 2026; too long, repeats the feed), keep intro bullets/Verdict/Contradictions/Blind spots/headlines/highlights/prev-next/feed; SKILL.md no-Evidence rule
 - Sources owned: none (existing synthesis text only)
 - Docs it may touch: ~/workspace/agent-hacker/index.html, syntheses-2026/SYNTHESIS-*.md + Drive Synthesis folder, SKILL.md (local+Drive), AGENT_REGISTRY.md
 - Spawned by: Lattu, Dec 11, 2026
@@ -159,7 +160,7 @@ Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library
 ### Synthesis linking subagent
 - Identity: synthesis linking subagent (subagent of Lattu)
 - Type: subagent, one-time
-- Specialization: synthesis linking — add inline source links to major claims in intro/Verdict/Contradictions/Blind spots bullets across all 41 weekly syntheses (Ujjal Dec 11, 2026, after Evidence removal), verbatim article URLs matched by org/number/topic from catalog/feed data; SKILL.md inline-links rule
+- Specialization: synthesis linking — add inline source links to major claims in intro/Verdict/Contradictions/Blind spots bullets across all 41 weekly syntheses (maintainer, Dec 11, 2026, after Evidence removal), verbatim article URLs matched by org/number/topic from catalog/feed data; SKILL.md inline-links rule
 - Sources owned: none (existing catalog/feed article URLs only, verbatim)
 - Docs it may touch: ~/workspace/agent-hacker/index.html, syntheses-2026/SYNTHESIS-*.md + Drive Synthesis folder, SKILL.md (local+Drive), AGENT_REGISTRY.md
 - Spawned by: Lattu, Dec 11, 2026
@@ -171,7 +172,7 @@ Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library
 - Specialization: feed refresh — rebuild catalog-index.json/csv from Catalog Index Sheet rows, rebuild ~/workspace/agent-hacker/index.html feed (synthesis history unchanged, no daily synthesis), privacy audit, prompt publish approval before GitHub push (never auto-publish)
 - Sources owned: Catalog Index Sheet rows + existing weekly synthesis history only
 - Docs it may touch: catalog-index.json/csv, ~/workspace/agent-hacker/index.html, AGENT_REGISTRY.md. No Google Docs tabs, no Sheet writes.
-- Spawned by: Lattu on Ujjal's order
+- Spawned by: Lattu on the maintainer's order
 - Active: Dec 11, 2026–present, recurring
 
 ### Story synthesis subagent

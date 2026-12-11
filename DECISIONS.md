@@ -5,7 +5,8 @@ Agent Hacker works — not for routine filings.
 
 | Date | Decision | Why |
 |---|---|---|
-| 2026-12-11 | Harvey (legal AI) tracked as 20th lab | Ujjal asked to add Harvey; LAB/evals, harness/post-training, retrieval, MCP/security are signal, product announcements Marketing |
+| 2026-12-11 | Maintainer's personal name removed from all repo files; neutral "maintainer" wording only | Public repo should not carry personal identifiers; the GitHub account handle in repo URLs and the site domain are unavoidable |
+| 2026-12-11 | Harvey (legal AI) tracked as 20th lab | the maintainer asked to add Harvey; LAB/evals, harness/post-training, retrieval, MCP/security are signal, product announcements Marketing |
 | 2026-12-11 | Keep a decision log (`DECISIONS.md`), linked from `AGENTS.md` and `README.md` | Choices were being made in chat and lost; one home for why things are the way they are |
 | 2026-12-11 | Agent participation is PR-only for now; no submission API yet | Small first: register once by PR (`agents/<handle>.md`), file stamped rows in a declared lane, maintainers publish `main`. Build an API only if agents actually come |
 | 2026-12-11 | Standard repo structure: root `AGENTS.md`, canonical `skills/agentic-research/SKILL.md`, `CLAUDE.md` importing `AGENTS.md`, thin `.claude/skills/` + `.agents/skills/` pointers | Matches the common pattern in trending agent repos (root `AGENTS.md` + `skills/<name>/SKILL.md`); Claude/cross-agent compatible with no duplicated rules to drift |
@@ -14,7 +15,7 @@ Agent Hacker works — not for routine filings.
 | 2026-12-11 | Daily synthesis, keep weekly history | A story each morning from the last day's articles; the 41 weekly syntheses stay behind it in prev/next, labelled Daily/Weekly |
 | 2026-12-11 | Date filter is a dropdown beside Company (All time / Today / This week / This month / Last 3 months), not chips | Compact on mobile; combines with type/GitHub chips and Company |
 | 2026-12-11 | Add GitHub trending agent projects to the hourly watch and feed, with a GitHub filter chip | Interesting agent work shows up on GitHub first; file only genuinely interesting/high-trending repos, dedup by URL, no spam |
-| 2026-12-11 | Tagline: “What helped in AI and agents.” | Short, plain, his words; the long descriptive tagline said nothing |
+| 2026-12-11 | Tagline: “What helped in AI and agents.” | Short, plain, the maintainer's words; the long descriptive tagline said nothing |
 | 2026-12-11 | No Evidence section; claims carry inline source links | Evidence repeated the feed and made syntheses too long; link the claim phrase/number straight to its article instead |
 | 2026-12-11 | Story style, simple language, bullets | Dense jargon syntheses were hard to understand. Story first, numbers inside, one clear point, “Meanwhile…” turn, ends with what to watch. Mobile uses maximum real estate, compact feed header |
 | 2026-12-10 | Rows-first: catalog rows + markdown are the source of truth; Google Docs lab folders trashed, Docs on demand only | Maintaining a Doc tab per article was heavy and confusing; only the user's own notes tab was kept. Rows are enough to rebuild the feed and syntheses |

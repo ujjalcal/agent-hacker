@@ -118,15 +118,45 @@ a{color:inherit}
 /* ---------- Footer ---------- */
 .sig{margin:36px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);text-align:center}
 
-@media (max-width:640px){
-  .wrap{width:100%;padding:22px 16px 34px}
-  .synth{padding:22px 18px 18px;border-radius:14px}
-  .card{padding:16px 16px}
-  .cardtitle{font-size:1.05rem}
-  .toolbar{align-items:flex-start;flex-direction:column}
-  .feed-controls{justify-content:flex-start}
-  .synthpos{white-space:normal}
-  .tagline{white-space:normal;font-size:1rem}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{width:100%;max-width:none;margin:0;padding:14px 6px 30px}
+  .masthead{padding:4px 8px 16px}
+  .brand{font-size:2.15rem}
+  .tagline{white-space:normal;font-size:1rem;line-height:1.45;margin-top:7px}
+  .synth{margin:14px 0 6px;padding:18px 14px 16px;border-radius:12px}
+  .synthbar{gap:8px}
+  .kicker{font-size:11px}
+  .synthnav{gap:6px;margin-left:auto}
+  .synthpos{white-space:normal;font-size:11px}
+  .synthbtn{min-height:36px;padding:5px 12px;font-size:12.5px}
+  .synth h2{font-size:1.85rem;line-height:1.12;margin:12px 0 8px}
+  #synthBody{font-size:16.5px;line-height:1.62}
+  .synth-meta{font-size:13px;margin-bottom:12px}
+  .synth-h{font-size:16px;margin:24px 0 10px;padding-top:16px}
+  .intro-list,.verdict-list,.notes-list{grid-template-columns:1fr;gap:0}
+  .synth-list{padding-left:20px}
+  .synth-list li{margin-bottom:11px}
+  .toolbar{align-items:stretch;flex-direction:column;gap:12px;margin:24px 0 2px;padding:0 8px}
+  .feed-controls{justify-content:flex-start;width:100%}
+  .filters{gap:6px;width:100%}
+  .chip{padding:7px 11px;min-height:38px;font-size:13px;gap:5px}
+  .chip .n{padding:1px 6px;font-size:11px}
+  .companybar{width:100%;flex-wrap:nowrap}
+  .companybar select{flex:1 1 auto;min-width:0;width:100%}
+  .grouphead{margin:22px 0 10px;padding:0 8px 8px}
+  .card{padding:16px 14px;margin-bottom:8px;border-radius:10px}
+  .cardtitle{font-size:1.13rem;line-height:1.32}
+  .summary{font-size:15px;line-height:1.6}
+  .pagination{gap:5px;margin-top:20px;padding:0 4px}
+  .pgbtn{min-width:38px;min-height:38px;padding:5px 11px}
+  .sig{margin-top:28px;padding:14px 8px 0}
+}
+@media (max-width:380px){
+  .wrap{padding-left:4px;padding-right:4px}
+  .synth,.card{padding-left:12px;padding-right:12px}
+  .synth h2{font-size:1.68rem}
+  .chip{padding-left:9px;padding-right:9px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

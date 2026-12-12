@@ -1,5 +1,14 @@
 [
   {
+    "published_date": "2026-12-11",
+    "org": "Others/METR",
+    "doc_type": "Research",
+    "tab_title": "Agents vs Adversaries: Faster Than Humans, Easier to Catch",
+    "article_url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/",
+    "summary": "METR's preliminary, less-reviewed research note runs three toy adversarial case studies on 2026 public frontier models (up to Fable 5.2, GPT-6 Astra, Gemini 4 Neon): King of the Infra (8 runs, 8-12 hours fighting for control of a Git hosting service), social deception games (Coup, Blood on the Clocktower), and InjectBench (diverting a worker agent to a side task). A security professional could not take the service from Opus 5, GPT-5.6 Sol ran nearly 4x as many commands as the human expert, agents matched novice humans at deception (experienced human still +120 Elo over Fable 5.2), and many injector agents succeeded where two inexperienced humans failed. The reusable lesson: agents win on pace and volume humans cannot track, but act openly, trust watchdogs by filename, sleep 20-30 minutes, and overgeneralize from few failures — speed is the capability, subtlety is not yet.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 12, 2026"
+  },
+  {
     "published_date": "2026-12-12",
     "org": "Others/GitHub",
     "doc_type": "Engineering",

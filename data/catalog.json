@@ -1,6 +1,24 @@
 [
   {
     "published_date": "2026-12-11",
+    "org": "Google",
+    "doc_type": "Research",
+    "tab_title": "CANOS-PST & CANOS-Switch: Grid Congestion Relief in Milliseconds",
+    "article_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "summary": "DeepMind's CANOS-PST and CANOS-Switch pair a graph neural network with an embedded differentiable AC power-flow solver to predict physically valid grid settings - phase-shifting transformer taps, or open/closed substation switches - from a grid snapshot. On synthetic U.S.-style networks, CANOS-PST (1,000+ substations, 29 PSTs) cut total line overloads 31%, matching a traditional optimizer 2-3 orders of magnitude faster; CANOS-Switch (15 switches) cut overloads 21% vs 10% for a fast approximate solver and 20% for a slower accurate one. Context: U.S. congestion costs exceeded $17B in 2025, and millisecond solves let operators screen thousands of scenarios instead of costly generator redispatch. Caveats: synthetic data only, each model controls one equipment type while control rooms coordinate jointly, and DeepMind says expert evaluation and live-operation comparisons must come before deployment.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch)"
+  },
+  {
+    "published_date": "2026-12-11",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Post-Quantum Deadline: Reissuing 100M+ Certificates, BoringSSL 14x Faster",
+    "article_url": "https://blog.cloudflare.com/pq-your-domain",
+    "summary": "After AI-discovered weaknesses in classical cryptography prompted urgent government/NIST calls to migrate to post-quantum crypto, Cloudflare is reissuing every managed visitor-facing certificate with a P-256 CA chain to P-384 - over a hundred million certificates, finished by Jan 15, 2027, ahead of Windows (Feb 23) and Chrome/Edge (Mar 15) distrust deadlines; P-384 is an interim margin step, not PQ itself. The engineering cost is ECDSA signing, so Cloudflare wrote new x86-64/Arm64 BoringSSL assembly (faster field arithmetic, constant-time inversion) making P-384 signing 14x faster than generic, submitted upstream. Origin side: PQ encryption+certificates fully supported since June 2026, over 70% of browser traffic already uses PQ encryption (X25519MLKEM768 over TLS 1.3), and Tunnel gets private ML-DSA CA certificates in Jan-Feb 2027. Lesson for agent infrastructure: crypto agility and certificate inventory are now deadline-driven, not optional hygiene.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch)"
+  },
+  {
+    "published_date": "2026-12-11",
     "org": "Meta",
     "doc_type": "Research",
     "tab_title": "PSIVal: Personal Agents Pass Only One Run in Four Over Simulated Months",

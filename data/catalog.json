@@ -5233,5 +5233,14 @@
     "article_url": "https://labs.scale.com/blog/cmx-lossless-compression",
     "summary": "Scale Labs built cmx, an open-source lossless compressor that fits a probability model to each file instead of shipping one fixed model, and the code took $421 of AI agent work with Claude Opus. On general data it is Pareto-optimal (27% smaller than zstd -22, about 1.3 hours/GB), and on model weights it reaches 65.21-66.11% of original size, smallest and fastest vs ZipNN/DFloat11. Fine-tunes coded against their base shrink to 30.37-43.71%; the lesson is fitting the model to the input beats adding components to a shared model.",
     "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 11, 2026"
+  },
+  {
+    "published_date": "2026-12-11",
+    "org": "OpenAI",
+    "doc_type": "Marketing",
+    "tab_title": "Persistent Reasoning: A 24-Hour Deadline Instead of Reasoning Effort (date corroborated-only)",
+    "article_url": "https://developers.openai.com/api/docs/guides/persistent-reasoning",
+    "summary": "Product guide, filed as Marketing under the strict signal test: persistent reasoning (beta, Responses API) swaps a fixed reasoning-effort setting for a single supported 24h deadline plus a hosted clock tool, letting GPT-6.3 Astra question assumptions and improve across repeated attempts on tasks it can self-evaluate. Deadline semantics are the reusable detail: queue and tool-wait time count, mid-turn steering does not extend the cutoff, compaction keeps the same deadline, and expiry returns status incomplete with reason reasoning_deadline_exceeded. Renewal needs a configuration_update item in the input, not just repeating the top-level setting; not supported with Conversations API, truncation, or multi-agent. Guide carries no date; Dec 11, 2026 is corroborated by the GPT-6.3 Astra launch the same day.",
+    "filed_by": "persistent-reasoning subagent (subagent; specialization: persistent reasoning), Dec 12, 2026"
   }
 ]

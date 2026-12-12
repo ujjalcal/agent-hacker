@@ -1,5 +1,23 @@
 [
   {
+    "published_date": "2026-12-10",
+    "org": "Others/Warp",
+    "doc_type": "Engineering",
+    "tab_title": "Open Factory Spec: Software Factories as Code, factory.yaml First",
+    "article_url": "https://www.warp.dev/blog/introducing-the-open-factory-spec-an-open-specification-for-software-factories",
+    "summary": "Warp published the Open Factory Spec (OFS) under the MIT License: a declarative, version-controlled directory with factory.yaml as entry point, defining a software factory's agents (responsibilities, skills, model configs), workflows, automations, governance (permissions, execution environments, approval gates), and evaluation. The key architectural split is definition vs runtime — the spec says how a factory is configured and should operate, while any implementation (Warp Factories is one) interprets it, orchestrates agents, enforces quality gates, and measures performance. Warp says the design comes from operating factories internally and for customers, merging tens of thousands of PRs, and it is also publishing specs for common factory shapes. Why it matters: factory changes become reviewable, reproducible, and rollback-able like infrastructure as code, instead of living in one vendor's UI.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 12, 2026"
+  },
+  {
+    "published_date": "2026-12-10",
+    "org": "Google",
+    "doc_type": "Research",
+    "tab_title": "AlphaFold Kinome: 150M Kinase Predictions, Top-12 Shortlists",
+    "article_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "summary": "AlphaFold Kinome, built on AlphaFold 3, predicts which kinase flips each protein phosphate switch — unknown for over 95% of known sites — by modeling the kinase, full-length target protein, and chemical cofactors together in 3D, capturing distant docking interactions peptide screens miss. On unseen human sites against all 372 active serine/threonine kinases, the known kinase typically ranks in the top 12 (vs top 33 for wet-lab peptide screens; median rank 5 in the Very High trust tier), with pairwise probability and site-trust scores that flag low-trust sites for abstention. Trained only on human and mouse, it generalized zero-shot to fission yeast (median rank 4 across 109 kinases), and live-cell experiments with the Francis Crick Institute confirmed newly predicted Ark1 targets. Over 150 million predictions across six species are free for non-commercial research in the AlphaFold Database, with an Antigravity science skill for agents to combine them with expression and localization data.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 12, 2026"
+  },
+  {
     "published_date": "2026-12-11",
     "org": "Others/METR",
     "doc_type": "Research",

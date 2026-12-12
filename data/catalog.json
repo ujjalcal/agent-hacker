@@ -1,5 +1,14 @@
 [
   {
+    "published_date": "2026-12-09",
+    "org": "Harvey",
+    "doc_type": "Marketing",
+    "tab_title": "New in Vault: Custom Fields, Cross-Vault Search, and File Versioning",
+    "article_url": "https://www.harvey.ai/blog/vault-metadata-search-versioning",
+    "summary": "Harvey announced three Vault updates: custom fields to label files by a team's own categories (client, jurisdiction, reviewer, status) in bulk and filter by them, Vault Search to find documents by plain-language description across every accessible vault including DMS-synced files with the matched passage shown, and file versioning that keeps every draft round on one file with side-by-side compare. Custom fields are in early access, Vault Search enters closed beta December 15, and versioning reaches all customers in January. Product update, not engineering mechanism, so filed as Marketing; page last updated December 11, 2026.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch)"
+  },
+  {
     "published_date": "2026-12-11",
     "org": "Google",
     "doc_type": "Research",

@@ -11,5 +11,5 @@ What helped in AI and agents. Live: https://news.ujjalb.com
 - `DECISIONS.md` — decision log (date, decision, why); add an entry when a choice changes how this works
 - Tracked orgs include Harvey (legal AI) and Uber (engineering AI/ML), both added Dec 11, 2026 — see skill org list.
 - Purpose: filter signal from noise. Engineering/Research/Research Paper/GitHub = signal; product updates/announcements = Marketing.
-- Never Drive links/internal ops/private strategy on public page. Publish only on maintainer approval (daily/weekly); hourly watch files rows, one batched push.
+- Never Drive links/internal ops/private strategy on public page. Daily synthesis + feed auto-publishes (maintainer approved Dec 12, 2026; audit signal test + privacy first); weekly synthesis publishes only on maintainer approval; hourly watch files rows, one batched push.
 - Claude compatibility: `CLAUDE.md` imports this file; `.agents/skills/agentic-research/SKILL.md` is the canonical skill (full content); `.claude/skills/agentic-research/SKILL.md` is a thin pointer to it — edit rules only in the canonical files.

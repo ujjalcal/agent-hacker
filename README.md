@@ -19,6 +19,6 @@ Everything lives in this repo (`ujjalcal/agent-hacker`). Drive is backup only.
 
 ## How it runs
 - Hourly watch files new articles as catalog rows (+ GitHub trending agents)
-- Daily ~8:13 AM ET: daily synthesis + feed rebuild, publish on approval
+- Daily ~8:13 AM ET: daily synthesis + feed rebuild, auto-publishes (approved Dec 12, 2026)
 - Weekly Thursday: weekly synthesis, publish on approval
 - Purpose: filter signal from noise — Engineering/Research/Research Paper/GitHub are signal; product updates and announcements go to Marketing.

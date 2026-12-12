@@ -1,5 +1,23 @@
 [
   {
+    "published_date": "2026-12-11",
+    "org": "AWS",
+    "doc_type": "Marketing",
+    "tab_title": "Claude Managed Agents for Bedrock: Managed Loop, Your Tool Runner (date corroborated-only)",
+    "article_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+    "summary": "AWS walks through Claude Managed Agents for Amazon Bedrock (preview, announced December 1): AWS runs the agent loop, calls Claude, and stores session history and memory, while the tool runner executes shell, file, and custom tools in your own account or compute, one container per session on AgentCore runtime. Requests sign with IAM instead of an API key, sessions run as a tagged IAM role, MCP tools route through AgentCore Gateway, and a coordinator can call up to 20 sub-agents in one session. Product preview walkthrough, so filed as Marketing under the strict signal test; post date corroborated-only (secondary coverage dates it December 11, 2026).",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch)"
+  },
+  {
+    "published_date": "2026-12-10",
+    "org": "Others/Langchain",
+    "doc_type": "Research",
+    "tab_title": "2027 State of Agent Engineering: Security Is the #1 Blocker (date corroborated-only)",
+    "article_url": "https://www.langchain.com/state-of-agent-engineering",
+    "summary": "LangChain surveyed 1,106 agent engineers and executives (Nov 3-Dec 7, 2026): 33% cite security and compliance as the top blocker to production agents, double last year's 16%, as customer-facing agents become as common as internal ones. Evals are now standard (87% run them, up from 71%; 70% use LLM judges) but only 12% are very confident they can catch quality regressions in production, and only 31% use production data to catch regressions. Business logic is the biggest pre-production time sink (41%), making knowledge engineering a core pillar. Report page is undated; date corroborated by LangChain's December 10, 2026 newsletter announcing it.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch)"
+  },
+  {
     "published_date": "2026-12-09",
     "org": "Harvey",
     "doc_type": "Marketing",

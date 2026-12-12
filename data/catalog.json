@@ -1,5 +1,23 @@
 [
   {
+    "published_date": "2026-12-10",
+    "org": "Anthropic",
+    "doc_type": "Research Paper",
+    "tab_title": "Recursive Self-Improvement and the Pace of AI Progress (Working Paper 2026-04)",
+    "article_url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+    "summary": "Anthropic Institute Working Paper 2026-04 (Jones et al., December 10, 2026) models recursive self-improvement against Anthropic's Epoch Capabilities Index, whose slope more than doubled after October 2025 (15.3 to 32.3 points/year, reaching about 186). Absent pacing, 69% of examined cases exceed 300 by end of 2028, a jump larger than today's frontier over GPT-2. The strength of feedback depends on automation of research scaled by weak links and ideas getting harder to find; freezing research inputs only delays the median crossing by about a year, and by about 3 months in explosive cases.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch)"
+  },
+  {
+    "published_date": "2026-12-10",
+    "org": "AWS",
+    "doc_type": "Marketing",
+    "tab_title": "NeptuneMemory: Open-Source Graph Memory for Agents via MCP (date corroborated-only)",
+    "article_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+    "summary": "AWS released NeptuneMemory, an open-source (Apache 2.0) graph-based long-term memory for agents, exposed as an MCP server for Kiro CLI, Claude Code, Codex, Cursor, and other MCP harnesses. Knowledge lives in a shared context graph on Neptune Analytics in your own account, holding decisions with reasoning and evidence, derived rules, and procedures agents rate after use; every turn is captured and project rules are injected into each prompt. AWS internal testing claims up to 80x fewer context tokens than loading markdown files. Product release announcement, so filed as Marketing under the strict signal test; date corroborated-only (secondary coverage dates it December 10, 2026).",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch)"
+  },
+  {
     "published_date": "2026-12-11",
     "org": "AWS",
     "doc_type": "Marketing",

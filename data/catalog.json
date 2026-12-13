@@ -5314,5 +5314,14 @@
     "article_url": "https://github.com/facebookresearch/ArtRL",
     "summary": "Meta FAIR's ArtRL (repo created Dec 11, 2026, updated Dec 13) is an asynchronous task-evolution SDK for agentic RL: fixed task pools plateau when easy tasks all pass and hard tasks all fail (zero advantage), so coding agents beside the trainer read rollout traces on zero-variance groups, rewrite tasks harder or easier, verify them in fresh sandboxes, and hot-reload them with zero trainer wait. On Terminal-Bench 2.1 with RL alone it delivers 1.7x to 2.0x the gain of fixed-task RL (Qwen3.5-9B 40.2% vs 31.0% fixed, 22.2% base; 56.0% at 122B), with held-out transfer to SWE-bench Pro V2 (57.2% vs 54.1%) and 0/309 reward hacks on Impossible-LiveCodeBench. A separate verifier authors grading tests without seeing the reference solution; median step time stays flat (416.5s vs 419.6s). Authors' own preprint numbers, not yet independently reproduced.",
     "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 13, 2026"
+  },
+  {
+    "published_date": "2026-12-13",
+    "org": "Databricks",
+    "doc_type": "Marketing",
+    "tab_title": "Placer.ai Data Agent on Lakehouse//RT: p50 5-6x Faster, Spark Jobs Become Single SQL",
+    "article_url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
+    "summary": "Customer story: Placer.ai replaced the serving stack behind its natural-language data agent (embedded OSS Spark cluster, precomputed key-value copies, ClickHouse, DuckDB, a cloud warehouse) with Databricks Lakehouse//RT querying governed Unity Catalog tables directly. Most Spark jobs became single SQL statements, checked value-for-value against the old engine (260/260 on a key metric), with Spark kept as automatic fallback on about 0.7% of requests; first workload in production in 10 days, 13 workloads in five weeks. Reported results: p50 latency about 5-6x faster (foot-traffic metrics 18.3s to 3.2s), Spark compute down 42%, total weekly serving cost down 8% while requests grew 7%, and stress tests at 500 concurrent queries under 500ms p50. Vendor-published customer numbers, not independently verified.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 13, 2026"
   }
 ]

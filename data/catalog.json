@@ -5332,5 +5332,32 @@
     "article_url": "https://github.com/tt-a1i/archify",
     "summary": "GitHub trending (weekly) Dec 14: about +5.1K stars this week, 109,913 total. An Agent Skill for Claude Code, Codex, Cursor and OpenCode that turns an idea, plan or codebase into an interactive HTML diagram or one-page explainer across 10 diagram types, plus architecture diagnosis and PR walkthroughs. The mechanism worth copying: the agent does not draw — it writes a structured spec, a deterministic renderer builds the page, and layout/validation checks run before handoff, with claims citing numbered sources and repo excerpts pinned to a commit. Output is one standalone HTML file, so the artifact stays checkable and shareable outside the chat.",
     "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-12-14",
+    "org": "DeepSeek",
+    "doc_type": "Marketing",
+    "tab_title": "DeepSeek-V4.1-Flash-1214: Parallel Tool Calls, Computer Use, Same API Price (date corroborated-only)",
+    "article_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "summary": "DeepSeek replaced the model behind deepseek-flash with V4.1-Flash-1214 on Dec 14 (date corroborated by secondary reporting; weights on Hugging Face, MIT), keeping API calls and pricing unchanged. The mechanism claim: parallel tool calling cuts round trips and wait time at comparable output length, shortening end-to-end task time. DeepSeek's own card reports Terminal-Bench 4.1 up from 39.2 to 61.1 and OSWorld V2.1 from 74.9 to 83.3 versus the 1017 checkpoint, with coding tests run in the Claude Code harness. A model release, so Marketing — but anyone calling deepseek-flash changed models whether they meant to or not.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-12-14",
+    "org": "Harvey",
+    "doc_type": "Marketing",
+    "tab_title": "PERSUIT Inside Harvey: Outside-Counsel Pricing and RFPs Without Leaving the Platform",
+    "article_url": "https://www.harvey.ai/blog/persuit-and-harvey-partner-to-connect-in-house-legal-work-with-outside-counsel",
+    "summary": "Harvey put Persi, PERSUIT's agent, inside Harvey: legal departments can scope a matter, price it phase by phase against PERSUIT benchmark data, run an RFP, and review invoices against outside-counsel guidelines without leaving Harvey, with team approval before anything goes out. Law firms see the same market data clients see. Partnership/availability announcement with no mechanism or measurement, so Marketing. Enabled by admins from Harvey's connector library.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-12-10",
+    "org": "Microsoft",
+    "doc_type": "Research Paper",
+    "tab_title": "ToolVisor: Virtualize the Tool Interface, Not the Service, for Speculative Writes",
+    "article_url": "https://arxiv.org/abs/2612.17637v1",
+    "summary": "Submitted Dec 10, announced Dec 14. Microsoft's ToolVisor makes live write tools safe for speculative execution by virtualizing the interface instead of mocking or replicating the service: writes stay in a session-private log and are merged into live read responses, so dependent calls see changes that do not exist yet, with stable IDs for not-yet-created objects and controlled release of deferred writes. Deployed in Copilot Tuning across 713 tools and 26 tool servers (12.28M calls in one tenant in Nov 2026); versus mocks, pass rates rose 66.7% to 83.3% for model tuning and 38.2% to 48.0% for skill tuning, and tree-search pass@1 on 600 AutomationBench tasks rose 48.6% to 77.0%. Cost: a median 598 handler lines per tool server; exact reconstruction possible for 96.5% of tools, the rest mostly search tools hiding semantics behind the interface.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 14, 2026"
   }
 ]

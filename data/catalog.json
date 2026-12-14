@@ -5323,5 +5323,14 @@
     "article_url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
     "summary": "Customer story: Placer.ai replaced the serving stack behind its natural-language data agent (embedded OSS Spark cluster, precomputed key-value copies, ClickHouse, DuckDB, a cloud warehouse) with Databricks Lakehouse//RT querying governed Unity Catalog tables directly. Most Spark jobs became single SQL statements, checked value-for-value against the old engine (260/260 on a key metric), with Spark kept as automatic fallback on about 0.7% of requests; first workload in production in 10 days, 13 workloads in five weeks. Reported results: p50 latency about 5-6x faster (foot-traffic metrics 18.3s to 3.2s), Spark compute down 42%, total weekly serving cost down 8% while requests grew 7%, and stress tests at 500 concurrent queries under 500ms p50. Vendor-published customer numbers, not independently verified.",
     "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 13, 2026"
+  },
+  {
+    "published_date": "2026-12-14",
+    "org": "Others/GitHub",
+    "doc_type": "Engineering",
+    "tab_title": "Archify (tt-a1i/archify): Agent Writes the Spec, Renderer Checks the Diagram",
+    "article_url": "https://github.com/tt-a1i/archify",
+    "summary": "GitHub trending (weekly) Dec 14: about +5.1K stars this week, 109,913 total. An Agent Skill for Claude Code, Codex, Cursor and OpenCode that turns an idea, plan or codebase into an interactive HTML diagram or one-page explainer across 10 diagram types, plus architecture diagnosis and PR walkthroughs. The mechanism worth copying: the agent does not draw — it writes a structured spec, a deterministic renderer builds the page, and layout/validation checks run before handoff, with claims citing numbered sources and repo excerpts pinned to a commit. Output is one standalone HTML file, so the artifact stays checkable and shareable outside the chat.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 14, 2026"
   }
 ]

@@ -5407,7 +5407,7 @@
   },
   {
     "published_date": "2026-11-21",
-    "org": "Others",
+    "org": "Others/NUS-ASTAR",
     "doc_type": "Research Paper",
     "tab_title": "Don't Sleep, Keep Watch: A 0.8B Watcher Cuts Computer-Use Wasted Time 53%",
     "article_url": "https://arxiv.org/abs/2611.28947",
@@ -5416,7 +5416,7 @@
   },
   {
     "published_date": "2026-11-11",
-    "org": "Others",
+    "org": "Others/Cambridge-Tsinghua",
     "doc_type": "Research Paper",
     "tab_title": "Video-as-Experience: Watch, Act, Rewatch Lifts OSWorld Success 22%",
     "article_url": "https://arxiv.org/abs/2611.18747",
@@ -5425,7 +5425,7 @@
   },
   {
     "published_date": "2026-06-28",
-    "org": "Others/XLANG Lab",
+    "org": "Others/XLANG Lab (HKU)",
     "doc_type": "Research Paper",
     "tab_title": "OSWorld 2.0: 108 Long Tasks, Best Agent Completes Only 20.6%",
     "article_url": "https://arxiv.org/abs/2606.29537",

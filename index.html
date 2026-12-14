@@ -35,16 +35,21 @@
   --mkt-ink:#8a5a17;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:clip}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:15px;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 a{color:inherit}
 .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
-.wrap{width:min(1340px,94vw);margin:0 auto;padding:34px 0 44px}
+.wrap{width:min(1180px,calc(100vw - 48px));margin:0 auto;padding:34px 0 44px}
 
 /* ---------- Masthead ---------- */
 .masthead{padding:6px 2px 22px;border-bottom:2px solid var(--navy)}
 .brand{font-family:"Archivo",sans-serif;font-size:clamp(2rem,4.4vw,3rem);font-weight:900;letter-spacing:-.02em;line-height:1.02;color:var(--navy-deep);margin:0}
-.tagline{margin:10px 0 0;font-size:clamp(.68rem,1.5vw,1.13rem);line-height:1.5;color:var(--ink);max-width:none;white-space:nowrap}
+.tagline{margin:10px 0 0;font-size:clamp(.95rem,1.5vw,1.13rem);line-height:1.5;color:var(--ink)}
+.topnav{margin:14px 0 0;font-size:13.5px;font-weight:700;color:var(--muted)}
+.topnav a{color:var(--green-dark);text-decoration:none}
+.topnav a:hover{text-decoration:underline;text-underline-offset:3px}
+.topnav a:focus-visible{outline:2px solid var(--green);outline-offset:2px;border-radius:3px}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0}
 .chip{display:inline-flex;align-items:center;gap:7px;background:var(--paper);border:1px solid var(--line);border-radius:999px;font:inherit;font-size:13.5px;font-weight:600;color:var(--navy);cursor:pointer;padding:8px 16px;min-height:40px;transition:border-color .15s ease,background .15s ease,color .15s ease}
 .chip .n{font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;color:var(--muted);background:var(--cream);border-radius:999px;padding:1px 8px}
@@ -57,7 +62,7 @@ a{color:inherit}
 .synth{margin:26px 0 8px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:30px 34px 26px}
 .synthbar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
 .kicker{font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--green-dark)}
-.synthnav{display:flex;gap:8px;align-items:center}
+.synthnav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-end;margin-left:auto;min-width:0}
 .synthpos{font-size:12px;color:var(--muted);white-space:nowrap;margin-right:2px}
 .synthbtn{min-height:38px;padding:6px 16px;border:1px solid var(--navy);background:transparent;border-radius:999px;font:inherit;font-size:13px;font-weight:700;color:var(--navy);cursor:pointer;transition:background .15s ease,color .15s ease}
 .synthbtn:hover:not(:disabled){background:var(--navy);color:#fdfbf3}
@@ -75,9 +80,10 @@ a{color:inherit}
 #synthBody a{color:var(--green-dark);font-weight:600;text-decoration:underline;text-decoration-color:var(--green);text-decoration-thickness:1.5px;text-underline-offset:3px}
 #synthBody a:hover{color:var(--navy-deep);text-decoration-thickness:2.5px}
 #synthBody a:focus-visible{outline:2px solid var(--green);outline-offset:2px;border-radius:3px}
-.intro-list,.verdict-list,.notes-list{display:grid;grid-template-columns:1fr;gap:2px 44px}
+.intro-list,.verdict-list,.notes-list{display:grid;grid-template-columns:minmax(0,1fr);gap:2px 44px}
+.synth-list li{min-width:0;overflow-wrap:break-word}
 @media (min-width:900px){
-  .intro-list,.verdict-list,.notes-list{grid-template-columns:1fr 1fr}
+  .intro-list,.verdict-list,.notes-list{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 }
 .stats{display:flex;flex-wrap:wrap;gap:16px 48px;margin:16px 0;padding:16px 0;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
 .stat b{display:block;font-family:"Archivo",sans-serif;font-size:1.6rem;font-weight:900;color:var(--navy-deep);line-height:1.1}
@@ -124,16 +130,7 @@ a{color:inherit}
 .pageinfo{text-align:center;font-size:12px;color:var(--muted);margin:12px 0 0}
 
 
-/* ---------- Left jump links ---------- */
-.sidenav{position:fixed;left:14px;top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:2px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 4px 18px rgba(27,47,74,.08)}
-.sidenav a{font-size:12.5px;font-weight:700;color:var(--navy);text-decoration:none;padding:7px 10px;border-radius:8px;white-space:nowrap}
-.sidenav a:hover{background:var(--green-soft);color:var(--green-dark)}
-.sidenav a:focus-visible{outline:2px solid var(--green);outline-offset:2px}
 #synthesis,#articles{scroll-margin-top:16px}
-@media (max-width:760px){
-  .sidenav{left:50%;top:auto;bottom:max(12px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);flex-direction:row;border-radius:999px;padding:4px}
-  .sidenav a{padding:8px 16px;border-radius:999px}
-}
 
 /* ---------- Footer ---------- */
 .sig{margin:36px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);text-align:center}
@@ -193,13 +190,13 @@ a{color:inherit}
 </style>
 </head>
 <body>
-<nav class="sidenav" aria-label="Jump to"><a href="#synthesis">Synthesis</a><a href="#articles">Articles</a></nav>
 <div class="wrap">
 
 <!-- FEED -->
 <header class="masthead">
   <h1 class="brand">Agent Hacker</h1>
   <p class="tagline">What helped in AI and agents.</p>
+  <nav class="topnav" aria-label="Jump to"><a href="#synthesis">Synthesis</a> &middot; <a href="#articles">Articles</a></nav>
 </header>
 
 <!-- INDUSTRY SYNTHESIS — headline, at top. History navigated with Prev/Next arrows.

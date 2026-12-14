@@ -201,7 +201,7 @@ a{color:inherit}
       <button class="synthbtn" id="synthNext" type="button" aria-label="Next synthesis">Next &rarr;</button>
     </div>
   </div>
-  <h2 id="synthTitle"><a id="synthLink" href="/syntheses/2026-12-14-harnesses/">Everyone Is Building a Harness. Should You?</a></h2>
+  <h2 id="synthTitle">Everyone Is Building a Harness. Should You?</h2>
   <div id="synthBody">
 <p class="synth-meta">Special synthesis · Agent harnesses, SDKs and managers · Public sources as of Dec 14, 2026.</p>
 <ul class="synth-list intro-list">
@@ -275,7 +275,7 @@ a{color:inherit}
 <p class="pageinfo mono" id="pageinfo" role="status"></p>
 <nav class="pagination" id="pagination" aria-label="Feed pages"></nav>
 
-<nav aria-label="Site" style="font-size:13px;margin:14px 0"><a href="/syntheses/">All syntheses</a> · <a href="/feed.xml">RSS</a></nav>
+<nav aria-label="Site" style="font-size:13px;margin:14px 0"><a href="/feed.xml">RSS</a></nav>
 <footer class="sig">Agent Hacker · Updated Dec 14, 2026</footer>
 
 </div>
@@ -304,7 +304,7 @@ var synthKicker=document.getElementById("synthKicker"),synthTitle=document.getEl
 function renderSynth(){
   var s=SYNTHeses[synthIdx];if(!s)return;
   synthKicker.textContent=(s.kind||"Weekly")+" Industry Synthesis \u00b7 "+s.date;
-  synthTitle.innerHTML="";var a=document.createElement("a");a.href="/syntheses/"+s.slug+"/";a.textContent=s.title;synthTitle.appendChild(a);
+  synthTitle.textContent=s.title;
   synthBody.innerHTML=s.body;
   synthPos.textContent=(s.kind||"Weekly")+" \u00b7 "+s.date+" \u00b7 "+(synthIdx+1)+" of "+SYNTHeses.length;
   synthPrev.disabled=synthIdx===0;

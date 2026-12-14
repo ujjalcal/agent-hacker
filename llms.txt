@@ -1,22 +1,6 @@
 # Agent Hacker
 
- > What helped in AI and agents. Signal-filtered AI and agent engineering, research and papers, with daily industry synthesis.
+> What helped in AI and agents. Signal-filtered AI and agent engineering, research and papers, with daily industry synthesis — all on one page.
 
-## Pages
-
-- [Feed](https://news.ujjalb.com/): latest articles, filterable by type, company and date
-- [Syntheses](https://news.ujjalb.com/syntheses/): daily, weekly and special syntheses
+- [Agent Hacker](https://news.ujjalb.com/): latest articles and synthesis, filterable by type, company and date
 - [RSS](https://news.ujjalb.com/feed.xml)
-
-## Latest syntheses
-
-- [Everyone Is Building a Harness. Should You?](https://news.ujjalb.com/syntheses/2026-12-14-harnesses/): Special · Dec 14, 2026
-- [Less Agent, More Structure](https://news.ujjalb.com/syntheses/2026-12-14/): Daily · Dec 14, 2026
-- [Judgment Is the Bottleneck](https://news.ujjalb.com/syntheses/2026-12-12/): Daily · Dec 12, 2026
-- [Mortgage Agents Can Read. Can They Decide?](https://news.ujjalb.com/syntheses/2026-12-11-mortgage/): Special · Dec 11, 2026
-- [Who Controls the Fleet?](https://news.ujjalb.com/syntheses/2026-12-11/): Daily · Dec 11, 2026
-- [Simpler Setups Work Better; Agents Are 89% of Spend](https://news.ujjalb.com/syntheses/2026-12-10/): Weekly · Dec 10, 2026
-- [Simple Setups Win; Fake Secrets Stop 93% of Escapes](https://news.ujjalb.com/syntheses/2026-12-03/): Weekly · Dec 3, 2026
-- [Agents Improve Other Agents; Checking Is the Slow Part](https://news.ujjalb.com/syntheses/2026-11-26/): Weekly · Nov 26, 2026
-- [Safe Single Agents Fail in Teams; Strict Pass Is 29.4%](https://news.ujjalb.com/syntheses/2026-11-19/): Weekly · Nov 19, 2026
-- [Extra Structure Helps Only on Complex Work; 6M Lines of Proof](https://news.ujjalb.com/syntheses/2026-11-12/): Weekly · Nov 12, 2026

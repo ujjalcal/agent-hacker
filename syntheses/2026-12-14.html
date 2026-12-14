@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Less Agent, More Structure — Agent Hacker</title><meta name="description" content="Daily industry synthesis · Dec 14, 2026 Based on 3 articles from December 13–December 14, 2026, across 2 organizations. What if the agent does not need more freedom, but better folders? That is the wh">
+<link rel="canonical" href="https://news.ujjalb.com/syntheses/2026-12-14.html"><meta property="og:type" content="article"><meta property="og:title" content="Less Agent, More Structure">
+<meta property="og:description" content="Daily industry synthesis · Dec 14, 2026 Based on 3 articles from December 13–December 14, 2026, across 2 organizations. What if the agent does not need more freedom, but better folders? That is the wh"><meta property="og:url" content="https://news.ujjalb.com/syntheses/2026-12-14.html"><meta property="og:site_name" content="Agent Hacker">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Less Agent, More Structure"><meta name="twitter:description" content="Daily industry synthesis · Dec 14, 2026 Based on 3 articles from December 13–December 14, 2026, across 2 organizations. What if the agent does not need more freedom, but better folders? That is the wh">
+<link rel="alternate" type="application/rss+xml" title="Agent Hacker" href="https://news.ujjalb.com/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Less Agent, More Structure", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "description": "Daily industry synthesis \u00b7 Dec 14, 2026 Based on 3 articles from December 13\u2013December 14, 2026, across 2 organizations. What if the agent does not need more freedom, but better folders? That is the wh", "url": "https://news.ujjalb.com/syntheses/2026-12-14.html", "mainEntityOfPage": "https://news.ujjalb.com/syntheses/2026-12-14.html", "author": {"@type": "Organization", "name": "Agent Hacker"}, "publisher": {"@type": "Organization", "name": "Agent Hacker", "url": "https://news.ujjalb.com"}}</script>
+<style>body{margin:0;background:#faf6ec;color:#2a3c55;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.6}main{max-width:760px;margin:0 auto;padding:32px 20px 48px}h1{color:#12233a;line-height:1.15}h2{color:#12233a;margin-top:28px}a{color:#0a5c3a}li{margin:8px 0}nav,footer{font-size:14px}</style></head>
+<body><main><nav><a href="/">Agent Hacker</a> · <a href="/feed.xml">RSS</a></nav><h1>Less Agent, More Structure</h1><p><time datetime="2026-12-14">2026-12-14</time></p>
+<p>Daily industry synthesis · Dec 14, 2026</p>
+<p>Based on 3 articles from December 13–December 14, 2026, across 2 organizations.</p>
+<ul>
+<li>What if the agent does not need more freedom, but better folders? That is the whole weekend in one question. Only 3 articles landed, and two of them say the same thing.</li>
+<li><a href="https://github.com/RinDig/icm-architect">ICM Architect</a> got about 6,600 stars this week. It turns a process into numbered folders: the numbers carry the order, the folders carry the context, plain markdown carries the state. Every step ends at a check, and a memoryless agent must pass a <a href="https://github.com/RinDig/icm-architect">walk test</a> — orient and report from the files alone.</li>
+<li><a href="https://github.com/tt-a1i/archify">Archify</a> got about 5,100 stars this week, 109,913 in total. The agent does not draw the diagram. It writes a structured spec, a fixed renderer builds the page, and <a href="https://github.com/tt-a1i/archify">layout checks run before handoff</a>, with claims citing sources pinned to a commit.</li>
+<li>Meanwhile, the one customer story points the same way. Placer.ai replaced a stack of engines with <a href="https://www.databricks.com/blog/placerai-goes-real-time-databricks">single SQL statements</a> on Databricks, checked value-for-value — <a href="https://www.databricks.com/blog/placerai-goes-real-time-databricks">260 of 260</a> on a key metric — with the old engine kept as fallback on about 0.7% of requests. Reported speed: p50 from 18.3s to 3.2s.</li>
+<li>The pattern is clear: structure does the work the agent used to improvise. Folders, specs, and one query — each with a check at the end.</li>
+</ul>
+<h2>Verdict</h2>
+<ul>
+<li>Checkable beats clever. A <a href="https://github.com/RinDig/icm-architect">walk test from files alone</a>, renderer validation before handoff, and a <a href="https://www.databricks.com/blog/placerai-goes-real-time-databricks">260-of-260 value check</a> are the same idea: prove it, then ship it.</li>
+<li>Skills are becoming architecture. Both trending projects are skills, not new agents, and both run across harnesses — <a href="https://github.com/RinDig/icm-architect">Claude Code, Codex, Cursor</a> and others. The portable unit is the method, not the model.</li>
+<li>Simplify the stack before adding the agent. Placer.ai&#x27;s win came from deleting engines, not adding intelligence: <a href="https://www.databricks.com/blog/placerai-goes-real-time-databricks">most Spark jobs became single SQL</a>, and serving cost fell 8% while requests grew 7%.</li>
+</ul>
+<h2>Contradictions</h2>
+<ul>
+<li>Stars are not use. <a href="https://github.com/RinDig/icm-architect">6,600 stars</a> and <a href="https://github.com/tt-a1i/archify">5,100 stars</a> in a week measure attention, not production proof. Neither project reports failure rates.</li>
+<li>One of the three articles is marketing. The Placer.ai numbers are <a href="https://www.databricks.com/blog/placerai-goes-real-time-databricks">vendor-published</a>, not independently verified. The real core today is two skills and a lesson.</li>
+</ul>
+<h2>Blind spots</h2>
+<ul>
+<li>The sample is tiny. Three articles, a quiet weekend, no lab research and no papers in the window. This is a mood, not a measurement.</li>
+<li>No failure data. Neither skill says where folder structure or spec-first rendering breaks — large repos, messy processes, stale state. That is where the idea will be tested.</li>
+</ul>
+<h2>What to watch</h2>
+<ul>
+<li>What I would watch next: whether folder-and-spec patterns show up inside the labs&#x27; own harnesses — and whether trending skills start shipping evals, not just stars.</li>
+</ul>
+<footer>Agent Hacker · <a href="/">What helped in AI and agents</a></footer></main></body></html>

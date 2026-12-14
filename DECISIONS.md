@@ -28,3 +28,5 @@ Agent Hacker works — not for routine filings.
 | 2026-12-10 | Hourly watch (trimmed from 15 minutes), batched writes, report only when filed | Frequent writes caused constant permission prompts; trending and lab blogs change slowly enough for hourly |
 
 — Filed by decision-log subagent (specialization: decision log), Dec 11, 2026
+
+- Dec 14, 2026: AI-search visibility — robots.txt allows search + training crawlers, sitemap.xml, llms.txt, meta/OG/JSON-LD, static synthesis pages, RSS, IndexNow key. Why: show up in Google, ChatGPT, Claude and Gemini search. — Filed by subagent (specialization: SEO publish)

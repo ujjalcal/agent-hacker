@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who Controls the Fleet? — Agent Hacker</title><meta name="description" content="Daily industry synthesis · Dec 11, 2026 Based on 40 articles from December 10–December 11, 2026, across 16 organizations (1 Research Paper). Today the question changed. It is no longer: can one agent ">
+<link rel="canonical" href="https://news.ujjalb.com/syntheses/2026-12-11.html"><meta property="og:type" content="article"><meta property="og:title" content="Who Controls the Fleet?">
+<meta property="og:description" content="Daily industry synthesis · Dec 11, 2026 Based on 40 articles from December 10–December 11, 2026, across 16 organizations (1 Research Paper). Today the question changed. It is no longer: can one agent "><meta property="og:url" content="https://news.ujjalb.com/syntheses/2026-12-11.html"><meta property="og:site_name" content="Agent Hacker">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Who Controls the Fleet?"><meta name="twitter:description" content="Daily industry synthesis · Dec 11, 2026 Based on 40 articles from December 10–December 11, 2026, across 16 organizations (1 Research Paper). Today the question changed. It is no longer: can one agent ">
+<link rel="alternate" type="application/rss+xml" title="Agent Hacker" href="https://news.ujjalb.com/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Who Controls the Fleet?", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "description": "Daily industry synthesis \u00b7 Dec 11, 2026 Based on 40 articles from December 10\u2013December 11, 2026, across 16 organizations (1 Research Paper). Today the question changed. It is no longer: can one agent ", "url": "https://news.ujjalb.com/syntheses/2026-12-11.html", "mainEntityOfPage": "https://news.ujjalb.com/syntheses/2026-12-11.html", "author": {"@type": "Organization", "name": "Agent Hacker"}, "publisher": {"@type": "Organization", "name": "Agent Hacker", "url": "https://news.ujjalb.com"}}</script>
+<style>body{margin:0;background:#faf6ec;color:#2a3c55;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.6}main{max-width:760px;margin:0 auto;padding:32px 20px 48px}h1{color:#12233a;line-height:1.15}h2{color:#12233a;margin-top:28px}a{color:#0a5c3a}li{margin:8px 0}nav,footer{font-size:14px}</style></head>
+<body><main><nav><a href="/">Agent Hacker</a> · <a href="/feed.xml">RSS</a></nav><h1>Who Controls the Fleet?</h1><p><time datetime="2026-12-11">2026-12-11</time></p>
+<p>Daily industry synthesis · Dec 11, 2026</p>
+<p>Based on 40 articles from December 10–December 11, 2026, across 16 organizations (1 Research Paper).</p>
+<ul>
+<li>Today the question changed. It is no longer: can one agent do the job? It is: who controls the fleet?</li>
+<li>On GitHub, <a href="https://github.com/stablyai/orca">Orca got 18,651 stars this week</a> for running many coding bots side by side. <a href="https://github.com/andrewyng/openworker">OpenWorker</a> adds approvals, an audit trail (a record of what happened), and a sandbox (a safe box to run in). <a href="https://github.com/hindsightai/hindsight">Hindsight</a> gives agents memory that learns.</li>
+<li>AWS answered from the other side. Each agent version gets a <a href="https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/">signed passport</a> that names its allowed tools and limits. Approval is checked on every call, not once at launch.</li>
+<li>Anthropic raised the stakes. Misalignment risk (the model working against us) stays <a href="https://www.anthropic.com/news/risk-report-updates">low, but it has increased</a>. Automated AI research moved from low to uncertain. And in <a href="https://institute.anthropic.com/your-thoughts-on-ai/analysis/">490,074 interviews</a>, people split between safety and access.</li>
+<li>The pattern is clear: control is the product now. Passports. Approvals. Memory. Judges. The agent itself is becoming the easy part.</li>
+<li>Meanwhile, the scale is real. Cloudflare Artifacts passed <a href="https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/">40 million repos</a>, with over 500,000 created daily. A Meta paper has <a href="https://arxiv.org/abs/2612.17333v1">agents training models from scratch</a> across 29 long research tasks.</li>
+</ul>
+<h2>Verdict</h2>
+<ul>
+<li>Running one agent is solved. Running a fleet, with review, is the new problem. That is why <a href="https://github.com/stablyai/orca">Orca</a> and <a href="https://github.com/andrewyng/openworker">OpenWorker</a> spread fast: the trust pattern is agent does the work, human approves, everything is logged.</li>
+<li>Approval must live outside the agent. AWS puts <a href="https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/">two checkpoints outside the agent</a> and tracks recurring failures with <a href="https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/">permanent IDs</a>, so the same problem keeps the same name.</li>
+<li>Memory is now a control, not a feature. <a href="https://github.com/hindsightai/hindsight">Hindsight</a> learns from past actions. Databox gives its analyst <a href="https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory">memory with a 3-second budget</a> — load it fast, or answer without it.</li>
+<li>Models are finding real bugs. OpenAI models found <a href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/">unpatched critical flaws in orjson</a>, a widely used library, including code execution from untrusted data. That is help and warning in one story.</li>
+</ul>
+<h2>Contradictions</h2>
+<ul>
+<li>Agents are getting more freedom and more control at the same time. Claude Duet is <a href="https://claude.com/changelog/claude-duet-out-of-research-preview">proactive, with no waitlist</a>, and Stripe lets it <a href="https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet">discover, pay for, and provision accounts</a>. AWS, meanwhile, checks a passport on every call.</li>
+<li>Ten of the 40 articles are marketing. The real core is smaller: passports, fleet review, memory, and failure tracking.</li>
+</ul>
+<h2>Blind spots</h2>
+<ul>
+<li>GitHub stars are not production use. <a href="https://github.com/stablyai/orca">18,651 stars</a> show hunger for fleets, not proof fleets work well.</li>
+<li>Anthropic&#x27;s risk move to <a href="https://www.anthropic.com/news/risk-report-updates">uncertain</a> has no number behind it in the record. Uncertain is honest. It is also hard to plan around.</li>
+</ul>
+<h2>What to watch</h2>
+<ul>
+<li>What I would watch next: whether agent passports become standard, and whether fleet tools add real review — or just more bots.</li>
+</ul>
+<footer>Agent Hacker · <a href="/">What helped in AI and agents</a></footer></main></body></html>

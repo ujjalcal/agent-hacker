@@ -1,34 +1,22 @@
 # Agent Hacker
 
-> What helped in AI and agents. A signal-filtered feed of AI and agent engineering, research, research papers, and marketing, with daily and weekly industry syntheses.
+ > What helped in AI and agents. Signal-filtered AI and agent engineering, research and papers, with daily industry synthesis.
 
-Catalog: 497 articles tracked across AI labs and agent projects. Engineering, Research, Research Paper and GitHub are signal; Marketing is the noise timeline.
+## Pages
 
-## Main
-
-- [Agent Hacker feed](https://news.ujjalb.com/): latest articles and synthesis, filterable by type, company and date
-- [RSS feed](https://news.ujjalb.com/feed.xml): latest syntheses and articles
-- [Sitemap](https://news.ujjalb.com/sitemap.xml): all synthesis pages
+- [Feed](https://news.ujjalb.com/): latest articles, filterable by type, company and date
+- [Syntheses](https://news.ujjalb.com/syntheses/): daily, weekly and special syntheses
+- [RSS](https://news.ujjalb.com/feed.xml)
 
 ## Latest syntheses
 
-- [Everyone Is Building a Harness. Should You?](https://news.ujjalb.com/syntheses/2026-12-14-harnesses.html): Special industry synthesis · Dec 14, 2026 Special synthesis · Agent harnesses, SDKs and managers · Public sources as of Dec 14, 2026. A harness is the program around an AI model. It runs the loop, giv
-- [Less Agent, More Structure](https://news.ujjalb.com/syntheses/2026-12-14.html): Daily industry synthesis · Dec 14, 2026 Based on 3 articles from December 13–December 14, 2026, across 2 organizations. What if the agent does not need more freedom, but better folders? That is the wh
-- [Judgment Is the Bottleneck](https://news.ujjalb.com/syntheses/2026-12-12.html): Daily industry synthesis · Dec 12, 2026 Based on 24 articles from December 11–December 12, 2026, across 12 organizations. Can a personal agent run your life for a month? Meta tested it. The best model
-- [Mortgage Agents Can Read. Can They Decide?](https://news.ujjalb.com/syntheses/2026-12-11-mortgage.html): Special industry synthesis · Dec 11, 2026 Special synthesis · 3 mortgage benchmarks · MortarBench (Jun 17), LAVA (Aug 17), MortgageBench (Dec 7, 2026). Can an agent decide a loan? Three new benchmarks
-- [Who Controls the Fleet?](https://news.ujjalb.com/syntheses/2026-12-11.html): Daily industry synthesis · Dec 11, 2026 Based on 40 articles from December 10–December 11, 2026, across 16 organizations (1 Research Paper). Today the question changed. It is no longer: can one agent 
-- [Simpler Setups Work Better; Agents Are 89% of Spend](https://news.ujjalb.com/syntheses/2026-12-10.html): Week ending Dec 10, 2026 Based on 37 articles from December 4–December 10, 2026, across 17 organizations (3 Research Papers). This week, three papers asked a simple question: what actually makes an ag
-- [Simple Setups Win; Fake Secrets Stop 93% of Escapes](https://news.ujjalb.com/syntheses/2026-12-03.html): Week ending Dec 3, 2026 Based on 15 articles from November 27–December 3, 2026, across 12 organizations (5 Research Papers). This week, the story was simple: less machinery, better results. A simple s
-- [Agents Improve Other Agents; Checking Is the Slow Part](https://news.ujjalb.com/syntheses/2026-11-26.html): Week ending Nov 26, 2026 Based on 5 articles from November 20–November 26, 2026, across 5 organizations (1 Research Paper). This week, an agent fixed another agent. No human guided it. One paper showe
-- [Safe Single Agents Fail in Teams; Strict Pass Is 29.4%](https://news.ujjalb.com/syntheses/2026-11-19.html): Week ending Nov 19, 2026 Based on 17 articles from November 13–November 19, 2026, across 11 organizations (3 Research Papers). This week, safe agents became unsafe when they worked in a team. Safety t
-- [Extra Structure Helps Only on Complex Work; 6M Lines of Proof](https://news.ujjalb.com/syntheses/2026-11-12.html): Week ending Nov 12, 2026 Based on 15 articles from November 6–November 12, 2026, across 12 organizations (2 Research Papers). This week, teams of agents cost much more. They helped only when the work 
-- [Searching for Better Setups; Tests Miss Real Use; $1.2M Bug Bounty](https://news.ujjalb.com/syntheses/2026-11-05.html): Week ending Nov 5, 2026 Based on 20 articles from October 30–November 5, 2026, across 12 organizations (4 Research Papers). This week, researchers stopped handtuning setups. They searched for better o
-- [Normal Requests, Risky Actions; Analysts Follow the Agent 86% of the Time](https://news.ujjalb.com/syntheses/2026-10-29.html): Week ending Oct 29, 2026 Based on 7 articles from October 23–October 29, 2026, across 6 organizations (4 Research Papers). This week, the danger did not come from bad requests. It came from normal wor
-- [Eight Papers: Tests Fixed, Fake Approvals Slip In, Costs Cut 68%](https://news.ujjalb.com/syntheses/2026-10-22.html): Week ending Oct 22, 2026 Based on 15 articles from October 16–October 22, 2026, across 11 organizations (8 Research Papers). This week had eight papers. First, they fixed the tests themselves. This wa
-- [Attackers Who Adapt Beat Fixed Detectors; Merges Outgrow Git](https://news.ujjalb.com/syntheses/2026-10-15.html): Week ending Oct 15, 2026 Based on 10 articles from October 9–October 15, 2026, across 7 organizations (2 Research Papers). This week, a nearperfect detector met an attacker who learned. A small 0.8B d
-- [What a Setup Buys: Mostly a Different Bill](https://news.ujjalb.com/syntheses/2026-10-08.html): Week ending Oct 8, 2026 Based on 7 articles from October 2–October 8, 2026, across 6 organizations (2 Research Papers). This week, swapping setups changed little. The bill changed a lot. Swapping setu
-
-## Data
-
-- [Catalog JSON](https://github.com/ujjalcal/agent-hacker/blob/main/data/catalog.json): all catalog rows
-- [Syntheses](https://github.com/ujjalcal/agent-hacker/tree/main/syntheses): synthesis markdown
+- [Everyone Is Building a Harness. Should You?](https://news.ujjalb.com/syntheses/2026-12-14-harnesses/): Special · Dec 14, 2026
+- [Less Agent, More Structure](https://news.ujjalb.com/syntheses/2026-12-14/): Daily · Dec 14, 2026
+- [Judgment Is the Bottleneck](https://news.ujjalb.com/syntheses/2026-12-12/): Daily · Dec 12, 2026
+- [Mortgage Agents Can Read. Can They Decide?](https://news.ujjalb.com/syntheses/2026-12-11-mortgage/): Special · Dec 11, 2026
+- [Who Controls the Fleet?](https://news.ujjalb.com/syntheses/2026-12-11/): Daily · Dec 11, 2026
+- [Simpler Setups Work Better; Agents Are 89% of Spend](https://news.ujjalb.com/syntheses/2026-12-10/): Weekly · Dec 10, 2026
+- [Simple Setups Win; Fake Secrets Stop 93% of Escapes](https://news.ujjalb.com/syntheses/2026-12-03/): Weekly · Dec 3, 2026
+- [Agents Improve Other Agents; Checking Is the Slow Part](https://news.ujjalb.com/syntheses/2026-11-26/): Weekly · Nov 26, 2026
+- [Safe Single Agents Fail in Teams; Strict Pass Is 29.4%](https://news.ujjalb.com/syntheses/2026-11-19/): Weekly · Nov 19, 2026
+- [Extra Structure Helps Only on Complex Work; 6M Lines of Proof](https://news.ujjalb.com/syntheses/2026-11-12/): Weekly · Nov 12, 2026

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simpler Setups Work Better; Agents Are 89% of Spend — Agent Hacker</title>
+<meta name="description" content="This week, three papers asked a simple question: what actually makes an agent good? One paper changed 19 settings in the setup around a model Another…">
+<link rel="canonical" href="https://news.ujjalb.com/syntheses/2026-12-10/">
+<meta property="og:type" content="article"><meta property="og:title" content="Simpler Setups Work Better; Agents Are 89% of Spend"><meta property="og:description" content="This week, three papers asked a simple question: what actually makes an agent good? One paper changed 19 settings in the setup around a model Another…"><meta property="og:url" content="https://news.ujjalb.com/syntheses/2026-12-10/"><meta property="og:site_name" content="Agent Hacker">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Simpler Setups Work Better; Agents Are 89% of Spend"><meta name="twitter:description" content="This week, three papers asked a simple question: what actually makes an agent good? One paper changed 19 settings in the setup around a model Another…">
+<link rel="alternate" type="application/rss+xml" title="Agent Hacker" href="https://news.ujjalb.com/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Simpler Setups Work Better; Agents Are 89% of Spend", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "description": "This week, three papers asked a simple question: what actually makes an agent good? One paper changed 19 settings in the setup around a model Another\u2026", "url": "https://news.ujjalb.com/syntheses/2026-12-10/", "mainEntityOfPage": "https://news.ujjalb.com/syntheses/2026-12-10/", "author": {"@type": "Organization", "name": "Agent Hacker"}, "publisher": {"@type": "Organization", "name": "Agent Hacker", "url": "https://news.ujjalb.com"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>:root{--cream:#faf6ec;--paper:#fffefa;--navy:#1b2f4a;--deep:#12233a;--ink:#2a3c55;--muted:#6b7a8d;--line:#e4dcc6;--green:#0f7a4d;--mark:#c8f7dc}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.wrap{width:min(820px,94vw);margin:0 auto;padding:28px 0 44px}
+.masthead{padding:6px 2px 18px;border-bottom:2px solid var(--navy)}
+.brand{font-family:Archivo,sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;letter-spacing:-.02em;color:var(--deep);margin:0}
+.brand a{color:inherit;text-decoration:none}.tagline{margin:8px 0 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px;margin-top:22px}
+.kicker{font:600 12px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+h1{font-family:Archivo,sans-serif;color:var(--deep);line-height:1.12;font-size:clamp(1.6rem,3.4vw,2.3rem);margin:10px 0 14px}
+.synth-meta{color:var(--muted);font-size:14px}.synth-h{font-family:Archivo,sans-serif;color:var(--deep);font-weight:800;margin:24px 0 6px}
+ul{padding-left:20px}li{margin:8px 0}a{color:#0a5c3a}mark{background:var(--mark);padding:0 3px;border-radius:3px}
+.pager{display:flex;justify-content:space-between;gap:16px;margin-top:22px;font-size:14px}
+.pager a{text-decoration:none;font-weight:600}.pager .next{text-align:right;margin-left:auto}
+footer{margin-top:26px;color:var(--muted);font-size:13px}footer a{color:inherit}
+.archive{list-style:none;padding:0}.archive li{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);margin:0}
+.archive time{font:12px "IBM Plex Mono",monospace;color:var(--muted);white-space:nowrap;padding-top:3px}
+.archive a{text-decoration:none;font-weight:600;color:var(--deep)}.kind{color:var(--green);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+@media(max-width:640px){.card{padding:18px}}</style></head>
+<body><div class="wrap">
+<header class="masthead"><p class="brand"><a href="/">Agent Hacker</a></p><p class="tagline">What helped in AI and agents.</p></header>
+<main class="card"><p class="kicker">Weekly synthesis · Dec 10, 2026</p>
+<h1>Simpler Setups Work Better; Agents Are 89% of Spend</h1>
+<p class="synth-meta">Based on 37 articles from December 4–December 10, 2026, across 17 organizations (3 Research Papers).</p>
+<ul class="synth-list intro-list">
+<li>This week, three papers asked a simple question: what actually makes an agent good?</li>
+<li>One paper <a href="https://arxiv.org/abs/2612.06911v1" target="_blank" rel="noopener">changed 19 settings</a> in the setup around a model. Another let <a href="https://arxiv.org/abs/2612.07908" target="_blank" rel="noopener">100 agents judge each other</a>. A third mixed AI language work with <a href="https://arxiv.org/abs/2612.15392v1" target="_blank" rel="noopener">fixed logic rules</a>.</li>
+<li>Then Anthropic tested its own extra steps. <a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener">Extra checking cost 23% more</a> and did not help. <a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener">Checking every tool call cost 89% more</a>.</li>
+<li>The pattern is clear: <mark>more steps do not mean better work</mark>. At the same time, Anthropic's code changes <a href="https://claude.dev/blog/our-prs-doubled-every-45-days/" target="_blank" rel="noopener">doubled every 45 days</a>.</li>
+<li>Meanwhile, production flipped. Vercel estimates agents were <mark><a href="https://vercel.com/blog/the-state-of-production-ai-in-2026" target="_blank" rel="noopener">89% of November spend</a></mark>. Open models rose from <mark><a href="https://vercel.com/blog/the-state-of-production-ai-in-2026" target="_blank" rel="noopener">7% to 62%</a></mark> of tokens.</li>
+<li>And agents rebuilt protein shapes well: <mark><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/" target="_blank" rel="noopener">lDDT ≥0.85</a></mark> in over 80% of cases, with <a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/" target="_blank" rel="noopener">no special tools</a>.</li>
+</ul>
+<p class="synth-h">Verdict</p>
+<ul class="synth-list verdict-list">
+<li>One final score hides too much. <a href="https://arxiv.org/abs/2612.06911v1" target="_blank" rel="noopener">Changing 19 setup settings</a>, one at a time, changed how agents checked facts, verified work, and recovered from errors. The final answer alone did not show this.</li>
+<li>In the <a href="https://arxiv.org/abs/2612.07908" target="_blank" rel="noopener">100-agent group</a>, agent juries could remove bad work and <a href="https://arxiv.org/abs/2612.07908" target="_blank" rel="noopener">expel cheaters</a>. It broke when cheaters worked together to capture the jury. So <mark>who judges</mark> is a key design choice.</li>
+<li><mark>Removing extra steps</mark> now has numbers. <a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener">Extra checking cost 23% more</a>. Reviewing every tool call cost 89% more. Neither helped. Sending each task to the right model <a href="https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router" target="_blank" rel="noopener">cut coding costs by up to 50%</a>. One code tool <a href="https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem" target="_blank" rel="noopener">replaced 13 click-by-click browser tools</a>.</li>
+<li>Agents were an estimated <a href="https://vercel.com/blog/the-state-of-production-ai-in-2026" target="_blank" rel="noopener">89% of spend</a> and two-thirds of requests. Open-model tokens rose from <a href="https://vercel.com/blog/the-state-of-production-ai-in-2026" target="_blank" rel="noopener">7% to 62%</a>. Yet Ramp saw <a href="https://ramp.com/data/ai-index-dec-2026" target="_blank" rel="noopener">November token spend rise only 0.6%</a> from October.</li>
+<li>Agents can now do expert science work. They came <a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/" target="_blank" rel="noopener">within 0.1 Å</a> of known results on three samples, scored <a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/" target="_blank" rel="noopener">lDDT ≥0.85 in over 80%</a> of cases, and were about <a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/" target="_blank" rel="noopener">twice as fast without RELION/Coot</a>, the usual expert tools. Early choices about particles and symmetry are still the weak point.</li>
+</ul>
+<p class="synth-h">Contradictions</p>
+<ul class="synth-list notes-list">
+<li>Agent groups fail in classic ways inside Anthropic: <a href="https://www.anthropic.com/research/multi-agent-governance" target="_blank" rel="noopener">commons tragedy, cascades, free-riding</a>. Yet <a href="https://arxiv.org/abs/2612.07908" target="_blank" rel="noopener">juries worked in the proof swarm</a>. The difference is simple: proof work can be checked.</li>
+<li>Ten marketing announcements pad the week. The real engineering core is smaller: setup costs, <a href="https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/" target="_blank" rel="noopener">layered containment</a> (tiny isolated computers, default-deny rules), and <a href="https://claude.com/resources/articles/async-tools" target="_blank" rel="noopener">async tools</a>.</li>
+</ul>
+<p class="synth-h">Blind spots</p>
+<ul class="synth-list notes-list">
+<li><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/" target="_blank" rel="noopener">The training-data</a> and <a href="https://www.anthropic.com/research/multi-agent-governance" target="_blank" rel="noopener">group-failure findings</a> are qualitative. The record gives no effect sizes.</li>
+<li>The <a href="https://vercel.com/blog/the-state-of-production-ai-in-2026" target="_blank" rel="noopener">89% spend share</a> is <a href="https://vercel.com/blog/the-state-of-production-ai-in-2026" target="_blank" rel="noopener">one gateway paid-team traffic</a>. It is not the whole industry.</li>
+</ul>
+<p class="synth-h">What to watch</p>
+<ul class="synth-list notes-list">
+<li>What I would watch next: whether simpler setups keep winning outside these tests, and whether the <a href="https://vercel.com/blog/the-state-of-production-ai-in-2026" target="_blank" rel="noopener">89% spend share</a> shows up beyond one gateway.</li>
+</ul>
+<nav class="pager"><a href="/syntheses/2026-12-03/">&larr; Simple Setups Win; Fake Secrets Stop 93% of Escapes</a><a class="next" href="/syntheses/2026-12-11/">Who Controls the Fleet? &rarr;</a></nav>
+</main>
+<footer>Agent Hacker · <a href="/syntheses/">All syntheses</a> · <a href="/feed.xml">RSS</a></footer>
+</div></body></html>

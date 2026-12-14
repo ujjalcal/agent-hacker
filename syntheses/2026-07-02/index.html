@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agents Still Fail Often, and Bad Plugins Always Work — Agent Hacker</title>
+<meta name="description" content="This week, three papers set the numbers The numbers were not comforting">
+<link rel="canonical" href="https://news.ujjalb.com/syntheses/2026-07-02/">
+<meta property="og:type" content="article"><meta property="og:title" content="Agents Still Fail Often, and Bad Plugins Always Work"><meta property="og:description" content="This week, three papers set the numbers The numbers were not comforting"><meta property="og:url" content="https://news.ujjalb.com/syntheses/2026-07-02/"><meta property="og:site_name" content="Agent Hacker">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Agents Still Fail Often, and Bad Plugins Always Work"><meta name="twitter:description" content="This week, three papers set the numbers The numbers were not comforting">
+<link rel="alternate" type="application/rss+xml" title="Agent Hacker" href="https://news.ujjalb.com/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Agents Still Fail Often, and Bad Plugins Always Work", "datePublished": "2026-07-02", "dateModified": "2026-07-02", "description": "This week, three papers set the numbers The numbers were not comforting", "url": "https://news.ujjalb.com/syntheses/2026-07-02/", "mainEntityOfPage": "https://news.ujjalb.com/syntheses/2026-07-02/", "author": {"@type": "Organization", "name": "Agent Hacker"}, "publisher": {"@type": "Organization", "name": "Agent Hacker", "url": "https://news.ujjalb.com"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>:root{--cream:#faf6ec;--paper:#fffefa;--navy:#1b2f4a;--deep:#12233a;--ink:#2a3c55;--muted:#6b7a8d;--line:#e4dcc6;--green:#0f7a4d;--mark:#c8f7dc}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.wrap{width:min(820px,94vw);margin:0 auto;padding:28px 0 44px}
+.masthead{padding:6px 2px 18px;border-bottom:2px solid var(--navy)}
+.brand{font-family:Archivo,sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;letter-spacing:-.02em;color:var(--deep);margin:0}
+.brand a{color:inherit;text-decoration:none}.tagline{margin:8px 0 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px;margin-top:22px}
+.kicker{font:600 12px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+h1{font-family:Archivo,sans-serif;color:var(--deep);line-height:1.12;font-size:clamp(1.6rem,3.4vw,2.3rem);margin:10px 0 14px}
+.synth-meta{color:var(--muted);font-size:14px}.synth-h{font-family:Archivo,sans-serif;color:var(--deep);font-weight:800;margin:24px 0 6px}
+ul{padding-left:20px}li{margin:8px 0}a{color:#0a5c3a}mark{background:var(--mark);padding:0 3px;border-radius:3px}
+.pager{display:flex;justify-content:space-between;gap:16px;margin-top:22px;font-size:14px}
+.pager a{text-decoration:none;font-weight:600}.pager .next{text-align:right;margin-left:auto}
+footer{margin-top:26px;color:var(--muted);font-size:13px}footer a{color:inherit}
+.archive{list-style:none;padding:0}.archive li{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);margin:0}
+.archive time{font:12px "IBM Plex Mono",monospace;color:var(--muted);white-space:nowrap;padding-top:3px}
+.archive a{text-decoration:none;font-weight:600;color:var(--deep)}.kind{color:var(--green);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+@media(max-width:640px){.card{padding:18px}}</style></head>
+<body><div class="wrap">
+<header class="masthead"><p class="brand"><a href="/">Agent Hacker</a></p><p class="tagline">What helped in AI and agents.</p></header>
+<main class="card"><p class="kicker">Weekly synthesis · Jul 2, 2026</p>
+<h1>Agents Still Fail Often, and Bad Plugins Always Work</h1>
+<p class="synth-meta">11 articles, June 26–July 2, 2026, 8 organizations (3 papers).</p>
+<ul class="synth-list intro-list">
+<li>This week, three papers set the numbers. The numbers were not comforting.</li>
+<li><a href="https://arxiv.org/abs/2606.28480" target="_blank" rel="noopener">TUA-Bench’s strongest agent</a> reached only <mark><a href="https://arxiv.org/abs/2606.28480" target="_blank" rel="noopener">65.8%</a></mark> <a href="https://arxiv.org/abs/2606.28480" target="_blank" rel="noopener">across 120</a> terminal, or typed-command, tasks.</li>
+<li><a href="https://arxiv.org/abs/2606.30755v1" target="_blank" rel="noopener">SafeClawArena attacks succeeded 70%</a>. <mark><a href="https://arxiv.org/abs/2606.30755v1" target="_blank" rel="noopener">Bad plugins succeeded 100%</a> of the time</mark> across 406 attack tasks.</li>
+<li>The pattern is clear: code should control the flow, and the model should judge only where judgment is needed. That was <a href="https://developers.googleblog.com/why-we-built-adk-20" target="_blank" rel="noopener">Google’s ADK 2.0</a>. <a href="https://proceedings.mlr.press/v306/yan26k.html" target="_blank" rel="noopener">GLARE used logic</a> plus learning for <a href="https://proceedings.mlr.press/v306/yan26k.html" target="_blank" rel="noopener">GRPO’s weak rewards</a>.</li>
+<li>Meanwhile, <a href="https://cognition.com/blog/devin-fusion" target="_blank" rel="noopener">Cognition paired a strong lead</a> with a cheaper helper.</li>
+</ul>
+<p class="synth-h">Verdict</p>
+<ul class="synth-list verdict-list">
+<li>Paper evidence: terminal agents are capable but <mark>far from reliable</mark>. The <a href="https://arxiv.org/abs/2606.28480" target="_blank" rel="noopener">strongest scored 65.8%</a>, with large gaps across <a href="https://arxiv.org/abs/2606.28480" target="_blank" rel="noopener">five task kinds</a>.</li>
+<li>Paper evidence: claw systems need <mark>strong controls like an operating system</mark>. Model goodwill is not enough. <a href="https://arxiv.org/abs/2606.30755v1" target="_blank" rel="noopener">Bad plugins succeeded 100%</a> regardless of model across <a href="https://arxiv.org/abs/2606.30755v1" target="_blank" rel="noopener">OpenClaw, NemoClaw, SeClaw</a>.</li>
+<li>Control split by type. <mark><a href="https://developers.googleblog.com/why-we-built-adk-20" target="_blank" rel="noopener">Code decides flow</a></mark>. The model works only where judgment is needed, in ADK 2.0. A <a href="https://cognition.com/blog/devin-fusion" target="_blank" rel="noopener">strong lead plus cheaper helper</a> splits cost in the same way.</li>
+</ul>
+<p class="synth-h">Contradictions</p>
+<ul class="synth-list notes-list">
+<li><a href="https://developers.googleblog.com/why-we-built-adk-20" target="_blank" rel="noopener">Fixed routing limits</a> the model for reliability. Copying <a href="https://thinkingmachines.ai/news/learning-to-replicate-expert-judgment-in-financial-tasks/" target="_blank" rel="noopener">expert judgment (Bridgewater)</a> widens freedom where labels are rich.</li>
+<li>Two tutorials and two markers pad the week. The core is three papers and two engineering posts.</li>
+</ul>
+<p class="synth-h">Blind spots</p>
+<ul class="synth-list notes-list">
+<li>No measured bad-plugin fix, only <a href="https://arxiv.org/abs/2606.30755v1" target="_blank" rel="noopener">100% failure</a>.</li>
+<li><a href="https://proceedings.mlr.press/v306/yan26k.html" target="_blank" rel="noopener">GLARE gains</a> over model judges are not quantified.</li>
+</ul>
+<p class="synth-h">What to watch</p>
+<ul class="synth-list notes-list">
+<li>What I would watch next: a measured fix for <a href="https://arxiv.org/abs/2606.30755v1" target="_blank" rel="noopener">bad plugins</a>, and how large the <a href="https://proceedings.mlr.press/v306/yan26k.html" target="_blank" rel="noopener">GLARE gains</a> really are.</li>
+</ul>
+<nav class="pager"><a href="/syntheses/2026-06-25/">&larr; Agents Often Copy the Fix, and People Now Supervise Them</a><a class="next" href="/syntheses/2026-07-09/">Newer Models Make More Tool Mistakes &rarr;</a></nav>
+</main>
+<footer>Agent Hacker · <a href="/syntheses/">All syntheses</a> · <a href="/feed.xml">RSS</a></footer>
+</div></body></html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controls Built Into Systems, and Search Written as Code — Agent Hacker</title>
+<meta name="description" content="This week, the question was simple: who controls the agent? Palantir said upstream benchmarks cannot predict operational safety Governance needs…">
+<link rel="canonical" href="https://news.ujjalb.com/syntheses/2026-06-04/">
+<meta property="og:type" content="article"><meta property="og:title" content="Controls Built Into Systems, and Search Written as Code"><meta property="og:description" content="This week, the question was simple: who controls the agent? Palantir said upstream benchmarks cannot predict operational safety Governance needs…"><meta property="og:url" content="https://news.ujjalb.com/syntheses/2026-06-04/"><meta property="og:site_name" content="Agent Hacker">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Controls Built Into Systems, and Search Written as Code"><meta name="twitter:description" content="This week, the question was simple: who controls the agent? Palantir said upstream benchmarks cannot predict operational safety Governance needs…">
+<link rel="alternate" type="application/rss+xml" title="Agent Hacker" href="https://news.ujjalb.com/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Controls Built Into Systems, and Search Written as Code", "datePublished": "2026-06-04", "dateModified": "2026-06-04", "description": "This week, the question was simple: who controls the agent? Palantir said upstream benchmarks cannot predict operational safety Governance needs\u2026", "url": "https://news.ujjalb.com/syntheses/2026-06-04/", "mainEntityOfPage": "https://news.ujjalb.com/syntheses/2026-06-04/", "author": {"@type": "Organization", "name": "Agent Hacker"}, "publisher": {"@type": "Organization", "name": "Agent Hacker", "url": "https://news.ujjalb.com"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>:root{--cream:#faf6ec;--paper:#fffefa;--navy:#1b2f4a;--deep:#12233a;--ink:#2a3c55;--muted:#6b7a8d;--line:#e4dcc6;--green:#0f7a4d;--mark:#c8f7dc}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.wrap{width:min(820px,94vw);margin:0 auto;padding:28px 0 44px}
+.masthead{padding:6px 2px 18px;border-bottom:2px solid var(--navy)}
+.brand{font-family:Archivo,sans-serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;letter-spacing:-.02em;color:var(--deep);margin:0}
+.brand a{color:inherit;text-decoration:none}.tagline{margin:8px 0 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px;margin-top:22px}
+.kicker{font:600 12px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+h1{font-family:Archivo,sans-serif;color:var(--deep);line-height:1.12;font-size:clamp(1.6rem,3.4vw,2.3rem);margin:10px 0 14px}
+.synth-meta{color:var(--muted);font-size:14px}.synth-h{font-family:Archivo,sans-serif;color:var(--deep);font-weight:800;margin:24px 0 6px}
+ul{padding-left:20px}li{margin:8px 0}a{color:#0a5c3a}mark{background:var(--mark);padding:0 3px;border-radius:3px}
+.pager{display:flex;justify-content:space-between;gap:16px;margin-top:22px;font-size:14px}
+.pager a{text-decoration:none;font-weight:600}.pager .next{text-align:right;margin-left:auto}
+footer{margin-top:26px;color:var(--muted);font-size:13px}footer a{color:inherit}
+.archive{list-style:none;padding:0}.archive li{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);margin:0}
+.archive time{font:12px "IBM Plex Mono",monospace;color:var(--muted);white-space:nowrap;padding-top:3px}
+.archive a{text-decoration:none;font-weight:600;color:var(--deep)}.kind{color:var(--green);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+@media(max-width:640px){.card{padding:18px}}</style></head>
+<body><div class="wrap">
+<header class="masthead"><p class="brand"><a href="/">Agent Hacker</a></p><p class="tagline">What helped in AI and agents.</p></header>
+<main class="card"><p class="kicker">Weekly synthesis · Jun 4, 2026</p>
+<h1>Controls Built Into Systems, and Search Written as Code</h1>
+<p class="synth-meta">7 articles, May 29–June 4, 2026, 5 organizations (0 papers).</p>
+<ul class="synth-list intro-list">
+<li>This week, the question was simple: who controls the agent?</li>
+<li><a href="https://assets.ctfassets.net/xrfr7uokpv1b/5mrqbUZiSS4sqXwJYIGlkt/8b5288fb15bd175a694c700a49c330db/Agentic_Governance_White_Paper.pdf" target="_blank" rel="noopener">Palantir said upstream benchmarks</a> cannot predict operational safety. Governance needs evaluation in and after deployment, and <a href="https://assets.ctfassets.net/xrfr7uokpv1b/5mrqbUZiSS4sqXwJYIGlkt/8b5288fb15bd175a694c700a49c330db/Agentic_Governance_White_Paper.pdf" target="_blank" rel="noopener">unchangeable action records</a>.</li>
+<li><a href="https://devblogs.microsoft.com/foundry/build-2026-open-trust-stack-ai-agents" target="_blank" rel="noopener">Microsoft’s ASSERT and Agent Control Specification</a> put fixed controls at <mark><a href="https://devblogs.microsoft.com/foundry/build-2026-open-trust-stack-ai-agents" target="_blank" rel="noopener">five checkpoints</a></mark> in the life cycle.</li>
+<li>The pattern is clear: controls belong in the system, not in a prompt. And code can replace slow tool round-trips. <a href="https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce" target="_blank" rel="noopener">CodeAct made tool chains</a> one sandboxed program, cutting <a href="https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce" target="_blank" rel="noopener">time</a> <mark><a href="https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce" target="_blank" rel="noopener">52%</a></mark> and <a href="https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce" target="_blank" rel="noopener">tokens 64%</a>.</li>
+<li>Meanwhile, <a href="https://builders.ramp.com/post/stack-benchmarking" target="_blank" rel="noopener">Ramp hill-climbs 237 accounting tasks</a>, with <mark><a href="https://builders.ramp.com/post/stack-benchmarking" target="_blank" rel="noopener">3,469 grading criteria</a></mark>.</li>
+</ul>
+<p class="synth-h">Verdict</p>
+<ul class="synth-list verdict-list">
+<li>Governance became a <mark>control layer</mark>. It includes <a href="https://assets.ctfassets.net/xrfr7uokpv1b/5mrqbUZiSS4sqXwJYIGlkt/8b5288fb15bd175a694c700a49c330db/Agentic_Governance_White_Paper.pdf" target="_blank" rel="noopener">approval workflows, bounded execution, observability</a>, and fail-safe modes. <a href="https://devblogs.microsoft.com/foundry/build-2026-open-trust-stack-ai-agents" target="_blank" rel="noopener">Policy files in YAML</a>, a simple config format, are <a href="https://devblogs.microsoft.com/foundry/build-2026-open-trust-stack-ai-agents" target="_blank" rel="noopener">enforced outside the model</a> across any framework.</li>
+<li>Code replaced tool round-trips twice: <a href="https://www.perplexity.ai/hub/blog/rethinking-search-as-code-generation" target="_blank" rel="noopener">Search as Code pipelines</a> in sandboxed Python, and <a href="https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce" target="_blank" rel="noopener">CodeAct -52% time, -64% tokens</a> on a Microsoft workload.</li>
+<li>Proof over PRs alone: <a href="https://cognition.com/blog/testing-development" target="_blank" rel="noopener">Devin test mode</a> writes a source-grounded test plan and <a href="https://cognition.com/blog/testing-development" target="_blank" rel="noopener">notes expected behavior pre-action</a>. It lies less.</li>
+</ul>
+<p class="synth-h">Contradictions</p>
+<ul class="synth-list notes-list">
+<li><a href="https://devblogs.microsoft.com/foundry/build-2026-open-trust-stack-ai-agents" target="_blank" rel="noopener">Five-checkpoint controls</a> promise portability. Vendor harnesses diverge underneath, in <a href="https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce" target="_blank" rel="noopener">compaction, memory, and sandboxes</a>.</li>
+<li><a href="https://builders.ramp.com/post/stack-benchmarking" target="_blank" rel="noopener">Synthetic benchmarks (237 tasks)</a> enable improvement before customers arrive. They also risk <mark>fitting too closely</mark> to the made-up data.</li>
+</ul>
+<p class="synth-h">Blind spots</p>
+<ul class="synth-list notes-list">
+<li>No papers. <a href="https://assets.ctfassets.net/xrfr7uokpv1b/5mrqbUZiSS4sqXwJYIGlkt/8b5288fb15bd175a694c700a49c330db/Agentic_Governance_White_Paper.pdf" target="_blank" rel="noopener">Governance means vendor white papers</a>, not tested interventions.</li>
+<li><a href="https://assets.ctfassets.net/xrfr7uokpv1b/5mrqbUZiSS4sqXwJYIGlkt/8b5288fb15bd175a694c700a49c330db/Agentic_Governance_White_Paper.pdf" target="_blank" rel="noopener">Unchangeable records aid compliance</a>. Storage and review cost at volume is unpriced.</li>
+</ul>
+<p class="synth-h">What to watch</p>
+<ul class="synth-list notes-list">
+<li>What I would watch next: tested controls, not white papers, and the cost of <a href="https://assets.ctfassets.net/xrfr7uokpv1b/5mrqbUZiSS4sqXwJYIGlkt/8b5288fb15bd175a694c700a49c330db/Agentic_Governance_White_Paper.pdf" target="_blank" rel="noopener">unchangeable records</a> at volume.</li>
+</ul>
+<nav class="pager"><a href="/syntheses/2026-05-28/">&larr; Limit What Agents Can Do, and Judge Them in Real Use</a><a class="next" href="/syntheses/2026-06-11/">Agents Change What Work People Try, Not Just How Fast &rarr;</a></nav>
+</main>
+<footer>Agent Hacker · <a href="/syntheses/">All syntheses</a> · <a href="/feed.xml">RSS</a></footer>
+</div></body></html>

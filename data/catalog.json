@@ -5359,5 +5359,32 @@
     "article_url": "https://arxiv.org/abs/2612.17637v1",
     "summary": "Submitted Dec 10, announced Dec 14. Microsoft's ToolVisor makes live write tools safe for speculative execution by virtualizing the interface instead of mocking or replicating the service: writes stay in a session-private log and are merged into live read responses, so dependent calls see changes that do not exist yet, with stable IDs for not-yet-created objects and controlled release of deferred writes. Deployed in Copilot Tuning across 713 tools and 26 tool servers (12.28M calls in one tenant in Nov 2026); versus mocks, pass rates rose 66.7% to 83.3% for model tuning and 38.2% to 48.0% for skill tuning, and tree-search pass@1 on 600 AutomationBench tasks rose 48.6% to 77.0%. Cost: a median 598 handler lines per tool server; exact reconstruction possible for 96.5% of tools, the rest mostly search tools hiding semantics behind the interface.",
     "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-12-14",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Don't Let Infrastructure Slow Down Your Agent Build: 14 of 15 Deployments Started Without It",
+    "article_url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+    "summary": "Anthropic's forward deployed engineers say the agent is rarely what slows an enterprise project: 14 of 15 recent deployments started without the infrastructure the agent needed, with data access taking about five months on one project and production MCP servers about two on another. Their production-ready stack has seven pieces — backend API access and capacity, a test-case schema fed by experts and frozen copies of real data, an MCP gateway as the one governed route (it also decides frozen-copy vs production), a shared runtime so evals and production run the same way, an observability platform keeping every transcript with its versions, an evaluation harness, and a release CI/CD pipeline gated on regression evals. Production-ready means one governed route in, a transcript of every run, and quality eval results on realistic business data. Request the dependencies in week one, before the first eval run discovers them.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-12-14",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "Discovery With Trust: ARD and AI Catalog Connect the Agentic Web",
+    "article_url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+    "summary": "Google, MIT Media Lab (Project NANDA) and Cisco Outshift (AGNTCY) lay out an open discovery stack: AI Catalog publishes a machine-readable inventory at /.well-known/ai-catalog.json, and Agentic Resource Discovery (ARD) builds on it with search-ready manifests at /.well-known/ard.json, runtime catalog queries (POST /search) and federated referrals across finders. It indexes four resource types — Agent Plugins, Agent Skills, MCP clients/servers, and A2A agents bound to a verifiable identity (urn:air:<publisher>:... plus a signed trust manifest). Discovery without trust is an attack surface, so four controls gate invocation: namespace ownership (DNS/SPIFFE/DID/ANS), cryptographic provenance (trustManifest with detached JWS), split metadata vs execution authorization, and policy enforcement at an enterprise gateway. SAP Agent Gateway (GA), AWS, Microsoft/GitHub, Cisco, Snowflake and Hugging Face are aligning on it; a companion SSRN paper covers scaling to millions of agents.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-12-14",
+    "org": "Microsoft",
+    "doc_type": "Research",
+    "tab_title": "Small Model Edits Remove Refusal, but Fool's Gold Persists: 0.042% of Weights",
+    "article_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "summary": "Microsoft Azure gave Claude Opus 5.5 a model's weights plus MCP tools to observe activations and edit weights — no gradients, no training loop — and it removed refusal from Qwen3-14B and Qwen3.5-27B by editing just 0.04-0.39% of stored weights (34-223x fewer values than Heretic abliteration), with MMLU and strict IFEval within a tenth of a point. Packaged as Sparbliterate, the recipe raised HarmBench attack success to 71.7-93.7% across seven models (0.8B-31B) while changing 0.08-0.95% of weights. Against Fool's Gold — a defense that trains harmful answers to look useful but carry a critical flaw — refusal still fell to 0%, yet 53-96% of useful-looking answers kept the flaw, versus 0-32% undefended, even though Fool's Gold was trained against a different attack. Measured by refusal it is a complete jailbreak; measured by what the answers contain, it is not.",
+    "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 14, 2026"
   }
 ]

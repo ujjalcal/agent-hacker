@@ -5404,5 +5404,32 @@
     "article_url": "https://openai.com/index/meet-skydive/",
     "summary": "OpenAI launches Skydive in ChatGPT desktop for macOS: speak or type and it clicks, types and navigates live, with on-screen overlay annotations. Response time 17x faster Default / 26x Fastest vs existing computer use; OSWorld 2.1 tasks ~2 min vs 11 min at similar accuracy (human median 1.6h). Mechanism: continuous live video feed + streamed audio tokens instead of screenshot loop, rebuilt inference/safety stack, no screen/audio retention. Pro outside EEA/UK/Switzerland + Business Premium globally; usage caps 5-25h/week.",
     "filed_by": "subagent (specialization: Skydive filing), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-11-21",
+    "org": "Others",
+    "doc_type": "Research Paper",
+    "tab_title": "Don't Sleep, Keep Watch: A 0.8B Watcher Cuts Computer-Use Wasted Time 53%",
+    "article_url": "https://arxiv.org/abs/2611.28947",
+    "summary": "Computer-use agents see screenshots, so by the time they act the screen may have changed. NightWatch adds a small 0.8B watcher model that streams the screen and interrupts, voids stale actions, or wakes the agent when the screen settles, without changing the agent itself. On OSWorld it cut non-reasoning time 33% and wasted time 53% at the same success rate; on dynamic web tasks success rose from 39.5% to 44.2%. When the agent looks matters as much as what it sees.",
+    "filed_by": "Lattu (specialization: Agentic Research), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-11-11",
+    "org": "Others",
+    "doc_type": "Research Paper",
+    "tab_title": "Video-as-Experience: Watch, Act, Rewatch Lifts OSWorld Success 22%",
+    "article_url": "https://arxiv.org/abs/2611.18747",
+    "summary": "Instead of turning tutorial videos into screenshot steps, VEX lets a computer-use agent learn from the full audio and video: watch a tutorial, act, then rewatch its own attempt to check progress. Built on a 9B audio-visual model with over 24K tutorial videos added to AgentNet, OSWorld and CUA-Gym, it raised OSWorld task success 22% relative to its backbone. Its written guidance also lifted Gemini-3.5-flash by 10% relative on OSWorld.",
+    "filed_by": "Lattu (specialization: Agentic Research), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-06-28",
+    "org": "Others/XLANG Lab",
+    "doc_type": "Research Paper",
+    "tab_title": "OSWorld 2.0: 108 Long Tasks, Best Agent Completes Only 20.6%",
+    "article_url": "https://arxiv.org/abs/2606.29537",
+    "summary": "OSWorld 2.0 is the harder test behind the OSWorld numbers vendors quote: 108 real workflows across apps, median 1.6 hours for a human and about 318 tool calls for an agent, versus about 30 in OSWorld 1.0. Even Claude Opus 4.8 at maximum thinking completed only 20.6% of tasks fully (54.8% partial); GPT-5.5 plateaued near 13% but used far fewer tokens. Short desktop tasks look close to solved; long real work is not.",
+    "filed_by": "Lattu (specialization: Agentic Research), Dec 14, 2026"
   }
 ]

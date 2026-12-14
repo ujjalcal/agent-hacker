@@ -5458,5 +5458,23 @@
     "article_url": "https://docs.langchain.com/langsmith/agent-server",
     "summary": "LangChain's agent server splits API servers from queue workers sharing Postgres and Redis. Postgres holds assistants, threads, runs, checkpoints and long-term store; Redis only carries streams and cancel signals. Runs resume from the last checkpoint, pause for human review, and expose MCP and A2A. Updated Nov 30, 2026. This is the clearest public blueprint of an agent server.",
     "filed_by": "subagent (specialization: agentic server research), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-10-24",
+    "org": "Others/SGLang",
+    "doc_type": "Engineering",
+    "tab_title": "SGLang: Unified Radix KV Cache, Prefill/Decode Split, Prefix-Aware Routing",
+    "article_url": "https://www.lmsys.org/blog/2026-10-24-dsv41-deepinfer",
+    "summary": "SGLang is the inference engine under many agent servers. Its unified radix cache reuses KV across requests and conversation turns, so shared system prompts and tool definitions are not recomputed. It splits prefill and decode onto separate servers, transfers KV via Mooncake/NIXL/MORI, and routes by cached prefix. For agents, cache reuse is the cost lever.",
+    "filed_by": "subagent (specialization: agentic server research), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-03-16",
+    "org": "Others/NVIDIA",
+    "doc_type": "Engineering",
+    "tab_title": "NVIDIA Dynamo 1.0: Agent Hints, KV-Aware Routing, Cache Pinning (4x TTFT)",
+    "article_url": "https://developer.nvidia.com/blog/nvidia-dynamo-1-production-ready/",
+    "summary": "Date corroborated-only (GTC Mar 16, 2026). Dynamo orchestrates inference engines (SGLang, vLLM, TensorRT LLM) across GPU nodes: disaggregated prefill/decode, KV-aware routing to the worker already holding the prefix, and KV offload to CPU/SSD/storage. Agent hints pass latency, expected output length and cache control; pinned KV resists eviction. Reported up to 4x lower TTFT, 1.5x throughput with NeMo Agent Toolkit.",
+    "filed_by": "subagent (specialization: agentic server research), Dec 14, 2026"
   }
 ]

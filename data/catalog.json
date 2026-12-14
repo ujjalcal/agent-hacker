@@ -5431,5 +5431,32 @@
     "article_url": "https://arxiv.org/abs/2606.29537",
     "summary": "OSWorld 2.0 is the harder test behind the OSWorld numbers vendors quote: 108 real workflows across apps, median 1.6 hours for a human and about 318 tool calls for an agent, versus about 30 in OSWorld 1.0. Even Claude Opus 4.8 at maximum thinking completed only 20.6% of tasks fully (54.8% partial); GPT-5.5 plateaued near 13% but used far fewer tokens. Short desktop tasks look close to solved; long real work is not.",
     "filed_by": "Lattu (specialization: Agentic Research), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-12-01",
+    "org": "Microsoft",
+    "doc_type": "Engineering",
+    "tab_title": "Durable Agents: Separate Proof of Completion From Chat History",
+    "article_url": "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga/",
+    "summary": "Microsoft's durable agent server stores completion receipts separately from conversation history, so pruning old messages never makes a finished request run again. A retry returns the cached result for 60 seconds, then refuses to re-run. History has one sealed owner per session. Lesson: durability means remembering what was done, not just what was said; tools still need their own idempotency.",
+    "filed_by": "subagent (specialization: agentic server research), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-11-30",
+    "org": "AWS",
+    "doc_type": "Engineering",
+    "tab_title": "AgentCore Deep Dive: MicroVM Sessions, Governed MCP Gateway, Policy Outside the Prompt",
+    "article_url": "https://builder.aws.com/content/3MoDS5x2OB9u3GSJSBMSKC6qZVu/amazon-bedrock-agent-core-deep-dive-production-architecture-memory-gateway-identity-and-governance",
+    "summary": "AWS AgentCore gives each session its own microVM for up to 8 hours, destroyed and sanitized after. Local files are scratch; durable state goes to Memory (short-term events, long-term extracted facts). Gateway turns APIs into governed MCP tools, and Cedar policy checks every tool call outside the model. The agent decides what; infrastructure decides what is allowed.",
+    "filed_by": "subagent (specialization: agentic server research), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-11-30",
+    "org": "Others/Langchain",
+    "doc_type": "Engineering",
+    "tab_title": "LangSmith Agent Server: API Servers, Queue Workers, Postgres Checkpoints",
+    "article_url": "https://docs.langchain.com/langsmith/agent-server",
+    "summary": "LangChain's agent server splits API servers from queue workers sharing Postgres and Redis. Postgres holds assistants, threads, runs, checkpoints and long-term store; Redis only carries streams and cancel signals. Runs resume from the last checkpoint, pause for human review, and expose MCP and A2A. Updated Nov 30, 2026. This is the clearest public blueprint of an agent server.",
+    "filed_by": "subagent (specialization: agentic server research), Dec 14, 2026"
   }
 ]

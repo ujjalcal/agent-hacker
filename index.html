@@ -123,6 +123,18 @@ a{color:inherit}
 .pgellipsis{padding:0 3px;color:var(--muted);font-weight:700}
 .pageinfo{text-align:center;font-size:12px;color:var(--muted);margin:12px 0 0}
 
+
+/* ---------- Left jump links ---------- */
+.sidenav{position:fixed;left:14px;top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:2px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 4px 18px rgba(27,47,74,.08)}
+.sidenav a{font-size:12.5px;font-weight:700;color:var(--navy);text-decoration:none;padding:7px 10px;border-radius:8px;white-space:nowrap}
+.sidenav a:hover{background:var(--green-soft);color:var(--green-dark)}
+.sidenav a:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+#synthesis,#articles{scroll-margin-top:16px}
+@media (max-width:760px){
+  .sidenav{left:50%;top:auto;bottom:max(12px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);flex-direction:row;border-radius:999px;padding:4px}
+  .sidenav a{padding:8px 16px;border-radius:999px}
+}
+
 /* ---------- Footer ---------- */
 .sig{margin:36px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);text-align:center}
 
@@ -181,6 +193,7 @@ a{color:inherit}
 </style>
 </head>
 <body>
+<nav class="sidenav" aria-label="Jump to"><a href="#synthesis">Synthesis</a><a href="#articles">Articles</a></nav>
 <div class="wrap">
 
 <!-- FEED -->
@@ -192,7 +205,7 @@ a{color:inherit}
 <!-- INDUSTRY SYNTHESIS — headline, at top. History navigated with Prev/Next arrows.
      Data lives in the SYNTHeses array in the script below: newest first.
      Daily refresh adds a new Daily synthesis at the FRONT; weekly Thursdays add a Weekly synthesis. Weekly history (41) kept behind daily entries. -->
-<section class="synth synth-top" aria-label="Industry synthesis">
+<section class="synth synth-top" id="synthesis" aria-label="Industry synthesis">
   <div class="synthbar">
     <span class="kicker" id="synthKicker">Special Industry Synthesis · Dec 14, 2026</span>
     <div class="synthnav">
@@ -255,7 +268,7 @@ a{color:inherit}
 </ul>
 </div>
 </section>
-<div class="toolbar">
+<div class="toolbar" id="articles">
   <div class="feedhead"><h2>Feed</h2><p class="count mono" id="count" role="status"></p></div>
   <div class="feed-controls">
     <div class="filters" role="group" aria-label="Filter by type">

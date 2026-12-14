@@ -29,6 +29,4 @@ Agent Hacker works — not for routine filings.
 
 — Filed by decision-log subagent (specialization: decision log), Dec 11, 2026
 
-- Dec 14, 2026: AI-search visibility — robots.txt allows search + training crawlers, sitemap.xml, llms.txt, meta/OG/JSON-LD, static synthesis pages, RSS, IndexNow key. Why: show up in Google, ChatGPT, Claude and Gemini search. — Filed by subagent (specialization: SEO publish)
-
-- Dec 14, 2026: Simple URLs only — homepage feed with filters, synthesis permalinks /syntheses/<date-slug>/, archive /syntheses/. No category/company pages (thin duplicates); /companies/* and /categories/* redirect home. One batched push, no one-by-one deletions. — Filed by subagent (specialization: clean publish)
+- Dec 14, 2026 (corrected, maintainer): Site is one page only — homepage synthesis (prev/next in-page) + Articles list, plain Synthesis · Articles anchor line. No permalink, archive, category, or company pages; those URLs redirect home. Duplicates of the homepage are not needed. AI-search files stay: robots.txt (search + training crawlers allowed), sitemap.xml (homepage only), llms.txt, meta/OG/JSON-LD, RSS, IndexNow. Never delete files one-by-one; one batched push, exact list first. — Filed by Lattu (specialization: Agentic Research)

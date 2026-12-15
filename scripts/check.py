@@ -180,6 +180,7 @@ def main():
     i = text.index("var SYNTHeses=") + len("var SYNTHeses=")
     synths, _ = json.JSONDecoder().raw_decode(text[i:])
     md_slugs = set()
+    synth_meta, synth_text = {}, {}
     for p in (ROOT / "syntheses").glob("SYNTHESIS-*.md"):
         m = re.match(r"SYNTHESIS-(\d{4}-\d{2}-\d{2})(?:-(\d{4}))?(?:-(.+))?\.md$",
                      p.name)
@@ -219,9 +220,58 @@ def main():
                 err(f"{p.name}: Daily is legacy date-only, never new")
             if (m.group(2) or topic == "WEEKLY") and not meta.get("point"):
                 err(f"{p.name}: new synthesis must carry a one-sentence point")
+            synth_meta[slug] = (meta, m.group(1), m.group(2))
+            synth_text[slug] = p.read_text()
             heads = re.findall(r"^## (.+)$", p.read_text(), re.M)
-            if "See also" in heads and heads[-1] != "See also":
-                err(f"{p.name}: See also must be the last section")
+            if "See also" in heads:
+                err(f"{p.name}: See also retired (spec v12 #43); use "
+                    "builds_on + opening links, and ## Since published "
+                    "on the earlier synthesis")
+            if "Since published" in heads and heads[-1] != "Since published":
+                err(f"{p.name}: Since published must be the last section")
+    # spec v12 #41/#43/#44: permalink ids, builds_on, Since published
+    for slug, (meta, fdate, hhmm) in synth_meta.items():
+        name = f"synthesis {slug}"
+        for lid in re.findall(r"\]\(#s/([a-z0-9-]+)\)", synth_text[slug]):
+            if lid not in md_slugs:
+                err(f"{name}: #s/{lid} link has no synthesis")
+        builds = meta.get("builds_on")
+        # required on new syntheses (from spec v12, 2026-12-15 11:32 ET);
+        # legacy files exempt. Empty list allowed for Updates.
+        is_new = (fdate, hhmm or "9999") > ("2026-12-15", "1132")
+        if builds is None and is_new:
+            err(f"{name}: new synthesis must carry builds_on "
+                "(empty list allowed for Updates)")
+        if builds is not None:
+            if not isinstance(builds, list) or \
+                    not all(isinstance(b, str) for b in builds):
+                err(f"{name}: builds_on must be a list of synthesis ids")
+            else:
+                for b in builds:
+                    if b not in md_slugs:
+                        err(f"{name}: builds_on unknown id {b}")
+                    if b == slug:
+                        err(f"{name}: builds_on must not include itself")
+                if len(set(builds)) != len(builds):
+                    err(f"{name}: builds_on has duplicates")
+        # ## Since published bullets: dated, one of four verbs, linked
+        sec = re.search(r"^## Since published\n(.*?)(?=^## |\Z)",
+                        synth_text[slug], re.M | re.S)
+        if sec:
+            for line in sec.group(1).splitlines():
+                if not line.startswith("- "):
+                    continue
+                bullet = line[2:].strip()
+                if not re.match(r"(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|"
+                                r"Oct|Nov|Dec) \d{1,2}: (Continued in|"
+                                r"Confirmed by|Contradicted by|Corrected:)",
+                                bullet):
+                    err(f"{name}: Since published bullet must start "
+                        f"'Mon D: Continued in|Confirmed by|Contradicted "
+                        f"by|Corrected:': {bullet[:70]}")
+                if not re.search(r"\]\((https://|#s/)", bullet):
+                    err(f"{name}: Since published bullet needs a link: "
+                        f"{bullet[:70]}")
     # embedded (recent, capped) + archive JSON must equal markdown-derived
     sys.path.insert(0, str(ROOT / "scripts"))
     import build as _build
@@ -255,6 +305,10 @@ def main():
             err("index.html missing Others (small) company grouping")
         if "fetch(SYNTH_ARCHIVE)" not in text:
             err("index.html missing lazy archive fetch")
+        for need in ('id="synthCopy"', "gotoSynth", "synthHashId",
+                     "hashchange"):
+            if need not in text:
+                err(f"index.html missing synthesis permalink wiring {need}")
         if text.count('synthNext.addEventListener') != 1:
             err("index.html synthNext listener duplicated/missing")
     except Exception as e:
@@ -263,6 +317,11 @@ def main():
         if s.get("slug") and s["slug"] not in md_slugs:
             err(f"synthesis slug {s['slug']} has no MD file")
         for href in re.findall(r'href="([^"]+)"', s["body"]):
+            if href.startswith("#s/"):
+                if href[3:] not in md_slugs:
+                    err(f"synthesis {s.get('slug')} permalink {href} "
+                        "has no synthesis")
+                continue
             if not href.startswith("https://"):
                 err(f"synthesis {s.get('slug')} non-https link {href}")
             if re.search(r"[?&](utm_|scid=|ref=)", href):

@@ -9,6 +9,11 @@ rules; fix what it reports.
   dives · Weekly. Prev/next and "N of M" count within the selected
   chip. Selecting Deep dives or Weekly loads `syntheses-archive.json`
   so older items are included.
+- Synthesis permalinks: `/#s/<id>` (id = file name without
+  `SYNTHESIS-`/`.md`, lowercased) opens the carousel at that synthesis
+  on the Latest chip, loading the archive first if it is older. The
+  kicker carries a copy-link control. In synthesis markdown, link a
+  synthesis as `[title](#s/<id>)`; the checker validates the id.
 - Page-size cap: only syntheses from the last 30 days, max 60, are
   embedded in `index.html`; older ones are generated into
   `syntheses-archive.json` and lazy-loaded when the reader pages back.
@@ -30,7 +35,7 @@ rules; fix what it reports.
   backstop, not the control.
 - `_headers` carries the CSP, nosniff, referrer-policy,
   frame-ancestors. Synthesis bodies are sanitized at build (allowlist
-  tags, https links only).
+  tags; https article links and `#s/<id>` permalink links only).
 - Keep `robots.txt`, `sitemap.xml` (homepage only), `llms.txt`,
   `feed.xml`, meta/JSON-LD; the build updates sitemap/RSS on publish.
 - Never hand-edit generated files: `index.html` data arrays,

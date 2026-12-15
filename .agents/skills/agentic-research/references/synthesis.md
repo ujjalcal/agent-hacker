@@ -35,34 +35,32 @@ An Update is written only if all three hold:
 If it fails, the rows are filed and published, no synthesis is written,
 and the run's report says nothing about a synthesis.
 
-## Continuation: reference the previous syntheses
+## Builds on: opening links, not a closing list
 
-Syntheses are a running story, not isolated pieces (maintainer,
-2026-12-15). Before writing, read the recent related syntheses (at
-least the last 3, more when a thread is running) and make the
-correlation explicit:
+Syntheses are a running story, not isolated pieces. Stage 3 (read
+back, `references/readback.md`) decides the thread; writing carries it:
 
-- Opening: when this piece extends, correlates with, contradicts, or
-  corrects an earlier synthesis, name and link that synthesis in the
-  opening bullets ("This continues <title>: …", "That piece argued X;
-  the new evidence moves it to Y").
-- `## See also` (last section): link each related previous synthesis
-  with one line on how it connects — extends, correlates, contradicts,
-  corrects. Link the synthesis file in the repo
-  (`https://github.com/ujjalcal/agent-hacker/blob/main/syntheses/<file>`)
-  until the site has per-synthesis URLs.
+- Open with "This builds on [title](#s/<id>)" for every id in
+  `builds_on`, stating the connection: what this piece extends,
+  confirms, contradicts, or corrects. A synthesis id is its file name
+  without `SYNTHESIS-` and `.md`, lowercased; `#s/<id>` is its
+  permalink on the site.
+- Article links are evidence only and never carry a synthesis title.
+- No closing See also list: it repeats the opening. Forward links
+  live on the earlier synthesis as dated `## Since published`
+  bullets (stage 5).
 - Do not restate the earlier piece; reference it and write what changed.
-- No related previous synthesis: no forced See also. The correlation
-  must be real, not decorative.
+- No related previous synthesis: `builds_on` is empty (Updates) or
+  the thread note says why (Deep dive / Weekly). The connection must
+  be real, not decorative.
 
-## "See also" instead of a repeat (Updates only)
+## Correlation is not causation
 
-If the new rows mainly extend a synthesis published in the last 7 days
-(same main point), do not write an Update. Instead, append a
-`## See also` section to that synthesis's markdown, or add to it if it
-exists, with one bullet per new row: linked title plus one line on what
-it adds. This is the only allowed edit to an existing synthesis file.
-`build.py` renders `## See also` as the last section.
+A connection across syntheses or articles is written as a connection
+("builds on", "points the same way", "appears alongside"). A causal
+claim ("led to", "caused", "because of") needs a linked source that
+tested the cause, such as a with-and-without comparison. Otherwise
+the claim is reworded or labelled as a pattern, not a cause.
 
 ## Deep dives always publish
 
@@ -71,11 +69,9 @@ it adds. This is the only allowed edit to an existing synthesis file.
 2. New first, background labelled. Lead with what is new; older catalog
    rows are context, introduced as such ("Earlier work showed…",
    "Already in the catalog:…").
-3. Build on overlap, don't restate. If an existing synthesis covers
-   similar ground, link it in the opening ("This builds on <title>")
-   with the correlation stated, spend the story on what is different,
-   and close with `## See also` linking the related previous syntheses
-   (see Continuation above).
+3. Build on overlap, don't restate. Open with "This builds on
+   [title](#s/<id>)" for every id in `builds_on` (see Builds on
+   above) and spend the story on what is different.
 4. Never skipped. If the search finds little new, the deep dive says so
    plainly and synthesizes from the catalog.
 
@@ -88,6 +84,9 @@ it adds. This is the only allowed edit to an existing synthesis file.
 - Content: what changed this week (3–5 bullets), what contradicted
   what, what is still unknown, what to watch next week. Each claim links
   to the synthesis or article it came from.
+- `## What held up`: last week's claims that new evidence confirmed,
+  contradicted or corrected, each linked to the `Since published`
+  bullet on that synthesis (`[title](#s/<id>)`).
 - File: `syntheses/SYNTHESIS-YYYY-MM-DD-WEEKLY.md` (Friday's date), meta
   `kind` `Weekly`.
 - Thin week: if the week has no synthesis and fewer than 5 signal rows,
@@ -98,7 +97,11 @@ it adds. This is the only allowed edit to an existing synthesis file.
 Every new synthesis markdown starts with:
 
     # <Title that states the point>
-    <!-- agent-hacker {"kind": "Update|Deep dive|Weekly", "date": "Dec 15, 2026 · 5:56 AM ET", "point": "<one sentence>", "meta": "Based on N articles ..."} -->
+    <!-- agent-hacker {"kind": "Update|Deep dive|Weekly", "date": "Dec 15, 2026 · 5:56 AM ET", "point": "<one sentence>", "meta": "Based on N articles ...", "builds_on": ["<synthesis id>", ...]} -->
+
+`builds_on` is required on new syntheses (empty list allowed for
+Updates; a Deep dive or Weekly with an empty list needs a reason in
+the thread note). Legacy files are exempt.
 
 Kicker labels on the site: `Update · <date>`, `Deep dive · <date>`,
 `Weekly review · Week ending <date>`. Legacy Daily files keep their
@@ -106,10 +109,10 @@ kind and date-only names.
 
 ## Format and style (procedure, not taste)
 
-- `# Title`, meta line, intro bullets, `## Verdict`,
-  `## Contradictions`, `## Blind spots`, `## What to watch`,
-  `## See also` linking related previous syntheses when a thread
-  exists, filed-by line last (not rendered).
+- `# Title`, meta line, intro bullets (opening builds-on links),
+  `## Verdict`, `## Contradictions`, `## Blind spots`,
+  `## What to watch`, filed-by line last (not rendered).
+  `## Since published` is added later by stage 5 and renders last.
 - Inline claim links on the key phrase, number, or org, in site and
   markdown. No Evidence section.
 - 10–14 `==highlights==`, roughly one per bullet; short phrases only.

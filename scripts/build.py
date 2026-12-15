@@ -89,6 +89,10 @@ class Sanitizer(HTMLParser):
         a = dict(attrs)
         if tag == "a":
             href = a.get("href", "")
+            if re.fullmatch(r"#s/[a-z0-9-]+", href):
+                # synthesis permalink (spec v12 #41): in-page link
+                self.out.append(f'<a href="{href}" class="synth-link">')
+                return
             if not href.startswith("https://"):
                 return
             self.out.append(
@@ -148,12 +152,16 @@ def fmt_date(iso):
 #                      "point": "one sentence",
 #                      "meta": "Based on ..."} -->
 #   - intro bullets (==highlight==, **strong**, [text](https://...))
-#   ## Verdict / Contradictions / Blind spots / What to watch / See also
+#   ## Verdict / Contradictions / Blind spots / What to watch /
+#   ## Since published (last; dated Continued/Confirmed/Contradicted/
+#   Corrected bullets — spec v12 #43). Links: [text](https://...) for
+#   articles, [title](#s/<id>) for syntheses (spec v12 #41).
 #   - bullets
 #   — Filed by <handle> (specialization: <lane>), YYYY-MM-DD  (not rendered)
 
 def inline_md(text):
-    """Render ==mark==, **strong**, *em*, [text](https-url); escape rest."""
+    """Render ==mark==, **strong**, *em*, [text](https-url) and
+    [title](#s/<id>) synthesis permalinks; escape rest."""
     out, i = [], 0
     while i < len(text):
         if text.startswith("==", i) and "==" in text[i + 2:]:
@@ -165,8 +173,13 @@ def inline_md(text):
             out.append("<strong>" + inline_md(text[i + 2:j]) + "</strong>")
             i = j + 2
         elif text[i] == "[":
-            m = re.match(r"\[([^\]]+)\]\((https://[^)\s]+)\)", text[i:])
-            if m:
+            m = re.match(r"\[([^\]]+)\]\((https://[^)\s]+|#s/[a-z0-9-]+)\)",
+                         text[i:])
+            if m and m.group(2).startswith("#s/"):
+                out.append(f'<a href="{m.group(2)}" class="synth-link">'
+                           f'{inline_md(m.group(1))}</a>')
+                i += m.end()
+            elif m:
                 out.append(f'<a href="{html.escape(clean_url(m.group(2)), quote=True)}" '
                            f'target="_blank" rel="noopener">'
                            f'{inline_md(m.group(1))}</a>')
@@ -221,6 +234,8 @@ def parse_synthesis(path):
     if not title or not meta or not blocks:
         raise ValueError(f"{path.name}: need # title, agent-hacker meta "
                          "comment, and bullets")
+    # ## Since published always renders last (spec v12 #43)
+    blocks.sort(key=lambda b: b[0] == "Since published")
     parts = [f'<p class="synth-meta">{html.escape(meta["meta"], quote=False)}</p>']
     for heading, bullets in blocks:
         if heading:
@@ -234,8 +249,9 @@ def parse_synthesis(path):
     minutes = int(hhmm[:2]) * 60 + int(hhmm[2:]) if hhmm else -1
     return {"date": meta["date"], "title": title,
             "body": sanitize("\n".join(parts)),
-            "kind": meta["kind"], "slug": slug, "_file_date": m.group(1),
-            "_minutes": minutes}
+            "kind": meta["kind"], "slug": slug,
+            "builds_on": meta.get("builds_on", []),
+            "_file_date": m.group(1), "_minutes": minutes}
 
 
 def load_syntheses():
@@ -368,9 +384,12 @@ def build_feed(rows, synths, ref):
             desc.text = summary_by_url[link]
         title = item.findtext("title", "")
         guid = item.find("guid")
+        if guid is not None and guid.text and re.fullmatch(
+                r"https://news\.ujjalb\.com/#[a-z0-9-]+", guid.text.strip()):
+            guid.text = guid.text.strip().replace("/#", "/#s/", 1)
         if guid is not None and guid.text == "https://news.ujjalb.com/" \
                 and slug_by_title.get(title):
-            guid.text = f"https://news.ujjalb.com/#{slug_by_title[title]}"
+            guid.text = f"https://news.ujjalb.com/#s/{slug_by_title[title]}"
         pub = item.find("pubDate")
         if pub is not None and pub.text:
             m = re.search(r"(\d{1,2}) (\w{3}) (\d{4})", pub.text)

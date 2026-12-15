@@ -29,4 +29,8 @@
 - Whether frontier models like Astra keep their professional-work lead when the test is ==leaving clean documents alone==, not just finding planted defects.
 - Evidence-first findings becoming the norm: every flag carrying the figures used, the computed value, and the page it came from.
 
+## Since published
+
+- Dec 15: Continued in ["Finding Planted Defects Is Easy. Passing the Clean File Is the Test."](#s/2026-12-15-1058-rules-vs-ai).
+
 — Filed by lattu (specialization: planted defects research), 2026-12-15

@@ -13,9 +13,9 @@ First draft was rejected: correct facts, but abrupt fragments — clipped bullet
 
 - **Story, not fragments.** Bullets carry full, connected thoughts — each bullet explains, it does not just state. If a bullet reads like a telegram, rewrite it.
 - **Open with the picture, then correct it.** Start from what the reader probably imagines, then show what is actually happening. ("Picture a quant firm… an agent deciding what to buy and sell. That is not what is happening.")
-- **Continuation, not isolated pieces.** Syntheses are a running story. Before writing, read the recent related syntheses and say how this one connects: what it extends, correlates with, contradicts, or corrects. Name the previous synthesis in the opening when the thread is real, and close with a `## See also` linking the related previous syntheses with one line each on the correlation. A synthesis that could have been written without reading the previous ones is missing its context.
-- **Updates:** if the main point matches any of the last 3 syntheses, skip or add a See also — but when a new point grows out of an earlier one, reference that earlier synthesis explicitly instead of presenting the point as standalone.
-- **Deep dives:** link the overlapping synthesis, state the correlation in the opening, write only what is different, and carry the thread in `## See also`.
+- **Continuation, not isolated pieces.** Syntheses are a running story. Before writing, read back over the recent related syntheses and say how this one connects: what it extends, confirms, contradicts, or corrects. The thread lives in the opening ("This builds on …") and in `builds_on` — not in a closing list. A synthesis that could have been written without reading the previous ones is missing its context.
+- **Updates:** if the main point matches any of the last 3 syntheses, skip the Update (stage 5 corrections still publish) — but when a new point grows out of an earlier one, reference that earlier synthesis explicitly instead of presenting the point as standalone.
+- **Deep dives:** link the overlapping synthesis in the opening, state the connection, and write only what is different.
 - **One clear point.** Say it plainly once ("The pattern is clear: …"), then let every section support it.
 - **Explain why a number matters.** Never drop a figure alone. 84.7% vs 78.2% matters because the firm's own judgment, captured as data, beat clever prompting. The number is evidence; the sentence after it is the meaning.
 - **Connect the sections.** Verdict flows into Contradictions ("Here is the catch, and it is a serious one"), Contradictions into Blind spots, ending in "What to watch". A "Meanwhile…" turn where the story changes direction.
@@ -32,5 +32,5 @@ First draft was rejected: correct facts, but abrupt fragments — clipped bullet
 3. Is there one point, said plainly?
 4. Would the maintainer recognize the maintainer's own voice in it?
 5. Repetition check: does the `point` differ from the last 3 syntheses (Updates), or does it build on them (Deep dives)?
-6. Continuation check: does it reference the related previous syntheses — correlation stated in the opening, linked in `## See also` — or does it read as an isolated piece?
+6. Continuation check: does it reference the related previous syntheses — connection stated in the opening, ids in `builds_on` — or does it read as an isolated piece?
 7. Highlight scan: 10–14 highlights, roughly one per bullet — did any number, contrast, or verdict phrase go unhighlighted?

@@ -30,4 +30,8 @@
 
 - Watch for three things: a benefits or tax engine publishing production numbers from a proved compiler, policy-compilation tools reporting ==false-block rates== alongside violation rates, and rule-version equivalence checks becoming a standard release gate wherever rulebooks change. That is when proof stops being a research posture and becomes how regulated decisions are shipped.
 
+## Since published
+
+- Dec 15: Continued in ["Finding Planted Defects Is Easy. Passing the Clean File Is the Test."](#s/2026-12-15-1058-rules-vs-ai).
+
 — Filed by lattu (specialization: regulated decisioning research), 2026-12-15

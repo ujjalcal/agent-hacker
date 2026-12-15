@@ -28,4 +28,8 @@
 
 - Watch whether proof lanes show up inside ordinary coding harnesses the way tests did, whether independent teams reproduce Meta's internal results on public code, and whether specification-writing becomes its own reviewed artifact — the place where human judgment concentrates once agents do the proving.
 
+## Since published
+
+- Dec 15: Continued in ["Finding Planted Defects Is Easy. Passing the Clean File Is the Test."](#s/2026-12-15-1058-rules-vs-ai).
+
 — Filed by lattu (specialization: code proof research), 2026-12-15

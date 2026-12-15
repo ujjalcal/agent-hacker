@@ -31,4 +31,8 @@
 - Watch planted-defect controls move from benchmarks into production evaluation, with clean-document false-alarm rates reported beside recall, because ==calibration is the product==.
 - Watch rules-as-code languages and SMT checkers leave research: when a policy change ships with a proof of what changed and counterexamples for who is affected, the rules engine has become ==agentic infrastructure==.
 
+## Since published
+
+- Dec 15: Continued in ["Finding Planted Defects Is Easy. Passing the Clean File Is the Test."](#s/2026-12-15-1058-rules-vs-ai).
+
 Filed by lattu (specialization: rules infrastructure research), 2026-12-15

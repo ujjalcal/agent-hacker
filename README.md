@@ -33,8 +33,9 @@ IndexNow key file; it is part of the publish allowlist.
 Three kinds, newest first, reader chips Latest · Deep dives · Weekly:
 
 - **Update** — the 5-hour scheduled run, when the strict test passes
-  (3+ new signal rows, a new point, linked claims); otherwise rows only
-  or a See also on the synthesis they extend.
+  (3+ new signal rows, a new point, linked claims); otherwise rows
+  only, plus any dated `Since published` correction to an earlier
+  synthesis.
 - **Deep dive** — a steered request (link, topic or domain); always
   publishes, new first, building on overlap.
 - **Weekly review** — every Friday, from that week's Updates, Deep
@@ -44,7 +45,11 @@ Legacy Daily syntheses stay in the history behind them.
 
 ## Schedule
 
-- One scheduled run every 5 hours: research all angles, file rows, write
-  an Update if the test passes, publish live same run.
+- One scheduled run every 5 hours, six stages (find, file, read back,
+  write, correct, publish): research all angles, file rows, read
+  earlier syntheses against them, write an Update if the test passes,
+  add dated corrections to earlier syntheses, publish live same run.
+  Every synthesis has a permalink (`/#s/<id>`) and a `builds_on`
+  thread to the pieces it continues.
 - Weekly review every Friday 15:13 ET, automatic.
 - Steered deep dives whenever the maintainer sends a link or topic.

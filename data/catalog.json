@@ -621,6 +621,16 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "2026-12-14",
+    "org": "Others/Steelman Labs",
+    "doc_type": "GitHub",
+    "tab_title": "Dexter Open Source: Client, Server and MCP for a 0.8B Mouse Model",
+    "article_url": "https://github.com/Steelman-Labs/dexter",
+    "summary": "Dexter's runnable half is open source under Apache 2.0: a macOS client streams frames and mouse state, a server returns model predictions, and an MCP interface lets a planner agent delegate short mouse tasks. The repo had 191 stars when checked Dec 14. The catch is latency: the local Mac MLX path adds 700ms or more per round trip, outside what the model was trained for, while the good path wants a 4090-class GPU.",
+    "filed_by": "lattu (specialization: Skydive-Dexter research), 2026-12-14"
+  },
+  {
+    "published_date": "2026-12-10",
     "filed_date": "2026-12-10",
     "org": "Others/Grafana",
     "doc_type": "Marketing",
@@ -1378,6 +1388,16 @@
     "article_url": "https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api",
     "summary": "Code Mode replaces one-tool-at-a-time model round-trips with a model-written JavaScript script that calls search, fetch, MCP, finance, and sandbox tools in parallel. Scripts run in an embedded QuickJS WebAssembly runtime inside the agent loop, filtering and deduplicating raw payloads outside the context window. A yielding exec_wait mechanism lets long fan-outs continue in the background while the agent works on other branches.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-12-02",
+    "filed_date": "2026-12-14",
+    "org": "Others/Xiaohongshu-HUST",
+    "doc_type": "Research Paper",
+    "tab_title": "WatchWeave: Versioned Watches Keep Streaming Requests Current",
+    "article_url": "https://arxiv.org/abs/2612.03640",
+    "summary": "Streaming assistants fail when a request changes while the video keeps moving. WatchWeave keeps each request as an independently editable, versioned record, combines event and transition evidence with reminder history, and revalidates the request before releasing a response. Across 3,738 IPIBench episodes it scored 30.58% with Qwen3-VL-8B and 34.54% with the 32B model; the 8B setup beat the published same-backbone baseline by 2.93 points. The lesson for computer use: continuous perception needs current-state checks, not just faster frames.",
+    "filed_by": "lattu (specialization: Skydive-Dexter research), 2026-12-14"
   },
   {
     "published_date": "2026-12-02",
@@ -3858,6 +3878,16 @@
     "article_url": "https://devblogs.microsoft.com/foundry/build-2026-open-trust-stack-ai-agents",
     "summary": "ASSERT turns organizational policies into generated, measurable agent evaluations; Agent Control Specification places deterministic controls at five lifecycle checkpoints from input to output. Together they form a closed loop: evaluate, place controls, re-run to confirm improvement. Controls are portable policy YAML enforced outside the model, across any framework.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-06-02",
+    "filed_date": "2026-12-14",
+    "org": "Others/H Company",
+    "doc_type": "Engineering",
+    "tab_title": "Holo3.1: Open Computer-Use Models, Quantized for Local Inference",
+    "article_url": "https://huggingface.co/blog/Hcompany/holo31",
+    "summary": "Holo3.1 is the open lineage under Dexter: Qwen-based computer-use models from 0.8B to 35B-A3B, with FP8, NVFP4 and Q4 GGUF checkpoints for local inference. H Company reports AndroidWorld rising from 67% to 79.3% for the large model and, with NVIDIA harness work, average step time on DGX Spark falling from 6.8s to 3.3s. Dexter starts from the 0.8B checkpoint and retrains it to emit mouse actions instead of text.",
+    "filed_by": "lattu (specialization: Skydive-Dexter research), 2026-12-14"
   },
   {
     "published_date": "2026-06-01",

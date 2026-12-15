@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v10** |
+| Spec version | **v11** |
 | Date | 2026-12-15 |
-| Reviewed baseline | `main` at `f397780`: 507 rows, 60 syntheses. Earlier: v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `1f51321`: 507 rows, 60 syntheses. Earlier: v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -33,6 +33,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v11 | 2026-12-15 | `1f51321` | Reviewed `1f51321`. #37 Done (`DECISIONS.md` entry added). #40 Done: `.pdf`, `vN`, trailing slash and old-style ids (`cs/0112017v1`) all normalise to `/abs/<id>` (tested). No open agent items except #32 (minor). Checker 0/0; `.claude/skills` still mode 120000. |
 | v10 | 2026-12-15 | `f397780` | Reviewed `f397780` (v9 fixes). #35, #36, #38, #39 Done; #37 Partial (rule in `SKILL.md` and `references/synthesis.md`, `DECISIONS.md` entry missing). New nit #40. Checker 0/0; `.claude/skills` still mode 120000. |
 | v9 | 2026-12-15 | `ec63f10` | Reviewed `53188c3` (v8 fixes) and the Deep dives through `SYNTHESIS-2026-12-15-1058-RULES-VS-AI.md`. #33, #34 Done; #35 Partial (`--date-unverified` flag missing). The 10:58 Deep dive states conclusions with no public source and attaches some to a linked paper that does not make them. Maintainer's decision: their private research is compared privately and never published. New #36–#39. Checker 0/0. |
 | v8 | 2026-12-15 | `ff6079e` | The maintainer clarified the screenshot report: a link they sent today (Meta "Code Proof for Everybody", published today) does not appear under Published → Today. Cause: unverifiable dates are guessed early and labelled "(date corroborated-only)" in the title (27 rows). New #33–#35. #32 (v7) was a misreading of that report; it stays as a real but minor layout item. |
@@ -84,10 +85,10 @@
 | 34 | Rule: an unverifiable date is never guessed early; use the first-seen date | Agent | v8 findings | Done (`53188c3`) |
 | 35 | Remove "(date corroborated-only)" from all 27 titles; checker forbids date notes in titles | Agent | v8 findings | Done (`f397780`) |
 | 36 | Rewrite the 10:58 Deep dive: remove every claim without a public source | Agent | v9 findings | Done (`f397780`) |
-| 37 | Hard rule: the maintainer's private research never enters the site, even unnamed | Agent | v9 findings | Partial: rule in skill; `DECISIONS.md` entry missing |
+| 37 | Hard rule: the maintainer's private research never enters the site, even unnamed | Agent | v9 findings | Done (`1f51321`) |
 | 38 | 10:58 Deep dive: first link's text names the wrong article | Agent | v9 findings | Done (`f397780`) |
 | 39 | `add_row.py`: canonical arXiv URLs (no query string, no version suffix) | Agent | v9 findings | Done (`f397780`) |
-| 40 | `add_row.py`: arXiv `/pdf/<id>.pdf` keeps `.pdf` | Agent | v10 findings | Open (nit) |
+| 40 | `add_row.py`: arXiv `/pdf/<id>.pdf` keeps `.pdf` | Agent | v10 findings | Done (`1f51321`) |
 
 ---
 

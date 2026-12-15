@@ -38,3 +38,7 @@
 - Async, real-time RL moving from inference-engine research into ordinary product teams, where production traces feed environments and environments feed training.
 
 — Filed by lattu (specialization: RL evals research), 2026-12-14
+
+## Since published
+
+- Dec 15: Continued in [The Solver Is Moving Into Training. Its Verdict Still Isn't the Truth.](#s/2026-12-15-1305-solver-rl).

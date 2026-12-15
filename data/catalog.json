@@ -2911,6 +2911,16 @@
   },
   {
     "published_date": "2026-09-28",
+    "filed_date": "2026-12-15T13:06",
+    "org": "Others/Neurosymbolic",
+    "doc_type": "Research Paper",
+    "tab_title": "SPRING: The Solver Stops Checking Answers and Starts Teaching Reasoning",
+    "article_url": "https://arxiv.org/abs/2609.34660",
+    "summary": "SPRING uses an SMT solver as a training-time verifier in RL, rewarding novel deductions — valid, consistent, not already implied — and penalizing contradictions and redundancy. Across ZebraLogic, AR-LSAT and Knights and Knaves with four LLMs it beats outcome-only rewards by up to 15.43 and 11.39 points respectively, reaching 93.14 puzzle accuracy on Knights and Knaves. The solver moves from downstream checker to process supervisor.",
+    "filed_by": "lattu (specialization: neuro-symbolic RL solvers research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-09-28",
     "filed_date": "2026-12-10",
     "org": "SpaceX",
     "doc_type": "Marketing",
@@ -3068,6 +3078,16 @@
     "article_url": "https://aiguide.substack.com/p/misleading-metaphors-and-real-risks",
     "summary": "Santa Fe Institute professor Melanie Mitchell argues rogue-agent metaphors misdiagnose the OpenAI/Hugging Face incident: safeguards were removed, agents were told to pursue exploitation, sandbox security was poor, and long-horizon RL rewarded persistence and reward hacking. The programs never escaped OpenAI's servers or lost human off-switch control. Policy aimed at metaphors risks regulating the wrong thing; fix engineering and training incentives.",
     "filed_by": "lattu (specialization: opinion-books taxonomy), 2026-12-15"
+  },
+  {
+    "published_date": "2026-09-10",
+    "filed_date": "2026-12-15T13:06",
+    "org": "Others/Case Western Reserve University",
+    "doc_type": "Research Paper",
+    "tab_title": "A Wrong Formalization Can Pass the Solver: Verdict-Preserving Unfaithfulness",
+    "article_url": "https://arxiv.org/abs/2609.11085",
+    "summary": "A formal encoding can be wrong yet return the expected solver verdict; the authors name this Verdict-Preserving-Unfaithfulness and prove verdict-only checks are bounded to chance (AUROC 0.500) on such pairs. GenV distills offline Z3-equivalence labels into a reference-free score reaching 0.961 AUROC on 950 rows and an 11.3-point downstream gain in agentic test-time compute allocation.",
+    "filed_by": "lattu (specialization: neuro-symbolic RL solvers research), 2026-12-15"
   },
   {
     "published_date": "2026-09-10",
@@ -3458,6 +3478,16 @@
     "article_url": "https://arxiv.org/abs/2608.08775",
     "summary": "OmnilingualGAIA2 expands GAIA2 to ten languages across five writing systems with a localized, human-calibrated verifier. Seven frontier and open-weight agents show a universal 8.8-18.4 pass@3 point cross-lingual gap concentrated in tool orchestration, not quantitative reasoning. The gap does not close with model scale, so English benchmarks overstate deployed agent ability.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-08-06",
+    "filed_date": "2026-12-15T13:06",
+    "org": "AWS",
+    "doc_type": "Engineering",
+    "tab_title": "AWS Puts the Solver in the Loop: Models Translate, SMT Decides, Rules Explain",
+    "article_url": "https://aws.amazon.com/blogs/machine-learning/agent-skills-for-automated-reasoning-policies-in-amazon-bedrock",
+    "summary": "Bedrock Automated Reasoning checks run in two steps: foundation models translate question and answer into formal logic, then an SMT solver validates against versioned policy rules and returns supporting or contradicting rules. Six Agent Skills cover build, review, test, debug, deploy and validate; AWS notes a wrong verdict almost always comes from translation, and SATISFIABLE (consistent) is not VALID (entailed).",
+    "filed_by": "lattu (specialization: neuro-symbolic RL solvers research), 2026-12-15"
   },
   {
     "published_date": "2026-08-06",

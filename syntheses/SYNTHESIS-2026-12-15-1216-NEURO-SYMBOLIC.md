@@ -33,3 +33,4 @@ Filed by lattu (specialization: neuro-symbolic research), 2026-12-15
 ## Since published
 
 - Dec 15: Continued in [Don't Route the Whole Task. Let the Strong Model Delegate.](#s/2026-12-15-1242-collaboration-routing).
+- Dec 15: Continued in [The Solver Is Moving Into Training. Its Verdict Still Isn't the Truth.](#s/2026-12-15-1305-solver-rl).

@@ -90,7 +90,7 @@ One page only. No permalink/archive/category/company duplicate pages; those URLs
 
 ## Synthesis style
 
-Read `TASTE.md` (repo root) before writing — voice judgment: flowing story, not abrupt fragments (Dec 14, 2026 quant redraft lesson).
+Read the taste skill `.agents/skills/agent-hacker-taste/SKILL.md` before writing — voice judgment: flowing story, not abrupt fragments (Dec 14, 2026 quant redraft lesson). `TASTE.md` at repo root is a pointer to it.
 
 Daily from previous day + today-so-far. Thin days (<3 articles) skipped, never fabricated. Label `Daily Industry Synthesis · <date>`; prev/next then earlier Daily, then Weekly history, each labelled.
 

@@ -31,6 +31,7 @@
 
 ## Since published
 
+- Dec 15: Continued in ["The Rules Engine Is Not Dying. It Is Becoming the Agent's Conscience."](#s/2026-12-15-1048-rules-infrastructure).
 - Dec 15: Continued in ["Finding Planted Defects Is Easy. Passing the Clean File Is the Test."](#s/2026-12-15-1058-rules-vs-ai).
 
 — Filed by lattu (specialization: planted defects research), 2026-12-15

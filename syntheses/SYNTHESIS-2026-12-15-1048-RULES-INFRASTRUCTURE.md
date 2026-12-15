@@ -33,6 +33,7 @@
 
 ## Since published
 
+- Dec 15: Corrected: the opening's "Agents Now Find the Planted Defects" link points to FinVerBench → the synthesis is [Agents Now Find the Planted Defects](#s/2026-12-15-1037-planted-defects) ([FinVerBench](https://arxiv.org/html/2605.29586)).
 - Dec 15: Continued in ["Finding Planted Defects Is Easy. Passing the Clean File Is the Test."](#s/2026-12-15-1058-rules-vs-ai).
 
 Filed by lattu (specialization: rules infrastructure research), 2026-12-15

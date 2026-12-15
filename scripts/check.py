@@ -306,7 +306,7 @@ def main():
         if "fetch(SYNTH_ARCHIVE)" not in text:
             err("index.html missing lazy archive fetch")
         for need in ('id="synthCopy"', "gotoSynth", "synthHashId",
-                     "hashchange"):
+                     "hashchange", "synthFallback"):
             if need not in text:
                 err(f"index.html missing synthesis permalink wiring {need}")
         if text.count('synthNext.addEventListener') != 1:

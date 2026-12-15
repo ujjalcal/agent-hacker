@@ -11,6 +11,16 @@
   },
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-15T13:59",
+    "org": "OpenAI",
+    "doc_type": "GitHub",
+    "tab_title": "OpenAI Guardrails Python: Configurable Checks With Tripwires for Agents",
+    "article_url": "https://github.com/openai/openai-guardrails-python",
+    "summary": "Preview open-source guardrails library wrapping the OpenAI client and Agents SDK: configurable input, output and tool checks that raise a tripwire to halt execution. Checks are developer-configured functions and classifiers, not formal policy proof; the mechanism is where the check sits and that failure stops the run. Date not shown on the page; first seen 2026-12-15.",
+    "filed_by": "lattu (specialization: big labs guardrails research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-15T10:48",
     "org": "Others/TU Wien",
     "doc_type": "Research Paper",
@@ -1750,6 +1760,16 @@
     "filed_by": "lattu (specialization: software factories recent), 2026-12-11"
   },
   {
+    "published_date": "2026-11-20",
+    "filed_date": "2026-12-15T13:59",
+    "org": "Google",
+    "doc_type": "Marketing",
+    "tab_title": "Semantic Governance Policies: An LLM Judge Checks Every Tool Call at the Gateway",
+    "article_url": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies",
+    "summary": "Google preview: plain-language constraints plus user intent are checked by an LLM judge at Agent Gateway before each proposed tool call runs, separate from agent code. Google warns verdicts are probabilistic and recommends dry-run first, alongside Model Armor screening and anomaly detection. Unlike a solver, the checker itself is a model, so enforcement is a judgment, not a proof.",
+    "filed_by": "lattu (specialization: big labs guardrails research), 2026-12-15"
+  },
+  {
     "published_date": "2026-11-19",
     "filed_date": "2026-12-10",
     "org": "Stripe",
@@ -1798,6 +1818,16 @@
     "article_url": "https://openai.com/index/research-acceleration-jagged-frontier/",
     "summary": "Coding agents complete nearly half of two-to-four-hour research tasks autonomously, up from 23% in March to 46% in October, varying sharply by task type — 79% for monitoring training runs versus 25% for inference/serving code. Agent usage and token spend per researcher are surging, while humans remain central to the research loop. This uneven, jagged uplift is framed as an early recursive-self-improvement indicator labs should publicly track.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-11-18",
+    "filed_date": "2026-12-15T13:59",
+    "org": "Microsoft",
+    "doc_type": "Marketing",
+    "tab_title": "Foundry Safety: Guardrails, Agent Controls and Compliance in One Place",
+    "article_url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/your-agents-are-running-but-are-they-safe-and-compliant/4573617",
+    "summary": "Microsoft Foundry Safety gathers runtime Guardrails, a managed agent-controls policy engine enforcing deterministic rules, classifiers and LLM judgments, rubric evaluators, red teaming and a fleet compliance view. Agent Hooks define intervention points, the Agent Control Specification defines the policy contract, and the runtime enforces returned decisions across frameworks and clouds.",
+    "filed_by": "lattu (specialization: big labs guardrails research), 2026-12-15"
   },
   {
     "published_date": "2026-11-17",
@@ -2928,6 +2958,16 @@
     "article_url": "https://openai.com/index/how-we-build-safety-security-and-privacy-into-dots/",
     "summary": "Safety architecture for always-on agents with their own cloud computer and connected apps. Protections are layered: a protected, sandboxed workspace separated from safeguard-enforcing systems, secure sign-in flows that keep passwords out of the model's context, and a separate Auto-review check before consequential actions. Proactive background research is restricted in code to read-only tools, and authorization does not expand when work is delegated or continued later.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-09-29",
+    "filed_date": "2026-12-15T13:59",
+    "org": "Perplexity",
+    "doc_type": "Engineering",
+    "tab_title": "Safer Agents Are a Security-Engineering Problem: Deterministic Enforcement Below the Agent",
+    "article_url": "https://www.perplexity.ai/hub/blog/how-we-engineer-safer-agents",
+    "summary": "Perplexity's defense-in-depth stack: guidance and BrowseSafe input screening, SPACE microVM containment with credentials outside the sandbox, Numbat endpoint monitoring that blocks dangerous actions, and human-approved rule updates. Three design rules: layers fail independently, at least one layer is deterministic code below the agent, and risk signals only reduce authority. Nine frontier models given root in SPACE did not escape the VM.",
+    "filed_by": "lattu (specialization: big labs guardrails research), 2026-12-15"
   },
   {
     "published_date": "2026-09-28",

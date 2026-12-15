@@ -30,3 +30,7 @@
 - Watch rule drafting: as models write more of the policy and traces refine it, approval quality — not model intelligence — becomes the limit on how much autonomy the guardrails can safely grant.
 
 Filed by lattu (specialization: AWS automated reasoning research), 2026-12-15
+
+## Since published
+
+- Dec 15: Continued in [Every Big Lab Is Building the Same Guardrail Stack. Only AWS Is Proving It.](#s/2026-12-15-1358-big-labs-guardrails).

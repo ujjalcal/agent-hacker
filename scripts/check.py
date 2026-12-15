@@ -118,9 +118,14 @@ def main():
             err(f"{tag}: Others marketing-only row; skip it")
 
     # deterministic order: published desc, then URL
+    # null/bad published_date already errored above; sort those last
+    # instead of crashing before the error report (spec v2 #30)
     def key(r):
-        return (tuple(-int(x) for x in r["published_date"].split("-")),
-                r["article_url"])
+        try:
+            pd = date.fromisoformat(r["published_date"])
+            return (0, -pd.toordinal(), r["article_url"] or "")
+        except (ValueError, TypeError):
+            return (1, 0, r["article_url"] or "")
     if rows != sorted(rows, key=key):
         err("catalog.json not in deterministic order (published desc, "
             "URL); run the sort or scripts/build.py after fixing")

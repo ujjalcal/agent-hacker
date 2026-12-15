@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v5** |
+| Spec version | **v6** |
 | Date | 2026-12-15 |
-| Reviewed baseline | `main` at `d3f5b45` plus the v5 commit: 484 rows, 54 syntheses. Earlier: v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `6a46c77` plus the v6 commit: 484 rows, 54 syntheses. Earlier: v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -33,7 +33,8 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
-| v5 | 2026-12-15 | v5 commit | The maintainer asked the reviewer to fix #11 directly. The `.claude/skills` entries are now git symlinks (mode 120000), resolving to both `SKILL.md` files; checker 0/0, build reproducible; `DECISIONS.md` entry added. Note: this item was implemented by the reviewer, not the coding agent, so it was not independently reviewed. Guard: agents must not rewrite these two entries. If an agent's checkout shows them as plain files (e.g. `core.symlinks=false`), leave them untouched. The reviewer re-checks their mode every review. |
+| v6 | 2026-12-15 | v6 commit | The maintainer approved #20; the reviewer did it. Deleted `companies/` (32 files) and 93 synthesis HTML copies; the 54 `SYNTHESIS-*.md` files are untouched. Checker 0/0, build reproducible. `.claude/skills` still mode 120000. #31 open (branch deletion is blocked for the reviewer's session; the maintainer will delete the branches on GitHub). |
+| v5 | 2026-12-15 | `6a46c77` | The maintainer asked the reviewer to fix #11 directly. The `.claude/skills` entries are now git symlinks (mode 120000), resolving to both `SKILL.md` files; checker 0/0, build reproducible; `DECISIONS.md` entry added. Note: this item was implemented by the reviewer, not the coding agent, so it was not independently reviewed. Guard: agents must not rewrite these two entries. If an agent's checkout shows them as plain files (e.g. `core.symlinks=false`), leave them untouched. The reviewer re-checks their mode every review. |
 | v4 | 2026-12-15 | `22598ae` | The maintainer parked #11, #20 and #25–26 (no extra GitHub credential for the agent), recorded in `DECISIONS.md` (`22598ae`). No code changes; checker 0/0. Consequences while parked: Claude can't load the two skills from `.claude/skills/` (#11); the unpublished HTML copies stay in the repo (#20); the old Drive IDs stay in git history (#25–26). New minor #31: leftover test branch `spec-v3-symlink-test` (its symlink attempt also landed as plain files). All non-parked items are Done. |
 | v3 | 2026-12-15 | `3ea1589` | One new commit. #30 Done: a null `published_date` now reports `published_date required` and exits 1, no traceback (verified). #11, #20, #25, #26 unchanged and still open; order unchanged: #11 and #20, then #25–26. Nit: a checker bug fix doesn't need a `DECISIONS.md` entry, which is for behavior changes. Harmless. |
 | v2 | 2026-12-15 | `ce2cef9` | Reviewed the 8 implementation commits (`36f8fc9`…`ce2cef9`). 20 items Done, 1 Partial (#11, broken symlinks), 4 Open (#20, #25, #26, #30), 4 Parked. New item #30. Correction: `SYNTHESIS-2026-12-10.md` was always Weekly, not Daily as v1 said; the agent kept it Weekly, which is right. |
@@ -62,7 +63,7 @@
 | 17 | vLLM org fix; "Legal Angle" retitle | Agent | 4.5 | Done (`6752a13`) |
 | 18 | Company dropdown "Others (small)" | Agent | 4.6 | Done (`6752a13`) |
 | 19 | Two `filed_date` formats only | Agent | 4.7 | Done (`6752a13`) |
-| 20 | Delete companies/, synthesis HTML and folders | Agent | 5.1 | Parked (v4): not published, so no site impact |
+| 20 | Delete companies/, synthesis HTML and folders | Reviewer (on request) | 5.1 | Done (v6) |
 | 21 | New `_redirects` | Agent | 5.2 | Done (`ce2cef9`) |
 | 22 | CONTRIBUTING, registry, lattu.md updates | Agent | 5.3 | Done (`ce2cef9`) |
 | 23 | One DECISIONS entry | Agent | 5.4 | Done (`ce2cef9`) |
@@ -73,7 +74,7 @@
 | 28 | Cloudflare build command with check | Owner | 7.2 | Parked |
 | 29 | CI workflow file | Owner | 7.3 | Parked |
 | 30 | `check.py` crashes on a null `published_date` | Agent | v2 findings | Done (`3ea1589`) |
-| 31 | Delete leftover branches `spec-v3-symlink-test` and `claude/review-spec` | Owner or agent | v4 | Open (minor): GitHub → Branches → delete both. Neither affects the site |
+| 31 | Delete leftover branches `spec-v3-symlink-test` and `claude/review-spec` | Owner | v4 | Open (minor): GitHub → Branches → delete both. The reviewer's session can't delete branches (403) |
 
 ---
 

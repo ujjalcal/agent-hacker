@@ -94,9 +94,9 @@
 | 41 | Synthesis permalinks `#s/<id>`; checker validates them | Agent | v12 findings | Done (`d56a064`) |
 | 42 | Skill: six stages shared by three triggers; new `references/readback.md` | Agent | v12 findings | Done (`d56a064`) |
 | 43 | `## Since published` (dated continued, confirmed, contradicted, corrected) replaces See also | Agent | v12 findings | Done (`d56a064`) |
+| 44 | Meta `builds_on`; correlation vs causation wording; Weekly "What held up" | Agent | v12 findings | Done (`d56a064`) |
 | 45 | Backfill the Dec 15 thread; correct the 10:48 mislabelled link via Since published | Agent | v13 findings | Open (minor) |
 | 46 | Unknown `#s/` id on an open page keeps the current synthesis | Agent | v13 findings | Open (nit) |
-| 44 | Meta `builds_on`; correlation vs causation wording; Weekly "What held up" | Agent | v12 findings | Done (`d56a064`) |
 
 ---
 

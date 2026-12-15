@@ -29,3 +29,7 @@
 - Watch faithfulness scoring, GenV-style, become the missing third layer: model proposes, solver decides, and a learned checker audits ==whether the formalization deserved the verdict==. The division of authority is getting a division of suspicion to match.
 
 Filed by lattu (specialization: neuro-symbolic RL solvers research), 2026-12-15
+
+## Since published
+
+- Dec 15: Continued in [Smarter Models Don't Need Fewer Guardrails. They Need Guardrails That Stop Taxing Every Answer.](#s/2026-12-15-1340-aws-guardrails).

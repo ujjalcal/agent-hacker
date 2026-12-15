@@ -34,3 +34,4 @@
 - Dec 15: Continued in ["Neuro-Symbolic Is Not a Model. It Is a Division of Authority."](#s/2026-12-15-1216-neuro-symbolic).
 
 Filed by lattu (specialization: rules calibration research), 2026-12-15
+- Dec 15: Continued in [Smarter Models Don't Need Fewer Guardrails. They Need Guardrails That Stop Taxing Every Answer.](#s/2026-12-15-1340-aws-guardrails).

@@ -31,6 +31,16 @@
   },
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-15T13:41",
+    "org": "Anthropic",
+    "doc_type": "Research",
+    "tab_title": "Self-Assessment: The Guardrail That Gets Smarter With the Model",
+    "article_url": "https://safeguards.anthropic.com/2026/self-assessment/",
+    "summary": "Claude assesses each conversation after responding, reusing the KV cache for about 10 extra tokens and under 2% added inference compute, versus 23.7% for early separate Constitutional Classifiers. It flags 78% of potentially harmful and 94% of high-priority conversations a stronger prompted classifier flags, at 1% false positives, and detection improves across four model sizes. Anthropic still runs it as one offline layer, not a sole blocker. Date not shown on the page; first seen 2026-12-15.",
+    "filed_by": "lattu (specialization: AWS automated reasoning research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-15T05:56",
     "org": "Anthropic",
     "doc_type": "Research",
@@ -2531,6 +2541,16 @@
   },
   {
     "published_date": "2026-10-20",
+    "filed_date": "2026-12-15T13:41",
+    "org": "AWS",
+    "doc_type": "Marketing",
+    "tab_title": "Bedrock Grounding Checks Learn to Read Reasoning, Not Just Summaries",
+    "article_url": "https://aws.amazon.com/about-aws/whats-new/2026/10/bedrock-guardrails-grounding-standard/",
+    "summary": "Standard tier contextual grounding supports conversational and reasoning responses, scores same-meaning paraphrases more consistently, and widens language support at the same price as Classic. Strict Classic grounding suited summarization and QA; Standard admits the messier outputs smarter models now produce. Launch announcement, so Marketing.",
+    "filed_by": "lattu (specialization: AWS automated reasoning research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-10-20",
     "filed_date": "2026-12-10",
     "org": "Ramp",
     "doc_type": "Engineering",
@@ -2928,6 +2948,16 @@
     "article_url": "https://grok.com/news/team-bots",
     "summary": "SpaceXSI launched Team Bots in public beta: shared Grok Bots built around a role, combining shared context, plugins, credentials and memories, with private per-user conversations and a Slack handle for channel collaboration. Examples include account briefings, an engineering bot coordinating Cursor Cloud Agents, and a data bot over 45,000 tables. Product launch, so Marketing.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-09-27",
+    "filed_date": "2026-12-15T13:41",
+    "org": "Others/Guangdong Polytechnic Normal University",
+    "doc_type": "Research Paper",
+    "tab_title": "COGNIT-Guard: Guardrail Cascade Cuts False Positives to 0.42% at 42ms",
+    "article_url": "https://arxiv.org/abs/2609.33671",
+    "summary": "A calibrated CPU gatekeeper escalates only uncertain prompts to a 322M direct-decision model, under explicit latency and false-positive constraints. On clean unseen DUCS-Bench it reaches 98.85% accuracy, 0.42% benign false-positive rate, and 41.63ms mean cascade latency. The mechanism is triage: cheap checks clear the unambiguous, expensive judgment sees only the ambiguous band.",
+    "filed_by": "lattu (specialization: AWS automated reasoning research), 2026-12-15"
   },
   {
     "published_date": "2026-09-26",
@@ -3688,6 +3718,16 @@
     "article_url": "https://www.perplexity.ai/hub/blog/wandr-benchmark-evaluating-research-agents-that-must-search-wide-and-deep",
     "summary": "WANDR is an open benchmark and evaluation harness of 500 wide-and-deep data-collection tasks requiring 170,495 source-backed records. Tasks are expressed as composable qualification-key hierarchies, so every entity, enrichment branch, and evidence page can be validated independently. Grading is reference-free: the harness re-fetches cited pages and checks whether excerpts support each submitted claim. Even the leading system reached only 0.363 soft F1, showing complete evidence-backed coverage remains unsolved.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-07-13",
+    "filed_date": "2026-12-15T13:41",
+    "org": "AWS",
+    "doc_type": "Research Paper",
+    "tab_title": "AWS Automated Reasoning Checks: 99% Soundness, Near-Zero False Positives",
+    "article_url": "https://arxiv.org/abs/2511.09008",
+    "summary": "AWS's neurosymbolic guardrail formalizes natural-language policies with LLMs and optional human guidance, then uses redundant inference-time formalizations checked for semantic equivalence before solver validation. Revised July 2026, benchmarks exceed 99% soundness with near-zero false-positive rate for logical validity, producing auditable artifacts. Soundness is not recall: valid answers can still go unapproved when translation is ambiguous.",
+    "filed_by": "lattu (specialization: AWS automated reasoning research), 2026-12-15"
   },
   {
     "published_date": "2026-07-09",

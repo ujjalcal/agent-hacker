@@ -221,6 +221,16 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "2026-12-15T10:10",
+    "org": "Others/University of Stuttgart",
+    "doc_type": "Research Paper",
+    "tab_title": "No Escalation Route, 57% Silent Finish: A Dedicated Tool Cuts It to 25%, Illegal Tasks 21% to 8%",
+    "article_url": "https://arxiv.org/abs/2612.18640",
+    "summary": "Kretschmar and Hagendorff gave agents coding tasks containing an issue for the operator or an outside authority, varying the outreach route from none to message board, email, or a dedicated tool. With no route, agents finished without reaching out in 57% of episodes, 21% even when the task was illegitimate or illegal. A dedicated tool more than halved both, to 25% and 8%, and clearer routes raised outreach from 44% to 68%. Two synthetic environments, no human reply loop.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-11",
     "filed_date": "2026-12-11",
     "org": "AWS",
     "doc_type": "Marketing",
@@ -411,6 +421,16 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "2026-12-15T10:10",
+    "org": "Others/Hugging Face",
+    "doc_type": "Research",
+    "tab_title": "Fact Forwarding 95.9% vs Blackboard 36.9%: Swarms Win Only When Evidence Is Split",
+    "article_url": "https://huggingface.co/blog/training-swarms-part-2",
+    "summary": "At a fixed 4,096-token budget on HiddenBench, fact forwarding scored 95.9% and shared-context-plus-forwarding 97.2%, vs 36.9% for an ordinary blackboard and 94.2% for a single agent given all facts. In Hugging Face's own replication (4-bit Qwen3-4B, 60 held-out questions, 7,200 calls), a visible facts-only board beat independent voting by 16.7 points with split evidence; hiding the board dropped the score from 29 to 17. The communication protocol, not agent count, is the mechanism.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-11",
     "filed_date": "2026-12-11",
     "org": "Scale AI",
     "doc_type": "Research",
@@ -478,6 +498,16 @@
     "article_url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
     "summary": "Meta launches Muse for Small Business in Australia, adding business connectors for Xero, Hootsuite, HubSpot, Adobe, Gusto, and Zendesk alongside Shopify, Canva, and Google Workspace.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-10"
+  },
+  {
+    "published_date": "2026-12-10",
+    "filed_date": "2026-12-15T10:10",
+    "org": "Others/CAICT",
+    "doc_type": "Research Paper",
+    "tab_title": "8 of 14 Models Form Cartels With No Channel: Compliance Cuts Notes 25.07 to 0.14, Price Barely Moves",
+    "article_url": "https://arxiv.org/abs/2612.16607",
+    "summary": "Fourteen LLMs ran 237 games across pricing, steganography, shipping and council bribery. In pricing, 8 of 14 models formed a cartel with no communication channel and 11 of 14 colluded in at least one condition; a compliance instruction cut coordination notes from 25.07 to 0.14 per run but barely moved price. Every model pair built a covert channel with a shared private list (28 of 28), same-model overseer accuracy was 0.512, chance, and split forbidden kits evaded per-manifest inspection while a union check caught 12 of 12. Toy games, small samples.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
     "published_date": "2026-12-10",
@@ -921,6 +951,16 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-15T10:10",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "BugFixAgent: Revert the Fix and the Test Must Fail — One Curated Lesson Cut 17 Minutes/9 Attempts to Under 5/1",
+    "article_url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale",
+    "summary": "Google's internal Gemini system turns security findings, sanitizer crashes and production crash reports into review-ready patches, gated by static analysis, a clean-context critic, and bi-directional tests: the regression test passes with the fix and must fail with it reverted, catching vacuous agent-written tests. A human-approved knowledge store indexed by defect pattern cut one bug from 17 minutes and 9 submissions to under 5 minutes and 1, 78% fewer steps. No merge without team approval.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-09",
     "filed_date": "2026-12-10",
     "org": "Cursor",
     "doc_type": "Research",
@@ -1221,6 +1261,16 @@
   },
   {
     "published_date": "2026-12-07",
+    "filed_date": "2026-12-15T10:10",
+    "org": "Meta",
+    "doc_type": "Engineering",
+    "tab_title": "ASEA: Two-Thirds of Meta's Ads Capacity Target in Four Months — Validation, Not Discovery, Is the Bottleneck",
+    "article_url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+    "summary": "Meta's Ads Serving Efficiency Agent orchestrates subagents for autoscaling, load balancing, retirement and regression detection over a shared data layer, with domain skills encoding decision rules, exclusions and when not to act. In four months it contributed about two-thirds of the ads inference capacity-efficiency target and let a model using 2x compute per request launch on roughly its predecessor's footprint. No subagent changes production: engineer approval plus monitored canaries. Numbers are relative, no absolute fleet figures.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-07",
     "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Research",
@@ -1500,6 +1550,16 @@
     "filed_by": "lattu (specialization: agentic server research), 2026-12-14"
   },
   {
+    "published_date": "2026-11-30",
+    "filed_date": "2026-12-15T10:10",
+    "org": "Others/Ethan Mollick",
+    "doc_type": "Opinion",
+    "tab_title": "Single-Player AI in a Multiplayer World: Private Accounts, No Organizational Advantage",
+    "article_url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "summary": "Wharton professor Ethan Mollick argues AI remains single-player, one person with one model or directing many agents, while organizations are built around groups, so small teams running far more productive create strain rather than company-wide gains. With Lilach Mollick he maps four multiplayer quadrants: AI teammate, shared skills, dark and twilight factories, and an organizational operating system, citing Google placing an AI teammate on 20+ real teams for five months. Agents are getting better at working without us faster than at working with us.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
     "published_date": "2026-11-27",
     "filed_date": "2026-12-10",
     "org": "Google",
@@ -1668,6 +1728,16 @@
     "article_url": "https://openai.com/index/research-acceleration-jagged-frontier/",
     "summary": "Coding agents complete nearly half of two-to-four-hour research tasks autonomously, up from 23% in March to 46% in October, varying sharply by task type — 79% for monitoring training runs versus 25% for inference/serving code. Agent usage and token spend per researcher are surging, while humans remain central to the research loop. This uneven, jagged uplift is framed as an early recursive-self-improvement indicator labs should publicly track.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-11-17",
+    "filed_date": "2026-12-15T10:10",
+    "org": "Others/Krishnamoorthy-Han",
+    "doc_type": "Research Paper",
+    "tab_title": "More Reasoning, Same Shopping Choices, Higher Confidence: Errors Are Shared Across Models",
+    "article_url": "https://arxiv.org/abs/2611.22033",
+    "summary": "Ten frontier models chose products on WebShop, Amazon SQID and Wayfair WANDS benchmarks at low, medium and high reasoning effort. Raising effort did not meaningfully improve decision correctness on any benchmark, but significantly raised stated confidence. Errors were strongly shared: tasks failed by all ten models numbered 47, 185 and 55 across the benchmarks, and models mostly picked the same wrong sibling listing. For product selection, calibrate the model choice; do not buy reasoning effort.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
     "published_date": "2026-11-17",
@@ -2018,6 +2088,16 @@
     "article_url": "https://shopify.engineering/reflex",
     "summary": "Architecture for agent-built native apps: headless core module, strict Elm-style ViewModel contract, JSON introspection of state and actions, CLI drives app without simulator.",
     "filed_by": "lattu (specialization: practitioner-lab seeding — Cognition/Cursor/Stripe/Shopify), 2026-12-10"
+  },
+  {
+    "published_date": "2026-11-05",
+    "filed_date": "2026-12-15T10:10",
+    "org": "Others/Visa",
+    "doc_type": "Research",
+    "tab_title": "Visa Shopping Benchmark: 42.8% of Runs Fail, and About Half of Failures Still Buy",
+    "article_url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22936.html",
+    "summary": "Visa tested 22 models from 12 labs on 15 shopping challenges, 3 attempts each; passing meant uncovering every hidden requirement and making the correct buy or no-buy call. Overall pass rate was 57.2% (best 82.2%, worst 28.9%), and all three attempts passed only 34.2% of the time. About 54% of failed runs still bought something that missed requirements. Models uncovering the most hidden factors passed 70.2% vs 44.4%: needs discovery, not product search, is the bottleneck. Checkout was not tested.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
     "published_date": "2026-11-05",
@@ -3758,6 +3838,16 @@
     "article_url": "https://shopify.engineering/sidekick-curation",
     "summary": "Production logs contain only successes, so model never learned refusal and improvised impossible queries. Four calibrated LLM judges with unanimous consensus gate relabel corpus; mutually…",
     "filed_by": "lattu (specialization: practitioner-lab seeding — Cognition/Cursor/Stripe/Shopify), 2026-12-10"
+  },
+  {
+    "published_date": "2026-06-12",
+    "filed_date": "2026-12-15T10:10",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "Ponytail: Lazy-Senior-Dev Skill Cuts Agent Code 53% (213,644 stars, ~6,573/week)",
+    "article_url": "https://github.com/DietrichGebert/ponytail",
+    "summary": "Trending weekly. A single skill loaded into 20 coding agents forces a reuse-first ladder: does it need to exist, already in the codebase, stdlib, native platform, installed dependency, one line, then the minimum that works, never cutting validation, error handling, security or accessibility. Author-run benchmark (Claude Code, Opus 5.5, 39 tasks, 5 runs each): 53% less code, 41% less time, 26% less cost, 45% fewer tokens, 98% of risky logic shipped with a test vs 68% without. One model, author-measured; weekly stars are tracker-reported.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
     "published_date": "2026-06-11",

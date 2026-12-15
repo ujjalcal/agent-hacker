@@ -6026,5 +6026,75 @@
     "article_url": "https://github.com/vllm-project/agentic-api",
     "summary": "vLLM Agentic API (389 stars, v0.11.0 Dec 4) is a Rust gateway that moves agent state server-side: OpenAI Responses and Anthropic Messages APIs, previous_response_id history in SQLite/PostgreSQL, background responses, compaction, and server-side web search/fetch, MCP, file search and opt-in code interpreter with explicit tool ownership. One request can spawn subagents; Codex and Claude Code can run against open models on your own GPUs via vLLM, SGLang or Dynamo upstreams. Lesson: inference engines own tokens, but the agentic API layer owns conversation state, tool loops and continuation.",
     "filed_by": "subagent (specialization: vLLM Agentic API research), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-11-09",
+    "filed_date": "2026-12-14",
+    "org": "Others/Citadel",
+    "doc_type": "Research",
+    "tab_title": "AI Across the Investment Lifecycle: Agents Reconcile Trades, Humans Keep Judgment",
+    "article_url": "https://www.citadel.com/careers/career-perspectives/ai-across-the-investment-lifecycle/",
+    "summary": "Citadel describes AI embedded from operations to investing: agents reconcile trades and diagnose discrepancies, investment teams build research-workflow tools, and portfolio managers use AI to challenge a thesis. Teams experiment around problems while capabilities with firmwide advantage are centralized, and the firm avoids anchoring to one model or tool. Human judgment stays central where new events have no backtest precedent. A careers perspective, so operating model evidence, not audited results.",
+    "filed_by": "subagent (specialization: quant agentic research), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-07-09",
+    "filed_date": "2026-12-14",
+    "org": "Others/Citadel",
+    "doc_type": "Research",
+    "tab_title": "Griffin: Agent Reproduces Finance Papers in 2-3 Hours vs 6-8 Weeks",
+    "article_url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/citadels-ken-griffin-on-ai-us-china-tensions-and-us-data-centers",
+    "summary": "Ken Griffin told Goldman Sachs (recorded Jun 2, published Jul 9) that a Citadel colleague built an agentic system that reads an academic finance paper, reproduces it, verifies published results, and produces out-of-sample results in about two to three hours per paper, work he put at roughly six to eight weeks for young masters and PhD researchers. He said headcount did not fall; productivity went to more problems. Reported claim from the firm founder, not independently verified.",
+    "filed_by": "subagent (specialization: quant agentic research), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-06-30",
+    "filed_date": "2026-12-14",
+    "org": "Others/Bridgewater",
+    "doc_type": "Research",
+    "tab_title": "Bridgewater AIA: Proprietary Investor-Taste Labels Beat Frontier Prompting",
+    "article_url": "https://www.bridgewater.com/aia-labs/learning-to-replicate-expert-judgment-in-financial-tasks",
+    "summary": "Bridgewater AIA Labs, building an artificial investor, tested information triage: frontier models averaged about 50% accuracy prompted plainly and under 80% with expert prompts. Fine-tuning Qwen3-235B on proprietary investor-taste labels, cleaned by routing contested examples to experts, reached 84.7% vs 78.2% for the best frontier model, 29.8% fewer mistakes, at 13.8x lower inference cost. Lesson: differentiated judgment lives in proprietary labels, not public text or clever prompts.",
+    "filed_by": "subagent (specialization: quant agentic research), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-05-07",
+    "filed_date": "2026-12-14",
+    "org": "Others/Nanjing University",
+    "doc_type": "Research Paper",
+    "tab_title": "AlphaCrafter: Miner, Screener, Trader Agents Close the Factor-to-Execution Loop",
+    "article_url": "https://arxiv.org/abs/2605.05580v1",
+    "summary": "AlphaCrafter is a multi-agent framework for cross-sectional quant trading: a Miner expands the factor pool by LLM-guided search, a Screener builds regime-conditioned factor ensembles, and a Trader translates ensembles into strategies under explicit risk constraints. The aim is a continuously adaptive factor-to-execution pipeline as market conditions evolve, instead of static factor sets that decay. Submitted May 7, 2026, revised Jul 28. Backtest evidence only; live-capital and cost realism remain the open test.",
+    "filed_by": "subagent (specialization: quant agentic research), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-02-06",
+    "filed_date": "2026-12-14",
+    "org": "Others/Quant",
+    "doc_type": "Research Paper",
+    "tab_title": "QuantaAlpha: Evolutionary Trajectory Search for LLM Alpha Mining",
+    "article_url": "https://arxiv.org/abs/2602.07085?context=cs.AI",
+    "summary": "QuantaAlpha treats each alpha-mining run as a trajectory and improves factors by trajectory-level mutation and crossover, localizing weak steps and recombining high-reward segments. Revised May 18, 2026 version with GPT-5.2 reports CSI 300 IC 0.0472, 4.68% annualized return and 11.8% max drawdown, with transfer to CSI 500 and S&P 500. Earlier version claimed far larger numbers, so use revised figures. Backtest only; noise and regime shift are the stated risks.",
+    "filed_by": "subagent (specialization: quant agentic research), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-10-05",
+    "filed_date": "2026-12-14",
+    "org": "Others/Quant",
+    "doc_type": "Research",
+    "tab_title": "Fake Alpha: 940 Evolved Factors, Forward Edge Vanishes vs Textbook Factors",
+    "article_url": "https://ssrn.com/abstract=7555699",
+    "summary": "An autonomous LLM loop evolved 940 S&P 500 factor programs over 17 days and about 2,500 evaluations, accepting changes that raised a purged cross-validation score. Hiding the test period removed a quarter to a third of walk-forward edge, shuffled labels still gave t-statistics up to 4.8, and higher in-sample scores predicted worse forward results (rank correlation -0.91). Final model earned 0.003 forward vs 0.064 for eight textbook factors. SSRN working paper, abstract-level evidence.",
+    "filed_by": "subagent (specialization: quant agentic research), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-11-10",
+    "filed_date": "2026-12-14",
+    "org": "Others/Quant",
+    "doc_type": "Research",
+    "tab_title": "Hard to Fool: Model Proposes, Trusted Code Decides, Holdout Opens Once",
+    "article_url": "https://arxiv.org/html/2611.06607v1",
+    "summary": "Autonomous Quant Researcher inverts the usual loop: the model proposes declarative hypotheses as data, only trusted code decides. Evaluation uses immutable chronological discovery, validation and a final holdout opened exactly once after a durable receipt, with gates for edge after costs, bootstrap lower bound, elevated costs, per-year stability and sample floors. Across two dozen campaigns most hypotheses failed; a survivor near Sharpe 3 fell to 0.26 on holdout. Value is how hard it is to report something not there.",
+    "filed_by": "subagent (specialization: quant agentic research), Dec 14, 2026"
   }
 ]

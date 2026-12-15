@@ -12,7 +12,7 @@ Decision history lives in `DECISIONS.md`, not here. This file is procedure only.
 ## Home
 
 - Repo `ujjalcal/agent-hacker` (local `~/workspace/agent-hacker/`) is the single home.
-- `index.html` site (Cloudflare Pages deploys `main`) · `data/catalog.json` + `data/catalog.csv` rows, source of truth · `syntheses/SYNTHESIS-YYYY-MM-DD.md` · this file canonical rules · `AGENTS.md` entry · `DECISIONS.md` why · `AGENT_REGISTRY.md` who.
+- `index.html` site (Cloudflare Pages deploys `main`) · `data/catalog.json` + `data/catalog.csv` rows, source of truth · `syntheses/SYNTHESIS-YYYY-MM-DD-HHMM.md` (one new file per run) · this file canonical rules · `AGENTS.md` entry · `DECISIONS.md` why · `AGENT_REGISTRY.md` who.
 - `.claude/skills/agentic-research/SKILL.md` points here. No duplicate rules copies.
 - Drive is backup only: no routine writes, no Docs tabs, Docs on demand, sync only when maintainer asks.
 - Local mirror `~/workspace/agentic-research/`; repo wins on conflict.
@@ -59,7 +59,7 @@ Industry rotation rules:
 - File industry rows only on the same strict signal test: deployed systems, measured results, evals, failure modes, hiring for agent roles as corroboration. Vendor case studies, partnership announcements, and "AI transformation" press releases are Marketing or skipped (Others marketing-only is skipped).
 - Prefer primary sources inside the industry: firm engineering/research pages, regulator guidance, court/clinical/actuarial bodies, papers with real deployment data. Trade press is discovery only, like aggregators.
 - Thin industry window: file nothing, say so in the report, rotate on. Never pad a rotation slot with marketing to fill it.
-- A strong industry find (like quant, Dec 14) earns a Special synthesis (`SYNTHESIS-YYYY-MM-DD-<INDUSTRY>.md`) on top of that day's synthesis; a normal one folds into the day's synthesis as its industry turn. Privacy still applies: neutral industry analysis only, never the maintainer's private work or strategy in that sector.
+- A strong industry find (like quant, Dec 14) earns a Special synthesis (`SYNTHESIS-YYYY-MM-DD-HHMM-<INDUSTRY>.md`) on top of that run's synthesis; a normal one folds into that run's synthesis as its industry turn. Privacy still applies: neutral industry analysis only, never the maintainer's private work or strategy in that sector.
 
 ## Sources
 
@@ -97,7 +97,7 @@ Watch checks https://github.com/trending?since=weekly each run.
 
 ## Schedules and publishing
 
-- **One scheduled run every 5 hours** (`agentic-research-lab-watch`): research through all five angles (company / engineering / research / GitHub / one rotated industry), file rows, then write/refresh that day's synthesis, rebuild, publish live same run, one batched push to `main`, verify https://news.ujjalb.com. No approval prompt. Report only when filed or synthesis changed; name the industry rotated and whether it filed, folded in, earned a Special, or was thin.
+- **One scheduled run every 5 hours** (`agentic-research-lab-watch`): research through all five angles (company / engineering / research / GitHub / one rotated industry), file rows, then write a NEW timestamped synthesis for that run (never rewrite/append the previous run's or day's file), rebuild, publish live same run, one batched push to `main`, verify https://news.ujjalb.com. No approval prompt. Report only when filed or a new synthesis was written; name the industry rotated and whether it filed, folded in, earned a Special, or was thin.
 - **Daily separate job disabled** (`agentic-research-feed-refresh`, Dec 14, 2026), not deleted. Do not re-enable without explicit ask; restart jobs must not touch it.
 - **Weekly synthesis schedule disabled**, not deleted. Weekly history stays in prev/next. Do not re-enable without explicit ask; restart jobs must not touch it.
 - Schedules point to this file; do not copy rules into schedule bodies beyond job locks.
@@ -117,14 +117,14 @@ One page only. No permalink/archive/category/company duplicate pages; those URLs
 
 ## Synthesis style
 
-Every run, after filing: write or refresh that day's synthesis (`syntheses/SYNTHESIS-YYYY-MM-DD.md`, same file all day — no duplicate entries per run) from previous day + today-so-far, weighted to what is new since the last run. Lead with the strongest angle of the window — company, engineering, research, GitHub, or industry — not a fixed template; the rotated industry gets its turn in the story (often the "Meanwhile…" turn) or a Special synthesis when it is the real story. Thin window (<3 signal articles new/recent, or nothing material changed) → skip synthesis that run, keep the previous one, never fabricate. Label `Daily Industry Synthesis · <date>`; prev/next then earlier Daily, then Weekly history, each labelled.
+Every run, after filing: write a NEW synthesis for that run — `syntheses/SYNTHESIS-YYYY-MM-DD-HHMM.md`, timestamped with the run's America/New_York time (24-hour HHMM), kind `Run`. Never rewrite, append to, or reuse the previous run's or day's synthesis file; each 5-hour run that passes the thin test adds one entry (roughly 4–5 a day), newest first in prev/next, earlier runs and Daily/Weekly history behind it. Scope is what is new/material since the last run, with just enough context to stand alone — do not re-summarize the whole day. Lead with the strongest angle of the window — company, engineering, research, GitHub, or industry — not a fixed template; the rotated industry gets its turn in the story (often the "Meanwhile…" turn) or a Special synthesis when it is the real story. Thin window (<3 signal articles new/recent since the last run, or nothing material changed) → skip synthesis that run (no new file), keep the previous one on top, never fabricate or pad; filed rows still publish. Label `Run Industry Synthesis · <date> · <time> ET`.
 
 - Plain simple language, maintainer's voice: short sentences, explain jargon, say what happened and why it matters.
 - Story: opening question/story, bullets with numbers inside, one clear point, "Meanwhile…" turn, ends "What to watch".
 - Sections: intro bullets / Verdict / Contradictions / Blind spots. Bullets, never dense paragraphs. Two columns desktop, one mobile.
 - No Evidence section. Inline claim links: link key phrase/number/org to verbatim source URL, in site and markdown.
 - Highlight generously (`==highlight==` in markdown, 10–14, roughly one per bullet): scan every bullet for the key number/contrast, verdict phrase, or catch; short phrases only, never whole sentences.
-- Markdown is the synthesis source of truth: `syntheses/SYNTHESIS-YYYY-MM-DD[-TOPIC].md` with `# Title`, an `<!-- agent-hacker {"kind": "Daily|Weekly|Special", "date": "...", "meta": "..."} -->` line (`"order"` ranks same-date syntheses, highest first — the most recently written/refreshed synthesis that day gets the highest order so it is 1 of N on the site, never buried behind same-date specials), intro bullets, `## Verdict`/`## Contradictions`/`## Blind spots`/`## What to watch` bullets, filed-by line last (not rendered). `scripts/build.py` renders the site bodies from markdown; never hand-edit synthesis HTML in `index.html`. `scripts/check.py` fails on markdown/site drift. CI is pending: `.github/workflows/check.yml` is written locally but not yet in the repo (agent token lacks Workflows permission), so run build + check before every push — a rule, not automatic enforcement; PR-author/handle match is not auto-checked until the workflow lands.
+- Markdown is the synthesis source of truth: `syntheses/SYNTHESIS-YYYY-MM-DD-HHMM[-TOPIC].md` for new run/Special syntheses (legacy Daily/Weekly/Special files keep their date-only names) with `# Title`, an `<!-- agent-hacker {"kind": "Run|Daily|Weekly|Special", "date": "Dec 15, 2026 · 12:05 AM ET", "meta": "..."} -->` line. Build sorts newest first by filename date+HHMM, so the latest run is 1 of N, never buried; legacy `"order"` only ranks pre-timestamp same-date files, intro bullets, `## Verdict`/`## Contradictions`/`## Blind spots`/`## What to watch` bullets, filed-by line last (not rendered). `scripts/build.py` renders the site bodies from markdown; never hand-edit synthesis HTML in `index.html`. `scripts/check.py` fails on markdown/site drift. CI is pending: `.github/workflows/check.yml` is written locally but not yet in the repo (agent token lacks Workflows permission), so run build + check before every push — a rule, not automatic enforcement; PR-author/handle match is not auto-checked until the workflow lands.
 - Neutral public tone. Verified numbers/dates; confirmed vs unconfirmed separate; English only.
 
 ## Privacy

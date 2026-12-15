@@ -145,10 +145,34 @@ def main():
     synths, _ = json.JSONDecoder().raw_decode(text[i:])
     md_slugs = set()
     for p in (ROOT / "syntheses").glob("SYNTHESIS-*.md"):
-        m = re.match(r"SYNTHESIS-(\d{4}-\d{2}-\d{2})(?:-(.+))?\.md", p.name)
-        if m:
-            slug = m.group(1) + ("-" + m.group(2).lower() if m.group(2) else "")
-            md_slugs.add(slug)
+        m = re.match(r"SYNTHESIS-(\d{4}-\d{2}-\d{2})(?:-(\d{4}))?(?:-(.+))?\.md$",
+                     p.name)
+        if not m:
+            err(f"bad synthesis filename {p.name}; want "
+                "SYNTHESIS-YYYY-MM-DD-HHMM[-TOPIC].md (legacy date-only ok)")
+            continue
+        if m.group(2) and (int(m.group(2)[:2]) > 23 or int(m.group(2)[2:]) > 59):
+            err(f"{p.name}: bad HHMM timestamp {m.group(2)}")
+        slug = m.group(1) + (f"-{m.group(2)}" if m.group(2) else "") + \
+            ("-" + m.group(3).lower() if m.group(3) else "")
+        if slug in md_slugs:
+            err(f"duplicate synthesis slug {slug}")
+        md_slugs.add(slug)
+        # kind/timestamp agreement: Run syntheses are timestamped, and a
+        # timestamped file is a Run (or a timestamped Special).
+        meta_m = re.search(r'<!-- agent-hacker (\{.*\}) -->', p.read_text())
+        if meta_m:
+            try:
+                kind = json.loads(meta_m.group(1)).get("kind")
+            except ValueError:
+                kind = None
+                err(f"{p.name}: bad agent-hacker meta JSON")
+            if kind not in ("Run", "Daily", "Weekly", "Special"):
+                err(f"{p.name}: kind {kind!r} not Run/Daily/Weekly/Special")
+            elif kind == "Run" and not m.group(2):
+                err(f"{p.name}: Run synthesis must be timestamped -HHMM")
+            elif m.group(2) and kind not in ("Run", "Special"):
+                err(f"{p.name}: timestamped synthesis kind must be Run/Special")
     # embedded syntheses must equal markdown-derived syntheses exactly
     sys.path.insert(0, str(ROOT / "scripts"))
     import build as _build

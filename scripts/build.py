@@ -132,10 +132,13 @@ def fmt_date(iso):
 
 
 # --- syntheses: markdown is the source of truth ---
-# File: syntheses/SYNTHESIS-YYYY-MM-DD[-TOPIC].md
+# File: syntheses/SYNTHESIS-YYYY-MM-DD-HHMM[-TOPIC].md  (new per run,
+#       HHMM = America/New_York run time; legacy Daily/Weekly/Special
+#       files keep SYNTHESIS-YYYY-MM-DD[-TOPIC].md)
 #   # Title
-#   <!-- agent-hacker {"kind": "Daily|Weekly|Special",
-#                      "date": "Dec 14, 2026", "meta": "Based on ..."} -->
+#   <!-- agent-hacker {"kind": "Run|Daily|Weekly|Special",
+#                      "date": "Dec 15, 2026 · 12:05 AM ET",
+#                      "meta": "Based on ..."} -->
 #   - intro bullets (==highlight==, **strong**, [text](https://...))
 #   ## Verdict / Contradictions / Blind spots / What to watch
 #   - bullets
@@ -176,10 +179,15 @@ def inline_md(text):
 
 
 def parse_synthesis(path):
-    m = re.match(r"SYNTHESIS-(\d{4}-\d{2}-\d{2})(?:-(.+))?\.md$", path.name)
+    m = re.match(r"SYNTHESIS-(\d{4}-\d{2}-\d{2})(?:-(\d{4}))?(?:-(.+))?\.md$",
+                 path.name)
     if not m:
         raise ValueError(f"bad synthesis filename {path.name}")
-    slug = m.group(1) + ("-" + m.group(2).lower() if m.group(2) else "")
+    hhmm = m.group(2)
+    if hhmm and (int(hhmm[:2]) > 23 or int(hhmm[2:]) > 59):
+        raise ValueError(f"{path.name}: bad HHMM timestamp {hhmm}")
+    slug = m.group(1) + (f"-{hhmm}" if hhmm else "") + \
+        ("-" + m.group(3).lower() if m.group(3) else "")
     lines = path.read_text().splitlines()
     title = meta = None
     blocks, cur = [], None  # (heading|None, [bullets])
@@ -215,18 +223,22 @@ def parse_synthesis(path):
         parts.append(f'<ul class="synth-list {cls}">')
         parts += [f"<li>{inline_md(b)}</li>" for b in bullets]
         parts.append("</ul>")
+    # Newest first: timestamped runs sort by minutes into the day, which
+    # outranks legacy same-date "order" values (<=40); legacy files keep
+    # their order ranking. A 00:0x run belongs to its own (new) date.
+    minutes = int(hhmm[:2]) * 60 + int(hhmm[2:]) if hhmm else None
     return {"date": meta["date"], "title": title,
             "body": sanitize("\n".join(parts)),
             "kind": meta["kind"], "slug": slug, "_file_date": m.group(1),
-            "_order": meta.get("order", 0)}
+            "_order": minutes if minutes is not None else meta.get("order", 0)}
 
 
 def load_syntheses():
     synths = [parse_synthesis(p)
               for p in (ROOT / "syntheses").glob("SYNTHESIS-*.md")]
-    rank = {"Special": 0, "Daily": 1, "Weekly": 2}
+    rank = {"Run": 0, "Special": 1, "Daily": 2, "Weekly": 3}
     synths.sort(key=lambda s: (s["_file_date"], s.get("_order", 0),
-                               -rank.get(s["kind"], 3), s["slug"]),
+                               -rank.get(s["kind"], 4), s["slug"]),
                 reverse=True)
     for s in synths:
         del s["_file_date"], s["_order"]

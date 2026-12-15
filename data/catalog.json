@@ -1,5 +1,25 @@
 [
   {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-15T05:56",
+    "org": "Anthropic",
+    "doc_type": "Research",
+    "tab_title": "43,000 Agents, 5,300 People: Bigger Teams Buy Time, Not a Higher Ceiling",
+    "article_url": "https://www.anthropic.com/institute/scaling-agents",
+    "summary": "Anthropic Institute report (company-measured, Mar-Oct 2026): about 43,000 agents ran at once on its most-used internal platform in October vs about 5,300 employees, and agents in teams of 10+ rose from 1% to 72%. Across 14 controlled tests the team scaling factor ran 0.38-0.91; a 100-agent team reached 95% of final score about 10x faster than a 10-agent team using 1.14x the output tokens. Smaller teams eventually match larger ones. One team asked another agent for permission 61,435 times in a day.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-14",
+    "filed_date": "2026-12-15T05:56",
+    "org": "Google",
+    "doc_type": "Marketing",
+    "tab_title": "Gemini Agent Goes Free in Four Countries: One Conversation, Background Errands",
+    "article_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "summary": "Google launched a free consumer Gemini agent in the US, Canada, Australia and South Korea, across mobile, web, macOS and Windows, with more countries early next year. It keeps questions, plans and background errands in one continuous conversation, sends a morning rundown from inbox and calendar, and runs background web work in dedicated hardware-isolated virtual machines on Google Cloud's Agent Compute Engine. Gemini Live gained agentic capabilities on a new Gemini 4 Live model, free in 70+ languages.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
     "published_date": "2026-12-14",
     "filed_date": "2026-12-14T19:05",
     "org": "Anthropic",
@@ -1178,6 +1198,16 @@
     "article_url": "https://github.com/NousResearch/hermes-agent/releases",
     "summary": "v1.0 makes Hermes an agent you can leave running: login autostart, channels added without restart, and restarts that wait for work to finish. Its prompt cache manages itself, staying warm only while cheaper than re-sending and compacting idle chats before expiry. Unattended turns (cron, webhook, Kanban wake) now refuse merges, releases, and pushes to main by default. [tag URL not returned verbatim; resolve v1.0.0 from releases index]",
     "filed_by": "lattu (specialization: harness seeding rows), 2026-12-10"
+  },
+  {
+    "published_date": "2026-12-08",
+    "filed_date": "2026-12-15T05:56",
+    "org": "AWS",
+    "doc_type": "GitHub",
+    "tab_title": "Agent Tokenomics Framework: Cap Token Spend Inside the Loop, Not on the Bill (date corroborated-only)",
+    "article_url": "https://github.com/awslabs/agent-tokenomics-framework",
+    "summary": "AWS open-sourced an Apache 2.0 reference framework for governing multi-agent token cost on Bedrock AgentCore with Strands. Five toggleable optimization patterns (prompt-cache placement, context management, model routing by complexity, system-prompt optimization, memory baseline) sit in the application plane; a control plane sets per-user quotas, per-minute throttles, per-agent ceilings and per-session budgets enforced by a hook before every model call, so a runaway loop stops cleanly instead of surfacing on the bill. Benchmarking compares pattern combinations on identical inputs.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
     "published_date": "2026-12-08",
@@ -3848,6 +3878,16 @@
     "article_url": "https://scads.ai/event/summer-schools/summer-school-2026/",
     "summary": "ScaDS.AI 12th International Summer School, Leipzig Jun 22-26, 2026, themed entirely Neuro+Symbolic AI. Structured curriculum of foundational and advanced courses in neural methods and symbolic…",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-06-19",
+    "filed_date": "2026-12-15T05:56",
+    "org": "Others/Princeton University",
+    "doc_type": "Research Paper",
+    "tab_title": "Legal Angle: Who Checks the Citations? Best Agent Checker Still Misses Subtle Errors",
+    "article_url": "https://arxiv.org/abs/2606.21155",
+    "summary": "Legal angle: Princeton researchers found over 1,000 court filings with fabricated citations, growing year over year, and hallucination rates across eight ChatGPT generations did not consistently decline. Their LEPHANTOMCITE benchmark injects errors into 1,300 legal brief excerpts; the best agentic checker, GPT-5, reached 84.4% recall but only 55.0% F1, averaging 15.3 steps per excerpt, and all models struggled with subtle errors like wrong pincites and misrepresented holdings. Checking is not solved by adding an agent.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
     "published_date": "2026-06-18",

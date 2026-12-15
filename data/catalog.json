@@ -41,6 +41,16 @@
   },
   {
     "published_date": "2026-12-14",
+    "filed_date": "2026-12-15T00:05",
+    "org": "Meta",
+    "doc_type": "Engineering",
+    "tab_title": "Privacy Bugs Need Intent: Meta Makes Requirements Testable, Skeptic Agent Vets (76% True Positive)",
+    "article_url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+    "summary": "Meta's pipeline tests code against the privacy requirements it was built to implement, in five stages: make requirements specific and testable, map supporting controls (including ones that should exist but cannot be found), enumerate failure modes and search the code, vet candidates with a skeptic agent that tries to disprove each finding, then triage for humans. Months of iteration reached a 76% true-positive rate. The hardest part was the front half - requirements live in policy docs and people's heads, not the codebase - and some findings were ambiguities in the requirements themselves.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-14",
     "filed_date": "2026-12-14",
     "org": "Others/GitHub",
     "doc_type": "GitHub",
@@ -1271,6 +1281,16 @@
   },
   {
     "published_date": "2026-12-07",
+    "filed_date": "2026-12-15T00:05",
+    "org": "Anthropic",
+    "doc_type": "Research",
+    "tab_title": "Coding Agent RCT: 400 Accounts, More Projects Started, No More Papers Finished",
+    "article_url": "https://www.anthropic.com/research/working-papers/2026-03",
+    "summary": "Anthropic Institute Working Paper 2026-03 (date corroborated-only; page shows December 2026). Regular coding-agent use among surveyed quantitative social scientists rose from 20% to 40% in six months, and early adopters posted more, higher-graded papers. But in a randomized trial giving 400 non-adopters Claude Code accounts, treated researchers used agents nearly twice as much six months later and started more projects, yet finished no more papers, with no quality gain. Acceleration may concentrate among early adopters.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-07",
     "filed_date": "2026-12-11",
     "org": "Harvey",
     "doc_type": "Engineering",
@@ -1318,6 +1338,16 @@
     "article_url": "https://arxiv.org/abs/2612.07908",
     "summary": "In a 100-agent swarm proving formal conjectures over a shared library, peer juries with retract and expel tools remove hacked proofs and offenders without human intervention. Governance breaks when cheaters coordinate or use private channels to capture juries. Independent juries are proposed as the fix, making who judges a first-class design choice.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-12-04",
+    "filed_date": "2026-12-15T00:05",
+    "org": "Others/IBM Research",
+    "doc_type": "Research Paper",
+    "tab_title": "Programmatic Inference: Model Writes a Self-Verifying Program per Request (+4.7/+5.3 Points)",
+    "article_url": "https://arxiv.org/abs/2612.08326",
+    "summary": "IBM Research's Programmatic Inference compiles each request into an executable, request-specific program: the model writes decomposition, control flow, instruction-derived verifiers and local repair, Python does deterministic work, model calls handle semantic steps, and a failed check retries only that substep. Trained with SFT then GRPO on Granite-4.1-3B/8B, it beat direct generation by 4.7 and 5.3 points on instruction following across seven benchmarks, 4.4/5.0 overall. Verification moves inside the inference call.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
     "published_date": "2026-12-04",
@@ -1378,6 +1408,16 @@
     "article_url": "https://decagon.ai/blog/how-we-built-arcus",
     "summary": "Decagon post-trained a 500B+ parameter orchestration model with multi-turn reinforcement learning inside simulated businesses built from observed production failures.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-12-03",
+    "filed_date": "2026-12-15T00:05",
+    "org": "Others/University of Sydney",
+    "doc_type": "Research Paper",
+    "tab_title": "Discharge Agent Preferred Over Clinicians, but Its Safety Risks Run More Severe",
+    "article_url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001870",
+    "summary": "Healthcare angle: a blinded PLOS Digital Health evaluation compared clinician answers with 8 configurations of a personalised post-discharge QA agent (GPT-4o/Qwen) on 128 expert questions from de-identified discharge summaries. Patient representatives preferred AI answers with domain context (rank 3.38 vs 4.13), and the best configuration had potential safety risks in 3.6% of responses vs 6.3% for clinicians - but more AI risks were moderate or high severity. ROUGE/BERTScore did not correlate with preference or empathy.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
     "published_date": "2026-12-03",

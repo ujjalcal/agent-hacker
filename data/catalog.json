@@ -941,6 +941,16 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-14",
+    "org": "Others/Prime Intellect",
+    "doc_type": "Engineering",
+    "tab_title": "Environments Are Evals and RL Training at Once: Dataset + Harness + Rubric",
+    "article_url": "https://docs.primeintellect.ai/platform-overview",
+    "summary": "Prime Intellect platform: an environment packages dataset, harness and rubric/reward, and the same definition drives evaluation, synthetic data and RL training via verifiers + prime-rl (fully async, vLLM inference). Lesson: build the eval as a reusable environment and the training signal comes from the same object.",
+    "filed_by": "lattu (specialization: RL evals research), 2026-12-14"
+  },
+  {
+    "published_date": "2026-12-09",
     "filed_date": "2026-12-10",
     "org": "Ramp",
     "doc_type": "Engineering",
@@ -1721,6 +1731,16 @@
   },
   {
     "published_date": "2026-11-16",
+    "filed_date": "2026-12-14",
+    "org": "Others/Anna University",
+    "doc_type": "Research Paper",
+    "tab_title": "Optimistic Verifiers Get Hacked: RL Inherits Whatever the Verifier Gets Wrong",
+    "article_url": "https://arxiv.org/abs/2611.21538",
+    "summary": "Exact-oracle study of verifier gaps in RLVR: optimistic/sufficiency proxy reached 0.940 while true faithfulness fell 0.731 to 0.667 on 96 held-out episodes, hacked by padding. Outcome-only verifiers saturate and stop teaching. A model-free verifier audit predicts the failure before training.",
+    "filed_by": "lattu (specialization: RL evals research), 2026-12-14"
+  },
+  {
+    "published_date": "2026-11-16",
     "filed_date": "2026-12-10",
     "org": "Others/Vercel",
     "doc_type": "Research",
@@ -1988,6 +2008,16 @@
     "article_url": "https://research.meta.ai/blog/specialized-models-for-muse-and-metaai",
     "summary": "Meta rolled out specialized versions of the models behind Muse and Meta AI, trained with Muse Wonder, bringing its Active Memory and Active Focus to all users while Wonder itself stays API/subscription. Meta claims Muse forgets goal-critical information 2.4x less often and completes 67% more everyday tasks that hit unexpected problems; figures are internal, with no named models or method published. Model announcement, so Marketing.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-11-06",
+    "filed_date": "2026-12-14",
+    "org": "Others/vLLM",
+    "doc_type": "Engineering",
+    "tab_title": "Zero Mismatch Async RL: Align Kernels, Then Importance Sampling Corrects Weight Lag",
+    "article_url": "https://vllm.ai/blog/2026-11-06-zero-mismatch-async-rl",
+    "summary": "vLLM/NVIDIA/Inferact REINFORCE Zero: asynchronous RL runs rollout and training together, training on older weights. Align rollout/trainer kernels bit-for-bit and unclipped importance sampling corrects remaining lag: stable 20,000 updates, learns at policy lag 64, 2.40x synchronous throughput. Standard kernels: AIME pass@1 fell 34.27% to 13.96%.",
+    "filed_by": "lattu (specialization: RL evals research), 2026-12-14"
   },
   {
     "published_date": "2026-11-06",

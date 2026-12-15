@@ -1,6 +1,6 @@
 ---
 name: agentic-research
-description: Agent Hacker — file agent/AI articles as catalog rows, publish one-page feed at news.ujjalb.com, daily synthesis. Single home GitHub ujjalcal/agent-hacker; Drive backup only.
+description: Agent Hacker — file agent/AI articles as catalog rows, publish one-page feed at news.ujjalb.com, synthesis every run. Single home GitHub ujjalcal/agent-hacker; Drive backup only.
 ---
 
 # Agent Hacker
@@ -78,8 +78,8 @@ Watch checks https://github.com/trending?since=weekly each run.
 
 ## Schedules and publishing
 
-- **Watch every 5 hours** (`agentic-research-lab-watch`): file rows, rebuild feed, publish live same run, one batched push to `main`, verify https://news.ujjalb.com. No synthesis. Report only when filed.
-- **Daily ~8:13 AM ET** (`agentic-research-feed-refresh`): rebuild feed + write Daily synthesis, auto-publish one batch, verify live. No approval prompt.
+- **One scheduled run every 5 hours** (`agentic-research-lab-watch`): research, file rows, then write/refresh that day's synthesis, rebuild, publish live same run, one batched push to `main`, verify https://news.ujjalb.com. No approval prompt. Report only when filed or synthesis changed.
+- **Daily separate job disabled** (`agentic-research-feed-refresh`, Dec 14, 2026), not deleted. Do not re-enable without explicit ask; restart jobs must not touch it.
 - **Weekly synthesis schedule disabled**, not deleted. Weekly history stays in prev/next. Do not re-enable without explicit ask; restart jobs must not touch it.
 - Schedules point to this file; do not copy rules into schedule bodies beyond job locks.
 - One batch push per run. Never delete files one-by-one; exact list first, maintainer approval, one batch. Never delete without explicit instruction.
@@ -98,7 +98,7 @@ One page only. No permalink/archive/category/company duplicate pages; those URLs
 
 ## Synthesis style
 
-Daily from previous day + today-so-far. Thin days (<3 articles) skipped, never fabricated. Label `Daily Industry Synthesis · <date>`; prev/next then earlier Daily, then Weekly history, each labelled.
+Every run, after filing: write or refresh that day's synthesis (`syntheses/SYNTHESIS-YYYY-MM-DD.md`, same file all day — no duplicate entries per run) from previous day + today-so-far, weighted to what is new since the last run. Thin window (<3 signal articles new/recent, or nothing material changed) → skip synthesis that run, keep the previous one, never fabricate. Label `Daily Industry Synthesis · <date>`; prev/next then earlier Daily, then Weekly history, each labelled.
 
 - Plain simple language, maintainer's voice: short sentences, explain jargon, say what happened and why it matters.
 - Story: opening question/story, bullets with numbers inside, one clear point, "Meanwhile…" turn, ends "What to watch".

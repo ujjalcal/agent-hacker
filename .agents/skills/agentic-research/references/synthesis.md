@@ -35,6 +35,26 @@ An Update is written only if all three hold:
 If it fails, the rows are filed and published, no synthesis is written,
 and the run's report says nothing about a synthesis.
 
+## Continuation: reference the previous syntheses
+
+Syntheses are a running story, not isolated pieces (maintainer,
+2026-12-15). Before writing, read the recent related syntheses (at
+least the last 3, more when a thread is running) and make the
+correlation explicit:
+
+- Opening: when this piece extends, correlates with, contradicts, or
+  corrects an earlier synthesis, name and link that synthesis in the
+  opening bullets ("This continues <title>: …", "That piece argued X;
+  the new evidence moves it to Y").
+- `## See also` (last section): link each related previous synthesis
+  with one line on how it connects — extends, correlates, contradicts,
+  corrects. Link the synthesis file in the repo
+  (`https://github.com/ujjalcal/agent-hacker/blob/main/syntheses/<file>`)
+  until the site has per-synthesis URLs.
+- Do not restate the earlier piece; reference it and write what changed.
+- No related previous synthesis: no forced See also. The correlation
+  must be real, not decorative.
+
 ## "See also" instead of a repeat (Updates only)
 
 If the new rows mainly extend a synthesis published in the last 7 days
@@ -52,8 +72,10 @@ it adds. This is the only allowed edit to an existing synthesis file.
    rows are context, introduced as such ("Earlier work showed…",
    "Already in the catalog:…").
 3. Build on overlap, don't restate. If an existing synthesis covers
-   similar ground, link it in the opening ("This builds on <title>") and
-   spend the story on what is different.
+   similar ground, link it in the opening ("This builds on <title>")
+   with the correlation stated, spend the story on what is different,
+   and close with `## See also` linking the related previous syntheses
+   (see Continuation above).
 4. Never skipped. If the search finds little new, the deep dive says so
    plainly and synthesizes from the catalog.
 
@@ -85,8 +107,9 @@ kind and date-only names.
 ## Format and style (procedure, not taste)
 
 - `# Title`, meta line, intro bullets, `## Verdict`,
-  `## Contradictions`, `## Blind spots`, `## What to watch`, optional
-  `## See also`, filed-by line last (not rendered).
+  `## Contradictions`, `## Blind spots`, `## What to watch`,
+  `## See also` linking related previous syntheses when a thread
+  exists, filed-by line last (not rendered).
 - Inline claim links on the key phrase, number, or org, in site and
   markdown. No Evidence section.
 - 10–14 `==highlights==`, roughly one per bullet; short phrases only.

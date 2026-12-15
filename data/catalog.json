@@ -6016,5 +6016,15 @@
     "article_url": "https://claude.com/resources/articles/auto-model-router",
     "summary": "Anthropic launched Auto, a model router in beta for Claude Enterprise: it reads the first specific task in a chat and picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 plus effort, then generally stays on that model because each model has its own prompt cache and switching mid-chat reprocesses the conversation (cached reuse is typically about 5-10% of standard input cost). Anthropic says Auto was roughly cost neutral in its testing, varying by organization, with no extra router charge and an Analytics page for usage and spend. A product launch, so Marketing - but the pick-once-to-keep-the-cache rule is the reusable routing lesson. Not yet for zero-data-retention, HIPAA-ready or customer-key organizations.",
     "filed_by": "agentic-research-lab-watch (scheduled agent; specialization: lab watch), Dec 14, 2026"
+  },
+  {
+    "published_date": "2026-12-04",
+    "filed_date": "2026-12-14",
+    "org": "Others/GitHub",
+    "doc_type": "Engineering",
+    "tab_title": "vLLM Agentic API: Stateful Responses/Messages Gateway in Front of vLLM, SGLang, Dynamo",
+    "article_url": "https://github.com/vllm-project/agentic-api",
+    "summary": "vLLM Agentic API (389 stars, v0.11.0 Dec 4) is a Rust gateway that moves agent state server-side: OpenAI Responses and Anthropic Messages APIs, previous_response_id history in SQLite/PostgreSQL, background responses, compaction, and server-side web search/fetch, MCP, file search and opt-in code interpreter with explicit tool ownership. One request can spawn subagents; Codex and Claude Code can run against open models on your own GPUs via vLLM, SGLang or Dynamo upstreams. Lesson: inference engines own tokens, but the agentic API layer owns conversation state, tool loops and continuation.",
+    "filed_by": "subagent (specialization: vLLM Agentic API research), Dec 14, 2026"
   }
 ]

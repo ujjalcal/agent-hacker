@@ -30,4 +30,5 @@ Based on primary sources from LangChain, Anthropic, Microsoft, AWS, Google, and 
 - Agents call the model many times with mostly the same context. That makes KV cache reuse the main cost and latency lever.
 - [SGLang](https://www.lmsys.org/blog/2026-10-24-dsv41-deepinfer) reuses KV across turns with a radix cache and splits prefill from decode.
 - [NVIDIA Dynamo](https://developer.nvidia.com/blog/nvidia-dynamo-1-production-ready/) sits above engines like SGLang: it routes each request to the GPU already holding its prefix, pins valuable cache, and takes agent hints on latency and output length.
+- [vLLM Agentic API](https://github.com/vllm-project/agentic-api) is the open version of this layer: a Rust gateway owning state, tool loops and compaction in front of vLLM, SGLang or Dynamo, so Codex/Claude Code run on your own GPUs.
 - Simple stack: agent server owns state and permission; SGLang/Dynamo own tokens and cache.

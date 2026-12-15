@@ -2321,6 +2321,16 @@
   },
   {
     "published_date": "2026-10-31",
+    "filed_date": "2026-12-15T12:16",
+    "org": "Others/Neurosymbolic",
+    "doc_type": "Research Paper",
+    "tab_title": "Learned Models Propose, Symbolic Rules Check Every Consequential Action",
+    "article_url": "https://arxiv.org/abs/2611.01001",
+    "summary": "GURU partitions authority: learned models propose and rank, a symbolic rules engine checks every consequential action against hard limits, validated physics decides. In CFD it raised converged simulations on unseen geometries from under 1% to 74% over 100 cases; ablation credits the symbolic layer with 13 points of boundary-layer capture.",
+    "filed_by": "lattu (specialization: neuro-symbolic research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-10-31",
     "filed_date": "2026-12-10",
     "org": "DeepSeek",
     "doc_type": "GitHub",
@@ -3488,6 +3498,16 @@
     "article_url": "https://github.com/stanfordnlp/dspy/releases/tag/3.3.0",
     "summary": "DSPy 3.3.0 introduces experimental dspy.Flex, which moves a module's implementation into GEPA's search space so GEPA rewrites predictors, control flow and the Python-vs-LM balance, not just instructions. Optimizer-authored source runs in a CodeInterpreter sandbox; broken candidates score as failures instead of crashing the search, and max_predictor_calls guards against runaway programs. ReActV2 adds native tool calling with structured dspy.History, an internal submit tool, and forced final submission when the model does not submit.",
     "filed_by": "lattu (specialization: harness seeding rows), 2026-12-10"
+  },
+  {
+    "published_date": "2026-08-01",
+    "filed_date": "2026-12-15T12:16",
+    "org": "Others/University of Pennsylvania",
+    "doc_type": "Research Paper",
+    "tab_title": "Solver Feedback Teaches Faithful Symbolic Planning Without Annotations",
+    "article_url": "https://arxiv.org/abs/2608.21897",
+    "summary": "A single LLM acts as Actor, Judge and Editor, learning natural-language-to-PDDL formalization from deterministic solver feedback alone, no human demonstrations. PlanBench success rises 35.5% to 70.8%, faithful success 66.3%, semantic drift falls to 6.4% — solver success alone can be gamed, faithfulness must be measured.",
+    "filed_by": "lattu (specialization: neuro-symbolic research), 2026-12-15"
   },
   {
     "published_date": "2026-08-01",

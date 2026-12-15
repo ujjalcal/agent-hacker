@@ -29,4 +29,8 @@
 - Watch whether abstention systems report accepted coverage beside error, as the [calibrated gate](https://arxiv.org/abs/2611.31190) does, rather than quoting accuracy on the queries they chose to answer.
 
 
+## Since published
+
+- Dec 15: Continued in ["Neuro-Symbolic Is Not a Model. It Is a Division of Authority."](#s/2026-12-15-1216-neuro-symbolic).
+
 Filed by lattu (specialization: rules calibration research), 2026-12-15

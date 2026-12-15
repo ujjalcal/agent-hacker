@@ -1,7 +1,7 @@
 # Angles
 
 Read during a scheduled run's research. Every run researches through
-six angles (the sixth is slow); the synthesis names the angle that
+seven angles (Opinion/Books and neuro-symbolic are slow); the synthesis names the angle that
 actually carried the window.
 
 - **Company** — what tracked orgs shipped, measured, or broke (orgs
@@ -14,6 +14,13 @@ actually carried the window.
   books that carry a thesis. Checked, usually thin, never padded:
   Opinion max ~2/run only when material; Books swept monthly or when
   none filed in 30 days, not hunted every run.
+- **Neuro-symbolic** — where the neural model and the symbolic layer
+  (rules, decision tables, solvers, planners, proof checkers) meet:
+  who proposes, who decides, who checks, and what is measured when
+  they disagree. Slow angle: checked when material, never padded;
+  rows keep real type/org (`Others/Neurosymbolic` is the established
+  cluster for untracked work). Vendor "hybrid AI" claims without a
+  mechanism or measurement are Marketing or skipped.
 - **Industry** — how a real sector is using agents, not how labs sell
   to it. Rotate one industry per run so coverage grows instead of
   repeating the home sectors: finance (quant, mortgage, insurance,

@@ -17,6 +17,16 @@ Everything lives in this repo (`ujjalcal/agent-hacker`). Drive is backup only.
 - `AGENT_REGISTRY.md` — index of active agents and lanes; detail in `agents/<handle>.md`
 - `DECISIONS.md` — decision log: date, decision, why
 
+## Setup (Muse)
+Muse discovers custom skills only under `~/workspace/custom-skills/`, not
+repo `.agents/skills/`. On initial setup, and whenever a skill is added,
+renamed, or moved, symlink both skills and verify discovery:
+
+```sh
+ln -sfn ~/workspace/agent-hacker/.agents/skills/agentic-research ~/workspace/custom-skills/agentic-research
+ln -sfn ~/workspace/agent-hacker/.agents/skills/agent-hacker-taste ~/workspace/custom-skills/agent-hacker-taste
+```
+
 ## How it runs
 - Hourly watch files new articles as catalog rows (+ GitHub trending agents)
 - Daily ~8:13 AM ET: daily synthesis + feed rebuild, auto-publishes (approved Dec 12, 2026)

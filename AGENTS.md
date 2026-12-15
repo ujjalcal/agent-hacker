@@ -13,3 +13,7 @@ What helped in AI and agents. Live: https://news.ujjalb.com
 - Purpose: filter signal from noise. Engineering/Research/Research Paper/GitHub = signal; product updates/announcements = Marketing.
 - Never Drive links/internal ops/private strategy on public page. Daily synthesis + feed auto-publishes (maintainer approved Dec 12, 2026; audit signal test + privacy first); weekly synthesis schedule disabled Dec 14, 2026 (history kept, do not re-enable); 5-hour watch files rows and publishes feed live same run, one batched push. GitHub is a fifth doc_type: every github.com row is doc_type=GitHub, org unchanged. On-demand instruction that changes future behavior must be persisted in SKILL.md + DECISIONS.md + schedule body same batch.
 - Claude compatibility: `CLAUDE.md` imports this file; `.agents/skills/agentic-research/SKILL.md` is the canonical skill (full content); `.claude/skills/agentic-research/SKILL.md` is a thin pointer to it — edit rules only in the canonical files.
+- Muse setup (initial + every update): Muse discovers custom skills only under `~/workspace/custom-skills/`, not repo `.agents/skills/`. Symlink BOTH skills there, and re-check the symlinks whenever a skill is added, renamed, or moved:
+  `ln -sfn ~/workspace/agent-hacker/.agents/skills/agentic-research ~/workspace/custom-skills/agentic-research`
+  `ln -sfn ~/workspace/agent-hacker/.agents/skills/agent-hacker-taste ~/workspace/custom-skills/agent-hacker-taste`
+  Verify with skill search for both names before relying on discovery; a skill in the repo alone is invisible to Muse.

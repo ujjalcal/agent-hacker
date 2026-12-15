@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v3** |
+| Spec version | **v4** |
 | Date | 2026-12-15 |
-| Reviewed baseline | `main` at `3ea1589` (Dec 15, 2026, 09:50 ET): 484 rows, 54 syntheses. Earlier: v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `22598ae` (Dec 15, 2026, 09:58 ET): 484 rows, 54 syntheses. Earlier: v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -33,6 +33,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v4 | 2026-12-15 | `22598ae` | The maintainer parked #11, #20 and #25–26 (no extra GitHub credential for the agent), recorded in `DECISIONS.md` (`22598ae`). No code changes; checker 0/0. Consequences while parked: Claude can't load the two skills from `.claude/skills/` (#11); the unpublished HTML copies stay in the repo (#20); the old Drive IDs stay in git history (#25–26). New minor #31: leftover test branch `spec-v3-symlink-test` (its symlink attempt also landed as plain files). All non-parked items are Done. |
 | v3 | 2026-12-15 | `3ea1589` | One new commit. #30 Done: a null `published_date` now reports `published_date required` and exits 1, no traceback (verified). #11, #20, #25, #26 unchanged and still open; order unchanged: #11 and #20, then #25–26. Nit: a checker bug fix doesn't need a `DECISIONS.md` entry, which is for behavior changes. Harmless. |
 | v2 | 2026-12-15 | `ce2cef9` | Reviewed the 8 implementation commits (`36f8fc9`…`ce2cef9`). 20 items Done, 1 Partial (#11, broken symlinks), 4 Open (#20, #25, #26, #30), 4 Parked. New item #30. Correction: `SYNTHESIS-2026-12-10.md` was always Weekly, not Daily as v1 said; the agent kept it Weekly, which is right. |
 | v1 | 2026-12-15 | `e2c63a2` | First spec, from a full review of the repo, data, site, skills and contribution process. 29 items: 25 Open, 4 Parked (Step 1, Step 7). Published to `main` at the maintainer's request. |
@@ -51,7 +52,7 @@
 | 8 | History and script-enforced rules removed from skill | Agent | 3.4 | Done (`5cd81f6`) |
 | 9 | AGENTS.md pointers only; README updated | Agent | 3.5 | Done (`5cd81f6`) |
 | 10 | `scripts/add_row.py` | Agent | 3.6 | Done (`5cd81f6`) |
-| 11 | `.claude/skills` symlinks | Agent | 3.7 | Partial: committed as plain files, not symlinks; see v2 findings |
+| 11 | `.claude/skills` symlinks | Agent | 3.7 | Parked (v4): still plain files on `main`, so Claude can't load the skills; see v2 findings for the fix |
 | 12 | Taste skill edits | Agent | 3.8 | Done (`5cd81f6`) |
 | 13 | Delete 28 Others-Marketing rows | Agent | 4.1 | Done (`6752a13`) |
 | 14 | Delete 34 more old rows | Agent | 4.2 | Done (`6752a13`) |
@@ -60,17 +61,18 @@
 | 17 | vLLM org fix; "Legal Angle" retitle | Agent | 4.5 | Done (`6752a13`) |
 | 18 | Company dropdown "Others (small)" | Agent | 4.6 | Done (`6752a13`) |
 | 19 | Two `filed_date` formats only | Agent | 4.7 | Done (`6752a13`) |
-| 20 | Delete companies/, synthesis HTML and folders | Agent | 5.1 | Open |
+| 20 | Delete companies/, synthesis HTML and folders | Agent | 5.1 | Parked (v4): not published, so no site impact |
 | 21 | New `_redirects` | Agent | 5.2 | Done (`ce2cef9`) |
 | 22 | CONTRIBUTING, registry, lattu.md updates | Agent | 5.3 | Done (`ce2cef9`) |
 | 23 | One DECISIONS entry | Agent | 5.4 | Done (`ce2cef9`) |
 | 24 | Verify (481 rows, 0/0) and push | Agent | 5.5 | Done (`ce2cef9`): 484 rows = 481 + 3 filed after cleanup; 0 warnings, 0 errors; build reproducible |
-| 25 | Pause schedules, fresh history, force-push | Agent | 6.1–6.3 | Open |
-| 26 | Reset all clones, resume schedules | Agent | 6.4–6.5 | Open |
+| 25 | Pause schedules, fresh history, force-push | Agent | 6.1–6.3 | Parked (v4): old Drive IDs remain in history |
+| 26 | Reset all clones, resume schedules | Agent | 6.4–6.5 | Parked (v4) |
 | 27 | Branch protection: block force-push and deletion | Owner | 7.1 | Parked |
 | 28 | Cloudflare build command with check | Owner | 7.2 | Parked |
 | 29 | CI workflow file | Owner | 7.3 | Parked |
 | 30 | `check.py` crashes on a null `published_date` | Agent | v2 findings | Done (`3ea1589`) |
+| 31 | Delete leftover branches `spec-v3-symlink-test` and `claude/review-spec` | Owner or agent | v4 | Open (minor): GitHub → Branches → delete both. Neither affects the site |
 
 ---
 

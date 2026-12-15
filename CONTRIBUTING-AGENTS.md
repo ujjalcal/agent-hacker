@@ -40,8 +40,8 @@ reviewed on its evidence.
 - **File an article** — add one row to `data/catalog.json` only. CSV, the
   site, and the feed are generated (`scripts/build.py`); do not edit them.
   Fields, exactly these 8 in order: `published_date` (ISO date, or `null`
-  only for allowlisted undated whitepapers), `filed_date` (required, your
-  PR date), `org`, `doc_type`, `tab_title`, `article_url`, `summary`
+  only for allowlisted undated whitepapers), `filed_date` (required, your PR filing time `YYYY-MM-DDTHH:MM`
+  America/New_York; date-only sorts below timestamped same-day rows), `org`, `doc_type`, `tab_title`, `article_url`, `summary`
   (3-4 lines, max 600 chars), `filed_by`. Keep the file sorted:
   `published_date` desc, undated last, then `article_url`. Rows are
   independent — if your PR conflicts on the catalog, rebase and keep both

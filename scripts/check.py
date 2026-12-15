@@ -39,7 +39,7 @@ def warn(m):
 
 def main():
     rows = json.loads((ROOT / "data/catalog.json").read_text())
-    ref = max(r["filed_date"] for r in rows)
+    ref = max(r["filed_date"][:10] for r in rows)
     ref_d = date.fromisoformat(ref)
 
     urls = Counter(r["article_url"] for r in rows)
@@ -58,12 +58,18 @@ def main():
                 err(f"{tag}: {f} empty/not string")
         if r["doc_type"] not in TYPES:
             err(f"{tag}: doc_type {r['doc_type']}")
-        try:
-            fd = date.fromisoformat(r["filed_date"])
-            if fd > ref_d:
-                err(f"{tag}: filed_date in future")
-        except ValueError:
-            err(f"{tag}: bad filed_date")
+        # filed_date: YYYY-MM-DD (legacy) or YYYY-MM-DDTHH:MM (ET filing
+        # time; intra-day order for Recently added). Date part is the day.
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}(T([01]\d|2[0-3]):[0-5]\d)?",
+                            r["filed_date"]):
+            err(f"{tag}: bad filed_date {r['filed_date']!r}")
+        else:
+            try:
+                fd = date.fromisoformat(r["filed_date"][:10])
+                if fd > ref_d:
+                    err(f"{tag}: filed_date in future")
+            except ValueError:
+                err(f"{tag}: bad filed_date")
         if r["published_date"] is None:
             if r["article_url"] not in UNDATED_OK and \
                     not r["article_url"].startswith(UNDATED_PREFIXES):
@@ -142,6 +148,12 @@ def main():
                     or a["f"] != r["filed_date"]:
                 err(f"index/catalog mismatch: {a.get('title', '?')[:60]}; run build.py")
                 break
+    # Recently added must stay visible: date filter follows sort (filed
+    # day, not published), Added page fits a full day's filings.
+    if '(a.f||"").slice(0,10)' not in text:
+        err("index.html Date filter must use filed day in Recently added")
+    if 'currentSort==="added"?40:PAGE_SIZE' not in text:
+        err("index.html Recently added page size must be 40")
     if "filed_by" in text or "doc_id" in text:
         err("index.html leaks filed_by/doc_id")
 

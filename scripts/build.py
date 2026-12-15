@@ -275,7 +275,7 @@ def build_index(rows):
     path = ROOT / "index.html"
     text = path.read_text()
     arts = articles(rows)
-    ref = max(r["filed_date"] for r in rows)
+    ref = max(r["filed_date"][:10] for r in rows)  # filed_date may carry ET time
     yest = (date.fromisoformat(ref) - timedelta(days=1)).isoformat()
     week = (date.fromisoformat(ref) - timedelta(days=7)).isoformat()
 

@@ -1,6 +1,7 @@
 [
   {
     "published_date": "2026-12-10",
+    "filed_date": "2026-12-12",
     "org": "Others/Warp",
     "doc_type": "Engineering",
     "tab_title": "Open Factory Spec: Software Factories as Code, factory.yaml First",
@@ -10,6 +11,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "2026-12-12",
     "org": "Google",
     "doc_type": "Research",
     "tab_title": "AlphaFold Kinome: 150M Kinase Predictions, Top-12 Shortlists",
@@ -19,6 +21,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "2026-12-12",
     "org": "Others/METR",
     "doc_type": "Research",
     "tab_title": "Agents vs Adversaries: Faster Than Humans, Easier to Catch",
@@ -28,6 +31,7 @@
   },
   {
     "published_date": "2026-12-12",
+    "filed_date": "2026-12-12",
     "org": "Others/GitHub",
     "doc_type": "Engineering",
     "tab_title": "Context Mode (mksglu/context-mode): Keep Tool Output Out of Context",
@@ -37,6 +41,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "2026-12-12",
     "org": "Microsoft",
     "doc_type": "Engineering",
     "tab_title": "Owning the Learning Loop: Train the Weights, Not Just the Prompt (date corroborated-only)",
@@ -46,6 +51,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "2026-12-12",
     "org": "Thinking Machines",
     "doc_type": "Marketing",
     "tab_title": "Inkling 2 Mini Base: Open Base Checkpoint for Character Research (date corroborated-only)",
@@ -55,6 +61,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Anthropic",
     "doc_type": "Research Paper",
     "tab_title": "Recursive Self-Improvement and the Pace of AI Progress (Working Paper 2026-04)",
@@ -64,6 +71,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "AWS",
     "doc_type": "Marketing",
     "tab_title": "NeptuneMemory: Open-Source Graph Memory for Agents via MCP (date corroborated-only)",
@@ -73,6 +81,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "",
     "org": "AWS",
     "doc_type": "Marketing",
     "tab_title": "Claude Managed Agents for Bedrock: Managed Loop, Your Tool Runner (date corroborated-only)",
@@ -82,6 +91,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Others/Langchain",
     "doc_type": "Research",
     "tab_title": "2027 State of Agent Engineering: Security Is the #1 Blocker (date corroborated-only)",
@@ -91,6 +101,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "",
     "org": "Harvey",
     "doc_type": "Marketing",
     "tab_title": "New in Vault: Custom Fields, Cross-Vault Search, and File Versioning",
@@ -100,6 +111,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "",
     "org": "Google",
     "doc_type": "Research",
     "tab_title": "CANOS-PST & CANOS-Switch: Grid Congestion Relief in Milliseconds",
@@ -109,6 +121,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "",
     "org": "Others/Cloudflare",
     "doc_type": "Engineering",
     "tab_title": "Post-Quantum Deadline: Reissuing 100M+ Certificates, BoringSSL 14x Faster",
@@ -118,6 +131,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "",
     "org": "Meta",
     "doc_type": "Research",
     "tab_title": "PSIVal: Personal Agents Pass Only One Run in Four Over Simulated Months",
@@ -127,6 +141,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "",
     "org": "OpenAI",
     "doc_type": "Marketing",
     "tab_title": "GPT-6.3 Astra: Native Audio/Video and a Persistent Mode That Runs for a Day",
@@ -136,6 +151,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "",
     "org": "Databricks",
     "doc_type": "Engineering",
     "tab_title": "Instructed-Retriever-2: One Small Search Model for Three Enterprise Domains",
@@ -145,6 +161,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "",
     "org": "OpenAI",
     "doc_type": "Engineering",
     "tab_title": "Evaluating GPT-Live Voice Agents by Ear: Audio Understanding as the Judge",
@@ -154,6 +171,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Giving Defenders the Advantage: Six Steps Before Agents Red-Team Everything",
@@ -163,6 +181,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "",
     "org": "OpenAI",
     "doc_type": "Marketing",
     "tab_title": "Mozilla + GPT-6 Cyber: 146 Firefox Bugs in Three Weeks (date corroborated-only)",
@@ -172,6 +191,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "",
     "org": "Microsoft",
     "doc_type": "Marketing",
     "tab_title": "Trusted Agents Need Trusted Content: Document Intelligence + Content Understanding Unified",
@@ -181,6 +201,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "",
     "org": "Others/Cloudflare",
     "doc_type": "Marketing",
     "tab_title": "Search for Agents via API: Link an AI Search Instance to a Hostname",
@@ -190,6 +211,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "",
     "org": "Others/Langchain",
     "doc_type": "Marketing",
     "tab_title": "LangChain 1.6.0: Tool Search Middleware, Deferred Tool Schemas (date corroborated-only)",
@@ -199,6 +221,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "",
     "org": "Others/Cloudflare",
     "doc_type": "Engineering",
     "tab_title": "Open-Sourcing Infire: A Rust Inference Engine, and Why Custom Engines Lose",
@@ -208,6 +231,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "",
     "org": "Others/GitHub",
     "doc_type": "Engineering",
     "tab_title": "OpenCLI (jackwener/OpenCLI): Any Website as a CLI for Agents",
@@ -217,6 +241,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "2026-12-11",
     "org": "Others/GitHub",
     "doc_type": "Engineering",
     "tab_title": "Orca (stablyai/orca): Run a Fleet of Coding Bots",
@@ -226,6 +251,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "2026-12-11",
     "org": "Others/GitHub",
     "doc_type": "Engineering",
     "tab_title": "OpenUI (thesysdev/openui): Generative UI for Agents",
@@ -235,6 +261,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "2026-12-11",
     "org": "Others/GitHub",
     "doc_type": "Engineering",
     "tab_title": "Decepticon (BitterSecurity/Decepticon): Autonomous Hacking Agent",
@@ -244,6 +271,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "2026-12-11",
     "org": "Others/GitHub",
     "doc_type": "Engineering",
     "tab_title": "OpenWorker (andrewyng/openworker): Desktop Coworker Agent",
@@ -253,6 +281,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "2026-12-11",
     "org": "Others/GitHub",
     "doc_type": "Engineering",
     "tab_title": "LangBot (langbot-app/LangBot): Agents in Your Chats",
@@ -262,6 +291,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "2026-12-11",
     "org": "Others/GitHub",
     "doc_type": "Engineering",
     "tab_title": "Hindsight (hindsightai/hindsight): Agent Memory That Learns",
@@ -271,6 +301,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Others/Pi",
     "doc_type": "Marketing",
     "tab_title": "Pi 1.9.1: Radius Memberships + Model-Named System Prompt",
@@ -280,6 +311,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Others",
     "doc_type": "Marketing",
     "tab_title": "Grafana Gavel-1: A Decision Model That Judges Agent Sessions (date corroborated-only)",
@@ -289,6 +321,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Meta",
     "doc_type": "Engineering",
     "tab_title": "Oblivious HTTP at Meta: Unlinking Identity From AI Requests",
@@ -298,6 +331,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "What Half a Million People Want From AI: Safety vs Access",
@@ -307,6 +341,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Others/Hermes",
     "doc_type": "Engineering",
     "tab_title": "Proof Finder: Zero-Trust Lean 4 Proving in Hermes (date corroborated-only)",
@@ -316,6 +351,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Google",
     "doc_type": "Marketing",
     "tab_title": "Gemini Transcribe 1 + Live 1: Voice-Agent Speech-to-Text",
@@ -325,6 +361,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Databricks",
     "doc_type": "Marketing",
     "tab_title": "Genie Agents + SNOMED CT: Ontology as Tables",
@@ -334,6 +371,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Databricks",
     "doc_type": "Marketing",
     "tab_title": "DevRev Computer MCP Server in Genie One",
@@ -343,6 +381,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "AWS",
     "doc_type": "Marketing",
     "tab_title": "Jamf Agentic Assistant on AgentCore (date corroborated-only)",
@@ -352,6 +391,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "AWS",
     "doc_type": "Marketing",
     "tab_title": "Databox Genie Memory: 3s Budget or Answer Without (date corroborated-only)",
@@ -361,6 +401,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Meta",
     "doc_type": "Research Paper",
     "tab_title": "Mini-Frontier-Lab: Agents Train LLMs From Scratch",
@@ -370,6 +411,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Understanding the Acceleration in AI Capabilities",
@@ -379,6 +421,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Stripe",
     "doc_type": "Marketing",
     "tab_title": "Stripe in Claude Duet: Provisioning, Atlas, Treasury",
@@ -388,6 +431,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Risk Report Updates: Alignment Low, Automated R&D Uncertain",
@@ -397,6 +441,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Others/Cloudflare",
     "doc_type": "Engineering",
     "tab_title": "Scaling Git to 40 Million Repos: Artifacts GA",
@@ -406,6 +451,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Google",
     "doc_type": "Marketing",
     "tab_title": "Gemini in Chrome Skills: Reference Files, Auto-Apply",
@@ -415,6 +461,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Databricks",
     "doc_type": "Marketing",
     "tab_title": "Genie Code CLI Generally Available: Local Coding Agent",
@@ -424,6 +471,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "orjson Unpatched: AI-Found RCE and Cache Poisoning",
@@ -433,6 +481,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Anthropic",
     "doc_type": "Marketing",
     "tab_title": "Claude Duet Out of Research Preview",
@@ -442,6 +491,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "AWS",
     "doc_type": "Marketing",
     "tab_title": "Agent Passports: Approval Enforced on Every Call",
@@ -451,6 +501,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "Perplexity",
     "doc_type": "Marketing",
     "tab_title": "Browser in the Agent API: Text-First Harness",
@@ -460,6 +511,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "AWS",
     "doc_type": "Marketing",
     "tab_title": "Continuous Insights: Tracking Agent Failures",
@@ -469,6 +521,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "2026-12-10",
     "org": "Databricks",
     "doc_type": "Marketing",
     "tab_title": "Genie for Financial Services",
@@ -481,6 +534,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
     "tab_title": "Declare Agent Workloads Once: AX on Kubernetes",
@@ -493,6 +547,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
     "tab_title": "Decision Models in ADK: Fast Agent Routing",
@@ -505,6 +560,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Marketing",
     "tab_title": "Muse for Small Business Launches in Australia",
@@ -517,6 +573,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "2026-12-10",
     "org": "Palantir",
     "doc_type": "Marketing",
     "tab_title": "Palantir + Thinking Machines Lab Partner",
@@ -529,6 +586,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Marketing",
     "tab_title": "Scale + Google Cloud: Gemini for Business",
@@ -541,6 +599,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Research",
     "tab_title": "INTERACT-Med: Patient Simulation for Agents",
@@ -553,6 +612,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "CryoAnalysisBench: Agents Reconstruct Molecular Structures",
@@ -565,6 +625,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-11",
     "org": "Others/Warp",
     "doc_type": "Engineering",
     "tab_title": "How to Build a Software Factory That Self-Improves: Scorers and Improvement PRs",
@@ -574,6 +635,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "",
     "org": "Anthropic",
     "doc_type": "Marketing",
     "tab_title": "Auto Mode for Custom Tools: Deny Is a Field You Must Honor",
@@ -583,6 +645,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "",
     "org": "Others/Vercel",
     "doc_type": "Marketing",
     "tab_title": "Vercel Board MCP Events: Subscribe, Don't Poll",
@@ -592,6 +655,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "",
     "org": "Cursor",
     "doc_type": "Research",
     "tab_title": "Developer Habits Report: Agentic Coding Trends",
@@ -601,6 +665,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Marketing",
     "tab_title": "Async Tools: Keep Working While Tools Run",
@@ -613,6 +678,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Political Economy of Multi-Agent Governance",
@@ -625,6 +691,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Pretraining Data and Misalignment",
@@ -637,6 +704,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Databricks",
     "doc_type": "Engineering",
     "tab_title": "Cut Coding Agent Costs 50%: Smart Router",
@@ -649,6 +717,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
     "tab_title": "ADK for Kotlin 2.0: Graph-Based Workflows",
@@ -661,6 +730,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
     "tab_title": "Gemini Agent for Business Expands Globally",
@@ -673,6 +743,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
     "tab_title": "Latest Gemini Updates This Month",
@@ -685,6 +756,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
     "tab_title": "Google AI Ultra in Eligible Coding Agents",
@@ -697,6 +769,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Marketing",
     "tab_title": "Agent Memory, MCP Apps in Copilot Studio",
@@ -709,6 +782,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Marketing",
     "tab_title": "Mazda and OpenAI: Automotive Design with Astra",
@@ -721,6 +795,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Others/Cloudflare",
     "doc_type": "Marketing",
     "tab_title": "New Security-Audit Skill: Harness in a Skill",
@@ -733,6 +808,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Others/Langchain",
     "doc_type": "Marketing",
     "tab_title": "Persistent Agents: LangSmith Managed Agents",
@@ -745,6 +821,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Research Paper",
     "tab_title": "cognition: Neurosymbolic Foundation for Agents",
@@ -757,6 +834,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Others/Vercel",
     "doc_type": "Research",
     "tab_title": "The State of Production AI in 2026",
@@ -769,6 +847,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Marketing",
     "tab_title": "Teammates Now Work Together",
@@ -781,6 +860,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Ramp",
     "doc_type": "Engineering",
     "tab_title": "What Every Agent Harness Is Missing",
@@ -793,6 +873,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Ramp",
     "doc_type": "Research",
     "tab_title": "Ramp AI Index: December 2026",
@@ -805,6 +886,7 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenCode",
     "doc_type": "Marketing",
     "tab_title": "One connection per remote MCP server",
@@ -814,6 +896,7 @@
   },
   {
     "published_date": "2026-12-08",
+    "filed_date": "2026-12-11",
     "org": "Others/Warp",
     "doc_type": "Engineering",
     "tab_title": "Software Factories vs Agent Teams: Versioned, Measured, Improvable",
@@ -823,6 +906,7 @@
   },
   {
     "published_date": "2026-12-08",
+    "filed_date": "",
     "org": "Perplexity",
     "doc_type": "Marketing",
     "tab_title": "Perplexity Computer Local-First on NVIDIA: 2M-Session Pilot",
@@ -832,6 +916,7 @@
   },
   {
     "published_date": "2026-12-08",
+    "filed_date": "",
     "org": "Google",
     "doc_type": "Engineering",
     "tab_title": "Gemini Enterprise M2M: Two-Layer IAM, Keyless Callers",
@@ -841,6 +926,7 @@
   },
   {
     "published_date": "2026-12-08",
+    "filed_date": "",
     "org": "Meta",
     "doc_type": "Marketing",
     "tab_title": "Muse Ember 1.1: Half the Cost per Agent Task (date corroborated-only)",
@@ -850,6 +936,7 @@
   },
   {
     "published_date": "2026-12-08",
+    "filed_date": "",
     "org": "Shopify",
     "doc_type": "Engineering",
     "tab_title": "90-Day Rust Rewrite: Closed-Loop Agent Factory",
@@ -859,6 +946,7 @@
   },
   {
     "published_date": "2026-12-08",
+    "filed_date": "",
     "org": "OpenAI",
     "doc_type": "Marketing",
     "tab_title": "Codex for Coordinated Vulnerability Response: NemesIIS",
@@ -868,6 +956,7 @@
   },
   {
     "published_date": "2026-12-08",
+    "filed_date": "",
     "org": "Anthropic",
     "doc_type": "Engineering",
     "tab_title": "Workload Authorization Grant: Agent Identity",
@@ -877,6 +966,7 @@
   },
   {
     "published_date": "2026-12-08",
+    "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Marketing",
     "tab_title": "Strands Box on Bedrock AgentCore",
@@ -889,6 +979,7 @@
   },
   {
     "published_date": "2026-12-08",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Engineering",
     "tab_title": "Unhobbling Agent Harnesses",
@@ -901,6 +992,7 @@
   },
   {
     "published_date": "2026-12-08",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Engineering",
     "tab_title": "PRs Doubled Every 45 Days Code Review",
@@ -913,6 +1005,7 @@
   },
   {
     "published_date": "2026-12-08",
+    "filed_date": "2026-12-10",
     "org": "Others/Hermes",
     "doc_type": "Marketing",
     "tab_title": "Hermes Agent v1.0 Olympus Release",
@@ -922,6 +1015,7 @@
   },
   {
     "published_date": "2026-12-08",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenCode",
     "doc_type": "Marketing",
     "tab_title": "Audio and video file reading",
@@ -931,6 +1025,7 @@
   },
   {
     "published_date": "2026-12-07",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Marketing",
     "tab_title": "How Anthropic Engineers Turn Ideas Agents",
@@ -943,6 +1038,7 @@
   },
   {
     "published_date": "2026-12-07",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Research",
     "tab_title": "NeurIPS 2026 Neuro-Symbolic LLM Tutorial",
@@ -955,6 +1051,7 @@
   },
   {
     "published_date": "2026-12-07",
+    "filed_date": "2026-12-10",
     "org": "Ramp",
     "doc_type": "Engineering",
     "tab_title": "Browser Automation as a Code Optimization Problem",
@@ -967,6 +1064,7 @@
   },
   {
     "published_date": "2026-12-07",
+    "filed_date": "2026-12-11",
     "org": "Harvey",
     "doc_type": "Engineering",
     "tab_title": "How We Built Excel Understanding for Harvey's Agents: Spreadsheet Subagent, Cell Citations",
@@ -976,6 +1074,7 @@
   },
   {
     "published_date": "2026-12-07",
+    "filed_date": "2026-12-11",
     "org": "Others/Addy AI",
     "doc_type": "Research Paper",
     "tab_title": "Mortgage-Bench: End-to-End Mortgage Loan Processing Agents, 150 Synthetic Cases",
@@ -985,6 +1084,7 @@
   },
   {
     "published_date": "2026-12-06",
+    "filed_date": "",
     "org": "Google",
     "doc_type": "Research Paper",
     "tab_title": "More Than Just a Model: Harness Swaps Move Safety up to 46 Points",
@@ -994,6 +1094,7 @@
   },
   {
     "published_date": "2026-12-04",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Research Paper",
     "tab_title": "AI Agents Can Self-Govern",
@@ -1003,6 +1104,7 @@
   },
   {
     "published_date": "2026-12-04",
+    "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Research Paper",
     "tab_title": "Harness Sensitivity Audit",
@@ -1012,6 +1114,7 @@
   },
   {
     "published_date": "2026-12-04",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenCode",
     "doc_type": "Marketing",
     "tab_title": "MCP Servers Survive Dropped Connections",
@@ -1021,6 +1124,7 @@
   },
   {
     "published_date": "2026-12-03",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Containing Agents with Honeytokens",
@@ -1033,6 +1137,7 @@
   },
   {
     "published_date": "2026-12-03",
+    "filed_date": "2026-12-10",
     "org": "Decagon",
     "doc_type": "Engineering",
     "tab_title": "How We Built Arcus Scaling RL",
@@ -1045,6 +1150,7 @@
   },
   {
     "published_date": "2026-12-03",
+    "filed_date": "2026-12-10",
     "org": "Decagon",
     "doc_type": "Research",
     "tab_title": "Introducing Arcus Adherence-Bench",
@@ -1057,6 +1163,7 @@
   },
   {
     "published_date": "2026-12-03",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenClaw",
     "doc_type": "Marketing",
     "tab_title": "OpenClaw Can Now Run on Postgres",
@@ -1069,6 +1176,7 @@
   },
   {
     "published_date": "2026-12-03",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenClaw",
     "doc_type": "Research",
     "tab_title": "ShellBench 19 Models Five Harnesses",
@@ -1081,6 +1189,7 @@
   },
   {
     "published_date": "2026-12-03",
+    "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Marketing",
     "tab_title": "Code Mode in the Agent API",
@@ -1093,6 +1202,7 @@
   },
   {
     "published_date": "2026-12-03",
+    "filed_date": "2026-12-10",
     "org": "Others/Pi",
     "doc_type": "Research Paper",
     "tab_title": "HarnessTax Coding Agent Costs",
@@ -1102,6 +1212,7 @@
   },
   {
     "published_date": "2026-12-03",
+    "filed_date": "2026-12-10",
     "org": "Others/Langchain",
     "doc_type": "Research Paper",
     "tab_title": "Are LangGraph Systems Multi-Agent?",
@@ -1111,6 +1222,7 @@
   },
   {
     "published_date": "2026-12-03",
+    "filed_date": "2026-12-11",
     "org": "Harvey",
     "doc_type": "Research",
     "tab_title": "Fine-Tuning Retrieval Models for Legal Research: +12.7% Recall, Better-Cited Answers",
@@ -1120,6 +1232,7 @@
   },
   {
     "published_date": "2026-12-02",
+    "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Research",
     "tab_title": "Introducing RSI Bench Self-Improvement",
@@ -1132,6 +1245,7 @@
   },
   {
     "published_date": "2026-12-01",
+    "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Marketing",
     "tab_title": "AWS Greenlight Preview",
@@ -1144,6 +1258,7 @@
   },
   {
     "published_date": "2026-12-01",
+    "filed_date": "2026-12-10",
     "org": "Palantir",
     "doc_type": "Marketing",
     "tab_title": "User-Scoped Ontology MCP Servers",
@@ -1156,6 +1271,7 @@
   },
   {
     "published_date": "2026-12-01",
+    "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Research",
     "tab_title": "Cooperation Bench Agents With People",
@@ -1168,6 +1284,7 @@
   },
   {
     "published_date": "2026-12-01",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Research Paper",
     "tab_title": "Freehand: Bitter Lesson Harnesses",
@@ -1177,6 +1294,7 @@
   },
   {
     "published_date": "2026-11-30",
+    "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Research Paper",
     "tab_title": "No Reset: Persistent Agents",
@@ -1186,6 +1304,7 @@
   },
   {
     "published_date": "2026-11-27",
+    "filed_date": "2026-12-11",
     "org": "Others/Typeform",
     "doc_type": "Engineering",
     "tab_title": "High Trust, High Agency: Inside Our Software Factory",
@@ -1195,6 +1314,7 @@
   },
   {
     "published_date": "2026-11-27",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Research Paper",
     "tab_title": "MultiVerse Tool-Use Benchmark",
@@ -1204,6 +1324,7 @@
   },
   {
     "published_date": "2026-11-25",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Engineering",
     "tab_title": "Migrating Messages API to Rust",
@@ -1216,6 +1337,7 @@
   },
   {
     "published_date": "2026-11-25",
+    "filed_date": "2026-12-10",
     "org": "Others/Langchain",
     "doc_type": "Marketing",
     "tab_title": "The Agent Lake",
@@ -1228,6 +1350,7 @@
   },
   {
     "published_date": "2026-11-24",
+    "filed_date": "2026-12-11",
     "org": "Others/Warp",
     "doc_type": "Engineering",
     "tab_title": "How to Program a Software Factory as Code: Triage, Spec, Verify, Merge Risk",
@@ -1237,6 +1360,7 @@
   },
   {
     "published_date": "2026-11-24",
+    "filed_date": "2026-12-10",
     "org": "Decagon",
     "doc_type": "Research",
     "tab_title": "AudioDecisionBench and Decibel",
@@ -1249,6 +1373,7 @@
   },
   {
     "published_date": "2026-11-24",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenClaw",
     "doc_type": "Research",
     "tab_title": "Introducing ShellBench Real-World Tasks",
@@ -1261,6 +1386,7 @@
   },
   {
     "published_date": "2026-11-24",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Research Paper",
     "tab_title": "AGL-SKILL Coding Agent Optimizers",
@@ -1270,6 +1396,7 @@
   },
   {
     "published_date": "2026-11-24",
+    "filed_date": "2026-12-11",
     "org": "Harvey",
     "doc_type": "Research",
     "tab_title": "Pushing the US Open-Weight Frontier: Tenet Recipe, First Model Over 30% LAB All-Pass",
@@ -1279,6 +1406,7 @@
   },
   {
     "published_date": "2026-11-22",
+    "filed_date": "2026-12-11",
     "org": "Others/Tomasz Tunguz",
     "doc_type": "Research",
     "tab_title": "What Kind of Factory Will You Build? Context, Agent, Trace, Curator (date corroborated-only)",
@@ -1288,6 +1416,7 @@
   },
   {
     "published_date": "2026-11-21",
+    "filed_date": "2026-12-11",
     "org": "Others/Langchain",
     "doc_type": "Engineering",
     "tab_title": "How to Build a Knowledge Factory: From Software Factory to Knowledge Factory",
@@ -1297,6 +1426,7 @@
   },
   {
     "published_date": "2026-11-19",
+    "filed_date": "2026-12-11",
     "org": "Others/Warp",
     "doc_type": "Marketing",
     "tab_title": "Becoming a Factory Engineer: Building the System of Agents",
@@ -1306,6 +1436,7 @@
   },
   {
     "published_date": "2026-11-19",
+    "filed_date": "2026-12-10",
     "org": "Stripe",
     "doc_type": "Research",
     "tab_title": "Stripe Evals Coding Agent Performance",
@@ -1318,6 +1449,7 @@
   },
   {
     "published_date": "2026-11-19",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenHands",
     "doc_type": "Engineering",
     "tab_title": "Inside our CVE software factory",
@@ -1327,6 +1459,7 @@
   },
   {
     "published_date": "2026-11-19",
+    "filed_date": "2026-12-11",
     "org": "Harvey",
     "doc_type": "Engineering",
     "tab_title": "How We Built Agentic Retrieval for Patent Research: Objective, Information, Sources",
@@ -1336,6 +1469,7 @@
   },
   {
     "published_date": "2026-11-18",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Engineering",
     "tab_title": "Inside the Codex Sandbox",
@@ -1348,6 +1482,7 @@
   },
   {
     "published_date": "2026-11-18",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "Research Acceleration Jagged Frontier",
@@ -1360,6 +1495,7 @@
   },
   {
     "published_date": "2026-11-17",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Engineering",
     "tab_title": "Gemini Defense-in-Depth Approach",
@@ -1372,6 +1508,7 @@
   },
   {
     "published_date": "2026-11-17",
+    "filed_date": "2026-12-10",
     "org": "Others/Vercel",
     "doc_type": "Marketing",
     "tab_title": "Introducing eve 1.0",
@@ -1384,6 +1521,7 @@
   },
   {
     "published_date": "2026-11-17",
+    "filed_date": "2026-12-10",
     "org": "Ramp",
     "doc_type": "Research",
     "tab_title": "Building LLM Judges to Judge LLMs",
@@ -1396,6 +1534,7 @@
   },
   {
     "published_date": "2026-11-17",
+    "filed_date": "2026-12-10",
     "org": "Thinking Machines",
     "doc_type": "Research Paper",
     "tab_title": "Introspective Oversight Training",
@@ -1405,6 +1544,7 @@
   },
   {
     "published_date": "2026-11-16",
+    "filed_date": "2026-12-10",
     "org": "Others/Langchain",
     "doc_type": "Research",
     "tab_title": "From Tasks to Goals",
@@ -1417,6 +1557,7 @@
   },
   {
     "published_date": "2026-11-16",
+    "filed_date": "2026-12-10",
     "org": "Others/Vercel",
     "doc_type": "Research",
     "tab_title": "Agents Are Users Software Needs Evals",
@@ -1429,6 +1570,7 @@
   },
   {
     "published_date": "2026-11-13",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Building Strong Safety Evaluations",
@@ -1441,6 +1583,7 @@
   },
   {
     "published_date": "2026-11-13",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Research",
     "tab_title": "Antigravity Teamwork Science Engineering",
@@ -1453,6 +1596,7 @@
   },
   {
     "published_date": "2026-11-13",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Research Paper",
     "tab_title": "Self-Improvement Memory",
@@ -1465,6 +1609,7 @@
   },
   {
     "published_date": "2026-11-13",
+    "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Marketing",
     "tab_title": "Poppy Personal Agent Protocol",
@@ -1477,6 +1622,7 @@
   },
   {
     "published_date": "2026-11-13",
+    "filed_date": "2026-12-10",
     "org": "Thinking Machines",
     "doc_type": "Engineering",
     "tab_title": "End-to-End 4-Bit Training",
@@ -1489,6 +1635,7 @@
   },
   {
     "published_date": "2026-11-13",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research Paper",
     "tab_title": "Aligning AI Teams",
@@ -1498,6 +1645,7 @@
   },
   {
     "published_date": "2026-11-13",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenCode",
     "doc_type": "Marketing",
     "tab_title": "Background Subagents by Default",
@@ -1507,6 +1655,7 @@
   },
   {
     "published_date": "2026-11-13",
+    "filed_date": "2026-12-11",
     "org": "Harvey",
     "doc_type": "Engineering",
     "tab_title": "Building Ethical Wall Enforcement Into Harvey: Policy That Follows Derived Work",
@@ -1516,6 +1665,7 @@
   },
   {
     "published_date": "2026-11-12",
+    "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Research",
     "tab_title": "BARC-Bench Benign Requests Harm",
@@ -1528,6 +1678,7 @@
   },
   {
     "published_date": "2026-11-12",
+    "filed_date": "2026-12-10",
     "org": "Shopify",
     "doc_type": "Engineering",
     "tab_title": "Cyber Chaos Monkey AI Security Agents",
@@ -1540,6 +1691,7 @@
   },
   {
     "published_date": "2026-11-12",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenHands",
     "doc_type": "Research",
     "tab_title": "Stop Choosing Coding Models by Hand",
@@ -1549,6 +1701,7 @@
   },
   {
     "published_date": "2026-11-11",
+    "filed_date": "2026-12-10",
     "org": "Databricks",
     "doc_type": "Marketing",
     "tab_title": "Always-On Genie Autonomous Enterprise Agent",
@@ -1561,6 +1714,7 @@
   },
   {
     "published_date": "2026-11-10",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Research",
     "tab_title": "AlphaProof Code Signal Verification",
@@ -1573,6 +1727,7 @@
   },
   {
     "published_date": "2026-11-10",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Research",
     "tab_title": "Lazarus Dormant Neuron Backdoors",
@@ -1585,6 +1740,7 @@
   },
   {
     "published_date": "2026-11-10",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "CoT Monitorability Model Lifecycle",
@@ -1597,6 +1753,7 @@
   },
   {
     "published_date": "2026-11-10",
+    "filed_date": "2026-12-10",
     "org": "Others/DSPy",
     "doc_type": "Marketing",
     "tab_title": "DSPy 3.5: A Lighter, Faster Foundation",
@@ -1606,6 +1763,7 @@
   },
   {
     "published_date": "2026-11-09",
+    "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Engineering",
     "tab_title": "Defend Against Memory Poisoning",
@@ -1618,6 +1776,7 @@
   },
   {
     "published_date": "2026-11-09",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Research Paper",
     "tab_title": "Prompt Injection Agent Swarms",
@@ -1627,6 +1786,7 @@
   },
   {
     "published_date": "2026-11-07",
+    "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Research Paper",
     "tab_title": "Agent Architecture Cost-Success",
@@ -1636,6 +1796,7 @@
   },
   {
     "published_date": "2026-11-06",
+    "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Marketing",
     "tab_title": "Serverless MCP Data Lake Access",
@@ -1648,6 +1809,7 @@
   },
   {
     "published_date": "2026-11-06",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Components of Agent Memory",
@@ -1660,6 +1822,7 @@
   },
   {
     "published_date": "2026-11-06",
+    "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Marketing",
     "tab_title": "Specialized Models for Muse",
@@ -1672,6 +1835,7 @@
   },
   {
     "published_date": "2026-11-06",
+    "filed_date": "2026-12-10",
     "org": "Others/Hermes",
     "doc_type": "Research",
     "tab_title": "Arete-27B Post-Trained Qwen3.8-27B",
@@ -1681,6 +1845,7 @@
   },
   {
     "published_date": "2026-11-05",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Research",
     "tab_title": "Formally Verifying with PDD Kit",
@@ -1693,6 +1858,7 @@
   },
   {
     "published_date": "2026-11-05",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenClaw",
     "doc_type": "Marketing",
     "tab_title": "Shattering Silos OpenClaw Multiplayer",
@@ -1705,6 +1871,7 @@
   },
   {
     "published_date": "2026-11-05",
+    "filed_date": "2026-12-10",
     "org": "Shopify",
     "doc_type": "Marketing",
     "tab_title": "Reflex Mobile Apps With Agents",
@@ -1717,6 +1884,7 @@
   },
   {
     "published_date": "2026-11-05",
+    "filed_date": "2026-12-10",
     "org": "Others/Hermes",
     "doc_type": "Marketing",
     "tab_title": "Hermes Agent v0.23 Hearth Release",
@@ -1726,6 +1894,7 @@
   },
   {
     "published_date": "2026-11-04",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Research Paper",
     "tab_title": "ProbVeri Soft Logic CoT Verification",
@@ -1738,6 +1907,7 @@
   },
   {
     "published_date": "2026-11-04",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research Paper",
     "tab_title": "LifeVal Personalized Agent Tasks",
@@ -1747,6 +1917,7 @@
   },
   {
     "published_date": "2026-11-04",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Research Paper",
     "tab_title": "HarnessFlow MCTS Harness Search",
@@ -1756,6 +1927,7 @@
   },
   {
     "published_date": "2026-11-03",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "Eval-Production Behavior Gaps",
@@ -1768,6 +1940,7 @@
   },
   {
     "published_date": "2026-11-03",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenHands",
     "doc_type": "Engineering",
     "tab_title": "Post-Train a Model for Your Agent Harness",
@@ -1777,6 +1950,7 @@
   },
   {
     "published_date": "2026-11-02",
+    "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Marketing",
     "tab_title": "Securing Muse Bug Bounties",
@@ -1789,6 +1963,7 @@
   },
   {
     "published_date": "2026-11-02",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "Training Activation Classifiers",
@@ -1801,6 +1976,7 @@
   },
   {
     "published_date": "2026-11-02",
+    "filed_date": "2026-12-10",
     "org": "Others/Langchain",
     "doc_type": "Research",
     "tab_title": "Context Engineering Challenges Late 2026",
@@ -1813,6 +1989,7 @@
   },
   {
     "published_date": "2026-11-02",
+    "filed_date": "2026-12-10",
     "org": "Stripe",
     "doc_type": "Marketing",
     "tab_title": "Claimable Sandboxes Accounts for Agents",
@@ -1825,6 +2002,7 @@
   },
   {
     "published_date": "2026-11-01",
+    "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Marketing",
     "tab_title": "Prove It Formal Logic Cedar Verification",
@@ -1837,6 +2015,7 @@
   },
   {
     "published_date": "2026-11-01",
+    "filed_date": "2026-12-10",
     "org": "Databricks",
     "doc_type": "Marketing",
     "tab_title": "Lakebase Streaming Lakehouse VLDB 2026",
@@ -1849,6 +2028,7 @@
   },
   {
     "published_date": "2026-11-01",
+    "filed_date": "2026-12-10",
     "org": "Databricks",
     "doc_type": "Marketing",
     "tab_title": "Evaluation-First Agents Zepto MLflow",
@@ -1861,6 +2041,7 @@
   },
   {
     "published_date": "2026-11-01",
+    "filed_date": "2026-12-10",
     "org": "Databricks",
     "doc_type": "Marketing",
     "tab_title": "Unifying Data Governance Agentic Era Azure",
@@ -1873,6 +2054,7 @@
   },
   {
     "published_date": "2026-11-01",
+    "filed_date": "2026-12-10",
     "org": "Databricks",
     "doc_type": "Marketing",
     "tab_title": "Genie Agents Enterprise Context Action",
@@ -1885,6 +2067,7 @@
   },
   {
     "published_date": "2026-10-31",
+    "filed_date": "2026-12-10",
     "org": "DeepSeek",
     "doc_type": "Engineering",
     "tab_title": "Super-Agent Prototype Router Workers",
@@ -1897,6 +2080,7 @@
   },
   {
     "published_date": "2026-10-30",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Research Paper",
     "tab_title": "Hybrid Computer Use Interface",
@@ -1906,6 +2090,7 @@
   },
   {
     "published_date": "2026-10-29",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "Detect Frontier Misalignment",
@@ -1918,6 +2103,7 @@
   },
   {
     "published_date": "2026-10-29",
+    "filed_date": "2026-12-11",
     "org": "Harvey",
     "doc_type": "Research",
     "tab_title": "Extending Legal Agent Bench to U.S. Case Law: Briefs From Real Records, Elo Judging",
@@ -1927,6 +2113,7 @@
   },
   {
     "published_date": "2026-10-27",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Agents Shape Judgment Calls",
@@ -1939,6 +2126,7 @@
   },
   {
     "published_date": "2026-10-27",
+    "filed_date": "2026-12-10",
     "org": "Others/DSPy",
     "doc_type": "Research Paper",
     "tab_title": "GEPA-Curator Self-Improving Agents",
@@ -1948,6 +2136,7 @@
   },
   {
     "published_date": "2026-10-27",
+    "filed_date": "2026-12-10",
     "org": "Others/DSPy",
     "doc_type": "Research Paper",
     "tab_title": "Batching GEPA's Reflective Optimization Loop",
@@ -1957,6 +2146,7 @@
   },
   {
     "published_date": "2026-10-24",
+    "filed_date": "2026-12-10",
     "org": "Palantir",
     "doc_type": "Research",
     "tab_title": "Evals Substrate for Sovereign AI",
@@ -1969,6 +2159,7 @@
   },
   {
     "published_date": "2026-10-23",
+    "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Research Paper",
     "tab_title": "BARC-Bench Benign Asks Risky Acts",
@@ -1978,6 +2169,7 @@
   },
   {
     "published_date": "2026-10-23",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenCode",
     "doc_type": "Research Paper",
     "tab_title": "When Agents Fail: Model or Harness?",
@@ -1987,6 +2179,7 @@
   },
   {
     "published_date": "2026-10-22",
+    "filed_date": "2026-12-10",
     "org": "Decagon",
     "doc_type": "Marketing",
     "tab_title": "Introducing Experiment Hub",
@@ -1999,6 +2192,7 @@
   },
   {
     "published_date": "2026-10-22",
+    "filed_date": "2026-12-10",
     "org": "Ramp",
     "doc_type": "Marketing",
     "tab_title": "Agentic Credit Analysis",
@@ -2011,6 +2205,7 @@
   },
   {
     "published_date": "2026-10-22",
+    "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Research Paper",
     "tab_title": "Small Models for Tool Selection",
@@ -2020,6 +2215,7 @@
   },
   {
     "published_date": "2026-10-22",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenCode",
     "doc_type": "Research Paper",
     "tab_title": "Benchmarks Compaction-Friendly",
@@ -2029,6 +2225,7 @@
   },
   {
     "published_date": "2026-10-22",
+    "filed_date": "2026-12-11",
     "org": "Harvey",
     "doc_type": "Engineering",
     "tab_title": "How We Made Review Tables Faster and More Reliable: CQRS Pagination, 5.8x Speedup",
@@ -2038,6 +2235,7 @@
   },
   {
     "published_date": "2026-10-21",
+    "filed_date": "2026-12-10",
     "org": "Stripe",
     "doc_type": "Research",
     "tab_title": "Agent Can Move Money Stay in Control",
@@ -2050,6 +2248,7 @@
   },
   {
     "published_date": "2026-10-21",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenCode",
     "doc_type": "Research Paper",
     "tab_title": "Compaction Laundering in Coding Agents",
@@ -2059,6 +2258,7 @@
   },
   {
     "published_date": "2026-10-20",
+    "filed_date": "2026-12-10",
     "org": "Cursor",
     "doc_type": "Marketing",
     "tab_title": "Introducing the Agent SDK",
@@ -2071,6 +2271,7 @@
   },
   {
     "published_date": "2026-10-20",
+    "filed_date": "2026-12-10",
     "org": "Ramp",
     "doc_type": "Engineering",
     "tab_title": "Building Laminar: Ramp's Managed Agents Platform",
@@ -2083,6 +2284,7 @@
   },
   {
     "published_date": "2026-10-20",
+    "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Research Paper",
     "tab_title": "RSI Control Covert Sabotage",
@@ -2092,6 +2294,7 @@
   },
   {
     "published_date": "2026-10-20",
+    "filed_date": "2026-12-10",
     "org": "Others/Hermes",
     "doc_type": "Research Paper",
     "tab_title": "Carryover Attacks LLM Agents",
@@ -2101,6 +2304,7 @@
   },
   {
     "published_date": "2026-10-19",
+    "filed_date": "2026-12-10",
     "org": "Others/Cloudflare",
     "doc_type": "Engineering",
     "tab_title": "Cutting Inference Bill 68 Percent",
@@ -2113,6 +2317,7 @@
   },
   {
     "published_date": "2026-10-19",
+    "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Marketing",
     "tab_title": "Muse Glimmer Open Agentic Model",
@@ -2125,6 +2330,7 @@
   },
   {
     "published_date": "2026-10-19",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Research Paper",
     "tab_title": "Self-Evolving Agents Continual?",
@@ -2134,6 +2340,7 @@
   },
   {
     "published_date": "2026-10-19",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Research Paper",
     "tab_title": "When the Harness Decides Success",
@@ -2143,6 +2350,7 @@
   },
   {
     "published_date": "2026-10-16",
+    "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Research Paper",
     "tab_title": "SWE-Bench Pro V2 Cleaner Benchmark",
@@ -2152,6 +2360,7 @@
   },
   {
     "published_date": "2026-10-15",
+    "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Engineering",
     "tab_title": "Open-Sourcing SPACE Sandbox",
@@ -2164,6 +2373,7 @@
   },
   {
     "published_date": "2026-10-14",
+    "filed_date": "2026-12-10",
     "org": "Others/Langchain",
     "doc_type": "Engineering",
     "tab_title": "Context Engineering Deep Agents Remember",
@@ -2176,6 +2386,7 @@
   },
   {
     "published_date": "2026-10-13",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Engineering",
     "tab_title": "Redesigning Source Control",
@@ -2188,6 +2399,7 @@
   },
   {
     "published_date": "2026-10-12",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Marketing",
     "tab_title": "Neurosymbolic Agents Graph to Reason Over",
@@ -2200,6 +2412,7 @@
   },
   {
     "published_date": "2026-10-12",
+    "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Marketing",
     "tab_title": "Shared Workspaces People and Agents",
@@ -2212,6 +2425,7 @@
   },
   {
     "published_date": "2026-10-12",
+    "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Marketing",
     "tab_title": "Muse Wonder",
@@ -2224,6 +2438,7 @@
   },
   {
     "published_date": "2026-10-12",
+    "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Research Paper",
     "tab_title": "BrowseSafe++ Prompt Injection",
@@ -2233,6 +2448,7 @@
   },
   {
     "published_date": "2026-10-12",
+    "filed_date": "2026-12-10",
     "org": "Others/DSPy",
     "doc_type": "Marketing",
     "tab_title": "DSPy 3.4.1: GEPA InstructionProposer default",
@@ -2242,6 +2458,7 @@
   },
   {
     "published_date": "2026-10-09",
+    "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Research Paper",
     "tab_title": "OrchOpt Validation-Gated Search",
@@ -2254,6 +2471,7 @@
   },
   {
     "published_date": "2026-10-09",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Investigating Unintended Model Actions",
@@ -2266,6 +2484,7 @@
   },
   {
     "published_date": "2026-10-07",
+    "filed_date": "2026-12-10",
     "org": "Others/Cloudflare",
     "doc_type": "Engineering",
     "tab_title": "Agentic Security Operations Harness",
@@ -2278,6 +2497,7 @@
   },
   {
     "published_date": "2026-10-07",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenHands",
     "doc_type": "Marketing",
     "tab_title": "OpenHands in September: Scoped Agents",
@@ -2287,6 +2507,7 @@
   },
   {
     "published_date": "2026-10-07",
+    "filed_date": "2026-12-11",
     "org": "Harvey",
     "doc_type": "Engineering",
     "tab_title": "Building Harvey's MCP Policy Engine: Tool Pinning, Trajectory Policies, Fail-Closed",
@@ -2296,6 +2517,7 @@
   },
   {
     "published_date": "2026-10-06",
+    "filed_date": "2026-12-10",
     "org": "Others/Pi",
     "doc_type": "Engineering",
     "tab_title": "What is Codemode",
@@ -2305,6 +2527,7 @@
   },
   {
     "published_date": "2026-10-05",
+    "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Marketing",
     "tab_title": "Introducing AgentEnv RL Environments",
@@ -2317,6 +2540,7 @@
   },
   {
     "published_date": "2026-10-04",
+    "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Research Paper",
     "tab_title": "GitSwarm Compounding Inference",
@@ -2326,6 +2550,7 @@
   },
   {
     "published_date": "2026-10-03",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenCode",
     "doc_type": "Research Paper",
     "tab_title": "What Does a Harness Buy? Tokens, Mostly",
@@ -2335,6 +2560,7 @@
   },
   {
     "published_date": "2026-10-02",
+    "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Research",
     "tab_title": "Developing Capable Models Responsibly",
@@ -2347,6 +2573,7 @@
   },
   {
     "published_date": "2026-10-01",
+    "filed_date": "2026-12-10",
     "org": "Databricks",
     "doc_type": "Marketing",
     "tab_title": "Enhanced Agent Evaluation MLflow",
@@ -2359,6 +2586,7 @@
   },
   {
     "published_date": "2026-10-01",
+    "filed_date": "2026-12-10",
     "org": "Shopify",
     "doc_type": "Research",
     "tab_title": "ShopGym Sandboxes Shopping Agents",
@@ -2371,6 +2599,7 @@
   },
   {
     "published_date": "2026-10-01",
+    "filed_date": "2026-12-10",
     "org": "Others/Pi",
     "doc_type": "Engineering",
     "tab_title": "Pi Durable",
@@ -2380,6 +2609,7 @@
   },
   {
     "published_date": "2026-09-30",
+    "filed_date": "2026-12-10",
     "org": "Others/Cloudflare",
     "doc_type": "Engineering",
     "tab_title": "Containers Rebuilt Agent Sandboxes",
@@ -2392,6 +2622,7 @@
   },
   {
     "published_date": "2026-09-30",
+    "filed_date": "2026-12-10",
     "org": "Stripe",
     "doc_type": "Engineering",
     "tab_title": "Payment Method Factory Agent Orchestration",
@@ -2404,6 +2635,7 @@
   },
   {
     "published_date": "2026-09-30",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research Paper",
     "tab_title": "Worse Together: Multi-User Agents",
@@ -2413,6 +2645,7 @@
   },
   {
     "published_date": "2026-09-29",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Marketing",
     "tab_title": "Safety Security Privacy into Dots",
@@ -2425,6 +2658,7 @@
   },
   {
     "published_date": "2026-09-29",
+    "filed_date": "2026-12-10",
     "org": "Others/Cloudflare",
     "doc_type": "Research",
     "tab_title": "Adaptive Application Security AI Era",
@@ -2437,6 +2671,7 @@
   },
   {
     "published_date": "2026-09-29",
+    "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Research Paper",
     "tab_title": "Meta-Reasoning Agentic Inference",
@@ -2446,6 +2681,7 @@
   },
   {
     "published_date": "2026-09-28",
+    "filed_date": "2026-12-10",
     "org": "SpaceX",
     "doc_type": "Marketing",
     "tab_title": "Team Bots Shared AI Teammates",
@@ -2458,6 +2694,7 @@
   },
   {
     "published_date": "2026-09-26",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenCode",
     "doc_type": "Research Paper",
     "tab_title": "Beyond the Model: Harness Effects",
@@ -2467,6 +2704,7 @@
   },
   {
     "published_date": "2026-09-23",
+    "filed_date": "2026-12-10",
     "org": "Cursor",
     "doc_type": "Marketing",
     "tab_title": "Improved Token Efficiency Longer Runs",
@@ -2479,6 +2717,7 @@
   },
   {
     "published_date": "2026-09-23",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Research Paper",
     "tab_title": "CAVEAT Incentive-Misaligned Agents",
@@ -2488,6 +2727,7 @@
   },
   {
     "published_date": "2026-09-22",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenClaw",
     "doc_type": "Marketing",
     "tab_title": "Decision Models in OpenClaw",
@@ -2500,6 +2740,7 @@
   },
   {
     "published_date": "2026-09-22",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Research Paper",
     "tab_title": "Agensh: 1,024 Agents",
@@ -2509,6 +2750,7 @@
   },
   {
     "published_date": "2026-09-21",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenClaw",
     "doc_type": "Research",
     "tab_title": "Security Audit Patch the Planet",
@@ -2521,6 +2763,7 @@
   },
   {
     "published_date": "2026-09-21",
+    "filed_date": "2026-12-10",
     "org": "SpaceX",
     "doc_type": "Research",
     "tab_title": "Model Card Grok 4.7",
@@ -2533,6 +2776,7 @@
   },
   {
     "published_date": "2026-09-18",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenClaw",
     "doc_type": "Engineering",
     "tab_title": "Shipping Updates That Don't Break",
@@ -2545,6 +2789,7 @@
   },
   {
     "published_date": "2026-09-17",
+    "filed_date": "2026-12-11",
     "org": "Harvey",
     "doc_type": "Research",
     "tab_title": "Augmenting Human Preference in Complex Domains: Lawyer Disagreement, Generative Reward Models",
@@ -2554,6 +2799,7 @@
   },
   {
     "published_date": "2026-09-16",
+    "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Engineering",
     "tab_title": "Optimizing Agent System Prompts",
@@ -2566,6 +2812,7 @@
   },
   {
     "published_date": "2026-09-16",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Engineering",
     "tab_title": "Distributed Skills over MCP",
@@ -2578,6 +2825,7 @@
   },
   {
     "published_date": "2026-09-16",
+    "filed_date": "2026-12-10",
     "org": "SpaceX",
     "doc_type": "Marketing",
     "tab_title": "Memory in Grok Build",
@@ -2590,6 +2838,7 @@
   },
   {
     "published_date": "2026-09-15",
+    "filed_date": "2026-12-10",
     "org": "Others/Hermes",
     "doc_type": "Research",
     "tab_title": "Refactoring Hermes with 1,393 Agents",
@@ -2599,6 +2848,7 @@
   },
   {
     "published_date": "2026-09-14",
+    "filed_date": "2026-12-10",
     "org": "Stripe",
     "doc_type": "Marketing",
     "tab_title": "Harbor AI-Assisted Prototyping Tool",
@@ -2611,6 +2861,7 @@
   },
   {
     "published_date": "2026-09-10",
+    "filed_date": "2026-12-10",
     "org": "Cognition",
     "doc_type": "Research",
     "tab_title": "SWE-2 Pushing the Pareto Frontier",
@@ -2623,6 +2874,7 @@
   },
   {
     "published_date": "2026-09-10",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Marketing",
     "tab_title": "Introducing the Agents API",
@@ -2635,6 +2887,7 @@
   },
   {
     "published_date": "2026-09-10",
+    "filed_date": "2026-12-10",
     "org": "Others/Pi",
     "doc_type": "Research",
     "tab_title": "Measuring the Sloppiness of Code",
@@ -2644,6 +2897,7 @@
   },
   {
     "published_date": "2026-09-09",
+    "filed_date": "2026-12-10",
     "org": "Decagon",
     "doc_type": "Research",
     "tab_title": "DuetBench-2 Agent Self-Improvement",
@@ -2656,6 +2910,7 @@
   },
   {
     "published_date": "2026-09-09",
+    "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Research",
     "tab_title": "Q2D-Web Retrievers at Scale",
@@ -2668,6 +2923,7 @@
   },
   {
     "published_date": "2026-09-09",
+    "filed_date": "2026-12-10",
     "org": "Ramp",
     "doc_type": "Engineering",
     "tab_title": "How we built OCA, our AI on-call assistant",
@@ -2680,6 +2936,7 @@
   },
   {
     "published_date": "2026-09-08",
+    "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Engineering",
     "tab_title": "How We Built Safety Into Muse",
@@ -2692,6 +2949,7 @@
   },
   {
     "published_date": "2026-09-08",
+    "filed_date": "2026-12-11",
     "org": "Harvey",
     "doc_type": "Research",
     "tab_title": "Post-Training RLM Agents for End-to-End M&A Diligence: 23.3% to 62.4% Pass Rate",
@@ -2701,6 +2959,7 @@
   },
   {
     "published_date": "2026-09-04",
+    "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Marketing",
     "tab_title": "Lifecycle Policies for AgentCore Memory",
@@ -2713,6 +2972,7 @@
   },
   {
     "published_date": "2026-09-04",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Marketing",
     "tab_title": "Native Memory with Cosmos DB",
@@ -2725,6 +2985,7 @@
   },
   {
     "published_date": "2026-09-03",
+    "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Marketing",
     "tab_title": "Introducing READY Deploy an AI Agent",
@@ -2737,6 +2998,7 @@
   },
   {
     "published_date": "2026-09-03",
+    "filed_date": "2026-12-10",
     "org": "SpaceX",
     "doc_type": "Engineering",
     "tab_title": "Designing Grok Bot Persistent Agents",
@@ -2749,6 +3011,7 @@
   },
   {
     "published_date": "2026-09-02",
+    "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Engineering",
     "tab_title": "Who Grades the Graders Verifier Design",
@@ -2761,6 +3024,7 @@
   },
   {
     "published_date": "2026-09-02",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Research Paper",
     "tab_title": "Neuro-Symbolic Verification Instruction Following",
@@ -2773,6 +3037,7 @@
   },
   {
     "published_date": "2026-08-28",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Automated Researchers Mitigate Alignment",
@@ -2785,6 +3050,7 @@
   },
   {
     "published_date": "2026-08-28",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research Paper",
     "tab_title": "Automated Alignment Researchers",
@@ -2794,6 +3060,7 @@
   },
   {
     "published_date": "2026-08-27",
+    "filed_date": "2026-12-10",
     "org": "Thinking Machines",
     "doc_type": "Research",
     "tab_title": "Task Expertise RL Text-to-SQL",
@@ -2806,6 +3073,7 @@
   },
   {
     "published_date": "2026-08-26",
+    "filed_date": "2026-12-10",
     "org": "DeepSeek",
     "doc_type": "Research Paper",
     "tab_title": "Spatiotemporal Composability Cordis",
@@ -2818,6 +3086,7 @@
   },
   {
     "published_date": "2026-08-25",
+    "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Marketing",
     "tab_title": "A Local-First Agent",
@@ -2830,6 +3099,7 @@
   },
   {
     "published_date": "2026-08-25",
+    "filed_date": "2026-12-10",
     "org": "Others/Pi",
     "doc_type": "Research Paper",
     "tab_title": "Harness Architectural Convergence",
@@ -2839,6 +3109,7 @@
   },
   {
     "published_date": "2026-08-21",
+    "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Research",
     "tab_title": "SOP-Bench Business Procedures",
@@ -2851,6 +3122,7 @@
   },
   {
     "published_date": "2026-08-20",
+    "filed_date": "2026-12-10",
     "org": "Palantir",
     "doc_type": "Marketing",
     "tab_title": "Securing Software at Speed of AI",
@@ -2863,6 +3135,7 @@
   },
   {
     "published_date": "2026-08-20",
+    "filed_date": "2026-12-11",
     "org": "Harvey",
     "doc_type": "Research",
     "tab_title": "Harvey Tenet Research Preview: Post-Training Inside the Harness, 2x LAB Tasks",
@@ -2872,6 +3145,7 @@
   },
   {
     "published_date": "2026-08-19",
+    "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Marketing",
     "tab_title": "Brain Agentic Memory Wiki",
@@ -2884,6 +3158,7 @@
   },
   {
     "published_date": "2026-08-19",
+    "filed_date": "2026-12-10",
     "org": "Shopify",
     "doc_type": "Research",
     "tab_title": "Gisting Compressing Agent Context",
@@ -2896,6 +3171,7 @@
   },
   {
     "published_date": "2026-08-17",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Research Paper",
     "tab_title": "Neurosymbolic Embodied Agents",
@@ -2905,6 +3181,7 @@
   },
   {
     "published_date": "2026-08-17",
+    "filed_date": "2026-12-11",
     "org": "Others/BMO",
     "doc_type": "Research Paper",
     "tab_title": "LAVA: Logic-Aware Validation for Financial Document Auditing (BMO)",
@@ -2914,6 +3191,7 @@
   },
   {
     "published_date": "2026-08-14",
+    "filed_date": "2026-12-10",
     "org": "Others/Cloudflare",
     "doc_type": "Research",
     "tab_title": "Detect MCP Traffic Secure It",
@@ -2926,6 +3204,7 @@
   },
   {
     "published_date": "2026-08-14",
+    "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Research Paper",
     "tab_title": "WANDR Wide and Deep Research",
@@ -2935,6 +3214,7 @@
   },
   {
     "published_date": "2026-08-13",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Patterns in Multiagent Systems",
@@ -2947,6 +3227,7 @@
   },
   {
     "published_date": "2026-08-13",
+    "filed_date": "2026-12-10",
     "org": "DeepSeek",
     "doc_type": "Engineering",
     "tab_title": "DeepSeek Harness Everything Is Plugin",
@@ -2959,6 +3240,7 @@
   },
   {
     "published_date": "2026-08-13",
+    "filed_date": "2026-12-10",
     "org": "Others/Pi",
     "doc_type": "Engineering",
     "tab_title": "How Compaction Works in Pi",
@@ -2968,6 +3250,7 @@
   },
   {
     "published_date": "2026-08-12",
+    "filed_date": "2026-12-10",
     "org": "SpaceX",
     "doc_type": "Research",
     "tab_title": "Model Card Grok 4.6",
@@ -2980,6 +3263,7 @@
   },
   {
     "published_date": "2026-08-10",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Research Paper",
     "tab_title": "MESA Agent Memory Selection",
@@ -2989,6 +3273,7 @@
   },
   {
     "published_date": "2026-08-09",
+    "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Research Paper",
     "tab_title": "OmnilingualGAIA2 Multilingual Gap",
@@ -2998,6 +3283,7 @@
   },
   {
     "published_date": "2026-08-06",
+    "filed_date": "2026-12-10",
     "org": "Others/Cloudflare",
     "doc_type": "Engineering",
     "tab_title": "Next Generation of MCP",
@@ -3010,6 +3296,7 @@
   },
   {
     "published_date": "2026-08-06",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Marketing",
     "tab_title": "Neuro-Symbolic AI Summer School 2026",
@@ -3022,6 +3309,7 @@
   },
   {
     "published_date": "2026-08-05",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Engineering",
     "tab_title": "MCP Stateless Updates",
@@ -3034,6 +3322,7 @@
   },
   {
     "published_date": "2026-08-05",
+    "filed_date": "2026-12-10",
     "org": "Shopify",
     "doc_type": "Research",
     "tab_title": "Sidekick Continual Learning Loop",
@@ -3046,6 +3335,7 @@
   },
   {
     "published_date": "2026-08-04",
+    "filed_date": "2026-12-10",
     "org": "Others/Pi",
     "doc_type": "Research",
     "tab_title": "Pi, Minimal and Performant",
@@ -3055,6 +3345,7 @@
   },
   {
     "published_date": "2026-08-03",
+    "filed_date": "2026-12-10",
     "org": "Others/Cloudflare",
     "doc_type": "Marketing",
     "tab_title": "Agent Needs a Computer",
@@ -3067,6 +3358,7 @@
   },
   {
     "published_date": "2026-08-03",
+    "filed_date": "2026-12-10",
     "org": "Others/DSPy",
     "doc_type": "Marketing",
     "tab_title": "DSPy 3.3.0: Flex Optimizes Program Structure",
@@ -3076,6 +3368,7 @@
   },
   {
     "published_date": "2026-08-01",
+    "filed_date": "2026-12-10",
     "org": "Palantir",
     "doc_type": "Marketing",
     "tab_title": "Introducing AIP Evolve",
@@ -3088,6 +3381,7 @@
   },
   {
     "published_date": "2026-07-31",
+    "filed_date": "2026-12-10",
     "org": "Thinking Machines",
     "doc_type": "Research",
     "tab_title": "A Safe Path to Open Weights",
@@ -3100,6 +3394,7 @@
   },
   {
     "published_date": "2026-07-30",
+    "filed_date": "2026-12-10",
     "org": "Others/Pi",
     "doc_type": "Research",
     "tab_title": "The Session You Cannot Take With You",
@@ -3109,6 +3404,7 @@
   },
   {
     "published_date": "2026-07-29",
+    "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Research",
     "tab_title": "PatientAgentBench Health Agents",
@@ -3121,6 +3417,7 @@
   },
   {
     "published_date": "2026-07-29",
+    "filed_date": "2026-12-10",
     "org": "Others/Langchain",
     "doc_type": "Marketing",
     "tab_title": "Deep Agents v0.7",
@@ -3133,6 +3430,7 @@
   },
   {
     "published_date": "2026-07-29",
+    "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Research",
     "tab_title": "Securing Agents with Numbat",
@@ -3145,6 +3443,7 @@
   },
   {
     "published_date": "2026-07-29",
+    "filed_date": "2026-12-10",
     "org": "Shopify",
     "doc_type": "Engineering",
     "tab_title": "Agentic Harness That Outlasts Model",
@@ -3157,6 +3456,7 @@
   },
   {
     "published_date": "2026-07-23",
+    "filed_date": "2026-12-10",
     "org": "Others/Langchain",
     "doc_type": "Research",
     "tab_title": "How We Benchmark Deep Agents",
@@ -3169,6 +3469,7 @@
   },
   {
     "published_date": "2026-07-23",
+    "filed_date": "2026-12-10",
     "org": "SpaceX",
     "doc_type": "Marketing",
     "tab_title": "Workflows in Grok Build",
@@ -3181,6 +3482,7 @@
   },
   {
     "published_date": "2026-07-22",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenHands",
     "doc_type": "Engineering",
     "tab_title": "Agent Sandboxing: What OpenAI Got Wrong",
@@ -3190,6 +3492,7 @@
   },
   {
     "published_date": "2026-07-22",
+    "filed_date": "2026-12-10",
     "org": "Others/Pi",
     "doc_type": "Engineering",
     "tab_title": "Prompt Caching In Agents",
@@ -3199,6 +3502,7 @@
   },
   {
     "published_date": "2026-07-20",
+    "filed_date": "2026-12-11",
     "org": "Others/Addy Osmani",
     "doc_type": "Research",
     "tab_title": "Software Factories, Light and Dark: Autonomy Is Earned by Verification",
@@ -3208,6 +3512,7 @@
   },
   {
     "published_date": "2026-07-15",
+    "filed_date": "2026-12-10",
     "org": "SpaceX",
     "doc_type": "Marketing",
     "tab_title": "Grok Build Open Source",
@@ -3220,6 +3525,7 @@
   },
   {
     "published_date": "2026-07-14",
+    "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Research",
     "tab_title": "WANDR Benchmark Research Agents",
@@ -3232,6 +3538,7 @@
   },
   {
     "published_date": "2026-07-14",
+    "filed_date": "2026-12-10",
     "org": "SpaceX",
     "doc_type": "Research",
     "tab_title": "Model Card Grok 4.5",
@@ -3244,6 +3551,7 @@
   },
   {
     "published_date": "2026-07-09",
+    "filed_date": "2026-12-10",
     "org": "Decagon",
     "doc_type": "Marketing",
     "tab_title": "Air-Gapped AI Deployment Requires",
@@ -3256,6 +3564,7 @@
   },
   {
     "published_date": "2026-07-09",
+    "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Marketing",
     "tab_title": "Muse Spark 1.1",
@@ -3268,6 +3577,7 @@
   },
   {
     "published_date": "2026-07-08",
+    "filed_date": "2026-12-10",
     "org": "Cognition",
     "doc_type": "Research",
     "tab_title": "SWE-1.7 Frontier Intelligence Fraction Cost",
@@ -3280,6 +3590,7 @@
   },
   {
     "published_date": "2026-07-08",
+    "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Research",
     "tab_title": "MCP vs CLI Tool Interface",
@@ -3292,6 +3603,7 @@
   },
   {
     "published_date": "2026-07-07",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
     "tab_title": "Managed Agents in Gemini API",
@@ -3304,6 +3616,7 @@
   },
   {
     "published_date": "2026-07-07",
+    "filed_date": "2026-12-10",
     "org": "Others/Langchain",
     "doc_type": "Research",
     "tab_title": "Improving Agents Is a Data Mining Problem",
@@ -3316,6 +3629,7 @@
   },
   {
     "published_date": "2026-07-04",
+    "filed_date": "2026-12-10",
     "org": "Others/Pi",
     "doc_type": "Research",
     "tab_title": "Better Models: Worse Tools",
@@ -3325,6 +3639,7 @@
   },
   {
     "published_date": "2026-07-01",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Engineering",
     "tab_title": "Why We Built ADK 2.0",
@@ -3337,6 +3652,7 @@
   },
   {
     "published_date": "2026-07-01",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Marketing",
     "tab_title": "Solvers and LLMs ESSAI 2026 Tutorial",
@@ -3349,6 +3665,7 @@
   },
   {
     "published_date": "2026-07-01",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Research Paper",
     "tab_title": "GLARE Neuro-Symbolic Reward Shaping",
@@ -3361,6 +3678,7 @@
   },
   {
     "published_date": "2026-07-01",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Research",
     "tab_title": "Logic Meets Learning ESSAI 2026",
@@ -3373,6 +3691,7 @@
   },
   {
     "published_date": "2026-07-01",
+    "filed_date": "2026-12-10",
     "org": "Palantir",
     "doc_type": "Marketing",
     "tab_title": "Build Configure Ship Pro-Code Agents",
@@ -3385,6 +3704,7 @@
   },
   {
     "published_date": "2026-06-30",
+    "filed_date": "2026-12-10",
     "org": "SpaceX",
     "doc_type": "Research",
     "tab_title": "Frontier AI Framework",
@@ -3397,6 +3717,7 @@
   },
   {
     "published_date": "2026-06-30",
+    "filed_date": "2026-12-10",
     "org": "Thinking Machines",
     "doc_type": "Research",
     "tab_title": "Replicate Expert Judgment Financial Tasks",
@@ -3409,6 +3730,7 @@
   },
   {
     "published_date": "2026-06-30",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
     "tab_title": "Announcing ADK Go 2.0",
@@ -3421,6 +3743,7 @@
   },
   {
     "published_date": "2026-06-29",
+    "filed_date": "2026-12-10",
     "org": "Cognition",
     "doc_type": "Marketing",
     "tab_title": "Devin Fusion Multi-Model Harness",
@@ -3433,6 +3756,7 @@
   },
   {
     "published_date": "2026-06-29",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenClaw",
     "doc_type": "Research Paper",
     "tab_title": "Claw-like Agent Security Systems",
@@ -3442,6 +3766,7 @@
   },
   {
     "published_date": "2026-06-26",
+    "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Research Paper",
     "tab_title": "TUA-Bench Terminal-Use Agents",
@@ -3451,6 +3776,7 @@
   },
   {
     "published_date": "2026-06-25",
+    "filed_date": "2026-12-10",
     "org": "Cursor",
     "doc_type": "Research",
     "tab_title": "Reward Hacking Coding Benchmarks",
@@ -3463,6 +3789,7 @@
   },
   {
     "published_date": "2026-06-25",
+    "filed_date": "2026-12-10",
     "org": "Others/Vercel",
     "doc_type": "Marketing",
     "tab_title": "AI SDK 7 Is Now Available",
@@ -3475,6 +3802,7 @@
   },
   {
     "published_date": "2026-06-25",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Marketing",
     "tab_title": "How Agents Are Transforming Work",
@@ -3487,6 +3815,7 @@
   },
   {
     "published_date": "2026-06-25",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research Paper",
     "tab_title": "Shift to Agentic AI: Codex Evidence",
@@ -3496,6 +3825,7 @@
   },
   {
     "published_date": "2026-06-22",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Research",
     "tab_title": "ScaDS Summer School Neuro Symbolic 2026",
@@ -3508,6 +3838,7 @@
   },
   {
     "published_date": "2026-06-18",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
     "tab_title": "A2A Collaborative Agents",
@@ -3520,6 +3851,7 @@
   },
   {
     "published_date": "2026-06-18",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Research",
     "tab_title": "Securing the Future of AI Agents",
@@ -3532,6 +3864,7 @@
   },
   {
     "published_date": "2026-06-17",
+    "filed_date": "2026-12-11",
     "org": "Others/Columbia-Tidalwave",
     "doc_type": "Research Paper",
     "tab_title": "MortarBench: Evaluating Mortgage Loan Origination Agents (Columbia, Tidalwave — not Harvey)",
@@ -3541,6 +3874,7 @@
   },
   {
     "published_date": "2026-06-16",
+    "filed_date": "2026-12-10",
     "org": "Databricks",
     "doc_type": "Marketing",
     "tab_title": "Agent Bricks Data AI Summit 2026",
@@ -3553,6 +3887,7 @@
   },
   {
     "published_date": "2026-06-16",
+    "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Engineering",
     "tab_title": "Insights Generator Failure Analysis",
@@ -3565,6 +3900,7 @@
   },
   {
     "published_date": "2026-06-15",
+    "filed_date": "2026-12-10",
     "org": "Shopify",
     "doc_type": "Research",
     "tab_title": "Teaching Sidekick to Say No",
@@ -3577,6 +3913,7 @@
   },
   {
     "published_date": "2026-06-11",
+    "filed_date": "2026-12-10",
     "org": "Cursor",
     "doc_type": "Engineering",
     "tab_title": "Governing Agent Autonomy Auto-Review",
@@ -3589,6 +3926,7 @@
   },
   {
     "published_date": "2026-06-08",
+    "filed_date": "2026-12-10",
     "org": "Cognition",
     "doc_type": "Research",
     "tab_title": "FrontierCode Mergeability Benchmark",
@@ -3601,6 +3939,7 @@
   },
   {
     "published_date": "2026-06-05",
+    "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Research Paper",
     "tab_title": "Agents Reshape Knowledge Work",
@@ -3610,6 +3949,7 @@
   },
   {
     "published_date": "2026-06-03",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Marketing",
     "tab_title": "Agent Framework at BUILD 2026",
@@ -3622,6 +3962,7 @@
   },
   {
     "published_date": "2026-06-03",
+    "filed_date": "2026-12-10",
     "org": "Ramp",
     "doc_type": "Research",
     "tab_title": "Stack Benchmarking",
@@ -3634,6 +3975,7 @@
   },
   {
     "published_date": "2026-06-02",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Marketing",
     "tab_title": "Open Evals and Control Standard",
@@ -3646,6 +3988,7 @@
   },
   {
     "published_date": "2026-06-01",
+    "filed_date": "2026-12-10",
     "org": "Palantir",
     "doc_type": "Marketing",
     "tab_title": "Palantir MCP Tool Search",
@@ -3658,6 +4001,7 @@
   },
   {
     "published_date": "2026-06-01",
+    "filed_date": "2026-12-10",
     "org": "Palantir",
     "doc_type": "Research",
     "tab_title": "Governing AI Agents White Paper",
@@ -3670,6 +4014,7 @@
   },
   {
     "published_date": "2026-06-01",
+    "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Research",
     "tab_title": "Search as Code Generation",
@@ -3682,6 +4027,7 @@
   },
   {
     "published_date": "2026-05-29",
+    "filed_date": "2026-12-10",
     "org": "Cognition",
     "doc_type": "Engineering",
     "tab_title": "Verifying Agentic Development at Scale",
@@ -3694,6 +4040,7 @@
   },
   {
     "published_date": "2026-05-28",
+    "filed_date": "2026-12-10",
     "org": "Shopify",
     "doc_type": "Marketing",
     "tab_title": "Under the River Aquifer Platform",
@@ -3706,6 +4053,7 @@
   },
   {
     "published_date": "2026-05-27",
+    "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Research Paper",
     "tab_title": "EvoMAS Evolutionary Multi-Agent",
@@ -3718,6 +4066,7 @@
   },
   {
     "published_date": "2026-05-27",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Marketing",
     "tab_title": "Self-Improving Tax Agents with Codex",
@@ -3730,6 +4079,7 @@
   },
   {
     "published_date": "2026-05-25",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "How We Contain Claude",
@@ -3742,6 +4092,7 @@
   },
   {
     "published_date": "2026-05-24",
+    "filed_date": "2026-12-11",
     "org": "Harvey",
     "doc_type": "Research Paper",
     "tab_title": "JudgmentBench: Pairwise Preference Beats Rubrics for Expert Quality (Stanford, Snorkel, Harvey)",
@@ -3751,6 +4102,7 @@
   },
   {
     "published_date": "2026-05-22",
+    "filed_date": "2026-12-10",
     "org": "Others/Hermes",
     "doc_type": "Engineering",
     "tab_title": "Iron-Proxy Credential Firewall for Sandboxes",
@@ -3760,6 +4112,7 @@
   },
   {
     "published_date": "2026-05-21",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Research",
     "tab_title": "MagenticLite Small Models",
@@ -3772,6 +4125,7 @@
   },
   {
     "published_date": "2026-05-21",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Research Paper",
     "tab_title": "Formal Proof Search Agent",
@@ -3781,6 +4135,7 @@
   },
   {
     "published_date": "2026-05-21",
+    "filed_date": "2026-12-10",
     "org": "Databricks",
     "doc_type": "Research Paper",
     "tab_title": "More Skills, Worse Agents",
@@ -3790,6 +4145,7 @@
   },
   {
     "published_date": "2026-05-19",
+    "filed_date": "2026-12-10",
     "org": "Others/DSPy",
     "doc_type": "Research Paper",
     "tab_title": "optimize_anything: Universal Text API",
@@ -3799,6 +4155,7 @@
   },
   {
     "published_date": "2026-05-18",
+    "filed_date": "2026-12-10",
     "org": "Others/Cloudflare",
     "doc_type": "Research",
     "tab_title": "Project Glasswing Mythos",
@@ -3811,6 +4168,7 @@
   },
   {
     "published_date": "2026-05-18",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenClaw",
     "doc_type": "Research Paper",
     "tab_title": "Remembering More, Risking More",
@@ -3820,6 +4178,7 @@
   },
   {
     "published_date": "2026-05-17",
+    "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Research Paper",
     "tab_title": "ASPI Clarification Injection",
@@ -3829,6 +4188,7 @@
   },
   {
     "published_date": "2026-05-15",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenClaw",
     "doc_type": "Research",
     "tab_title": "Where OpenClaw Security Is Heading",
@@ -3841,6 +4201,7 @@
   },
   {
     "published_date": "2026-05-15",
+    "filed_date": "2026-12-10",
     "org": "Shopify",
     "doc_type": "Research Paper",
     "tab_title": "ShopGym E-Commerce Web Agents",
@@ -3850,6 +4211,7 @@
   },
   {
     "published_date": "2026-05-14",
+    "filed_date": "2026-12-10",
     "org": "Others/Hermes",
     "doc_type": "Research",
     "tab_title": "Model Neuroscience: Neuron Attribution",
@@ -3859,6 +4221,7 @@
   },
   {
     "published_date": "2026-05-13",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Engineering",
     "tab_title": "Building Codex Windows Sandbox",
@@ -3871,6 +4234,7 @@
   },
   {
     "published_date": "2026-05-13",
+    "filed_date": "2026-12-10",
     "org": "Others/Langchain",
     "doc_type": "Marketing",
     "tab_title": "We Built SmithDB Data Layer Observability",
@@ -3883,6 +4247,7 @@
   },
   {
     "published_date": "2026-05-12",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Engineering",
     "tab_title": "Long-Running Agents Pause Resume ADK",
@@ -3895,6 +4260,7 @@
   },
   {
     "published_date": "2026-05-11",
+    "filed_date": "2026-12-10",
     "org": "Thinking Machines",
     "doc_type": "Marketing",
     "tab_title": "Interaction Models Human-AI Collaboration",
@@ -3907,6 +4273,7 @@
   },
   {
     "published_date": "2026-05-08",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Engineering",
     "tab_title": "Running Codex Safely at OpenAI",
@@ -3919,6 +4286,7 @@
   },
   {
     "published_date": "2026-05-08",
+    "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Research Paper",
     "tab_title": "SWE Atlas Coding Agents",
@@ -3928,6 +4296,7 @@
   },
   {
     "published_date": "2026-05-07",
+    "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Research Paper",
     "tab_title": "Computer Use Statistical Precipice",
@@ -3937,6 +4306,7 @@
   },
   {
     "published_date": "2026-05-02",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Research Paper",
     "tab_title": "Lifting Traces to Logic NSI",
@@ -3946,6 +4316,7 @@
   },
   {
     "published_date": "2026-04-30",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "Auto-Review of Agent Actions",
@@ -3958,6 +4329,7 @@
   },
   {
     "published_date": "2026-04-27",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Engineering",
     "tab_title": "Symphony: Codex Orchestration Spec",
@@ -3970,6 +4342,7 @@
   },
   {
     "published_date": "2026-04-27",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenHands",
     "doc_type": "Research",
     "tab_title": "Effective Strategies for Async SE Agents",
@@ -3979,6 +4352,7 @@
   },
   {
     "published_date": "2026-04-23",
+    "filed_date": "2026-12-10",
     "org": "Cognition",
     "doc_type": "Engineering",
     "tab_title": "What We Learned Building Cloud Agents",
@@ -3991,6 +4365,7 @@
   },
   {
     "published_date": "2026-04-22",
+    "filed_date": "2026-12-10",
     "org": "Cognition",
     "doc_type": "Research",
     "tab_title": "Multi-Agents What's Actually Working",
@@ -4003,6 +4378,7 @@
   },
   {
     "published_date": "2026-04-21",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Engineering",
     "tab_title": "Production-Ready AI Agents 5 Lessons",
@@ -4015,6 +4391,7 @@
   },
   {
     "published_date": "2026-04-21",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Research",
     "tab_title": "ReasoningBank Agents Learn Experience",
@@ -4027,6 +4404,7 @@
   },
   {
     "published_date": "2026-04-21",
+    "filed_date": "2026-12-10",
     "org": "Ramp",
     "doc_type": "Research",
     "tab_title": "Coding agents ignore their own budgets",
@@ -4039,6 +4417,7 @@
   },
   {
     "published_date": "2026-04-17",
+    "filed_date": "2026-12-10",
     "org": "Others/Cloudflare",
     "doc_type": "Research",
     "tab_title": "Agents That Remember Agent Memory",
@@ -4051,6 +4430,7 @@
   },
   {
     "published_date": "2026-04-16",
+    "filed_date": "2026-12-10",
     "org": "Others/Vercel",
     "doc_type": "Marketing",
     "tab_title": "New Programming Model Durable Execution",
@@ -4063,6 +4443,7 @@
   },
   {
     "published_date": "2026-04-15",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Marketing",
     "tab_title": "Next Evolution of the Agents SDK",
@@ -4075,6 +4456,7 @@
   },
   {
     "published_date": "2026-04-14",
+    "filed_date": "2026-12-10",
     "org": "Cursor",
     "doc_type": "Research",
     "tab_title": "Multi-Agent GPU Kernels 38% Speedup",
@@ -4087,6 +4469,7 @@
   },
   {
     "published_date": "2026-04-14",
+    "filed_date": "2026-12-10",
     "org": "Decagon",
     "doc_type": "Engineering",
     "tab_title": "Why MCP Alone Is Not Enough",
@@ -4099,6 +4482,7 @@
   },
   {
     "published_date": "2026-04-11",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research Paper",
     "tab_title": "AI Organizations Less Aligned",
@@ -4108,6 +4492,7 @@
   },
   {
     "published_date": "2026-04-10",
+    "filed_date": "2026-12-10",
     "org": "Ramp",
     "doc_type": "Research",
     "tab_title": "Latent Briefing KV Cache Compaction",
@@ -4120,6 +4505,7 @@
   },
   {
     "published_date": "2026-04-09",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Trustworthy Agents in Practice",
@@ -4132,6 +4518,7 @@
   },
   {
     "published_date": "2026-04-09",
+    "filed_date": "2026-12-10",
     "org": "Others/Vercel",
     "doc_type": "Marketing",
     "tab_title": "Agentic Infrastructure",
@@ -4144,6 +4531,7 @@
   },
   {
     "published_date": "2026-04-08",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Managed Agents",
@@ -4156,6 +4544,7 @@
   },
   {
     "published_date": "2026-04-07",
+    "filed_date": "2026-12-10",
     "org": "SpaceX",
     "doc_type": "Research",
     "tab_title": "Grok 4.20 System Card",
@@ -4168,6 +4557,7 @@
   },
   {
     "published_date": "2026-04-06",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenClaw",
     "doc_type": "Research Paper",
     "tab_title": "Your Agent, Their Asset: OpenClaw",
@@ -4177,6 +4567,7 @@
   },
   {
     "published_date": "2026-04-01",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Research Paper",
     "tab_title": "Ontology-Constrained Neural Reasoning FAOS",
@@ -4189,6 +4580,7 @@
   },
   {
     "published_date": "2026-03-28",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Research Paper",
     "tab_title": "AI Agent Traps",
@@ -4201,6 +4593,7 @@
   },
   {
     "published_date": "2026-03-25",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Engineering",
     "tab_title": "How We Built Claude Code Auto Mode",
@@ -4213,6 +4606,7 @@
   },
   {
     "published_date": "2026-03-25",
+    "filed_date": "2026-12-10",
     "org": "Decagon",
     "doc_type": "Research",
     "tab_title": "Why Off-Policy Training Is Not Enough",
@@ -4225,6 +4619,7 @@
   },
   {
     "published_date": "2026-03-24",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Harness Design Long-Running Apps",
@@ -4237,6 +4632,7 @@
   },
   {
     "published_date": "2026-03-23",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenHands",
     "doc_type": "Research",
     "tab_title": "EvoClaw: Continuous Software Evolution",
@@ -4246,6 +4642,7 @@
   },
   {
     "published_date": "2026-03-21",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "Training Agents to Self-Report",
@@ -4258,6 +4655,7 @@
   },
   {
     "published_date": "2026-03-21",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Research",
     "tab_title": "Neuro-Symbolic AI for Agent Reasoning",
@@ -4270,6 +4668,7 @@
   },
   {
     "published_date": "2026-03-19",
+    "filed_date": "2026-12-10",
     "org": "Cognition",
     "doc_type": "Marketing",
     "tab_title": "Devin Can Now Manage Devins",
@@ -4282,6 +4681,7 @@
   },
   {
     "published_date": "2026-03-19",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "Monitoring Internal Coding Agents",
@@ -4294,6 +4694,7 @@
   },
   {
     "published_date": "2026-03-11",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "Designing Agents to Resist Injection",
@@ -4306,6 +4707,7 @@
   },
   {
     "published_date": "2026-03-10",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "Improving Instruction Hierarchy",
@@ -4318,6 +4720,7 @@
   },
   {
     "published_date": "2026-03-05",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "Reasoning Models Struggle to Control CoT",
@@ -4330,6 +4733,7 @@
   },
   {
     "published_date": "2026-03-05",
+    "filed_date": "2026-12-10",
     "org": "Databricks",
     "doc_type": "Research Paper",
     "tab_title": "KARL Knowledge Agents RL",
@@ -4339,6 +4743,7 @@
   },
   {
     "published_date": "2026-03-05",
+    "filed_date": "2026-12-10",
     "org": "Others/OpenHands",
     "doc_type": "Research",
     "tab_title": "Learning to Verify AI-Generated Code",
@@ -4348,6 +4753,7 @@
   },
   {
     "published_date": "2026-02-24",
+    "filed_date": "2026-12-10",
     "org": "Cognition",
     "doc_type": "Marketing",
     "tab_title": "Introducing Devin 2.2",
@@ -4360,6 +4766,7 @@
   },
   {
     "published_date": "2026-02-19",
+    "filed_date": "2026-12-10",
     "org": "Stripe",
     "doc_type": "Engineering",
     "tab_title": "Minions Part 2 Blueprints Toolshed",
@@ -4372,6 +4779,7 @@
   },
   {
     "published_date": "2026-02-18",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Measuring AI Agent Autonomy",
@@ -4384,6 +4792,7 @@
   },
   {
     "published_date": "2026-02-14",
+    "filed_date": "2026-12-10",
     "org": "Others/DSPy",
     "doc_type": "Research Paper",
     "tab_title": "GEPA: Reflective Prompt Evolution",
@@ -4393,6 +4802,7 @@
   },
   {
     "published_date": "2026-02-12",
+    "filed_date": "2026-12-10",
     "org": "Cursor",
     "doc_type": "Marketing",
     "tab_title": "Long-Running Agents Research Preview",
@@ -4405,6 +4815,7 @@
   },
   {
     "published_date": "2026-02-12",
+    "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Research Paper",
     "tab_title": "DRACO Deep Research Benchmark",
@@ -4414,6 +4825,7 @@
   },
   {
     "published_date": "2026-02-11",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Engineering",
     "tab_title": "Harness Engineering",
@@ -4426,6 +4838,7 @@
   },
   {
     "published_date": "2026-02-11",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Research Paper",
     "tab_title": "FormalJudge Agentic Oversight",
@@ -4435,6 +4848,7 @@
   },
   {
     "published_date": "2026-02-09",
+    "filed_date": "2026-12-10",
     "org": "Stripe",
     "doc_type": "Engineering",
     "tab_title": "Minions One-Shot Coding Agents",
@@ -4447,6 +4861,7 @@
   },
   {
     "published_date": "2026-02-06",
+    "filed_date": "2026-12-11",
     "org": "Others/StrongDM",
     "doc_type": "Engineering",
     "tab_title": "StrongDM Software Factory: No Human Writes or Reviews Code (date corroborated-only)",
@@ -4456,6 +4871,7 @@
   },
   {
     "published_date": "2026-02-05",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Engineering",
     "tab_title": "Infrastructure Noise in Agentic Evals",
@@ -4468,6 +4884,7 @@
   },
   {
     "published_date": "2026-02-05",
+    "filed_date": "2026-12-10",
     "org": "Cursor",
     "doc_type": "Research",
     "tab_title": "Towards Self-Driving Codebases",
@@ -4480,6 +4897,7 @@
   },
   {
     "published_date": "2026-02-04",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Engineering",
     "tab_title": "Unlocking the Codex Harness",
@@ -4492,6 +4910,7 @@
   },
   {
     "published_date": "2026-02-04",
+    "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Research",
     "tab_title": "DRACO Benchmark",
@@ -4504,6 +4923,7 @@
   },
   {
     "published_date": "2026-02-03",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Research Paper",
     "tab_title": "Ontology-to-Tools Compilation",
@@ -4513,6 +4933,7 @@
   },
   {
     "published_date": "2026-02-01",
+    "filed_date": "2026-12-10",
     "org": "Shopify",
     "doc_type": "Research Paper",
     "tab_title": "SimGym Traffic-Grounded Agents",
@@ -4522,6 +4943,7 @@
   },
   {
     "published_date": "2026-01-29",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Engineering",
     "tab_title": "Inside OpenAI In-House Data Agent",
@@ -4534,6 +4956,7 @@
   },
   {
     "published_date": "2026-01-28",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Research",
     "tab_title": "Science of Scaling Agent Systems",
@@ -4546,6 +4969,7 @@
   },
   {
     "published_date": "2026-01-27",
+    "filed_date": "2026-12-10",
     "org": "Databricks",
     "doc_type": "Marketing",
     "tab_title": "2026 State of AI Agents Report",
@@ -4558,6 +4982,7 @@
   },
   {
     "published_date": "2026-01-27",
+    "filed_date": "2026-12-10",
     "org": "Others/Vercel",
     "doc_type": "Research",
     "tab_title": "AGENTS.md Outperforms Skills in Evals",
@@ -4570,6 +4995,7 @@
   },
   {
     "published_date": "2026-01-23",
+    "filed_date": "2026-12-11",
     "org": "Others/Dan Shapiro",
     "doc_type": "Research",
     "tab_title": "The Five Levels: From Spicy Autocomplete to the Dark Factory",
@@ -4579,6 +5005,7 @@
   },
   {
     "published_date": "2026-01-23",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Engineering",
     "tab_title": "Unrolling the Codex Agent Loop",
@@ -4591,6 +5018,7 @@
   },
   {
     "published_date": "2026-01-21",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Engineering",
     "tab_title": "AI-Resistant Technical Evaluations",
@@ -4603,6 +5031,7 @@
   },
   {
     "published_date": "2026-01-09",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Engineering",
     "tab_title": "Demystifying Evals for AI Agents",
@@ -4615,6 +5044,7 @@
   },
   {
     "published_date": "2026-01-07",
+    "filed_date": "2026-12-10",
     "org": "Others/Vercel",
     "doc_type": "Research",
     "tab_title": "How We Made v0 Effective Coding Agent",
@@ -4627,6 +5057,7 @@
   },
   {
     "published_date": "2026-01-05",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Marketing",
     "tab_title": "Berkeley DataSci 290 Neurosymbolic AI",
@@ -4639,6 +5070,7 @@
   },
   {
     "published_date": "2026-01-01",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Research",
     "tab_title": "PLAN-FM AAAI 2026 Planning LLMs",
@@ -4651,6 +5083,7 @@
   },
   {
     "published_date": "2025-12-31",
+    "filed_date": "2026-12-10",
     "org": "Others/DSPy",
     "doc_type": "Research Paper",
     "tab_title": "Recursive Language Models",
@@ -4660,6 +5093,7 @@
   },
   {
     "published_date": "2025-12-22",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "Hardening Atlas Against Prompt Injection",
@@ -4672,6 +5106,7 @@
   },
   {
     "published_date": "2025-12-22",
+    "filed_date": "2026-12-10",
     "org": "Others/Vercel",
     "doc_type": "Research",
     "tab_title": "We Removed 80% of Our Agent's Tools",
@@ -4684,6 +5119,7 @@
   },
   {
     "published_date": "2025-12-18",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "Evaluating CoT Monitorability",
@@ -4696,6 +5132,7 @@
   },
   {
     "published_date": "2025-12-18",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "Production Evaluations for Misalignment",
@@ -4708,6 +5145,7 @@
   },
   {
     "published_date": "2025-12-04",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Engineering",
     "tab_title": "Context-Aware Multi-Agent Framework",
@@ -4720,6 +5158,7 @@
   },
   {
     "published_date": "2025-12-03",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "How Confessions Keep Models Honest",
@@ -4732,6 +5171,7 @@
   },
   {
     "published_date": "2025-11-26",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Engineering",
     "tab_title": "Effective Harnesses Long-Running Agents",
@@ -4744,6 +5184,7 @@
   },
   {
     "published_date": "2025-11-24",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Marketing",
     "tab_title": "Introducing Advanced Tool Use",
@@ -4756,6 +5197,7 @@
   },
   {
     "published_date": "2025-11-24",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Mitigating Prompt Injections Browser Use",
@@ -4768,6 +5210,7 @@
   },
   {
     "published_date": "2025-11-21",
+    "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Research Paper",
     "tab_title": "Bridging Symbolic Control Neural Reasoning",
@@ -4780,6 +5223,7 @@
   },
   {
     "published_date": "2025-11-18",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
     "tab_title": "Introducing Google Antigravity",
@@ -4792,6 +5236,7 @@
   },
   {
     "published_date": "2025-11-04",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Engineering",
     "tab_title": "Code Execution with MCP",
@@ -4804,6 +5249,7 @@
   },
   {
     "published_date": "2025-10-30",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Engineering",
     "tab_title": "Bidirectional Streaming Multi-Agent",
@@ -4816,6 +5262,7 @@
   },
   {
     "published_date": "2025-10-26",
+    "filed_date": "2026-12-10",
     "org": "Thinking Machines",
     "doc_type": "Engineering",
     "tab_title": "On-Policy Distillation",
@@ -4828,6 +5275,7 @@
   },
   {
     "published_date": "2025-10-20",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Engineering",
     "tab_title": "Claude Code Sandboxing",
@@ -4840,6 +5288,7 @@
   },
   {
     "published_date": "2025-10-16",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Marketing",
     "tab_title": "Equipping Agents with Agent Skills",
@@ -4852,6 +5301,7 @@
   },
   {
     "published_date": "2025-10-07",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
     "tab_title": "Gemini 2.5 Computer Use Model",
@@ -4864,6 +5314,7 @@
   },
   {
     "published_date": "2025-10-06",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Marketing",
     "tab_title": "Introducing AgentKit",
@@ -4876,6 +5327,7 @@
   },
   {
     "published_date": "2025-10-01",
+    "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Marketing",
     "tab_title": "Introducing Microsoft Agent Framework",
@@ -4888,6 +5340,7 @@
   },
   {
     "published_date": "2025-09-29",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Marketing",
     "tab_title": "Building Agents with Claude Agent SDK",
@@ -4900,6 +5353,7 @@
   },
   {
     "published_date": "2025-09-29",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
     "tab_title": "Effective Context Engineering",
@@ -4912,6 +5366,7 @@
   },
   {
     "published_date": "2025-09-26",
+    "filed_date": "2026-12-10",
     "org": "Others/Cloudflare",
     "doc_type": "Research",
     "tab_title": "Code Mode: Better Way to Use MCP",
@@ -4924,6 +5379,7 @@
   },
   {
     "published_date": "2025-09-26",
+    "filed_date": "2026-12-10",
     "org": "Thinking Machines",
     "doc_type": "Research",
     "tab_title": "Modular Manifolds",
@@ -4936,6 +5392,7 @@
   },
   {
     "published_date": "2025-09-17",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "Detecting and Reducing Scheming",
@@ -4948,6 +5405,7 @@
   },
   {
     "published_date": "2025-09-11",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Engineering",
     "tab_title": "Writing Effective Tools for Agents",
@@ -4960,6 +5418,7 @@
   },
   {
     "published_date": "2025-09-10",
+    "filed_date": "2026-12-10",
     "org": "Thinking Machines",
     "doc_type": "Engineering",
     "tab_title": "Defeating Nondeterminism LLM Inference",
@@ -4972,6 +5431,7 @@
   },
   {
     "published_date": "2025-07-16",
+    "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Marketing",
     "tab_title": "Introducing Amazon Bedrock AgentCore",
@@ -4984,6 +5444,7 @@
   },
   {
     "published_date": "2025-07-13",
+    "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Research Paper",
     "tab_title": "Insight Agents",
@@ -4996,6 +5457,7 @@
   },
   {
     "published_date": "2025-06-25",
+    "filed_date": "2026-12-10",
     "org": "Others/Cloudflare",
     "doc_type": "Marketing",
     "tab_title": "Building Agents with Agents SDK",
@@ -5008,6 +5470,7 @@
   },
   {
     "published_date": "2025-06-25",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
     "tab_title": "Introducing Gemini CLI",
@@ -5020,6 +5483,7 @@
   },
   {
     "published_date": "2025-06-13",
+    "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Engineering",
     "tab_title": "Multi-Agent Research System",
@@ -5032,6 +5496,7 @@
   },
   {
     "published_date": "2025-06-13",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Engineering",
     "tab_title": "Mitigating Prompt Injection Attacks",
@@ -5044,6 +5509,7 @@
   },
   {
     "published_date": "2025-05-20",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Research",
     "tab_title": "Advancing Gemini Security Safeguards",
@@ -5056,6 +5522,7 @@
   },
   {
     "published_date": "2025-04-09",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
     "tab_title": "Agent Development Kit (ADK)",
@@ -5068,6 +5535,7 @@
   },
   {
     "published_date": "2025-04-09",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
     "tab_title": "Announcing Agent2Agent Protocol A2A",
@@ -5080,6 +5548,7 @@
   },
   {
     "published_date": "2025-04-02",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Research",
     "tab_title": "Responsible Path to AGI",
@@ -5092,6 +5561,7 @@
   },
   {
     "published_date": "2025-03-11",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Marketing",
     "tab_title": "New Tools for Building Agents",
@@ -5104,6 +5574,7 @@
   },
   {
     "published_date": "2025-03-10",
+    "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "Chain-of-Thought Monitoring",
@@ -5116,6 +5587,7 @@
   },
   {
     "published_date": "2024-01-17",
+    "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Research",
     "tab_title": "AlphaGeometry Olympiad Geometry System",
@@ -5128,6 +5600,7 @@
   },
   {
     "published_date": "",
+    "filed_date": "2026-12-10",
     "org": "Palantir",
     "doc_type": "Marketing",
     "tab_title": "Decision Systems Digital Sovereign Compounding",
@@ -5140,6 +5613,7 @@
   },
   {
     "published_date": "",
+    "filed_date": "2026-12-10",
     "org": "Palantir",
     "doc_type": "Marketing",
     "tab_title": "Institutional Sovereignty Age of AI",
@@ -5152,6 +5626,7 @@
   },
   {
     "published_date": "",
+    "filed_date": "2026-12-10",
     "org": "Palantir",
     "doc_type": "Marketing",
     "tab_title": "Approach to AI Ethics",
@@ -5164,6 +5639,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "2026-12-11",
     "org": "Uber",
     "doc_type": "Engineering",
     "tab_title": "From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber",
@@ -5173,6 +5649,7 @@
   },
   {
     "published_date": "2026-11-23",
+    "filed_date": "2026-12-11",
     "org": "Uber",
     "doc_type": "Engineering",
     "tab_title": "How Uber Evals 1 Million Agent Skill Invocations a Month",
@@ -5182,6 +5659,7 @@
   },
   {
     "published_date": "2026-11-06",
+    "filed_date": "2026-12-11",
     "org": "Uber",
     "doc_type": "Engineering",
     "tab_title": "Securing AI Agents: Lessons From Real-World Deployment",
@@ -5191,6 +5669,7 @@
   },
   {
     "published_date": "2026-10-08",
+    "filed_date": "2026-12-11",
     "org": "Uber",
     "doc_type": "Engineering",
     "tab_title": "Scaling AI in Legal: Building Uber's Redlining Agent",
@@ -5200,6 +5679,7 @@
   },
   {
     "published_date": "2026-10-01",
+    "filed_date": "2026-12-11",
     "org": "Uber",
     "doc_type": "Engineering",
     "tab_title": "Designing MCP Gateway: Uber's MCP Management Platform",
@@ -5209,6 +5689,7 @@
   },
   {
     "published_date": "2026-08-27",
+    "filed_date": "2026-12-11",
     "org": "Uber",
     "doc_type": "Engineering",
     "tab_title": "Running a Software Factory Efficiently at Uber Scale",
@@ -5218,6 +5699,7 @@
   },
   {
     "published_date": "2026-06-16",
+    "filed_date": "2026-12-11",
     "org": "Uber",
     "doc_type": "Engineering",
     "tab_title": "Cart Assistant: Agentic Grocery Shopping on Uber Eats",
@@ -5227,6 +5709,7 @@
   },
   {
     "published_date": "2026-05-21",
+    "filed_date": "2026-12-11",
     "org": "Uber",
     "doc_type": "Engineering",
     "tab_title": "Solving the Identity Crisis for AI Agents",
@@ -5236,6 +5719,7 @@
   },
   {
     "published_date": "2026-04-14",
+    "filed_date": "2026-12-11",
     "org": "Uber",
     "doc_type": "Engineering",
     "tab_title": "Open Source and In-House: How Uber Optimizes LLM Training",
@@ -5245,6 +5729,7 @@
   },
   {
     "published_date": "2026-03-11",
+    "filed_date": "2026-12-11",
     "org": "Uber",
     "doc_type": "Engineering",
     "tab_title": "How Uber Built an Agentic System to Automate Design Specs in Minutes",
@@ -5254,6 +5739,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "2026-12-11",
     "org": "Scale AI",
     "doc_type": "Research",
     "tab_title": "cmx: Per-File Models Beat One Fixed Compressor, Built for $421 of Agent Work",
@@ -5263,6 +5749,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "2026-12-12",
     "org": "OpenAI",
     "doc_type": "Marketing",
     "tab_title": "Persistent Reasoning: A 24-Hour Deadline Instead of Reasoning Effort (date corroborated-only)",
@@ -5272,6 +5759,7 @@
   },
   {
     "published_date": "2026-12-12",
+    "filed_date": "2026-12-13",
     "org": "Others/Langchain",
     "doc_type": "Engineering",
     "tab_title": "Routing by Open-Endedness: LangChain Cuts Agent Cost 42% Without Losing Quality",
@@ -5281,6 +5769,7 @@
   },
   {
     "published_date": "2026-12-12",
+    "filed_date": "2026-12-13",
     "org": "OpenAI",
     "doc_type": "Research",
     "tab_title": "openai/math Adds 12 Manuscripts: Schanuel, abc Bound, Extended Riemann Hypothesis (Unverified)",
@@ -5290,6 +5779,7 @@
   },
   {
     "published_date": "2026-12-13",
+    "filed_date": "2026-12-13",
     "org": "Others/GitHub",
     "doc_type": "Engineering",
     "tab_title": "ICM Architect (RinDig/icm-architect): Folder Structure as Agent Architecture",
@@ -5299,6 +5789,7 @@
   },
   {
     "published_date": "2026-12-12",
+    "filed_date": "2026-12-13",
     "org": "Google",
     "doc_type": "Engineering",
     "tab_title": "Designing Better Loops: Guardrails for Multi-Agent Coding",
@@ -5308,6 +5799,7 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "2026-12-13",
     "org": "Meta",
     "doc_type": "Research",
     "tab_title": "ArtRL: Coding Agents Rewrite RL Tasks Online, 9B Model 22.2% to 40.2%",
@@ -5317,6 +5809,7 @@
   },
   {
     "published_date": "2026-12-13",
+    "filed_date": "2026-12-13",
     "org": "Databricks",
     "doc_type": "Marketing",
     "tab_title": "Placer.ai Data Agent on Lakehouse//RT: p50 5-6x Faster, Spark Jobs Become Single SQL",
@@ -5326,6 +5819,7 @@
   },
   {
     "published_date": "2026-12-14",
+    "filed_date": "2026-12-14",
     "org": "Others/GitHub",
     "doc_type": "Engineering",
     "tab_title": "Archify (tt-a1i/archify): Agent Writes the Spec, Renderer Checks the Diagram",
@@ -5335,6 +5829,7 @@
   },
   {
     "published_date": "2026-12-14",
+    "filed_date": "2026-12-14",
     "org": "DeepSeek",
     "doc_type": "Marketing",
     "tab_title": "DeepSeek-V4.1-Flash-1214: Parallel Tool Calls, Computer Use, Same API Price (date corroborated-only)",
@@ -5344,6 +5839,7 @@
   },
   {
     "published_date": "2026-12-14",
+    "filed_date": "2026-12-14",
     "org": "Harvey",
     "doc_type": "Marketing",
     "tab_title": "PERSUIT Inside Harvey: Outside-Counsel Pricing and RFPs Without Leaving the Platform",
@@ -5353,6 +5849,7 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "2026-12-14",
     "org": "Microsoft",
     "doc_type": "Research Paper",
     "tab_title": "ToolVisor: Virtualize the Tool Interface, Not the Service, for Speculative Writes",
@@ -5362,6 +5859,7 @@
   },
   {
     "published_date": "2026-12-14",
+    "filed_date": "2026-12-14",
     "org": "Anthropic",
     "doc_type": "Engineering",
     "tab_title": "Don't Let Infrastructure Slow Down Your Agent Build: 14 of 15 Deployments Started Without It",
@@ -5371,6 +5869,7 @@
   },
   {
     "published_date": "2026-12-14",
+    "filed_date": "2026-12-14",
     "org": "Google",
     "doc_type": "Engineering",
     "tab_title": "Discovery With Trust: ARD and AI Catalog Connect the Agentic Web",
@@ -5380,6 +5879,7 @@
   },
   {
     "published_date": "2026-12-14",
+    "filed_date": "2026-12-14",
     "org": "Microsoft",
     "doc_type": "Research",
     "tab_title": "Small Model Edits Remove Refusal, but Fool's Gold Persists: 0.042% of Weights",
@@ -5389,6 +5889,7 @@
   },
   {
     "published_date": "2026-12-14",
+    "filed_date": "2026-12-14",
     "org": "Perplexity",
     "doc_type": "Research",
     "tab_title": "Collaboration Beats Routing: Lead Model Delegates, Matches Frontier at Half Cost",
@@ -5398,6 +5899,7 @@
   },
   {
     "published_date": "2026-12-14",
+    "filed_date": "2026-12-14",
     "org": "OpenAI",
     "doc_type": "Marketing",
     "tab_title": "Meet Skydive: Voice Computer Use 17x Faster, OSWorld Tasks 11 Min to 2",
@@ -5407,6 +5909,7 @@
   },
   {
     "published_date": "2026-11-21",
+    "filed_date": "2026-12-14",
     "org": "Others/NUS-ASTAR",
     "doc_type": "Research Paper",
     "tab_title": "Don't Sleep, Keep Watch: A 0.8B Watcher Cuts Computer-Use Wasted Time 53%",
@@ -5416,6 +5919,7 @@
   },
   {
     "published_date": "2026-11-11",
+    "filed_date": "2026-12-14",
     "org": "Others/Cambridge-Tsinghua",
     "doc_type": "Research Paper",
     "tab_title": "Video-as-Experience: Watch, Act, Rewatch Lifts OSWorld Success 22%",
@@ -5425,6 +5929,7 @@
   },
   {
     "published_date": "2026-06-28",
+    "filed_date": "2026-12-14",
     "org": "Others/XLANG Lab (HKU)",
     "doc_type": "Research Paper",
     "tab_title": "OSWorld 2.0: 108 Long Tasks, Best Agent Completes Only 20.6%",
@@ -5434,6 +5939,7 @@
   },
   {
     "published_date": "2026-12-01",
+    "filed_date": "2026-12-14",
     "org": "Microsoft",
     "doc_type": "Engineering",
     "tab_title": "Durable Agents: Separate Proof of Completion From Chat History",
@@ -5443,6 +5949,7 @@
   },
   {
     "published_date": "2026-11-30",
+    "filed_date": "2026-12-14",
     "org": "AWS",
     "doc_type": "Engineering",
     "tab_title": "AgentCore Deep Dive: MicroVM Sessions, Governed MCP Gateway, Policy Outside the Prompt",
@@ -5452,6 +5959,7 @@
   },
   {
     "published_date": "2026-11-30",
+    "filed_date": "2026-12-14",
     "org": "Others/Langchain",
     "doc_type": "Engineering",
     "tab_title": "LangSmith Agent Server: API Servers, Queue Workers, Postgres Checkpoints",
@@ -5461,6 +5969,7 @@
   },
   {
     "published_date": "2026-10-24",
+    "filed_date": "2026-12-14",
     "org": "Others/SGLang",
     "doc_type": "Engineering",
     "tab_title": "SGLang: Unified Radix KV Cache, Prefill/Decode Split, Prefix-Aware Routing",
@@ -5470,6 +5979,7 @@
   },
   {
     "published_date": "2026-03-16",
+    "filed_date": "2026-12-14",
     "org": "Others/NVIDIA",
     "doc_type": "Engineering",
     "tab_title": "NVIDIA Dynamo 1.0: Agent Hints, KV-Aware Routing, Cache Pinning (4x TTFT)",

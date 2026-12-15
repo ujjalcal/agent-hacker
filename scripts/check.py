@@ -94,6 +94,11 @@ def main():
             err(f"{tag}: summary {len(r['summary'])} > 600 chars")
         if not FILED_BY.match(r["filed_by"]):
             err(f"{tag}: filed_by not normalized: {r['filed_by']}")
+        if r["filed_by"].startswith("lattu (specialization: lab watch)"):
+            err(f"{tag}: scheduled run must stamp agentic-research-lab-watch")
+        if r["org"] in ("Others/Agent Memory", "Others/Agent Skills",
+                        "Others/ResearchWorld"):
+            err(f"{tag}: single-paper topic org {r['org']}; use affiliation")
         if r["org"] == "Others":
             err(f"{tag}: bare Others org; use Others/<name>")
         if r["org"].startswith("Others/") and r["doc_type"] == "Marketing":
@@ -173,22 +178,39 @@ def main():
                 err(f"{p.name}: Run synthesis must be timestamped -HHMM")
             elif m.group(2) and kind not in ("Run", "Special"):
                 err(f"{p.name}: timestamped synthesis kind must be Run/Special")
-    # embedded syntheses must equal markdown-derived syntheses exactly
+    # embedded (recent, capped) + archive JSON must equal markdown-derived
     sys.path.insert(0, str(ROOT / "scripts"))
     import build as _build
+    archive = []
     try:
-        derived = _build.load_syntheses()
-        if derived != synths:
-            dslug = [d["slug"] for d in derived]
-            eslug = [s.get("slug") for s in synths]
-            if dslug != eslug:
-                err(f"synthesis order/set drift: MD {dslug[:5]} vs site {eslug[:5]}; run build.py")
-            else:
-                bad = [d["slug"] for d, s in zip(derived, synths) if d != s]
-                err(f"synthesis MD/site drift {bad}; run build.py")
+        derived = [_build.public_synth(s) for s in _build.load_syntheses()]
+        emb, arc = _build.split_syntheses(_build.load_syntheses())
+        want_emb = [_build.public_synth(s) for s in emb]
+        want_arc = [_build.public_synth(s) for s in arc]
+        apath = ROOT / _build.ARCHIVE_FILE
+        if not apath.exists():
+            err(f"{_build.ARCHIVE_FILE} missing; run build.py")
+        else:
+            archive = json.loads(apath.read_text())
+        if len(synths) > _build.EMBED_MAX:
+            err(f"embedded syntheses {len(synths)} > cap {_build.EMBED_MAX}")
+        if synths != want_emb:
+            err("embedded syntheses != recent markdown set "
+                f"(last {_build.EMBED_DAYS}d, max {_build.EMBED_MAX}); run build.py")
+        if archive != want_arc:
+            err("synthesis archive JSON drift; run build.py")
+        if synths + archive != derived:
+            err("embedded+archive != all markdown syntheses; run build.py")
+        mtotal = re.search(r"var SYNTH_TOTAL=(\d+)", text)
+        if not mtotal or int(mtotal.group(1)) != len(derived):
+            err("SYNTH_TOTAL != synthesis count; run build.py")
+        if "fetch(SYNTH_ARCHIVE)" not in text:
+            err("index.html missing lazy archive fetch")
+        if text.count('synthNext.addEventListener') != 1:
+            err("index.html synthNext listener duplicated/missing")
     except Exception as e:
         err(f"synthesis markdown parse failed: {e}")
-    for s in synths:
+    for s in synths + archive:
         if s.get("slug") and s["slug"] not in md_slugs:
             err(f"synthesis slug {s['slug']} has no MD file")
         for href in re.findall(r'href="([^"]+)"', s["body"]):
@@ -201,7 +223,8 @@ def main():
 
     # privacy scan: no Drive ids/links, no UUID stamps in current tree text
     scan = [ROOT / "data/catalog.json", ROOT / "data/catalog.csv",
-            ROOT / "index.html", ROOT / "feed.xml"]
+            ROOT / "index.html", ROOT / "feed.xml",
+            ROOT / "syntheses-archive.json"]
     scan += list(ROOT.glob("*.md")) + list((ROOT / "agents").glob("*.md"))
     scan += list((ROOT / "syntheses").glob("*.md"))
     scan += list((ROOT / ".agents/skills").rglob("*.md"))
@@ -222,7 +245,8 @@ def main():
     if "00:00:00 +0000" in feed:
         err("feed.xml still has midnight-UTC item dates; run build.py")
     headers = (ROOT / "_headers").read_text() if (ROOT / "_headers").exists() else ""
-    for need in ("Content-Security-Policy", "X-Content-Type-Options",
+    for need in ("Content-Security-Policy", "connect-src 'self'",
+                 "X-Content-Type-Options",
                  "Referrer-Policy", "frame-ancestors"):
         if need not in headers:
             err(f"_headers missing {need}")
@@ -240,7 +264,8 @@ def main():
     for e in errors:
         print(f"ERROR {e}")
     counts = Counter(r["doc_type"] for r in rows)
-    print(f"{len(rows)} rows {dict(counts)} | {len(synths)} syntheses | "
+    print(f"{len(rows)} rows {dict(counts)} | {len(synths)} embedded + "
+          f"{len(archive)} archived syntheses | "
           f"{len(warnings)} warnings | {len(errors)} errors")
     return 1 if errors else 0
 

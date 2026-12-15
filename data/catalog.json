@@ -172,12 +172,12 @@
   {
     "published_date": "2026-12-11",
     "filed_date": "2026-12-14",
-    "org": "Others/Agent Memory",
+    "org": "Others/Institute of Automation, CAS",
     "doc_type": "Research Paper",
     "tab_title": "Beyond Recall: Agent Memory Across Images, Videos, and Documents",
     "article_url": "https://arxiv.org/abs/2612.18117",
     "summary": "Beyond Recall tests long-term agent memory when evidence is spread across sessions and formats: 1,865 images, 85 multi-page PDFs, and 314 videos in 11 fine-grained tasks. Existing memory benchmarks mostly test text recall; this one separates specific memory abilities. Why it matters: real agent memory is multimodal and scattered, not one clean transcript.",
-    "filed_by": "lattu (specialization: lab watch), 2026-12-14"
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-14"
   },
   {
     "published_date": "2026-12-11",
@@ -832,12 +832,12 @@
   {
     "published_date": "2026-12-09",
     "filed_date": "2026-12-14",
-    "org": "Others/Agent Skills",
+    "org": "Others/Emory University",
     "doc_type": "Research Paper",
     "tab_title": "Skill Attribution: Which Skill Chunks Help or Hurt the Agent?",
     "article_url": "https://arxiv.org/abs/2612.15898",
     "summary": "SACD uses causal graph discovery to attribute agent success to individual skill chunks, for post-hoc diagnosis and pre-hoc prediction. Removing harmful chunks improved success 20.3% on average; pruning neutral chunks compressed skill text 31.5% with negligible loss. Why it matters: skills need measurement per chunk, not just more text.",
-    "filed_by": "lattu (specialization: lab watch), 2026-12-14"
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-14"
   },
   {
     "published_date": "2026-12-09",
@@ -1222,12 +1222,12 @@
   {
     "published_date": "2026-12-06",
     "filed_date": "2026-12-14",
-    "org": "Others/ResearchWorld",
+    "org": "Others/KAUST",
     "doc_type": "Research Paper",
     "tab_title": "ResearchWorld: Replace One Worker, Measure Local and Final Impact",
     "article_url": "https://arxiv.org/abs/2612.09905",
     "summary": "ResearchWorld models each study as a persistent, event-driven world of peer roles, so replacing a worker from a checkpoint measures both local and final impact. On 10 contamination-shielded NeurIPS 2026 tasks it scored 6.77 vs EvoScientist 6.45 and AI Scientist-v3 5.48, near Claude Code 6.92. Distilled skills improved both the system and single agents.",
-    "filed_by": "lattu (specialization: lab watch), 2026-12-14"
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-14"
   },
   {
     "published_date": "2026-12-06",

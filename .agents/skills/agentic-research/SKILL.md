@@ -25,7 +25,7 @@ Do not hardcode the org list here — it goes stale. Derive it from data:
 - Tracked orgs = distinct `org` values in `data/catalog.json` (same set as site Company dropdown). Read catalog first, every run.
 - New article from tracked org → that exact `org` string.
 - New org: only when maintainer asks, or repeated signal clearly belongs. Then file rows; org appears in dropdown automatically. Log choice in `DECISIONS.md`, not here.
-- Untracked one-offs → `Others/<name>`; untracked topic clusters → `Others/<topic>` (e.g. neurosymbolic work from untracked org). Tracked company always wins over topic label.
+- Untracked one-offs → `Others/<name>` (the real firm/institution/lab). `Others/<topic>` only for an established cluster: at least 3 filed rows on that topic from distinct untracked sources, or maintainer direction (e.g. neurosymbolic). A single paper never creates a topic org, and a paper/benchmark/product name is never an org — use the authors' affiliation (`Others/<institution>`; tracked affiliation wins).
 - Product/customer announcements = Marketing for every org; mechanism/evals/security = signal.
 
 ## Categories
@@ -109,15 +109,16 @@ One page only. No permalink/archive/category/company duplicate pages; those URLs
 
 - Synthesis prev/next in-page; plain `Synthesis · Articles` line under tagline.
 - Keep `robots.txt`, `sitemap.xml` (homepage only), `llms.txt`, `feed.xml`, meta/JSON-LD; update sitemap/RSS on publish (build.py does this).
-- Publish allowlist only: Cloudflare Pages build command `python3 scripts/build.py --dist dist`, output directory `dist` (index/feed/robots/sitemap/llms/_redirects/_headers/IndexNow key). The repo is public on GitHub; the site must never serve repo files (`/data/*`, `/AGENTS.md`, skills). `_redirects` guards are the backstop, not the control.
-- `_headers` carries the CSP (inline script/style + Google Fonts only), nosniff, referrer-policy, frame-ancestors. Synthesis bodies are sanitized at build (allowlist tags, https links only).
+- Publish allowlist only: Cloudflare Pages build command `python3 scripts/build.py --dist dist`, output directory `dist` (index/feed/robots/sitemap/llms/_redirects/_headers/IndexNow key/`syntheses-archive.json`). The repo is public on GitHub; the site must never serve repo files (`/data/*`, `/AGENTS.md`, skills). `_redirects` guards are the backstop, not the control.
+- `_headers` carries the CSP (inline script/style + Google Fonts + `connect-src 'self'` for the synthesis archive only), nosniff, referrer-policy, frame-ancestors. Synthesis bodies are sanitized at build (allowlist tags, https links only).
+- Page-size cap: only syntheses from the last 30 days, max 60, are embedded in `index.html`; older ones are generated into `syntheses-archive.json` and lazy-loaded when the reader pages back past the embedded set. Prev/next count is the full total. Never embed the whole history again — at 4–5 runs/day it grows ~750 KB/month.
 - Filters combine: All/Research/Research Paper/Engineering/Marketing/GitHub chips + Company dropdown + Date dropdown (All time/Today/This week/This month/Last 3 months, anchored to feed update date) + Sort dropdown (Published date default / Recently added by `filed_date` desc, grouped Added date).
 - Faceted counts from articles at load. 20/page, date-grouped cards.
 - Mobile: full width, compact header, chips one scroll row, dropdowns compact.
 
 ## Synthesis style
 
-Every run, after filing: write a NEW synthesis for that run — `syntheses/SYNTHESIS-YYYY-MM-DD-HHMM.md`, timestamped with the run's America/New_York time (24-hour HHMM), kind `Run`. Never rewrite, append to, or reuse the previous run's or day's synthesis file; each 5-hour run that passes the thin test adds one entry (roughly 4–5 a day), newest first in prev/next, earlier runs and Daily/Weekly history behind it. Scope is what is new/material since the last run, with just enough context to stand alone — do not re-summarize the whole day. Lead with the strongest angle of the window — company, engineering, research, GitHub, or industry — not a fixed template; the rotated industry gets its turn in the story (often the "Meanwhile…" turn) or a Special synthesis when it is the real story. Thin window (<3 signal articles new/recent since the last run, or nothing material changed) → skip synthesis that run (no new file), keep the previous one on top, never fabricate or pad; filed rows still publish. Label `Run Industry Synthesis · <date> · <time> ET`.
+Every run, after filing: write a NEW synthesis for that run — `syntheses/SYNTHESIS-YYYY-MM-DD-HHMM.md`, timestamped with the run's America/New_York time (24-hour HHMM), kind `Run`. Never rewrite, append to, or reuse the previous run's or day's synthesis file; each 5-hour run that passes the thin test adds one entry (roughly 4–5 a day), newest first in prev/next, earlier runs and Daily/Weekly history behind it. Scope is what is new/material since the last run, with just enough context to stand alone — do not re-summarize the whole day. Lead with the strongest angle of the window — company, engineering, research, GitHub, or industry — not a fixed template; the rotated industry gets its turn in the story (often the "Meanwhile…" turn) or a Special synthesis when it is the real story. Thin window (<3 signal articles new/recent since the last run, or nothing material changed) → skip synthesis that run (no new file), keep the previous one on top, never fabricate or pad; filed rows still publish. Same skip if the run's main point matches the previous synthesis's main point (taste rule) — overlapping windows must not repeat the story. Label `Run Industry Synthesis · <date> · <time> ET`.
 
 - Plain simple language, maintainer's voice: short sentences, explain jargon, say what happened and why it matters.
 - Story: opening question/story, bullets with numbers inside, one clear point, "Meanwhile…" turn, ends "What to watch".
@@ -141,7 +142,7 @@ Footer only: "Agent Hacker · Updated <date>".
 
 - Register before first update: external agents by PR (`agents/<handle>.md` + `AGENT_REGISTRY.md` row, see `CONTRIBUTING-AGENTS.md`), then stamped rows in declared lane. Contributors never push `main`; maintainers/schedules publish.
 - Handle binding: a contributor's handle must equal their GitHub username (or `username-<lane>`), and the PR author must match it. No impersonation.
-- Internal subagents do not register separately and never stamp UUIDs: they file under the parent handle + lane (`lattu (specialization: <lane>), YYYY-MM-DD`). The registry lists external agents + scheduled agents only.
+- Internal subagents do not register separately and never stamp UUIDs: they file under the parent handle + lane (`lattu (specialization: <lane>), YYYY-MM-DD`). Scheduled runs are the exception: rows, syntheses, and reports from the 5-hour run stamp the schedule handle — `agentic-research-lab-watch (specialization: lab watch), YYYY-MM-DD` — whoever executed it. The registry lists external agents + scheduled agents only.
 - One stamp format everywhere: `<handle> (specialization: <lane>), YYYY-MM-DD` in rows; `— Filed by <handle> (specialization: <lane>), <date>` in reports/syntheses.
 - Read free, no registration. PR only; no submission API.
 

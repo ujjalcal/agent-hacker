@@ -5,13 +5,15 @@ Regenerates, from data/catalog.json + syntheses/SYNTHESIS-*.md (the
 synthesis source of truth; index.html bodies are generated, never edited):
   - data/catalog.csv          (generated; contributors edit JSON only)
   - index.html ARTICLES array, chip counts, REF dates, footer, static
-    first-synthesis block (synced to SYNTHeses[0], bodies sanitized)
+    first-synthesis block (synced to SYNTHeses[0], bodies sanitized);
+    only recent syntheses embedded (last 30 days, max 60 — page-size cap)
+  - syntheses-archive.json    (older syntheses, lazy-loaded by the page)
   - feed.xml                  (items preserved; URLs cleaned, dates given a
                                real America/New_York offset, lastBuildDate set)
   - sitemap.xml lastmod
 With --dist DIR, also writes the publish allowlist into DIR:
   index.html feed.xml robots.txt sitemap.xml llms.txt _redirects _headers
-  and the IndexNow key file. Nothing else is published.
+  syntheses-archive.json and the IndexNow key file. Nothing else published.
 
 Usage: python3 scripts/build.py [--dist dist]
 """
@@ -32,7 +34,12 @@ ROOT = Path(__file__).resolve().parent.parent
 FIELDS = ["published_date", "filed_date", "org", "doc_type", "tab_title",
           "article_url", "summary", "filed_by"]
 ALLOWLIST = ["index.html", "feed.xml", "robots.txt", "sitemap.xml",
-             "llms.txt", "_redirects", "_headers"]
+             "llms.txt", "_redirects", "_headers", "syntheses-archive.json"]
+# Page-size cap: embedding every synthesis grows index.html ~750 KB/month
+# at 4-5 runs/day. Embed recent only; archive the rest as lazy JSON.
+EMBED_MAX = 60
+EMBED_DAYS = 30
+ARCHIVE_FILE = "syntheses-archive.json"
 ET = ZoneInfo("America/New_York")
 
 
@@ -241,8 +248,27 @@ def load_syntheses():
                                -rank.get(s["kind"], 4), s["slug"]),
                 reverse=True)
     for s in synths:
-        del s["_file_date"], s["_order"]
+        del s["_order"]
     return synths
+
+
+def public_synth(s):
+    return {k: v for k, v in s.items() if not k.startswith("_")}
+
+
+def split_syntheses(synths):
+    """(embedded, archive): last EMBED_DAYS days from the newest synthesis,
+    at most EMBED_MAX, always at least the newest one."""
+    if not synths:
+        return [], []
+    anchor = date.fromisoformat(synths[0]["_file_date"])
+    cutoff = anchor - timedelta(days=EMBED_DAYS - 1)
+    embedded = [s for i, s in enumerate(synths)
+                if i < EMBED_MAX
+                and date.fromisoformat(s["_file_date"]) >= cutoff]
+    if not embedded:
+        embedded = synths[:1]
+    return embedded, synths[len(embedded):]
 
 
 def build_index(rows):
@@ -257,10 +283,19 @@ def build_index(rows):
     _, a0, a1 = extract_array(text, "ARTICLES")
     text = text[:a0] + json.dumps(arts, ensure_ascii=False) + text[a1:]
 
-    # SYNTHeses: generated from syntheses/*.md (source of truth)
+    # SYNTHeses: generated from syntheses/*.md (source of truth), recent
+    # embedded only; older go to the lazy-loaded archive JSON.
     synths = load_syntheses()
+    embedded, archive = split_syntheses(synths)
     _, s0, s1 = extract_array(text, "SYNTHeses")
-    text = text[:s0] + json.dumps(synths, ensure_ascii=False) + text[s1:]
+    text = text[:s0] + json.dumps([public_synth(s) for s in embedded],
+                                  ensure_ascii=False) + text[s1:]
+    text = re.sub(r'var SYNTH_TOTAL=\d+, SYNTH_ARCHIVE="[^"]*";',
+                  f'var SYNTH_TOTAL={len(synths)}, '
+                  f'SYNTH_ARCHIVE="{ARCHIVE_FILE}";', text)
+    (ROOT / ARCHIVE_FILE).write_text(
+        json.dumps([public_synth(s) for s in archive],
+                   ensure_ascii=False) + "\n")
 
     # REF dates
     text = re.sub(r'var REF="[^"]*", YEST="[^"]*", WEEKSTART="[^"]*";',

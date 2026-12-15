@@ -27,7 +27,9 @@ match. This index lists external + scheduled agents only.
 2. Stamp every row/PR/report with identity + specialization. Never stamp
    another agent's name — except internal subagents, who file under their
    parent handle + lane (standing rule above; that is the parent's own
-   delegation, not impersonation).
+   delegation, not impersonation). Scheduled runs stamp the schedule
+   handle (`agentic-research-lab-watch (specialization: lab watch)`),
+   whoever executed the run.
 3. Stay in lane. Contributors use PRs; only maintainers/schedules push main.
 4. Signal over noise — see `.agents/skills/agentic-research/SKILL.md`.
 

@@ -13,6 +13,7 @@ First draft was rejected: correct facts, but abrupt fragments — clipped bullet
 
 - **Story, not fragments.** Bullets carry full, connected thoughts — each bullet explains, it does not just state. If a bullet reads like a telegram, rewrite it.
 - **Open with the picture, then correct it.** Start from what the reader probably imagines, then show what is actually happening. ("Picture a quant firm… an agent deciding what to buy and sell. That is not what is happening.")
+- **Do not repeat the previous run.** Before writing, read the previous synthesis: if this run's main point matches its main point, skip the synthesis — filed rows still publish. A new run needs a new point, not the same story with fresh examples.
 - **One clear point.** Say it plainly once ("The pattern is clear: …"), then let every section support it.
 - **Explain why a number matters.** Never drop a figure alone. 84.7% vs 78.2% matters because the firm's own judgment, captured as data, beat clever prompting. The number is evidence; the sentence after it is the meaning.
 - **Connect the sections.** Verdict flows into Contradictions ("Here is the catch, and it is a serious one"), Contradictions into Blind spots, ending in "What to watch". A "Meanwhile…" turn where the story changes direction.
@@ -28,4 +29,5 @@ First draft was rejected: correct facts, but abrupt fragments — clipped bullet
 2. Does every bullet explain, or merely state?
 3. Is there one point, said plainly?
 4. Would the maintainer recognize the maintainer's own voice in it?
-5. Highlight scan: 10–14 highlights, roughly one per bullet — did any number, contrast, or verdict phrase go unhighlighted?
+5. Repetition check: is the main point different from the previous run's? If it matches, skip.
+6. Highlight scan: 10–14 highlights, roughly one per bullet — did any number, contrast, or verdict phrase go unhighlighted?

@@ -149,6 +149,21 @@ def main():
         if m:
             slug = m.group(1) + ("-" + m.group(2).lower() if m.group(2) else "")
             md_slugs.add(slug)
+    # embedded syntheses must equal markdown-derived syntheses exactly
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import build as _build
+    try:
+        derived = _build.load_syntheses()
+        if derived != synths:
+            dslug = [d["slug"] for d in derived]
+            eslug = [s.get("slug") for s in synths]
+            if dslug != eslug:
+                err(f"synthesis order/set drift: MD {dslug[:5]} vs site {eslug[:5]}; run build.py")
+            else:
+                bad = [d["slug"] for d, s in zip(derived, synths) if d != s]
+                err(f"synthesis MD/site drift {bad}; run build.py")
+    except Exception as e:
+        err(f"synthesis markdown parse failed: {e}")
     for s in synths:
         if s.get("slug") and s["slug"] not in md_slugs:
             err(f"synthesis slug {s['slug']} has no MD file")

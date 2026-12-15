@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Agent Hacker build: rows win.
 
-Regenerates, from data/catalog.json + the synthesis bodies already embedded
-in index.html (authored from syntheses/*.md at publish time):
+Regenerates, from data/catalog.json + syntheses/SYNTHESIS-*.md (the
+synthesis source of truth; index.html bodies are generated, never edited):
   - data/catalog.csv          (generated; contributors edit JSON only)
   - index.html ARTICLES array, chip counts, REF dates, footer, static
     first-synthesis block (synced to SYNTHeses[0], bodies sanitized)
@@ -131,6 +131,108 @@ def fmt_date(iso):
     return d.strftime("%b %-d, %Y")
 
 
+# --- syntheses: markdown is the source of truth ---
+# File: syntheses/SYNTHESIS-YYYY-MM-DD[-TOPIC].md
+#   # Title
+#   <!-- agent-hacker {"kind": "Daily|Weekly|Special",
+#                      "date": "Dec 14, 2026", "meta": "Based on ..."} -->
+#   - intro bullets (==highlight==, **strong**, [text](https://...))
+#   ## Verdict / Contradictions / Blind spots / What to watch
+#   - bullets
+#   — Filed by <handle> (specialization: <lane>), YYYY-MM-DD  (not rendered)
+
+def inline_md(text):
+    """Render ==mark==, **strong**, *em*, [text](https-url); escape rest."""
+    out, i = [], 0
+    while i < len(text):
+        if text.startswith("==", i) and "==" in text[i + 2:]:
+            j = text.index("==", i + 2)
+            out.append("<mark>" + inline_md(text[i + 2:j]) + "</mark>")
+            i = j + 2
+        elif text.startswith("**", i) and "**" in text[i + 2:]:
+            j = text.index("**", i + 2)
+            out.append("<strong>" + inline_md(text[i + 2:j]) + "</strong>")
+            i = j + 2
+        elif text[i] == "[":
+            m = re.match(r"\[([^\]]+)\]\((https://[^)\s]+)\)", text[i:])
+            if m:
+                out.append(f'<a href="{html.escape(clean_url(m.group(2)), quote=True)}" '
+                           f'target="_blank" rel="noopener">'
+                           f'{inline_md(m.group(1))}</a>')
+                i += m.end()
+            else:
+                out.append(html.escape(text[i], quote=False)); i += 1
+        elif text[i] == "*" and "*" in text[i + 1:]:
+            j = text.index("*", i + 1)
+            out.append("<em>" + inline_md(text[i + 1:j]) + "</em>")
+            i = j + 1
+        else:
+            j = i + 1
+            while j < len(text) and not text.startswith(("==", "**"), j) \
+                    and text[j] not in "[*":
+                j += 1
+            out.append(html.escape(text[i:j], quote=False)); i = j
+    return "".join(out)
+
+
+def parse_synthesis(path):
+    m = re.match(r"SYNTHESIS-(\d{4}-\d{2}-\d{2})(?:-(.+))?\.md$", path.name)
+    if not m:
+        raise ValueError(f"bad synthesis filename {path.name}")
+    slug = m.group(1) + ("-" + m.group(2).lower() if m.group(2) else "")
+    lines = path.read_text().splitlines()
+    title = meta = None
+    blocks, cur = [], None  # (heading|None, [bullets])
+    for line in lines:
+        line = line.rstrip()
+        if line.startswith("# "):
+            title = line[2:].strip()
+        elif line.startswith("<!-- agent-hacker "):
+            meta = json.loads(line[len("<!-- agent-hacker "):-len(" -->")])
+        elif line.startswith("## "):
+            cur = (line[3:].strip(), []); blocks.append(cur)
+        elif line.startswith("- "):
+            if cur is None:
+                cur = (None, []); blocks.append(cur)
+            cur[1].append(line[2:].strip())
+        elif line.startswith("— Filed by"):
+            continue
+        elif line.strip():
+            # plain paragraph (e.g. legacy meta line): intro bullet
+            if cur is None:
+                cur = (None, []); blocks.append(cur)
+            cur[1].append(line.strip())
+    if not title or not meta or not blocks:
+        raise ValueError(f"{path.name}: need # title, agent-hacker meta "
+                         "comment, and bullets")
+    parts = [f'<p class="synth-meta">{html.escape(meta["meta"], quote=False)}</p>']
+    for heading, bullets in blocks:
+        if heading:
+            parts.append(f'<p class="synth-h">{html.escape(heading, quote=False)}</p>')
+            cls = "verdict-list" if heading == "Verdict" else "notes-list"
+        else:
+            cls = "intro-list"
+        parts.append(f'<ul class="synth-list {cls}">')
+        parts += [f"<li>{inline_md(b)}</li>" for b in bullets]
+        parts.append("</ul>")
+    return {"date": meta["date"], "title": title,
+            "body": sanitize("\n".join(parts)),
+            "kind": meta["kind"], "slug": slug, "_file_date": m.group(1),
+            "_order": meta.get("order", 0)}
+
+
+def load_syntheses():
+    synths = [parse_synthesis(p)
+              for p in (ROOT / "syntheses").glob("SYNTHESIS-*.md")]
+    rank = {"Special": 0, "Daily": 1, "Weekly": 2}
+    synths.sort(key=lambda s: (s["_file_date"], s.get("_order", 0),
+                               -rank.get(s["kind"], 3), s["slug"]),
+                reverse=True)
+    for s in synths:
+        del s["_file_date"], s["_order"]
+    return synths
+
+
 def build_index(rows):
     path = ROOT / "index.html"
     text = path.read_text()
@@ -143,16 +245,9 @@ def build_index(rows):
     _, a0, a1 = extract_array(text, "ARTICLES")
     text = text[:a0] + json.dumps(arts, ensure_ascii=False) + text[a1:]
 
-    # SYNTHeses: sanitize bodies, clean links, neutral watch wording
-    synths, s0, s1 = extract_array(text, "SYNTHeses")
-    for s in synths:
-        body = s["body"].replace("What I would watch next", "What to watch next")
-        body = body.replace(
-            "- No benchmark yet for QC / post-close. Origination got one first.",
-            "- Benchmarks so far cover origination and document audit; later loan stages are untested.")
-        body = re.sub(r'href="([^"]+)"',
-                      lambda m: f'href="{clean_url(m.group(1))}"', body)
-        s["body"] = sanitize(body)
+    # SYNTHeses: generated from syntheses/*.md (source of truth)
+    synths = load_syntheses()
+    _, s0, s1 = extract_array(text, "SYNTHeses")
     text = text[:s0] + json.dumps(synths, ensure_ascii=False) + text[s1:]
 
     # REF dates

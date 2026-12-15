@@ -104,7 +104,8 @@ Daily from previous day + today-so-far. Thin days (<3 articles) skipped, never f
 - Story: opening question/story, bullets with numbers inside, one clear point, "Meanwhile…" turn, ends "What to watch".
 - Sections: intro bullets / Verdict / Contradictions / Blind spots. Bullets, never dense paragraphs. Two columns desktop, one mobile.
 - No Evidence section. Inline claim links: link key phrase/number/org to verbatim source URL, in site and markdown.
-- Highlight important words only (`<mark>`, 4–8).
+- Highlight important words only (`==highlight==` in markdown, 4–8).
+- Markdown is the synthesis source of truth: `syntheses/SYNTHESIS-YYYY-MM-DD[-TOPIC].md` with `# Title`, an `<!-- agent-hacker {"kind": "Daily|Weekly|Special", "date": "...", "meta": "..."} -->` line (add `"order"` only to rank same-date specials), intro bullets, `## Verdict`/`## Contradictions`/`## Blind spots`/`## What to watch` bullets, filed-by line last (not rendered). `scripts/build.py` renders the site bodies from markdown; never hand-edit synthesis HTML in `index.html`. `scripts/check.py` fails on markdown/site drift, and CI (`.github/workflows/check.yml`) runs it on every push/PR plus a reproducible-build diff and PR-author/handle match.
 - Neutral public tone. Verified numbers/dates; confirmed vs unconfirmed separate; English only.
 
 ## Privacy

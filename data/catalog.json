@@ -1061,6 +1061,16 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-15T10:37",
+    "org": "Others/Webcite",
+    "doc_type": "Engineering",
+    "tab_title": "45 Planted Problems: Asked to Check, Models Found All of Them",
+    "article_url": "https://webcite.co/benchmarks/number-checks",
+    "summary": "Forty synthetic business reports, 45 planted number problems across six types and 10 clean controls. Asked only to summarise, four models together identified 151 of 180 planted problems; asked to check the figures, they identified 180 of 180, with no findings on clean controls. Vendor-run benchmark on its own synthetic layout, so treat as mechanism evidence: the instruction to check, not raw model power, is what turns reading into finding.",
+    "filed_by": "lattu (specialization: planted defects research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-09",
     "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Research",
@@ -4268,6 +4278,16 @@
     "article_url": "https://arxiv.org/abs/2605.01293",
     "summary": "Neuro-Symbolic Skill Induction lifts interaction traces into modular, logic-grounded programs with conditional branches and state, instead of state-blind parameterized scripts (ICML 2026). It reaches 98.0 on ALFWorld, 76.5 on WebShop, and 95.2 on TextCraft, well above programmatic skill baselines. Agents can self-evolve into architects of reusable logical skills.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-05-01",
+    "filed_date": "2026-12-15T10:37",
+    "org": "Others/Silu-Panda",
+    "doc_type": "Research Paper",
+    "tab_title": "FinVerBench: Planted Errors Are Easy to Catch, Clean Statements Are Hard to Leave Alone",
+    "article_url": "https://arxiv.org/html/2605.29586",
+    "summary": "Benchmark built from SEC 10-K XBRL filings for 43 S&P 500 companies, with arithmetic, cross-statement, year-over-year and magnitude errors planted at known sizes. On 105 observable instances (43 clean, 62 error-injected), nine of fourteen LLM runs flagged 95-100% of clean statements as wrong, while one run had 0% false positives and 100% recall unrounded, falling to 79% recall once figures were rounded as real filings round them. Finding planted defects is now the easy half; calibration on clean documents is the hard half.",
+    "filed_by": "lattu (specialization: planted defects research), 2026-12-15"
   },
   {
     "published_date": "2026-04-30",

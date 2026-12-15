@@ -71,6 +71,16 @@
   },
   {
     "published_date": "2026-12-14",
+    "filed_date": "2026-12-15T10:13",
+    "org": "Meta",
+    "doc_type": "GitHub",
+    "tab_title": "code-proof: An Agent Skill for Bug Hunts and Lean-Checked C Proofs (date corroborated-only)",
+    "article_url": "https://github.com/facebookresearch/code-proof",
+    "summary": "Open-source agent skill packaging Meta's three proof lanes for coding agents: Breeze finds bugs in any language in minutes and replays counterexamples on real code, Flight builds conformance-tested semantics over days to weeks, Cert proves absence of undefined behavior for sequential C on Linux x86_64. Reports must state lane, scope, and what stayed unchecked; Cert excludes signed overflow, termination, stack overflow, and unmodelled concurrency. Installs via npx skills add facebookresearch/code-proof.",
+    "filed_by": "lattu (specialization: code proof research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-14",
     "filed_date": "2026-12-14",
     "org": "Others/GitHub",
     "doc_type": "GitHub",
@@ -98,6 +108,16 @@
     "article_url": "https://openai.com/index/meet-skydive/",
     "summary": "OpenAI launches Skydive in ChatGPT desktop for macOS: speak or type and it clicks, types and navigates live, with on-screen overlay annotations. Response time 17x faster Default / 26x Fastest vs existing computer use; OSWorld 2.1 tasks ~2 min vs 11 min at similar accuracy (human median 1.6h). Mechanism: continuous live video feed + streamed audio tokens instead of screenshot loop, rebuilt inference/safety stack, no screen/audio retention. Pro outside EEA/UK/Switzerland + Business Premium globally; usage caps 5-25h/week.",
     "filed_by": "lattu (specialization: Skydive filing), 2026-12-14"
+  },
+  {
+    "published_date": "2026-12-14",
+    "filed_date": "2026-12-15T10:13",
+    "org": "Meta",
+    "doc_type": "Research",
+    "tab_title": "Code Proof for Everybody: Agents Search for Proofs, Lean Checks Them",
+    "article_url": "https://research.meta.ai/blog/code-proof-for-everybody",
+    "summary": "Meta Superintelligence Labs embeds Hoare logic in Lean (Leanified Hoare Logic) so agents can search for proofs that a safety property holds for every input, not just tested cases. Three lanes trade strength for reach: Cert proves sequential C against CompCert semantics via ProofCert, Flight generates program semantics checked by conformance tests across 14 languages, Breeze maps code into a small model in minutes. Worked example: a Lean-checked proof about Apache HTTP Server 2.4.51 path handling, bounded to the path string, not filesystem symlink resolution.",
+    "filed_by": "lattu (specialization: code proof research), 2026-12-15"
   },
   {
     "published_date": "2026-12-14",
@@ -3058,6 +3078,16 @@
     "article_url": "https://devblogs.microsoft.com/agent-framework/native-memory-for-microsoft-agent-framework-with-azure-cosmos-db",
     "summary": "CosmosMemoryContextProvider gives Agent Framework agents durable cross-session memory via the context-provider lifecycle. Before a run it injects relevant facts, summaries, and user profile; after a run it stores turns and extracts derived memories in the background. Memory participates in every run without the agent calling a memory tool or the app building a retrieval pipeline.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-09-03",
+    "filed_date": "2026-12-15T10:13",
+    "org": "Others/MIT CSAIL",
+    "doc_type": "Research Paper",
+    "tab_title": "Agents Verify a Whole OS Kernel: 6,657 Lines of xv6, 11 Bugs Found, 102 Days",
+    "article_url": "https://arxiv.org/abs/2609.04043",
+    "summary": "Kaashoek and Zeldovich adapt concurrent separation logic to sub-instruction RISC-V hardware semantics (MachCSL) and, with Claude Code agents writing proofs under a human-laid plan, machine-check the xv6 kernel: 6,657 lines of C and assembly with multi-core locking, interrupts, and DMA. The effort found 11 bugs in xv6 plus one in the Sail RISC-V semantics and one in its Lean extraction, over 102 days including framework development. Proof is only as strong as the hardware model and stated specification.",
+    "filed_by": "lattu (specialization: code proof research), 2026-12-15"
   },
   {
     "published_date": "2026-09-03",

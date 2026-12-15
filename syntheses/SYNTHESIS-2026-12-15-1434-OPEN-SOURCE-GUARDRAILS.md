@@ -36,3 +36,4 @@ Filed by lattu (specialization: open source neuro-symbolic research), 2026-12-15
 - Dec 15: Continued in [The Model Is Not the Bottleneck. The Seams Around It Are.](#s/2026-12-15-1505).
 - Dec 15: Continued in [The Latest Opinion Is Not "Add Rules." It Is "Move Authority Outside the Model."](#s/2026-12-15-1704-latest-opinion-neuro-symbolic).
 - Dec 15: Continued in [Eight Opinions on Neuro-Symbolic Guardrails, and Where They Actually Disagree](#s/2026-12-15-1712-eight-opinions-neuro-symbolic).
+- Dec 15: Continued in [The Open Stack Satisfies the Proof Opinions Best, and the Accountability Ones Not at All](#s/2026-12-15-1722-opinions-open-stack).

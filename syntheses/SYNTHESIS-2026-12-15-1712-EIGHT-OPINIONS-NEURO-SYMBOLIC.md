@@ -29,3 +29,7 @@
 - Watch the accountability question move from essays into procurement: Rossi's deployer-answers principle and Carter's warning point the same way, toward contracts that name who answers when the explanation is perfect and the outcome is not.
 
 Filed by lattu (specialization: opinion neuro-symbolic guardrails research), 2026-12-15
+
+## Since published
+
+- Dec 15: Continued in [The Open Stack Satisfies the Proof Opinions Best, and the Accountability Ones Not at All](#s/2026-12-15-1722-opinions-open-stack).

@@ -1,6 +1,16 @@
 [
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-15T14:35",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "Catala: Law as Literate, Compilable, Reviewable Code",
+    "article_url": "https://github.com/CatalaLang/catala",
+    "summary": "Catala is Inria's Apache-2.0 language for deriving faithful-by-construction algorithms from legislative texts, with default logic for general rules and exceptions built in. Lawyers and programmers read the same literate file; core compilation steps are proven in F*. France's CNAF adopted it in 2026 for future benefits calculation engines, the open-source end of rules-as-code. Date not shown on the page; first seen 2026-12-15.",
+    "filed_by": "lattu (specialization: open source guardrails research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-15T10:13",
     "org": "Meta",
     "doc_type": "GitHub",
@@ -1651,6 +1661,16 @@
   },
   {
     "published_date": "2026-11-25",
+    "filed_date": "2026-12-15T14:35",
+    "org": "AWS",
+    "doc_type": "GitHub",
+    "tab_title": "Cedar SymCC 0.9: Faster Symbolic Compilation for Policy Proofs",
+    "article_url": "https://github.com/cedar-policy/cedar/releases",
+    "summary": "Cedar's open-source symbolic compiler cedar-policy-symcc 0.9.0 compiles policies to SMT with smaller query footprints, dropping constant terms and reducing transitivity constraints. Cedar itself is Apache-2.0, CNCF Sandbox since Oct 2025, with a Lean-formalized specification and differential testing of the Rust engine. This is the analyzable policy layer: equivalence, implication and counterexamples, not just allow or deny.",
+    "filed_by": "lattu (specialization: open source guardrails research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-11-25",
     "filed_date": "2026-12-10",
     "org": "Anthropic",
     "doc_type": "Engineering",
@@ -1768,6 +1788,16 @@
     "article_url": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies",
     "summary": "Google preview: plain-language constraints plus user intent are checked by an LLM judge at Agent Gateway before each proposed tool call runs, separate from agent code. Google warns verdicts are probabilistic and recommends dry-run first, alongside Model Armor screening and anomaly detection. Unlike a solver, the checker itself is a model, so enforcement is a judgment, not a proof.",
     "filed_by": "lattu (specialization: big labs guardrails research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-11-19",
+    "filed_date": "2026-12-15T14:35",
+    "org": "Others/NVIDIA",
+    "doc_type": "GitHub",
+    "tab_title": "NeMo Guardrails 0.25: Tool-Call Rails and Hooks, Colang Deprecated",
+    "article_url": "https://github.com/NVIDIA-NeMo/Guardrails/releases",
+    "summary": "NVIDIA's Apache-2.0 NeMo Guardrails 0.25.0 adds per-tool call and result rails using regex, CEL expressions or an LLM judge, a hooks server checking Claude Code and Codex tool calls before execution, and an experimental gateway around model APIs. It deprecates the LLMRails engine and both Colang runtimes, removal no earlier than 0.27.0. The open guardrail framework is moving from dialog flows to checking actions at the tool boundary.",
+    "filed_by": "lattu (specialization: open source guardrails research), 2026-12-15"
   },
   {
     "published_date": "2026-11-19",
@@ -4168,6 +4198,16 @@
     "article_url": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce",
     "summary": "Agent Framework's harness makes production patterns first-class: context compaction, file memory, plan/execute modes, skills, background subagents, and tool approval. Hosted Agents add per-session VM-isolated sandboxes that scale to zero and resume with filesystem intact. CodeAct collapses tool chains into one sandboxed program, cutting time 52% and tokens 64% on their workload.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-06-02",
+    "filed_date": "2026-12-15T14:35",
+    "org": "Microsoft",
+    "doc_type": "Engineering",
+    "tab_title": "Agent Control Specification: Open Hooks Where Policy Decides",
+    "article_url": "https://commandline.microsoft.com/agent-control-specification-runtime-governance/",
+    "summary": "Microsoft's Agent Control Specification is an open, MIT-licensed spec and reference implementation defining eight interception points across the agent lifecycle, from startup and input to pre-tool-call and output. Annotators such as classifiers, LLM judges and deterministic rules supply evidence; a policy engine such as Rego returns the verdict, fail-closed. It standardizes where control happens, independent of framework or policy language.",
+    "filed_by": "lattu (specialization: open source guardrails research), 2026-12-15"
   },
   {
     "published_date": "2026-06-02",

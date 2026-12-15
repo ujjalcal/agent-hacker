@@ -146,6 +146,12 @@ Rendered last, under the heading "Since published". `check.py`: the section is l
 
 Order: #41 first (the others need ids), then #44's meta field, #43, #42. One `DECISIONS.md` entry for the stage split, same batch.
 
+**Reconciling `7330e46` (the agent's continuation stopgap, pushed while v12 was written).** It is the right instinct and stays until #41–#43 land: the opening names the thread, and a closing `## See also` links earlier syntheses through GitHub file URLs. When v12 lands:
+- Backward links live in the opening and in `builds_on`, using `#s/<id>` links. Replace the GitHub file URLs in existing syntheses (the 10:58 piece) with `#s/<id>` links.
+- Forward links and corrections live on the earlier synthesis, in `## Since published` (#43).
+- Retire the closing `## See also` on new syntheses; it repeats the opening. Convert the 10:58 piece's See also to `builds_on` + opening links, and add "Continued in" bullets to the 10:13, 10:32, 10:37 and 10:48 pieces.
+- Update the taste skill's continuation bullet and check item 6 to match: "opening + builds_on", not "See also".
+
 ---
 
 ## v10 findings

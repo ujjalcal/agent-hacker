@@ -348,7 +348,7 @@ function cardHTML(a){
 function matchesType(a,type){
   type=type||currentType;
   if(type==="all")return true;
-  if(type==="GitHub")return a.o==="Others/GitHub";
+  if(type==="GitHub"){try{return new URL(a.u).hostname==="github.com";}catch(e){return false;}}
   return a.t===type;
 }
 function dateStart(range){

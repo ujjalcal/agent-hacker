@@ -5,6 +5,10 @@ Agent Hacker works — not for routine filings.
 
 | Date | Decision | Why |
 |---|---|---|
+| 2026-12-14 | One rules home; GitHub is a source not a type; weekly schedule disabled | Rules copied into skill/decisions/schedules drifted (hourly vs 5h, rows-only vs publish). SKILL.md is canonical, schedules point to it. GitHub chip = any github.com URL, type/org unchanged (vLLM Agentic API is Engineering + GitHub source). On-demand instruction that changes future behavior persists in SKILL + DECISIONS + schedule same batch; one-off topic is not a standing source. Weekly synthesis schedule disabled, not deleted — daily covers it, weekly history stays |
+| 2026-12-14 | Watch publishes feed every run; synthesis once daily | Rows filed every 5h were invisible until next morning. Watch rebuilds + publishes same run; daily job owns synthesis |
+| 2026-12-14 | Sort dropdown: Published date / Recently added (filed_date) | Older articles filed today were buried by published date. Recently added groups by filed_date; 51 early rows have no recorded filed date and sort last |
+| 2026-12-14 | Site is one page only; no permalink/archive/category/company pages | Duplicate pages of the homepage rejected. Synthesis prev/next in-page, plain Synthesis · Articles line, those URLs redirect home. robots/sitemap (homepage only)/llms/RSS/meta stay. Never delete files one-by-one; exact list first, one batch |
 | 2026-12-12 | Daily synthesis + feed auto-publishes each morning; no approval prompt | Maintainer approved automatic daily publishing Dec 12; weekly synthesis still publishes on approval. Daily run still audits signal test + privacy before pushing |
 | 2026-12-11 | Uber tracked as 21st org | the maintainer asked to follow Uber; agent platform/MCP, skills+evals, security/identity, and software-factory measurement are signal, product announcements Marketing |
 | 2026-12-11 | Canonical skill lives at `.agents/skills/agentic-research/SKILL.md`; `.claude/skills/` points to it; root `skills/` removed | One canonical copy in the cross-agent `.agents` location, Claude compatibility by pointer, no duplicate root copy to drift. Supersedes the earlier root-`skills/` layout row below |
@@ -26,8 +30,3 @@ Agent Hacker works — not for routine filings.
 | 2026-12-10 | Practitioner sources first (claude.dev first), Hacker News discovery only | Primary engineering writing beats announcements and secondary coverage; file the primary source, never the thread |
 | 2026-12-10 | Public page carries article links only — no Drive links, internal ops, or private strategy | Agent Hacker is a public view; the library behind it stays private |
 | 2026-12-10 | Hourly watch (trimmed from 15 minutes), batched writes, report only when filed | Frequent writes caused constant permission prompts; trending and lab blogs change slowly enough for hourly |
-
-— Filed by decision-log subagent (specialization: decision log), Dec 11, 2026
-
-- Dec 14, 2026 (corrected, maintainer): Site is one page only — homepage synthesis (prev/next in-page) + Articles list, plain Synthesis · Articles anchor line. No permalink, archive, category, or company pages; those URLs redirect home. Duplicates of the homepage are not needed. AI-search files stay: robots.txt (search + training crawlers allowed), sitemap.xml (homepage only), llms.txt, meta/OG/JSON-LD, RSS, IndexNow. Never delete files one-by-one; one batched push, exact list first. — Filed by Lattu (specialization: Agentic Research)
-- Dec 14, 2026 (maintainer): Feed has a Sort dropdown — Published date (default) or Recently added. Recently added sorts/groups by filed_date (when a row entered the catalog), separate from published_date, so older articles filed today surface first. Rows carry filed_date (backfilled from filed_by; 51 early rows have no recorded filed date and sort last under Added earlier). — Filed by subagent (specialization: recently-added sort)

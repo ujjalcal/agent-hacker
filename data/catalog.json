@@ -3121,6 +3121,16 @@
   },
   {
     "published_date": "2026-09-02",
+    "filed_date": "2026-12-15T10:32",
+    "org": "AWS",
+    "doc_type": "Research Paper",
+    "tab_title": "SymCert: Even the Policy Checker Gets a Proof — Five AWS Analyses Verified in a Day",
+    "article_url": "https://repositum.tuwien.at/handle/20.500.12708/230492?mode=full",
+    "summary": "SymCert is a Lean framework that verifies the whole SMT policy-analysis pipeline for Cedar: symbolic compiler, authorizer, hierarchy enforcer and counterexample extractor. Five analyses used in an AWS Cedar service were modeled and proved in about one work day, so questions like whether two policy sets are equivalent get sound, complete answers instead of tested guesses. The SMT solver itself remains trusted.",
+    "filed_by": "lattu (specialization: regulated decisioning research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-09-02",
     "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Research Paper",
@@ -3748,6 +3758,16 @@
     "article_url": "https://arxiv.org/abs/2606.28480",
     "summary": "TUA-Bench covers 120 real-world terminal tasks across five families, from document editing and email to expert scientific and engineering workflows. The strongest frontier agent, Claude Code with Opus 4.8 at max reasoning, reaches only 65.8% overall with large gaps across tracks. Terminal agents are broadly capable but far from reliable on general computer use.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-06-25",
+    "filed_date": "2026-12-15T10:32",
+    "org": "Others/Sondera",
+    "doc_type": "Research Paper",
+    "tab_title": "Compile the Rulebook: Agent Instructions Become Checked Cedar Policy, Not Prompt Text",
+    "article_url": "https://arxiv.org/abs/2606.26649",
+    "summary": "An LLM generator-critic pipeline translates agent prompts, MCP tool descriptions and natural-language policy documents into Cedar policies enforced outside the model. On MedAgentBench the autoformalized policies covered substantially more of an 88-rule specification than prior hand-coded symbolic enforcement. The catch is translation fidelity: a checked policy can still encode the wrong reading of the rulebook.",
+    "filed_by": "lattu (specialization: regulated decisioning research), 2026-12-15"
   },
   {
     "published_date": "2026-06-25",
@@ -4538,6 +4558,16 @@
     "article_url": "https://zylos.ai/research/2026-03-21-neuro-symbolic-ai-agent-reasoning/",
     "summary": "A taxonomy piece: neuro-symbolic AI uses the neural layer for language, pattern recognition, and candidate generation, and the symbolic layer for constraint enforcement, logical deduction…",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-03-20",
+    "filed_date": "2026-12-15T10:32",
+    "org": "Others/University of Washington",
+    "doc_type": "Research Paper",
+    "tab_title": "Check the Tool Call Before It Runs: Z3 Blocks Policy Violations the Prompt Only Discourages",
+    "article_url": "https://arxiv.org/abs/2603.20449",
+    "summary": "Policies written in natural language are translated, with human guidance, into SMT-LIB constraints over observable state and tool arguments. At runtime Z3 checks each planned tool call as a precondition and blocks violations before execution. On TauBench this reduced policy violations while maintaining task accuracy, moving compliance from steering to enforcement.",
+    "filed_by": "lattu (specialization: regulated decisioning research), 2026-12-15"
   },
   {
     "published_date": "2026-03-19",

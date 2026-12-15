@@ -28,6 +28,6 @@ Week ending May 21, 2026
 
 ## What to watch
 
-- What I would watch next: a defense for [clarification risk](https://arxiv.org/html/2605.17324), and whether better skill choice fixes the [21% drop](https://arxiv.org/abs/2605.24050).
+- What to watch next: a defense for [clarification risk](https://arxiv.org/html/2605.17324), and whether better skill choice fixes the [21% drop](https://arxiv.org/abs/2605.24050).
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

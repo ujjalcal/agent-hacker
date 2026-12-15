@@ -26,6 +26,6 @@ Week ending Jun 25, 2026
 
 ## What to watch
 
-- What I would watch next: whether sealed tests stay sealed, and how much [supervision](https://arxiv.org/abs/2606.26959) people can really carry.
+- What to watch next: whether sealed tests stay sealed, and how much [supervision](https://arxiv.org/abs/2606.26959) people can really carry.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

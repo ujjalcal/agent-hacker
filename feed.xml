@@ -1,28 +1,185 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Agent Hacker</title><link>https://news.ujjalb.com/</link><description>What helped in AI and agents.</description><language>en</language>
-<item><title>Quant Firms Already Use Agents — Just Not to Place the Trade</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/#2026-12-14-quant-agents</guid><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><description>Agents have moved into everything around the trade — research, reconciliation, checking — while models and deterministic systems still execute. The catch is fake alpha: a sealed evaluator, or it did not happen.</description></item>
-<item><title>Persistent Agent Rebuild: 61 Real-Usage Evals, One MCP Server, Act as the User</title><link>https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</link><guid>https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</guid><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><description>LangChain unified LangSmith Chat with Engine into a persistent agent that scans production traces toward goals, sets alerts and evaluators, and works in Slack. The rebuild (TypeScript to Python, one 50,000-line PR, under a month) was gated by 61 eval tasks from real usage, each run in a Harbor sandb</description></item>
-<item><title>Eval Is the Spec: Fixed Domain Checks Cut Verdict Flips 7 to 1, Pass 21% to 72%</title><link>https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</link><guid>https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</guid><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><description>Google argues the eval is the spec: a zero-setup AutoRater that rewrites its checklist every run caught 13-18 of 19 broken sessions in 24 simulated travel bookings, but flagged a split-flight rule violation only once in 21 gradings and flipped 7 of 24 verdicts across identical runs. The fix is domai</description></item>
-<item><title>Auto Model Router Beta: Pick Haiku/Sonnet/Opus Once, Keep the Prompt Cache</title><link>https://claude.com/resources/articles/auto-model-router</link><guid>https://claude.com/resources/articles/auto-model-router</guid><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><description>Anthropic launched Auto, a model router in beta for Claude Enterprise: it reads the first specific task in a chat and picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 plus effort, then generally stays on that model because each model has its own prompt cache and switching mid-chat reprocesses the conversatio</description></item>
-<item><title>What Is an Agentic Server?</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/#2026-12-14-agent-server</guid><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><description>An agent is a loop. An agent server is everything around the loop: state, sandbox, permission, traces. SGLang and Dynamo own tokens and cache below it.</description></item>
-<item><title>Everyone Is Building a Harness. Should You?</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><description>A harness is the program around an AI model It runs the loop, gives the model tools, and decides what it remembers</description></item>
-<item><title>Less Agent, More Structure</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><description>What if the agent does not need more freedom, but better folders ? That is the whole weekend in one question Only 3 articles landed, and two of them…</description></item>
-<item><title>Judgment Is the Bottleneck</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate><description>Can a personal agent run your life for a month? Meta tested it The best model passed only 27.6% of runs — about one in four </description></item>
-<item><title>Mortgage Agents Can Read. Can They Decide?</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate><description>Can an agent decide a loan? Three new benchmarks finally test it The answer: not yet on its own </description></item>
-<item><title>Who Controls the Fleet?</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate><description>Today the question changed It is no longer: can one agent do the job? It is: who controls the fleet ? On GitHub, Orca got 18,651 stars this week for…</description></item>
-<item><title>Simpler Setups Work Better; Agents Are 89% of Spend</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate><description>This week, three papers asked a simple question: what actually makes an agent good? One paper changed 19 settings in the setup around a model Another…</description></item>
-<item><title>Simple Setups Win; Fake Secrets Stop 93% of Escapes</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><description>This week, the story was simple: less machinery, better results A simple setup called Freehand beat the makers&#x27; own setups in all 11 settings </description></item>
-<item><title>Agents Improve Other Agents; Checking Is the Slow Part</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate><description>This week, an agent fixed another agent No human guided it</description></item>
-<item><title>Safe Single Agents Fail in Teams; Strict Pass Is 29.4%</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate><description>This week, safe agents became unsafe when they worked in a team Safety training for single agents did not carry over to teams</description></item>
-<item><title>Extra Structure Helps Only on Complex Work; 6M Lines of Proof</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><description>This week, teams of agents cost much more They helped only when the work was complex</description></item>
-<item><title>Searching for Better Setups; Tests Miss Real Use; $1.2M Bug Bounty</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate><description>This week, researchers stopped hand-tuning setups They searched for better ones</description></item>
-<item><title>Normal Requests, Risky Actions; Analysts Follow the Agent 86% of the Time</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate><description>This week, the danger did not come from bad requests It came from normal work</description></item>
-<item><title>Eight Papers: Tests Fixed, Fake Approvals Slip In, Costs Cut 68%</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate><description>This week had eight papers First, they fixed the tests themselves</description></item>
-<item><title>Attackers Who Adapt Beat Fixed Detectors; Merges Outgrow Git</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate><description>This week, a near-perfect detector met an attacker who learned A small 0.8B detector hit 98.29 F1 (a detection score; 100 is perfect) on HTML, across…</description></item>
-<item><title>What a Setup Buys: Mostly a Different Bill</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate><description>This week, swapping setups changed little The bill changed a lot</description></item>
-<item><title>Control Is a Skill; One Coordinator Beats Agent Teams</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><description>This week, controlling the agent mattered as much as the agent itself Explicit control of execution reached 71.5% on ProgramBench, versus 58.0% for Codex </description></item>
-<item><title>1,024 Agents Organize Themselves; Good Buying Falls to 17.3%</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate><description>This week, agents got big And then someone steered them</description></item>
-<item><title>1,393 Agents Clean Up Code for About $19,300</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate><description>This week, a swarm cleaned up real code Then reviewers found what tests missed</description></item>
-<item><title>Agents Never See Real Passwords, and Strict Tests Score 0%</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate><description>This week, the safest agent was the one that never saw the secret Muse assumes the agent is under attack , never showing it real credentials </description></item>
-<item><title>AI Researchers Beat 28 Human Safety Researchers</title><link>https://news.ujjalb.com/</link><guid>https://news.ujjalb.com/</guid><pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate><description>This week, AI researchers did safety research They beat the humans</description></item>
-</channel></rss>
+<?xml version='1.0' encoding='UTF-8'?>
+<rss version="2.0">
+<channel>
+<title>Agent Hacker</title>
+<link>https://news.ujjalb.com/</link>
+<description>What helped in AI and agents.</description>
+<language>en</language>
+<lastBuildDate>Mon, 14 Dec 2026 12:00:00 -0500</lastBuildDate>
+<item>
+<title>Quant Firms Already Use Agents — Just Not to Place the Trade</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-12-14-quant-agents</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 -0500</pubDate>
+<description>Agents have moved into everything around the trade — research, reconciliation, checking — while models and deterministic systems still execute. The catch is fake alpha: a sealed evaluator, or it did not happen.</description>
+</item>
+<item>
+<title>Persistent Agent Rebuild: 61 Real-Usage Evals, One MCP Server, Act as the User</title>
+<link>https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</link>
+<guid>https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 -0500</pubDate>
+<description>LangChain unified LangSmith Chat and Engine into a persistent agent scanning production traces toward goals, setting alerts and evaluators, working in Slack. The rebuild (TypeScript to Python, one 50,000-line PR) was gated by 61 eval tasks from real usage, each in a Harbor sandbox, graded on outcome and trajectory, checks tested against right and plausible-wrong answers. Tools come from one MCP server with deferred search (about 100 schemas would add ~20k tokens per call), nearly 3x the tools, about 24,700 lines deleted. Slack turns run as the asking user, pause/refresh/resume up to 20 times.</description>
+</item>
+<item>
+<title>Eval Is the Spec: Fixed Domain Checks Cut Verdict Flips 7 to 1, Pass 21% to 72%</title>
+<link>https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</link>
+<guid>https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 -0500</pubDate>
+<description>A zero-setup AutoRater rewriting its checklist every run caught 13-18 of 19 broken sessions in 24 simulated travel bookings, but flagged a split-flight violation once in 21 gradings and flipped 7 of 24 verdicts across identical runs. The fix is domain-tuned fixed checks — Python trace rules, fixed yes/no rubrics with quoted evidence and 3-sample majority vote, scoped per sub-agent, calibrated against human labels (v3: 2 of 2 caught, 17 of 17 kept; all 20 held-out grades matched). Pinned metrics flipped 1 of 24 verdicts; after four fixes all-four-check pass rose 21% to 72% across 13 scenarios.</description>
+</item>
+<item>
+<title>Auto Model Router Beta: Pick Haiku/Sonnet/Opus Once, Keep the Prompt Cache</title>
+<link>https://claude.com/resources/articles/auto-model-router</link>
+<guid>https://claude.com/resources/articles/auto-model-router</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 -0500</pubDate>
+<description>Anthropic launched Auto, a model router in beta for Claude Enterprise: it reads the first specific task in a chat and picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 plus effort, then generally stays on that model because each model has its own prompt cache and switching mid-chat reprocesses the conversation (cached reuse is typically about 5-10% of standard input cost). Anthropic says Auto was roughly cost neutral in its testing, varying by organization, with no extra router charge and an Analytics page for usage and spend. Not yet for zero-data-retention, HIPAA-ready or customer-key organizations.</description>
+</item>
+<item>
+<title>What Is an Agentic Server?</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-12-14-agent-server</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 -0500</pubDate>
+<description>An agent is a loop. An agent server is everything around the loop: state, sandbox, permission, traces. SGLang and Dynamo own tokens and cache below it.</description>
+</item>
+<item>
+<title>Everyone Is Building a Harness. Should You?</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-12-14-harnesses</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 -0500</pubDate>
+<description>A harness is the program around an AI model It runs the loop, gives the model tools, and decides what it remembers</description>
+</item>
+<item>
+<title>Less Agent, More Structure</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-12-14</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 -0500</pubDate>
+<description>What if the agent does not need more freedom, but better folders ? That is the whole weekend in one question Only 3 articles landed, and two of them…</description>
+</item>
+<item>
+<title>Judgment Is the Bottleneck</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 12:00:00 -0500</pubDate>
+<description>Can a personal agent run your life for a month? Meta tested it The best model passed only 27.6% of runs — about one in four </description>
+</item>
+<item>
+<title>Mortgage Agents Can Read. Can They Decide?</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-12-11-mortgage</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 -0500</pubDate>
+<description>Can an agent decide a loan? Three new benchmarks finally test it The answer: not yet on its own </description>
+</item>
+<item>
+<title>Who Controls the Fleet?</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 -0500</pubDate>
+<description>Today the question changed It is no longer: can one agent do the job? It is: who controls the fleet ? On GitHub, Orca got 18,651 stars this week for…</description>
+</item>
+<item>
+<title>Simpler Setups Work Better; Agents Are 89% of Spend</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 -0500</pubDate>
+<description>This week, three papers asked a simple question: what actually makes an agent good? One paper changed 19 settings in the setup around a model Another…</description>
+</item>
+<item>
+<title>Simple Setups Win; Fake Secrets Stop 93% of Escapes</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:00 -0500</pubDate>
+<description>This week, the story was simple: less machinery, better results A simple setup called Freehand beat the makers' own setups in all 11 settings </description>
+</item>
+<item>
+<title>Agents Improve Other Agents; Checking Is the Slow Part</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-11-26</guid>
+<pubDate>Thu, 26 Nov 2026 12:00:00 -0500</pubDate>
+<description>This week, an agent fixed another agent No human guided it</description>
+</item>
+<item>
+<title>Safe Single Agents Fail in Teams; Strict Pass Is 29.4%</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-11-19</guid>
+<pubDate>Thu, 19 Nov 2026 12:00:00 -0500</pubDate>
+<description>This week, safe agents became unsafe when they worked in a team Safety training for single agents did not carry over to teams</description>
+</item>
+<item>
+<title>Extra Structure Helps Only on Complex Work; 6M Lines of Proof</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-11-12</guid>
+<pubDate>Thu, 12 Nov 2026 12:00:00 -0500</pubDate>
+<description>This week, teams of agents cost much more They helped only when the work was complex</description>
+</item>
+<item>
+<title>Searching for Better Setups; Tests Miss Real Use; $1.2M Bug Bounty</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-11-05</guid>
+<pubDate>Thu, 05 Nov 2026 12:00:00 -0500</pubDate>
+<description>This week, researchers stopped hand-tuning setups They searched for better ones</description>
+</item>
+<item>
+<title>Normal Requests, Risky Actions; Analysts Follow the Agent 86% of the Time</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-10-29</guid>
+<pubDate>Thu, 29 Oct 2026 12:00:00 -0400</pubDate>
+<description>This week, the danger did not come from bad requests It came from normal work</description>
+</item>
+<item>
+<title>Eight Papers: Tests Fixed, Fake Approvals Slip In, Costs Cut 68%</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-10-22</guid>
+<pubDate>Thu, 22 Oct 2026 12:00:00 -0400</pubDate>
+<description>This week had eight papers First, they fixed the tests themselves</description>
+</item>
+<item>
+<title>Attackers Who Adapt Beat Fixed Detectors; Merges Outgrow Git</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-10-15</guid>
+<pubDate>Thu, 15 Oct 2026 12:00:00 -0400</pubDate>
+<description>This week, a near-perfect detector met an attacker who learned A small 0.8B detector hit 98.29 F1 (a detection score; 100 is perfect) on HTML, across…</description>
+</item>
+<item>
+<title>What a Setup Buys: Mostly a Different Bill</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-10-08</guid>
+<pubDate>Thu, 08 Oct 2026 12:00:00 -0400</pubDate>
+<description>This week, swapping setups changed little The bill changed a lot</description>
+</item>
+<item>
+<title>Control Is a Skill; One Coordinator Beats Agent Teams</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-10-01</guid>
+<pubDate>Thu, 01 Oct 2026 12:00:00 -0400</pubDate>
+<description>This week, controlling the agent mattered as much as the agent itself Explicit control of execution reached 71.5% on ProgramBench, versus 58.0% for Codex </description>
+</item>
+<item>
+<title>1,024 Agents Organize Themselves; Good Buying Falls to 17.3%</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-09-24</guid>
+<pubDate>Thu, 24 Sep 2026 12:00:00 -0400</pubDate>
+<description>This week, agents got big And then someone steered them</description>
+</item>
+<item>
+<title>1,393 Agents Clean Up Code for About $19,300</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-09-17</guid>
+<pubDate>Thu, 17 Sep 2026 12:00:00 -0400</pubDate>
+<description>This week, a swarm cleaned up real code Then reviewers found what tests missed</description>
+</item>
+<item>
+<title>Agents Never See Real Passwords, and Strict Tests Score 0%</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-09-10</guid>
+<pubDate>Thu, 10 Sep 2026 12:00:00 -0400</pubDate>
+<description>This week, the safest agent was the one that never saw the secret Muse assumes the agent is under attack , never showing it real credentials </description>
+</item>
+<item>
+<title>AI Researchers Beat 28 Human Safety Researchers</title>
+<link>https://news.ujjalb.com/</link>
+<guid>https://news.ujjalb.com/#2026-09-03</guid>
+<pubDate>Thu, 03 Sep 2026 12:00:00 -0400</pubDate>
+<description>This week, AI researchers did safety research They beat the humans</description>
+</item>
+</channel>
+</rss>

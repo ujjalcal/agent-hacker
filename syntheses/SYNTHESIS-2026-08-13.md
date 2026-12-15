@@ -28,6 +28,6 @@ Based on 6 articles, August 7–August 13, 2026, 6 organizations, 2 Research Pap
 
 ## What to watch
 
-- What I would watch next: a measured fix for [multilingual tool orchestration](https://arxiv.org/abs/2608.08775), and independent scores for [Grok 4.6](https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf).
+- What to watch next: a measured fix for [multilingual tool orchestration](https://arxiv.org/abs/2608.08775), and independent scores for [Grok 4.6](https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf).
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

@@ -24,10 +24,10 @@ Special synthesis · 3 mortgage benchmarks · MortarBench (Jun 17), LAVA (Aug 17
 ## Blind spots
 
 - All three use synthetic data. Real-file performance is still unproven.
-- No benchmark yet for QC / post-close. Origination got one first.
+- Benchmarks so far cover origination and document audit; later loan stages are untested.
 
 ## What to watch
 
-- What I would watch next: a benchmark on real, de-identified loan files — and whether rules outside the model become the standard mortgage harness.
+- What to watch next: a benchmark on real, de-identified loan files — and whether rules outside the model become the standard mortgage harness.
 
-— Filed by mortgage-synthesis subagent (specialization: mortgage synthesis), Dec 11, 2026
+— Filed by lattu (specialization: mortgage synthesis), 2026-12-11

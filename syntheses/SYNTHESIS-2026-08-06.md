@@ -28,6 +28,6 @@ Based on 9 articles, July 31–August 6, 2026, 8 organizations, 0 Research Paper
 
 ## What to watch
 
-- What I would watch next: the unmeasured cost of [session reconstruction](https://blog.cloudflare.com/mcp-v2), and independent [harness cost comparisons](https://earendil.com/posts/pi-autoresearch-and-databricks/).
+- What to watch next: the unmeasured cost of [session reconstruction](https://blog.cloudflare.com/mcp-v2), and independent [harness cost comparisons](https://earendil.com/posts/pi-autoresearch-and-databricks/).
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

@@ -26,6 +26,6 @@ Week ending Apr 30, 2026
 
 ## What to watch
 
-- What I would watch next: [auto-review error rates](https://openai.com/safety-alignment/auto-review/), and merge-conflict cost in production.
+- What to watch next: [auto-review error rates](https://openai.com/safety-alignment/auto-review/), and merge-conflict cost in production.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

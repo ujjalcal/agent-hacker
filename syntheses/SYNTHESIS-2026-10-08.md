@@ -27,6 +27,6 @@ Based on 7 articles from October 2–October 8, 2026, across 6 organizations (2 
 
 ## What to watch
 
-- What I would watch next: setup comparisons that report rerun noise and cost together.
+- What to watch next: setup comparisons that report rerun noise and cost together.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

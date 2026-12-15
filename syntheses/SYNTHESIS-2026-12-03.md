@@ -29,6 +29,6 @@ Based on 15 articles from November 27–December 3, 2026, across 12 organization
 
 ## What to watch
 
-- What I would watch next: the cost of one strict pass, in dollars and time. That number is still missing.
+- What to watch next: the cost of one strict pass, in dollars and time. That number is still missing.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

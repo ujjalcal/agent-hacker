@@ -28,6 +28,6 @@ Based on 15 articles from October 16–October 22, 2026, across 11 organizations
 
 ## What to watch
 
-- What I would watch next: runtime controls that stop planted injections from firing again.
+- What to watch next: runtime controls that stop planted injections from firing again.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

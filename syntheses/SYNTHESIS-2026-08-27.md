@@ -27,6 +27,6 @@ Based on 5 articles, August 21–August 27, 2026, 5 organizations, 2 Research Pa
 
 ## What to watch
 
-- What I would watch next: numeric [SOP-Bench deltas](https://www.amazon.science/blog/sop-bench-a-new-benchmark-for-evaluating-ai-agents-on-real-business-procedures), and a deployed, costed [replayable record](https://arxiv.org/abs/2608.23953).
+- What to watch next: numeric [SOP-Bench deltas](https://www.amazon.science/blog/sop-bench-a-new-benchmark-for-evaluating-ai-agents-on-real-business-procedures), and a deployed, costed [replayable record](https://arxiv.org/abs/2608.23953).
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

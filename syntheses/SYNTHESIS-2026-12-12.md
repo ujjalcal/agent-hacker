@@ -36,4 +36,4 @@ Based on 24 articles from December 11–December 12, 2026, across 12 organizatio
 ## What to watch
 
 
-- What I would watch next: whether judgment gets its own test suite that everyone shares — and whether context diets become the default way agents are built.
+- What to watch next: whether judgment gets its own test suite that everyone shares — and whether context diets become the default way agents are built.

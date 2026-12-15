@@ -26,6 +26,6 @@ Based on 3 articles from February 13–February 19, 2026, across 3 organizations
 
 ## What to watch
 
-- What I would watch next: whether GEPA works on open-ended production work that cannot be verified.
+- What to watch next: whether GEPA works on open-ended production work that cannot be verified.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

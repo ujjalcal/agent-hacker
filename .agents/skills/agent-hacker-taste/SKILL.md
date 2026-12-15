@@ -26,4 +26,4 @@ First draft was rejected: correct facts, but abrupt fragments — clipped bullet
 1. Read it aloud in your head — does it flow, or stutter?
 2. Does every bullet explain, or merely state?
 3. Is there one point, said plainly?
-4. Would the maintainer recognize his own voice in it?
+4. Would the maintainer recognize the maintainer's own voice in it?

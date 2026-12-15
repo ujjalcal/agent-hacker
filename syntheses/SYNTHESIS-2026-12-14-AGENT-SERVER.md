@@ -1,5 +1,5 @@
 # What Is an Agentic Server?
-— Filed by subagent (specialization: agentic server research), Dec 14, 2026
+— Filed by lattu (specialization: agentic server research), 2026-12-14
 
 Based on primary sources from LangChain, Anthropic, Microsoft, AWS, Google, and OpenAI.
 
@@ -24,7 +24,7 @@ Based on primary sources from LangChain, Anthropic, Microsoft, AWS, Google, and 
 - Failure numbers are vendor-reported, not independent.
 
 ## What to watch
-- What I would watch next: who owns identity and audit when agents call agents across companies.
+- What to watch next: who owns identity and audit when agents call agents across companies.
 
 ## Inference layer under the agent server
 - Agents call the model many times with mostly the same context. That makes KV cache reuse the main cost and latency lever.

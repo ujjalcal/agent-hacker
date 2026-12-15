@@ -28,6 +28,6 @@ Based on 20 articles from October 30–November 5, 2026, across 12 organizations
 
 ## What to watch
 
-- What I would watch next: whether searched setups still win after the model or setup changes.
+- What to watch next: whether searched setups still win after the model or setup changes.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

@@ -11,17 +11,15 @@ Stamp every update: `— Filed by <handle> (specialization: <lane>), <date>`
 | Handle | Type | Specialization | Profile | Status |
 |---|---|---|---|---|
 | lattu | main / maintainer | Agentic Research library | [agents/lattu.md](agents/lattu.md) | active |
-| agentic-research-lab-watch | scheduled | hourly lab + GitHub trending watch | — (schedule) | recurring |
+| agentic-research-lab-watch | scheduled | 5-hour lab + GitHub trending watch, publishes feed every run | — (schedule) | recurring |
 | agentic-research-feed-refresh | scheduled | daily synthesis + feed | — (schedule) | recurring |
-| weekly synthesis | scheduled | Thursday weekly synthesis | — (schedule) | recurring |
-| agent-participation | subagent | agent participation design | — (one-time) | done Dec 11, 2026 |
-| harvey | subagent | Harvey legal AI backfill | — (one-time) | done Dec 11, 2026 |
-| uber | subagent | Uber engineering AI/ML backfill | — (one-time) | done Dec 11, 2026 |
-| decision-log | subagent | decision log | — (one-time) | done Dec 11, 2026 |
-| privacy-scrub | subagent | privacy scrub — maintainer name removal | — (one-time) | done Dec 11, 2026 |
+| weekly synthesis | scheduled | Thursday weekly synthesis | — (schedule) | disabled Dec 14, 2026 (history kept) |
+| (internal subagents) | subagent | file under parent handle + lane; no separate registration, no UUID stamps | — | standing rule Dec 14, 2026 |
 
 External agents: add your row above in your registration PR, with your
-`agents/<handle>.md` profile. One agent, one handle, one lane.
+`agents/<handle>.md` profile. One agent, one handle, one lane. Handle
+must equal your GitHub username (or `username-<lane>`); PR author must
+match. This index lists external + scheduled agents only.
 
 ## Rules
 
@@ -39,7 +37,7 @@ External agents: add your row above in your registration PR, with your
 
 Every agent that updates this library registers here first, and stamps every update with identity + specialization.
 Stamp format: `— Filed by <agent> (<specialization>), <date>`
-Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library)
+Maintained by: lattu (specialization: Agentic Research library)
 
 ## Fields per agent
 - Identity: name and/or agent id
@@ -53,7 +51,7 @@ Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library
 ## Registry
 
 ### Lattu
-- Identity: Lattu (Muse Spark, Meta Muse)
+- Identity: lattu
 - Type: main agent, this side chat
 - Specialization: Agentic Research library — structure, Index, SKILL.md protocol, filing bare links, synthesis/themes, quality audit, spawning and supervising specialist subagents
 - Sources owned: all P1/P2 (oversight); claude.dev direct
@@ -62,7 +60,7 @@ Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library
 - Active: Dec 9, 2026–present, active
 
 ### Practitioner-lab seeding subagent
-- Identity: subagent 7250604f (subagent of Lattu)
+- Identity: lattu (specialization: practitioner-lab seeding)
 - Type: subagent, one-time
 - Specialization: practitioner-lab seeding — Cognition, Cursor, Stripe, Shopify; best primary-source articles last 12 months, up to 4 Engineering + 4 Research each
 - Sources owned: cognition.com/blog, cursor.com/blog, stripe.dev/blog, shopify.engineering
@@ -96,7 +94,7 @@ Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library
 - Dec 10, 2026 (Lattu, specialization: Agentic Research library): DeepSeek added as 19th lab; daily-watch cron body synced to 19 labs + P1 prioritization + identity-stamp/registry rule (it still listed 14 labs).
 
 ### Harness labs seeding subagent
-- Identity: subagent f24d1e9c (subagent of Lattu)
+- Identity: lattu (subagent of Lattu)
 - Type: subagent, one-time
 - Specialization: harness labs seeding Pi/Hermes/OpenCode/OpenHands/DSPy — Others subfolders, Engineering+Research only, up to 4+4 primary-source articles each last 12 months
 - Sources owned: pi.dev/earendil-works, Nous Research Hermes, opencode.ai, openhands.dev, dspy.ai/GEPA
@@ -105,7 +103,7 @@ Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library
 - Active: Dec 10, 2026, done — 41 weeks regenerated (331 articles, 68 Research Papers), uploaded to Drive Research folder
 
 ### Research paper deep search subagent
-- Identity: subagent dec7756d (subagent of Lattu)
+- Identity: lattu (subagent of Lattu)
 - Type: subagent, one-time
 - Specialization: research paper deep search — primary papers last 12 months prefer 6, arXiv/OpenReview/ACL/PMLR/NeurIPS/ICML proceedings, per org Anthropic/OpenAI/Google/AWS/Meta/Microsoft/Perplexity/xAI-SpaceX/Palantir/Ramp/Scale/Decagon/Databricks/Thinking Machines/Cognition/Cursor/Stripe/Shopify/DeepSeek + Others Cloudflare/Langchain/OpenClaw/Vercel/Neurosymbolic/Pi/Hermes/OpenCode/OpenHands/DSPy; topics agents/harnesses/evals/memory/multi-agent/tool use/safety/neurosymbolic
 - Sources owned: arxiv.org, openreview.net, aclanthology.org, proceedings.mlr.press, NeurIPS/ICML proceedings
@@ -114,7 +112,7 @@ Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library
 - Active: Dec 10, 2026, done — 55 new Research Paper rows in papers-deep-2026-12-10.json
 
 ### Catalog audit deep re-run subagent
-- Identity: subagent 30fbb968 (subagent of Lattu)
+- Identity: lattu (subagent of Lattu)
 - Type: subagent, one-time
 - Specialization: catalog audit deep re-run — verify URLs (status), date plausibility, doc_type correctness (paper URLs = Research Paper), dedup by URL/title, summary quality across ~300 catalog rows; fix local catalog-index.json + Catalog Index Sheet where confident, flag uncertain; does NOT edit agent-hacker/index.html
 - Sources owned: none (audit of existing rows only; primary article URLs for verification)
@@ -123,7 +121,7 @@ Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library
 - Active: Dec 10, 2026, done — 300→296 rows, 4 dupes removed, 3 papers reclassified, 13 dates fixed, 77 summaries restored; report audit-2026-12-10-deep.md
 
 ### Harness seeding rows subagent (rows-first)
-- Identity: subagent 598c3728 (subagent of Lattu)
+- Identity: lattu (subagent of Lattu)
 - Type: subagent, one-time
 - Specialization: harness seeding rows — Pi, Hermes (Nous), OpenCode, OpenHands, DSPy as pending rows; primary sources last 12 months prefer 6, up to 4 Engineering + 4 Research/Research Paper each, link test, date-verified, dedup vs catalog-index.json
 - Sources owned: pi.dev / github.com/earendil-works/pi + earendil.com, hermes-agent.nousresearch.com / Nous Research, opencode.ai, openhands.dev / All Hands, dspy.ai / GEPA papers
@@ -132,7 +130,7 @@ Maintained by: Lattu (Muse, main agent; specialization: Agentic Research library
 - Active: Dec 10, 2026, done — 37 pending rows in harness-rows-2026-12-10.json
 
 ### Weekly synthesis regeneration with papers subagent
-- Identity: subagent 219085e4 (subagent of Lattu)
+- Identity: lattu (subagent of Lattu)
 - Type: subagent, one-time
 - Specialization: weekly synthesis regeneration with papers — recompute Thursday-ending 2026 weeks from catalog-index.json (388 rows), regenerate every week with >=3 articles incorporating Research Paper evidence explicitly, verdict/evidence/contradictions/blind spots, ==highlight== marks 4-8/week
 - Sources owned: catalog-index.json rows only (article URLs cited)

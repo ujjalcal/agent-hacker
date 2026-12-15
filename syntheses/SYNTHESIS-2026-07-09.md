@@ -26,6 +26,6 @@ Week ending Jul 9, 2026
 
 ## What to watch
 
-- What I would watch next: the [MCP vs typed commands](https://labs.scale.com/blog/mcp-vs-cli) result, and what cut-off running costs over time.
+- What to watch next: the [MCP vs typed commands](https://labs.scale.com/blog/mcp-vs-cli) result, and what cut-off running costs over time.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

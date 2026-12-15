@@ -28,6 +28,6 @@ Based on 6 articles, August 14–August 20, 2026, 5 organizations, 2 Research Pa
 
 ## What to watch
 
-- What I would watch next: [physical-robot transfer](https://arxiv.org/abs/2608.16794), and gist quality beyond [one prompt](https://shopify.engineering/gisting).
+- What to watch next: [physical-robot transfer](https://arxiv.org/abs/2608.16794), and gist quality beyond [one prompt](https://shopify.engineering/gisting).
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

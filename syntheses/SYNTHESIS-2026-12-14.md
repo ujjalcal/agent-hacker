@@ -35,4 +35,4 @@ Based on 3 articles from December 13–December 14, 2026, across 2 organizations
 ## What to watch
 
 
-- What I would watch next: whether folder-and-spec patterns show up inside the labs' own harnesses — and whether trending skills start shipping evals, not just stars.
+- What to watch next: whether folder-and-spec patterns show up inside the labs' own harnesses — and whether trending skills start shipping evals, not just stars.

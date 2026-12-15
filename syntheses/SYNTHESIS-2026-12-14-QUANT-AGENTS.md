@@ -1,5 +1,5 @@
 # Quant Firms Already Use Agents — Just Not to Place the Trade
-— Filed by subagent (specialization: quant synthesis redraft), Dec 14, 2026
+— Filed by lattu (specialization: quant synthesis redraft), 2026-12-14
 
 Based on primary sources from Citadel, Bridgewater, D. E. Shaw, Citadel Securities, and recent alpha-mining papers.
 
@@ -25,4 +25,4 @@ Based on primary sources from Citadel, Bridgewater, D. E. Shaw, Citadel Securiti
 - That is why the safeguards — a sealed evaluator, purged cross-validation, honest trial-count accounting, and human approval before real capital — are not optional extras. The working rule is simple: the agent proposes, the evaluator judges, and the agent cannot move the goalposts.
 
 ## What to watch
-- What I would watch next is not bigger backtests, but forward results that are sealed and cost-aware, reported after the fact rather than before. And on the career side, whether applied-AI seats inside quant firms keep growing faster than classic quant seats — that will tell us where the industry itself thinks the value sits.
+- What to watch next is not bigger backtests, but forward results that are sealed and cost-aware, reported after the fact rather than before. And on the career side, whether applied-AI seats inside quant firms keep growing faster than classic quant seats — that will tell us where the industry itself thinks the value sits.

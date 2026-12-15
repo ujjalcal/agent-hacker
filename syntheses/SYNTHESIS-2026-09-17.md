@@ -28,6 +28,6 @@ Based on 5 articles, September 11–September 17, 2026, 5 organizations, 0 Resea
 
 ## What to watch
 
-- What I would watch next: a human-team cost baseline for the [$19,300 refactor](https://nousresearch.com/refactoring-hermes-with-1393-agents), and a measured catch rate for [Harbor](https://stripe.dev/blog/harbor-stripes-ai-assisted-prototyping-tool).
+- What to watch next: a human-team cost baseline for the [$19,300 refactor](https://nousresearch.com/refactoring-hermes-with-1393-agents), and a measured catch rate for [Harbor](https://stripe.dev/blog/harbor-stripes-ai-assisted-prototyping-tool).
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

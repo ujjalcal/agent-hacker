@@ -28,6 +28,6 @@ Based on 6 articles from April 10–April 16, 2026, across 6 organizations (1 Re
 
 ## What to watch
 
-- What I would watch next: whether that 38% speedup holds against one agent at the same computing cost.
+- What to watch next: whether that 38% speedup holds against one agent at the same computing cost.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

@@ -27,6 +27,6 @@ Week ending Jun 4, 2026
 
 ## What to watch
 
-- What I would watch next: tested controls, not white papers, and the cost of [unchangeable records](https://assets.ctfassets.net/xrfr7uokpv1b/5mrqbUZiSS4sqXwJYIGlkt/8b5288fb15bd175a694c700a49c330db/Agentic_Governance_White_Paper.pdf) at volume.
+- What to watch next: tested controls, not white papers, and the cost of [unchangeable records](https://assets.ctfassets.net/xrfr7uokpv1b/5mrqbUZiSS4sqXwJYIGlkt/8b5288fb15bd175a694c700a49c330db/Agentic_Governance_White_Paper.pdf) at volume.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

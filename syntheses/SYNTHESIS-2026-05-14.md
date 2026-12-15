@@ -28,6 +28,6 @@ Week ending May 14, 2026
 
 ## What to watch
 
-- What I would watch next: [SWE Atlas category scores](https://arxiv.org/abs/2605.08366?context=cs), and [sandbox escape tests](https://openai.com/index/building-codex-windows-sandbox/).
+- What to watch next: [SWE Atlas category scores](https://arxiv.org/abs/2605.08366?context=cs), and [sandbox escape tests](https://openai.com/index/building-codex-windows-sandbox/).
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

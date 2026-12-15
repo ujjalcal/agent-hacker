@@ -28,6 +28,6 @@ Based on 6 articles from March 20–March 26, 2026, across 5 organizations (0 Re
 
 ## What to watch
 
-- What I would watch next: the checker’s false-allow rate under attack.
+- What to watch next: the checker’s false-allow rate under attack.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

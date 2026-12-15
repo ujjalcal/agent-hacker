@@ -28,6 +28,6 @@ Based on 10 articles from October 9–October 15, 2026, across 7 organizations (
 
 ## What to watch
 
-- What I would watch next: a defense against adaptive attacks, with its cost measured.
+- What to watch next: a defense against adaptive attacks, with its cost measured.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

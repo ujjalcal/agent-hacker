@@ -27,6 +27,6 @@ Week ending May 28, 2026
 
 ## What to watch
 
-- What I would watch next: [EvoMAS failure rates](https://cdn.amazon.science/d3/ff/8416d3fe499cba5dc73b0950e9f5/scipub-approval152129-44936384-evomas-evolutionary-generation-of-multiagent-systems.pdf), and what the last 3% of tax returns cost to fix.
+- What to watch next: [EvoMAS failure rates](https://cdn.amazon.science/d3/ff/8416d3fe499cba5dc73b0950e9f5/scipub-approval152129-44936384-evomas-evolutionary-generation-of-multiagent-systems.pdf), and what the last 3% of tax returns cost to fix.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

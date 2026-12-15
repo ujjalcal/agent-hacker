@@ -28,6 +28,6 @@ Based on 5 articles, July 24–July 30, 2026, 5 organizations, 0 Research Papers
 
 ## What to watch
 
-- What I would watch next: independent checks of the [severity paradox](https://www.amazon.science/blog/a-new-benchmark-for-evaluating-patient-facing-health-ai-agents), and a first adopter of the [portability tests](https://earendil.com/posts/session-portability/).
+- What to watch next: independent checks of the [severity paradox](https://www.amazon.science/blog/a-new-benchmark-for-evaluating-patient-facing-health-ai-agents), and a first adopter of the [portability tests](https://earendil.com/posts/session-portability/).
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

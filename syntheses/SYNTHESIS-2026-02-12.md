@@ -28,6 +28,6 @@ Based on 5 articles from February 6–February 12, 2026, across 5 organizations 
 
 ## What to watch
 
-- What I would watch next: the defect escape rate after all those merged PRs.
+- What to watch next: the defect escape rate after all those merged PRs.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

@@ -28,6 +28,6 @@ Week ending Jun 18, 2026
 
 ## What to watch
 
-- What I would watch next: the [catch and false-block rates](https://deepmind.google/blog/securing-the-future-of-ai-agents), and how often [valid queries are refused](https://shopify.engineering/sidekick-curation).
+- What to watch next: the [catch and false-block rates](https://deepmind.google/blog/securing-the-future-of-ai-agents), and how often [valid queries are refused](https://shopify.engineering/sidekick-curation).
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

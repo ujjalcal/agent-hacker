@@ -27,6 +27,6 @@ Week ending Jul 2, 2026
 
 ## What to watch
 
-- What I would watch next: a measured fix for [bad plugins](https://arxiv.org/abs/2606.30755v1), and how large the [GLARE gains](https://proceedings.mlr.press/v306/yan26k.html) really are.
+- What to watch next: a measured fix for [bad plugins](https://arxiv.org/abs/2606.30755v1), and how large the [GLARE gains](https://proceedings.mlr.press/v306/yan26k.html) really are.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

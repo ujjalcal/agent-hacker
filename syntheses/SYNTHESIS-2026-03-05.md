@@ -27,6 +27,6 @@ Based on 3 articles from February 27–March 5, 2026, across 3 organizations (1 
 
 ## What to watch
 
-- What I would watch next: KARL’s cost and latency numbers, and the checker’s false-stop rate.
+- What to watch next: KARL’s cost and latency numbers, and the checker’s false-stop rate.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

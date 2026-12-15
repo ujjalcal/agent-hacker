@@ -28,6 +28,6 @@ Based on 6 articles, August 28–September 3, 2026, 4 organizations, 2 Research 
 
 ## What to watch
 
-- What I would watch next: results on [uncharacterized failures](https://arxiv.org/abs/2608.28945v1), and published [READY thresholds](https://labs.scale.com/blog/ready).
+- What to watch next: results on [uncharacterized failures](https://arxiv.org/abs/2608.28945v1), and published [READY thresholds](https://labs.scale.com/blog/ready).
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

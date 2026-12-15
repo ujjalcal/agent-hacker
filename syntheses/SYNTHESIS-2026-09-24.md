@@ -28,6 +28,6 @@ Based on 7 articles, September 18–September 24, 2026, 4 organizations, 2 Resea
 
 ## What to watch
 
-- What I would watch next: the real cost of running [1,024 agents](https://arxiv.org/abs/2609.26781), and whether the [80-point recovery](https://arxiv.org/abs/2609.27273) holds outside the test.
+- What to watch next: the real cost of running [1,024 agents](https://arxiv.org/abs/2609.26781), and whether the [80-point recovery](https://arxiv.org/abs/2609.27273) holds outside the test.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

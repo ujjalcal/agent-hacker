@@ -28,6 +28,6 @@ Based on 11 articles from September 25–October 1, 2026, across 10 organization
 
 ## What to watch
 
-- What I would watch next: the cost of explicit control per task. The gain is clear. The bill is not.
+- What to watch next: the cost of explicit control per task. The gain is clear. The bill is not.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

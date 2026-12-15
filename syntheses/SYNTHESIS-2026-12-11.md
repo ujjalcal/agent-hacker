@@ -37,4 +37,4 @@ Based on 40 articles from December 10–December 11, 2026, across 16 organizatio
 ## What to watch
 
 
-- What I would watch next: whether agent passports become standard, and whether fleet tools add real review — or just more bots.
+- What to watch next: whether agent passports become standard, and whether fleet tools add real review — or just more bots.

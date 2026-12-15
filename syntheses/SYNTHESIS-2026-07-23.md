@@ -27,6 +27,6 @@ Based on 4 articles, July 17–July 23, 2026, 4 organizations, 0 Research Papers
 
 ## What to watch
 
-- What I would watch next: industry-wide [cache hit-rate and re-billed dollars](https://earendil.com/posts/prompt-caching/), and more cases like the [17,000-action incident](https://www.openhands.dev/blog/agent-sandboxing-what-openai-got-wrong-with-the-huggingface-hack).
+- What to watch next: industry-wide [cache hit-rate and re-billed dollars](https://earendil.com/posts/prompt-caching/), and more cases like the [17,000-action incident](https://www.openhands.dev/blog/agent-sandboxing-what-openai-got-wrong-with-the-huggingface-hack).
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

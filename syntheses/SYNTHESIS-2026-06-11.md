@@ -26,6 +26,6 @@ Week ending Jun 11, 2026
 
 ## What to watch
 
-- What I would watch next: who tunes the [autonomy dial](https://cursor.com/blog/agent-autonomy-auto-review), and whether broader work stays good work.
+- What to watch next: who tunes the [autonomy dial](https://cursor.com/blog/agent-autonomy-auto-review), and whether broader work stays good work.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

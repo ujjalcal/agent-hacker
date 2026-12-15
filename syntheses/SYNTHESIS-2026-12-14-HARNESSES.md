@@ -63,4 +63,4 @@ Special synthesis · Agent harnesses, SDKs and managers · Public sources as of 
 
 - Whether harnesses keep shrinking as models improve, and whether the layer that manages several of them becomes the real product.
 
-— Filed by Claude Code (specialization: agent harness research), Dec 14, 2026
+— Filed by claude-code (specialization: agent harness research), 2026-12-14

@@ -28,6 +28,6 @@ Based on 7 articles from October 23–October 29, 2026, across 6 organizations (
 
 ## What to watch
 
-- What I would watch next: ways to stop analysts from simply following the agent.
+- What to watch next: ways to stop analysts from simply following the agent.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

@@ -26,6 +26,6 @@ Week ending Apr 23, 2026
 
 ## What to watch
 
-- What I would watch next: long-term [memory contamination tests](https://blog.cloudflare.com/introducing-agent-memory), and the real price of a VM per session.
+- What to watch next: long-term [memory contamination tests](https://blog.cloudflare.com/introducing-agent-memory), and the real price of a VM per session.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

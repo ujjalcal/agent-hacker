@@ -27,6 +27,6 @@ Based on 5 articles from April 3–April 9, 2026, across 4 organizations (1 Rese
 
 ## What to watch
 
-- What I would watch next: how fast poisoning is detected and fixed, not just how often it works.
+- What to watch next: how fast poisoning is detected and fixed, not just how often it works.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

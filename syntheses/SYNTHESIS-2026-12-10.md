@@ -30,6 +30,6 @@ Based on 37 articles from December 4–December 10, 2026, across 17 organization
 
 ## What to watch
 
-- What I would watch next: whether simpler setups keep winning outside these tests, and whether the [89% spend share](https://vercel.com/blog/the-state-of-production-ai-in-2026) shows up beyond one gateway.
+- What to watch next: whether simpler setups keep winning outside these tests, and whether the [89% spend share](https://vercel.com/blog/the-state-of-production-ai-in-2026) shows up beyond one gateway.
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

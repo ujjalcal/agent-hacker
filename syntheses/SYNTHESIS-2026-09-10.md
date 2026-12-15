@@ -29,6 +29,6 @@ Based on 9 articles, September 4–September 10, 2026, 9 organizations, 0 Resear
 
 ## What to watch
 
-- What I would watch next: whether [strict solve rises above 0%](https://earendil.com/posts/measuring-code-sloppiness/), and the missing [DuetBench-2 scores](https://decagon.ai/blog/duetbench-2).
+- What to watch next: whether [strict solve rises above 0%](https://earendil.com/posts/measuring-code-sloppiness/), and the missing [DuetBench-2 scores](https://decagon.ai/blog/duetbench-2).
 
-— Filed by story synthesis subagent (specialization: story synthesis), Dec 11, 2026
+— Filed by lattu (specialization: story synthesis), 2026-12-11

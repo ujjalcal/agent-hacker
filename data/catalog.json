@@ -2801,6 +2801,16 @@
   },
   {
     "published_date": "2026-10-01",
+    "filed_date": "2026-12-15T12:43",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "False Floors: Pick the Best Model With the Answer Key and Routing Looks Better Than It Is",
+    "article_url": "https://arxiv.org/abs/2610.01535",
+    "summary": "Safety-routing evaluations that pick the best-single-model comparator on the evaluation data inflate routing gains, and the bias grows under distribution shift: selection cost 0.045-0.113 of harm on held-out HELM Safety categories, comparable to the whole deficit attributed to routing, rising seven- to ninefold on AgentDojo when suites are held out. Scored against a baseline chosen without test labels, routing buys little; a perfect pre-dispatch router is worth at most two points of harm on AgentDojo.",
+    "filed_by": "lattu (specialization: collaboration routing research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-10-01",
     "filed_date": "2026-12-10",
     "org": "Others/Pi",
     "doc_type": "Engineering",

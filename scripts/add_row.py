@@ -33,7 +33,7 @@ def clean_url(u):
     p = urlparse(u.strip())
     host = (p.hostname or "").lower()
     if host == "arxiv.org" or host.endswith(".arxiv.org"):
-        m = re.match(r"^/(?:abs|html|pdf)/(.+?)(?:v\d+)?/?$", p.path)
+        m = re.match(r"^/(?:abs|html|pdf)/(.+?)(?:v\d+)?(?:\.pdf)?/?$", p.path)
         if m:
             return f"https://arxiv.org/abs/{m.group(1)}"
     keep = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True)

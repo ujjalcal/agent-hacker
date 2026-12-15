@@ -42,6 +42,25 @@ Strict test: does it teach a reusable mechanism/measurement/failure/architecture
 
 GitHub chip filters `doc_type=GitHub` like every other chip. Signal test still decides whether a GitHub row is filed at all (skip marketing-only repos/releases from Others).
 
+## Angles
+
+Every run researches through five angles; the synthesis names the angle that actually carried the day:
+
+- **Company** — what tracked orgs shipped, measured, or broke (orgs derived from catalog, above).
+- **Engineering** — mechanism, architecture, failure modes an engineer can reuse.
+- **Research** — findings, evals, papers; what is now known that was not.
+- **GitHub** — trending repos and code where the work shows up first.
+- **Industry** — how a real sector is using agents, not how labs sell to it. Rotate one industry per run so coverage grows instead of repeating the maintainer's home sectors: finance (quant, mortgage, insurance, banking), healthcare, legal, then keep growing — retail/commerce, manufacturing, energy, government, education, media, logistics, real estate, cybersecurity operations. New industry enters the rotation when signal appears; log it in `DECISIONS.md`, no skill rewrite needed for each addition.
+
+Industry rotation rules:
+
+- Pick the industry least recently covered: check recent Special syntheses and filed rows first; do not repeat the last industry unless genuinely material news forces it.
+- Industry is an angle, not a type or an org: rows keep real `doc_type` and real org (`Others/<firm>` for untracked firms, e.g. quant firms). Never invent an industry `doc_type`.
+- File industry rows only on the same strict signal test: deployed systems, measured results, evals, failure modes, hiring for agent roles as corroboration. Vendor case studies, partnership announcements, and "AI transformation" press releases are Marketing or skipped (Others marketing-only is skipped).
+- Prefer primary sources inside the industry: firm engineering/research pages, regulator guidance, court/clinical/actuarial bodies, papers with real deployment data. Trade press is discovery only, like aggregators.
+- Thin industry window: file nothing, say so in the report, rotate on. Never pad a rotation slot with marketing to fill it.
+- A strong industry find (like quant, Dec 14) earns a Special synthesis (`SYNTHESIS-YYYY-MM-DD-<INDUSTRY>.md`) on top of that day's synthesis; a normal one folds into the day's synthesis as its industry turn. Privacy still applies: neutral industry analysis only, never the maintainer's private work or strategy in that sector.
+
 ## Sources
 
 Derive source list from catalog, don't hardcode domains here:
@@ -78,7 +97,7 @@ Watch checks https://github.com/trending?since=weekly each run.
 
 ## Schedules and publishing
 
-- **One scheduled run every 5 hours** (`agentic-research-lab-watch`): research, file rows, then write/refresh that day's synthesis, rebuild, publish live same run, one batched push to `main`, verify https://news.ujjalb.com. No approval prompt. Report only when filed or synthesis changed.
+- **One scheduled run every 5 hours** (`agentic-research-lab-watch`): research through all five angles (company / engineering / research / GitHub / one rotated industry), file rows, then write/refresh that day's synthesis, rebuild, publish live same run, one batched push to `main`, verify https://news.ujjalb.com. No approval prompt. Report only when filed or synthesis changed; name the industry rotated and whether it filed, folded in, earned a Special, or was thin.
 - **Daily separate job disabled** (`agentic-research-feed-refresh`, Dec 14, 2026), not deleted. Do not re-enable without explicit ask; restart jobs must not touch it.
 - **Weekly synthesis schedule disabled**, not deleted. Weekly history stays in prev/next. Do not re-enable without explicit ask; restart jobs must not touch it.
 - Schedules point to this file; do not copy rules into schedule bodies beyond job locks.
@@ -98,7 +117,7 @@ One page only. No permalink/archive/category/company duplicate pages; those URLs
 
 ## Synthesis style
 
-Every run, after filing: write or refresh that day's synthesis (`syntheses/SYNTHESIS-YYYY-MM-DD.md`, same file all day — no duplicate entries per run) from previous day + today-so-far, weighted to what is new since the last run. Thin window (<3 signal articles new/recent, or nothing material changed) → skip synthesis that run, keep the previous one, never fabricate. Label `Daily Industry Synthesis · <date>`; prev/next then earlier Daily, then Weekly history, each labelled.
+Every run, after filing: write or refresh that day's synthesis (`syntheses/SYNTHESIS-YYYY-MM-DD.md`, same file all day — no duplicate entries per run) from previous day + today-so-far, weighted to what is new since the last run. Lead with the strongest angle of the window — company, engineering, research, GitHub, or industry — not a fixed template; the rotated industry gets its turn in the story (often the "Meanwhile…" turn) or a Special synthesis when it is the real story. Thin window (<3 signal articles new/recent, or nothing material changed) → skip synthesis that run, keep the previous one, never fabricate. Label `Daily Industry Synthesis · <date>`; prev/next then earlier Daily, then Weekly history, each labelled.
 
 - Plain simple language, maintainer's voice: short sentences, explain jargon, say what happened and why it matters.
 - Story: opening question/story, bullets with numbers inside, one clear point, "Meanwhile…" turn, ends "What to watch".

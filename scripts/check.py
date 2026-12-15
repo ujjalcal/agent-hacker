@@ -1,12 +1,9 @@
 #!/usr/bin/env python3
-"""Agent Hacker validator. Run before every push and in CI.
+"""Agent Hacker validator. Run before every push.
 
-Errors fail (exit 1). Grandfathered archive rows warn only:
-  - rows published >12 months before the latest filed_date
-  - Others/* Marketing rows filed before 2026-12-15 (kept, flagged in
-    DECISIONS.md; new Others marketing-only rows should be skipped)
-Books are exempt from the >12-month warning: the slow lane may seed an
-established older book that still carries the field (ISBN gate applies).
+Errors fail (exit 1). No warnings, no grandfathering: every row must
+pass every rule, including the 12-month rule (Books exempt) and
+published_date required.
 """
 import csv
 import json
@@ -22,22 +19,14 @@ FIELDS = ["published_date", "filed_date", "org", "doc_type", "tab_title",
           "article_url", "summary", "filed_by"]
 TYPES = {"Engineering", "Research", "Research Paper", "Marketing", "GitHub",
          "Opinion", "Books"}
-# Undated whitepapers: published_date null is honest here, nowhere else.
-UNDATED_OK = {
-    "https://www.palantir.com/pcl/palantir-ai-ethics",
-}
-UNDATED_PREFIXES = ("https://www.palantir.com/assets/",)
 FILED_BY = re.compile(r"^[a-z0-9][a-z0-9-]* \(specialization: [^)]+\), \d{4}-\d{2}-\d{2}$")
 UUID = re.compile(r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b")
-errors, warnings = [], []
+errors = []
 
 
 def err(m):
     errors.append(m)
 
-
-def warn(m):
-    warnings.append(m)
 
 
 def main():
@@ -73,20 +62,26 @@ def main():
                     err(f"{tag}: filed_date in future")
             except ValueError:
                 err(f"{tag}: bad filed_date")
-        if r["published_date"] is None:
-            if r["article_url"] not in UNDATED_OK and \
-                    not r["article_url"].startswith(UNDATED_PREFIXES):
-                err(f"{tag}: published_date null not allowlisted")
+        if not r["published_date"]:
+            err(f"{tag}: published_date required")
         else:
             try:
                 pd = date.fromisoformat(r["published_date"])
+                fd = date.fromisoformat(r["filed_date"][:10])
                 if pd > ref_d:
                     err(f"{tag}: published_date in future")
-                elif (ref_d - pd).days > 366 and r["doc_type"] != "Books":
-                    warn(f"grandfathered old row ({r['published_date']}): "
-                         f"{r['tab_title'][:60]}")
+                if r["doc_type"] != "Books":
+                    try:
+                        limit = fd.replace(year=fd.year - 1)
+                    except ValueError:
+                        limit = fd.replace(year=fd.year - 1, day=28)
+                    if pd < limit:
+                        err(f"{tag}: 12-month rule: published "
+                            f"{r['published_date']} filed {r['filed_date'][:10]}")
             except (ValueError, TypeError):
                 err(f"{tag}: bad published_date {r['published_date']!r}")
+        if re.match(r"^(\w+ )?Angle:|^Industry:", r["tab_title"]):
+            err(f"{tag}: title starts with an internal angle label")
         u = urlparse(r["article_url"])
         if u.scheme != "https":
             err(f"{tag}: URL not https")
@@ -120,17 +115,15 @@ def main():
             if u.hostname and "amazon." in u.hostname:
                 err(f"{tag}: Books link must be publisher/author, not Amazon")
         if r["org"].startswith("Others/") and r["doc_type"] == "Marketing":
-            warn(f"grandfathered Others-Marketing: {r['tab_title'][:60]}")
+            err(f"{tag}: Others marketing-only row; skip it")
 
-    # deterministic order: published desc, undated last, then URL
+    # deterministic order: published desc, then URL
     def key(r):
-        d = r["published_date"]
-        return (d is None,
-                tuple(-int(x) for x in d.split("-")) if d else (0, 0, 0),
+        return (tuple(-int(x) for x in r["published_date"].split("-")),
                 r["article_url"])
     if rows != sorted(rows, key=key):
         err("catalog.json not in deterministic order (published desc, "
-            "undated last, URL); run the sort or scripts/build.py after fixing")
+            "URL); run the sort or scripts/build.py after fixing")
 
     # CSV must equal JSON
     with open(ROOT / "data/catalog.csv", newline="") as fh:
@@ -140,7 +133,7 @@ def main():
     else:
         for jr, cr in zip(rows, csv_rows):
             for f in FIELDS:
-                if (jr[f] or "") != cr[f]:
+                if jr[f] != cr[f]:
                     err(f"CSV/JSON mismatch {jr['tab_title'][:40]} field {f}")
                     break
 
@@ -156,7 +149,7 @@ def main():
             r = by_url.get(a["u"])
             if not r or a["title"] != r["tab_title"] or a["s"] != r["summary"] \
                     or a["t"] != r["doc_type"] or a["o"] != r["org"] \
-                    or a["d"] != (r["published_date"] or "") \
+                    or a["d"] != r["published_date"] \
                     or a["f"] != r["filed_date"]:
                 err(f"index/catalog mismatch: {a.get('title', '?')[:60]}; run build.py")
                 break
@@ -250,6 +243,8 @@ def main():
         if 'id="synthTabs"' not in text or 'data-kind="deepdive"' not in text \
                 or 'data-kind="weekly"' not in text:
             err("index.html missing Latest/Deep dives/Weekly synthesis chips")
+        if "__small" not in text or "Others (small)" not in text:
+            err("index.html missing Others (small) company grouping")
         if "fetch(SYNTH_ARCHIVE)" not in text:
             err("index.html missing lazy archive fetch")
         if text.count('synthNext.addEventListener') != 1:
@@ -305,14 +300,10 @@ def main():
         if p.stem not in registry:
             err(f"agents/{p.name} not in AGENT_REGISTRY.md")
 
-    for w in warnings:
-        print(f"WARN {w}")
     for e in errors:
         print(f"ERROR {e}")
-    counts = Counter(r["doc_type"] for r in rows)
-    print(f"{len(rows)} rows {dict(counts)} | {len(synths)} embedded + "
-          f"{len(archive)} archived syntheses | "
-          f"{len(warnings)} warnings | {len(errors)} errors")
+    print(f"{len(rows)} rows | {len(synths) + len(archive)} syntheses | "
+          f"0 warnings | {len(errors)} errors")
     return 1 if errors else 0
 
 

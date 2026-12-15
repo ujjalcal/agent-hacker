@@ -50,16 +50,14 @@ def load_catalog():
 
 
 def sort_key(r):
-    d = r["published_date"]
-    return (d is None,
-            tuple(-int(x) for x in d.split("-")) if d else (0, 0, 0),
+    return (tuple(-int(x) for x in r["published_date"].split("-")),
             r["article_url"])
 
 
 def articles(rows):
     rows = sorted(rows, key=sort_key)
     n = len(rows)
-    return [{"d": r["published_date"] or "", "o": r["org"], "t": r["doc_type"],
+    return [{"d": r["published_date"], "o": r["org"], "t": r["doc_type"],
              "title": r["tab_title"], "u": r["article_url"], "s": r["summary"],
              "f": r["filed_date"], "q": n - 1 - i}
             for i, r in enumerate(rows)]
@@ -71,7 +69,7 @@ def write_csv(rows):
         w = csv.writer(fh)
         w.writerow(FIELDS)
         for r in rows:
-            w.writerow([r[f] or "" for f in FIELDS])
+            w.writerow([r[f] for f in FIELDS])
 
 
 # --- synthesis body sanitizer: allowlist tags/attrs, https links only ---

@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v13** |
+| Spec version | **v14** |
 | Date | 2026-12-15 |
-| Reviewed baseline | `main` at `d56a064`: 507 rows, 60 syntheses. Earlier: v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `3b27c57`: 507 rows, 60 syntheses. Earlier: v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -33,6 +33,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v14 | 2026-12-15 | `3b27c57` | Reviewed `3b27c57`. #45 Done: the Dec 15 thread reads both ways (10:13 → 10:32, 10:48, 10:58; 10:37 → 10:48, 10:58; 10:48 → 10:58), and the 10:48 mislabelled link is fixed by a dated Corrected note, the first real use of stage 5. #46 Done: on an open page an unknown id now falls back to the latest synthesis and the URL follows (browser-tested). Checker 0/0; build reproducible; `.claude/skills` mode 120000. Open agent items: #32 (minor) only. |
 | v13 | 2026-12-15 | `d56a064` | Reviewed `d56a064`. #41–#44 Done: permalinks, six-stage skill with `readback.md`, `## Since published`, `builds_on`, wording rule, stopgap See also folded in. Tested in a browser and with negative checker tests. New minor #45 (backfill the Dec 15 thread and correct the 10:48 mislabelled link through Since published) and nit #46. |
 | v12 | 2026-12-15 | `294db3f` | Maintainer: split the workflow. Each cycle mixes finding, filing, writing, reading back over earlier syntheses and correcting them. Design: six stages shared by the three triggers, a new read-back stage, `## Since published` for dated corrections and "Continued in" links, synthesis permalinks, `builds_on`, and a correlation-versus-causation wording rule. New #41–#44. |
 | v11 | 2026-12-15 | `1f51321` | Reviewed `1f51321`. #37 Done (`DECISIONS.md` entry added). #40 Done: `.pdf`, `vN`, trailing slash and old-style ids (`cs/0112017v1`) all normalise to `/abs/<id>` (tested). No open agent items except #32 (minor). Checker 0/0; `.claude/skills` still mode 120000. |
@@ -95,8 +96,8 @@
 | 42 | Skill: six stages shared by three triggers; new `references/readback.md` | Agent | v12 findings | Done (`d56a064`) |
 | 43 | `## Since published` (dated continued, confirmed, contradicted, corrected) replaces See also | Agent | v12 findings | Done (`d56a064`) |
 | 44 | Meta `builds_on`; correlation vs causation wording; Weekly "What held up" | Agent | v12 findings | Done (`d56a064`) |
-| 45 | Backfill the Dec 15 thread; correct the 10:48 mislabelled link via Since published | Agent | v13 findings | Open (minor) |
-| 46 | Unknown `#s/` id on an open page keeps the current synthesis | Agent | v13 findings | Open (nit) |
+| 45 | Backfill the Dec 15 thread; correct the 10:48 mislabelled link via Since published | Agent | v13 findings | Done (`3b27c57`) |
+| 46 | Unknown `#s/` id on an open page keeps the current synthesis | Agent | v13 findings | Done (`3b27c57`) |
 
 ---
 

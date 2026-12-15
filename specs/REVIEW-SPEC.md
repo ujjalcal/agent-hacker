@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v7** |
+| Spec version | **v8** |
 | Date | 2026-12-15 |
-| Reviewed baseline | `main` at `8b96fda`: 496 rows. Earlier: v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `ff6079e`: 496 rows. Earlier: v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -33,6 +33,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v8 | 2026-12-15 | `ff6079e` | The maintainer clarified the screenshot report: a link they sent today (Meta "Code Proof for Everybody", published today) does not appear under Published → Today. Cause: unverifiable dates are guessed early and labelled "(date corroborated-only)" in the title (27 rows). New #33–#35. #32 (v7) was a misreading of that report; it stays as a real but minor layout item. |
 | v7 | 2026-12-15 | `8b96fda` | The maintainer reported (phone screenshots) that the Sort dropdown is cut off on mobile. Reproduced at 390 px: Sort 69 px wide ("Publi"), Company 36 px (no text visible). New item #32 with a tested fix. `.claude/skills` still mode 120000; checker 0/0. |
 | v6 | 2026-12-15 | `8dc0bd0` | The maintainer approved #20; the reviewer did it. Deleted `companies/` (32 files) and 93 synthesis HTML copies; the 54 `SYNTHESIS-*.md` files are untouched. Checker 0/0, build reproducible. `.claude/skills` still mode 120000. #31 open (branch deletion is blocked for the reviewer's session; the maintainer will delete the branches on GitHub). |
 | v5 | 2026-12-15 | `6a46c77` | The maintainer asked the reviewer to fix #11 directly. The `.claude/skills` entries are now git symlinks (mode 120000), resolving to both `SKILL.md` files; checker 0/0, build reproducible; `DECISIONS.md` entry added. Note: this item was implemented by the reviewer, not the coding agent, so it was not independently reviewed. Guard: agents must not rewrite these two entries. If an agent's checkout shows them as plain files (e.g. `core.symlinks=false`), leave them untouched. The reviewer re-checks their mode every review. |
@@ -76,7 +77,10 @@
 | 29 | CI workflow file | Owner | 7.3 | Parked |
 | 30 | `check.py` crashes on a null `published_date` | Agent | v2 findings | Done (`3ea1589`) |
 | 31 | Delete leftover branches `spec-v3-symlink-test` and `claude/review-spec` | Owner | v4 | Open (minor): GitHub → Branches → delete both. The reviewer's session can't delete branches (403) |
-| 32 | Mobile: Sort/Date/Company dropdowns squeezed into one row | Agent | v7 findings | Open |
+| 32 | Mobile: Sort/Date/Company dropdowns squeezed into one row | Agent | v7 findings | Open (minor) |
+| 33 | Fix the two Meta code-proof rows: `published_date` 2026-12-15, drop the title flag | Agent | v8 findings | Open |
+| 34 | Rule: an unverifiable date is never guessed early; use the first-seen date | Agent | v8 findings | Open |
+| 35 | Remove "(date corroborated-only)" from all 27 titles; checker forbids date notes in titles | Agent | v8 findings | Open |
 
 ---
 

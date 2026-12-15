@@ -681,6 +681,16 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "2026-12-14",
+    "org": "Others/Steelman Labs",
+    "doc_type": "Engineering",
+    "tab_title": "Dexter-1 0.8B: A Fast Visual-Motor Cortex Under an LLM Planner (date corroborated-only)",
+    "article_url": "https://steelmanlabs.com/blog/dexter-1-08b",
+    "summary": "Dexter-1 is an open-weight 0.8B vision-language-action model that watches screen frames and predicts raw mouse actions in one forward pass, instead of describing clicks as text tool calls. Paired with a frontier planner, Steelman reports 92.1% on Hardbench at 120s/task and 98.9% on ComponentBench at 9.1s. Limits are clear: prompt-sensitive, unreliable stopping, best at single short instructions.",
+    "filed_by": "lattu (specialization: bare-link filing), 2026-12-14"
+  },
+  {
+    "published_date": "2026-12-10",
     "filed_date": "2026-12-10",
     "org": "Stripe",
     "doc_type": "Marketing",

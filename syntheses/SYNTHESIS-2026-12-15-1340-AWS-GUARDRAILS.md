@@ -33,4 +33,4 @@ Filed by lattu (specialization: AWS automated reasoning research), 2026-12-15
 
 ## Since published
 
-- Dec 15: Continued in [Every Big Lab Is Building the Same Guardrail Stack. Only AWS Is Proving It.](#s/2026-12-15-1358-big-labs-guardrails).
+- Dec 15: Continued in [The Big Labs Built the Neural Half. The Symbolic Half Is Still Mostly Missing.](#s/2026-12-15-1358-big-labs-guardrails).

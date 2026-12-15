@@ -1,5 +1,5 @@
 # The Agent Now Has to Show Its Work
-<!-- agent-hacker {"kind": "Daily", "date": "Dec 14, 2026", "meta": "Daily Industry Synthesis · Dec 14, 2026 · Based on 9 signal articles filed Dec 14, 2026.", "order": 40} -->
+<!-- agent-hacker {"kind": "Daily", "date": "Dec 14, 2026", "meta": "Daily Industry Synthesis · Dec 14, 2026 · Based on 9 signal articles filed Dec 14, 2026."} -->
 
 - Picture an agent that remembers everything, carries a folder of skills, and works beside other agents. It sounds stronger. Today's research asks a harder question: which part actually helped, and which part quietly made things worse?
 

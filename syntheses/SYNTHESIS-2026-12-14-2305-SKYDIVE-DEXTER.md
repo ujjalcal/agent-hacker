@@ -1,5 +1,5 @@
 # Skydive and Dexter Agree: Stop Taking Screenshots
-<!-- agent-hacker {"kind": "Special", "date": "Dec 14, 2026 · 11:05 PM ET", "meta": "Special synthesis · Skydive, Dexter and real-time computer use · Public primary sources as of Dec 14, 2026."} -->
+<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 14, 2026 · 11:05 PM ET", "point": "Computer use is becoming a real-time control problem, so screenshot loops are giving way to streaming and split planner-action designs.", "meta": "Special synthesis · Skydive, Dexter and real-time computer use · Public primary sources as of Dec 14, 2026."} -->
 
 - Picture computer use the old way. The agent takes a screenshot, sends it to a model, waits, clicks, then takes another screenshot to find out what happened. By the time it acts, the screen may already have moved on. That slow loop is what both of this week's releases are trying to kill.
 

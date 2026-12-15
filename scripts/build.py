@@ -141,15 +141,16 @@ def fmt_date(iso):
 
 
 # --- syntheses: markdown is the source of truth ---
-# File: syntheses/SYNTHESIS-YYYY-MM-DD-HHMM[-TOPIC].md  (new per run,
-#       HHMM = America/New_York run time; legacy Daily/Weekly/Special
-#       files keep SYNTHESIS-YYYY-MM-DD[-TOPIC].md)
+# File: syntheses/SYNTHESIS-YYYY-MM-DD-HHMM[-TOPIC].md  (Update: HHMM
+#       only; Deep dive: HHMM-TOPIC; Weekly: YYYY-MM-DD-WEEKLY; legacy
+#       Daily/Weekly/Deep-dive files keep SYNTHESIS-YYYY-MM-DD[-TOPIC].md)
 #   # Title
-#   <!-- agent-hacker {"kind": "Run|Daily|Weekly|Special",
+#   <!-- agent-hacker {"kind": "Update|Deep dive|Weekly|Daily",
 #                      "date": "Dec 15, 2026 · 12:05 AM ET",
+#                      "point": "one sentence",
 #                      "meta": "Based on ..."} -->
 #   - intro bullets (==highlight==, **strong**, [text](https://...))
-#   ## Verdict / Contradictions / Blind spots / What to watch
+#   ## Verdict / Contradictions / Blind spots / What to watch / See also
 #   - bullets
 #   — Filed by <handle> (specialization: <lane>), YYYY-MM-DD  (not rendered)
 
@@ -232,25 +233,22 @@ def parse_synthesis(path):
         parts.append(f'<ul class="synth-list {cls}">')
         parts += [f"<li>{inline_md(b)}</li>" for b in bullets]
         parts.append("</ul>")
-    # Newest first: timestamped runs sort by minutes into the day, which
-    # outranks legacy same-date "order" values (<=40); legacy files keep
-    # their order ranking. A 00:0x run belongs to its own (new) date.
-    minutes = int(hhmm[:2]) * 60 + int(hhmm[2:]) if hhmm else None
+    minutes = int(hhmm[:2]) * 60 + int(hhmm[2:]) if hhmm else -1
     return {"date": meta["date"], "title": title,
             "body": sanitize("\n".join(parts)),
             "kind": meta["kind"], "slug": slug, "_file_date": m.group(1),
-            "_order": minutes if minutes is not None else meta.get("order", 0)}
+            "_minutes": minutes}
 
 
 def load_syntheses():
     synths = [parse_synthesis(p)
               for p in (ROOT / "syntheses").glob("SYNTHESIS-*.md")]
-    rank = {"Run": 0, "Special": 1, "Daily": 2, "Weekly": 3}
-    synths.sort(key=lambda s: (s["_file_date"], s.get("_order", 0),
+    rank = {"Update": 0, "Deep dive": 1, "Daily": 2, "Weekly": 3}
+    synths.sort(key=lambda s: (s["_file_date"], s["_minutes"],
                                -rank.get(s["kind"], 4), s["slug"]),
                 reverse=True)
     for s in synths:
-        del s["_order"]
+        del s["_minutes"]
     return synths
 
 
@@ -271,6 +269,13 @@ def split_syntheses(synths):
     if not embedded:
         embedded = synths[:1]
     return embedded, synths[len(embedded):]
+
+
+def synth_label(s):
+    if s["kind"] == "Weekly":
+        d = s["date"]
+        return d if d.startswith("Weekly") else f"Weekly review · Week ending {d}"
+    return f"{s['kind']} · {s['date']}"
 
 
 def build_index(rows):
@@ -324,11 +329,11 @@ def build_index(rows):
 
     # static first-synthesis block synced to SYNTHeses[0]
     first = synths[0]
-    kind = first.get("kind", "Weekly")
+    label = synth_label(first)
     text = re.sub(r'(<span class="kicker" id="synthKicker">)[^<]*',
-                  rf"\g<1>{kind} Industry Synthesis · {first['date']}", text)
+                  lambda m: m.group(1) + label, text)
     text = re.sub(r'(<span class="synthpos mono" id="synthPos" role="status">)[^<]*',
-                  rf"\g<1>{kind} · {first['date']} · 1 of {len(synths)}", text)
+                  lambda m: m.group(1) + f"{label} · 1 of {len(synths)}", text)
     text = re.sub(r'(<h2 id="synthTitle">)[^<]*',
                   lambda m: m.group(1) + html.escape(first["title"]), text)
     text = re.sub(r'(<div id="synthBody">).*?(\n</div>\n</section>)',

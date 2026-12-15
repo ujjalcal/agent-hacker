@@ -202,12 +202,25 @@ def main():
             except ValueError:
                 kind = None
                 err(f"{p.name}: bad agent-hacker meta JSON")
-            if kind not in ("Run", "Daily", "Weekly", "Special"):
-                err(f"{p.name}: kind {kind!r} not Run/Daily/Weekly/Special")
-            elif kind == "Run" and not m.group(2):
-                err(f"{p.name}: Run synthesis must be timestamped -HHMM")
-            elif m.group(2) and kind not in ("Run", "Special"):
-                err(f"{p.name}: timestamped synthesis kind must be Run/Special")
+            meta = json.loads(meta_m.group(1))
+            topic = m.group(3)
+            if "order" in meta:
+                err(f"{p.name}: legacy order field removed; sort is date+HHMM+kind")
+            if kind not in ("Update", "Deep dive", "Weekly", "Daily"):
+                err(f"{p.name}: kind {kind!r} not Update/Deep dive/Weekly/Daily")
+            elif kind == "Update" and (not m.group(2) or topic):
+                err(f"{p.name}: Update must be -HHMM with no topic")
+            elif kind == "Deep dive" and not topic:
+                err(f"{p.name}: Deep dive must carry a -TOPIC suffix")
+            elif kind == "Weekly" and m.group(2):
+                err(f"{p.name}: Weekly must not be timestamped")
+            elif kind == "Daily" and (m.group(2) or topic):
+                err(f"{p.name}: Daily is legacy date-only, never new")
+            if (m.group(2) or topic == "WEEKLY") and not meta.get("point"):
+                err(f"{p.name}: new synthesis must carry a one-sentence point")
+            heads = re.findall(r"^## (.+)$", p.read_text(), re.M)
+            if "See also" in heads and heads[-1] != "See also":
+                err(f"{p.name}: See also must be the last section")
     # embedded (recent, capped) + archive JSON must equal markdown-derived
     sys.path.insert(0, str(ROOT / "scripts"))
     import build as _build
@@ -234,6 +247,9 @@ def main():
         mtotal = re.search(r"var SYNTH_TOTAL=(\d+)", text)
         if not mtotal or int(mtotal.group(1)) != len(derived):
             err("SYNTH_TOTAL != synthesis count; run build.py")
+        if 'id="synthTabs"' not in text or 'data-kind="deepdive"' not in text \
+                or 'data-kind="weekly"' not in text:
+            err("index.html missing Latest/Deep dives/Weekly synthesis chips")
         if "fetch(SYNTH_ARCHIVE)" not in text:
             err("index.html missing lazy archive fetch")
         if text.count('synthNext.addEventListener') != 1:

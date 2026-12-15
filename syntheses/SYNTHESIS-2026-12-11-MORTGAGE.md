@@ -1,5 +1,5 @@
 # Mortgage Agents Can Read. Can They Decide?
-<!-- agent-hacker {"kind": "Special", "date": "Dec 11, 2026", "meta": "Special synthesis · 3 mortgage benchmarks · MortarBench (Jun 17), LAVA (Aug 17), Mortgage-Bench (Dec 7, 2026)."} -->
+<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 11, 2026", "point": "Mortgage agents can read documents, but deciding under rules is the unproven part.", "meta": "Special synthesis · 3 mortgage benchmarks · MortarBench (Jun 17), LAVA (Aug 17), Mortgage-Bench (Dec 7, 2026)."} -->
 
 - Can an agent decide a loan? Three new benchmarks finally test it. The answer: ==not yet on its own==.
 

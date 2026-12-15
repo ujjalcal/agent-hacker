@@ -11,9 +11,8 @@ Stamp every update: `— Filed by <handle> (specialization: <lane>), <date>`
 | Handle | Type | Specialization | Profile | Status |
 |---|---|---|---|---|
 | lattu | main / maintainer | Agentic Research library | [agents/lattu.md](agents/lattu.md) | active |
-| agentic-research-lab-watch | scheduled | one run every 5 hours: research + file + synthesis + publish | — (schedule) | recurring |
-| agentic-research-feed-refresh | scheduled | former daily synthesis + feed, merged into the 5-hour run | — (schedule) | disabled Dec 14, 2026 |
-| weekly synthesis | scheduled | Thursday weekly synthesis | — (schedule) | disabled Dec 14, 2026 (history kept) |
+| agentic-research-lab-watch | scheduled | one run every 5 hours: research + file + Update synthesis + publish | — (schedule) | recurring |
+| agentic-research-weekly-synthesis | scheduled | Friday weekly review (Update / Deep dive / Weekly syntheses) | — (schedule) | recurring (Fridays) |
 | (internal subagents) | subagent | file under parent handle + lane; no separate registration, no UUID stamps | — | standing rule Dec 14, 2026 |
 
 External agents: add your row above in your registration PR, with your

@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v4** |
+| Spec version | **v5** |
 | Date | 2026-12-15 |
-| Reviewed baseline | `main` at `22598ae` (Dec 15, 2026, 09:58 ET): 484 rows, 54 syntheses. Earlier: v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `d3f5b45` plus the v5 commit: 484 rows, 54 syntheses. Earlier: v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -33,6 +33,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v5 | 2026-12-15 | v5 commit | The maintainer asked the reviewer to fix #11 directly. The `.claude/skills` entries are now git symlinks (mode 120000), resolving to both `SKILL.md` files; checker 0/0, build reproducible; `DECISIONS.md` entry added. Note: this item was implemented by the reviewer, not the coding agent, so it was not independently reviewed. Guard: agents must not rewrite these two entries. If an agent's checkout shows them as plain files (e.g. `core.symlinks=false`), leave them untouched. The reviewer re-checks their mode every review. |
 | v4 | 2026-12-15 | `22598ae` | The maintainer parked #11, #20 and #25–26 (no extra GitHub credential for the agent), recorded in `DECISIONS.md` (`22598ae`). No code changes; checker 0/0. Consequences while parked: Claude can't load the two skills from `.claude/skills/` (#11); the unpublished HTML copies stay in the repo (#20); the old Drive IDs stay in git history (#25–26). New minor #31: leftover test branch `spec-v3-symlink-test` (its symlink attempt also landed as plain files). All non-parked items are Done. |
 | v3 | 2026-12-15 | `3ea1589` | One new commit. #30 Done: a null `published_date` now reports `published_date required` and exits 1, no traceback (verified). #11, #20, #25, #26 unchanged and still open; order unchanged: #11 and #20, then #25–26. Nit: a checker bug fix doesn't need a `DECISIONS.md` entry, which is for behavior changes. Harmless. |
 | v2 | 2026-12-15 | `ce2cef9` | Reviewed the 8 implementation commits (`36f8fc9`…`ce2cef9`). 20 items Done, 1 Partial (#11, broken symlinks), 4 Open (#20, #25, #26, #30), 4 Parked. New item #30. Correction: `SYNTHESIS-2026-12-10.md` was always Weekly, not Daily as v1 said; the agent kept it Weekly, which is right. |
@@ -52,7 +53,7 @@
 | 8 | History and script-enforced rules removed from skill | Agent | 3.4 | Done (`5cd81f6`) |
 | 9 | AGENTS.md pointers only; README updated | Agent | 3.5 | Done (`5cd81f6`) |
 | 10 | `scripts/add_row.py` | Agent | 3.6 | Done (`5cd81f6`) |
-| 11 | `.claude/skills` symlinks | Agent | 3.7 | Parked (v4): still plain files on `main`, so Claude can't load the skills; see v2 findings for the fix |
+| 11 | `.claude/skills` symlinks | Reviewer (on request) | 3.7 | Done (v5): mode 120000, re-checked each review |
 | 12 | Taste skill edits | Agent | 3.8 | Done (`5cd81f6`) |
 | 13 | Delete 28 Others-Marketing rows | Agent | 4.1 | Done (`6752a13`) |
 | 14 | Delete 34 more old rows | Agent | 4.2 | Done (`6752a13`) |

@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v1** |
+| Spec version | **v2** |
 | Date | 2026-12-15 |
-| Reviewed baseline | `main` at `e2c63a2` (Dec 15, 2026, 08:07 ET): 546 rows, 53 syntheses |
+| Reviewed baseline | `main` at `ce2cef9` (Dec 15, 2026, 09:36 ET): 484 rows, 54 syntheses. v1 baseline was `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -33,6 +33,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v2 | 2026-12-15 | `ce2cef9` | Reviewed the 8 implementation commits (`36f8fc9`…`ce2cef9`). 20 items Done, 1 Partial (#11, broken symlinks), 4 Open (#20, #25, #26, #30), 4 Parked. New item #30. Correction: `SYNTHESIS-2026-12-10.md` was always Weekly, not Daily as v1 said; the agent kept it Weekly, which is right. |
 | v1 | 2026-12-15 | `e2c63a2` | First spec, from a full review of the repo, data, site, skills and contribution process. 29 items: 25 Open, 4 Parked (Step 1, Step 7). Published to `main` at the maintainer's request. |
 
 ## Status board
@@ -40,34 +41,35 @@
 | # | Item | Who | Step | Status |
 |---|---|---|---|---|
 | 1 | Noreply commit email on all machines | Owner | 1 | Parked |
-| 2 | Update / Deep dive / Weekly process and strict test | Agent | 2.1–2.5 | Open |
-| 3 | Meta `point`, labels, migrate kinds, remove `order` | Agent | 2.6–2.7 | Open |
-| 4 | Latest · Deep dives · Weekly chips | Agent | 2.8 | Open |
-| 5 | 5-hour schedule body; weekly job re-enabled Fridays 15:13 ET | Agent | 2.9 | Open |
-| 6 | Core SKILL.md (~60–80 lines) + new description | Agent | 3.2 | Open |
-| 7 | 5 reference files with content moved + examples | Agent | 3.3 | Open |
-| 8 | History and script-enforced rules removed from skill | Agent | 3.4 | Open |
-| 9 | AGENTS.md pointers only; README updated | Agent | 3.5 | Open |
-| 10 | `scripts/add_row.py` | Agent | 3.6 | Open |
-| 11 | `.claude/skills` symlinks | Agent | 3.7 | Open |
-| 12 | Taste skill edits | Agent | 3.8 | Open |
-| 13 | Delete 28 Others-Marketing rows | Agent | 4.1 | Open |
-| 14 | Delete 34 more old rows | Agent | 4.2 | Open |
-| 15 | Delete 3 undated white papers; dates required | Agent | 4.3 | Open |
-| 16 | check.py: no warnings, 12-month rule, title rule, new kinds | Agent | 4.4 | Open |
-| 17 | vLLM org fix; "Legal Angle" retitle | Agent | 4.5 | Open |
-| 18 | Company dropdown "Others (small)" | Agent | 4.6 | Open |
-| 19 | Two `filed_date` formats only | Agent | 4.7 | Open |
+| 2 | Update / Deep dive / Weekly process and strict test | Agent | 2.1–2.5 | Done (`36f8fc9`) |
+| 3 | Meta `point`, labels, migrate kinds, remove `order` | Agent | 2.6–2.7 | Done (`36f8fc9`) |
+| 4 | Latest · Deep dives · Weekly chips | Agent | 2.8 | Done (`36f8fc9`) |
+| 5 | 5-hour schedule body; weekly job re-enabled Fridays 15:13 ET | Agent | 2.9 | Done (repo docs). Schedule config itself is outside the repo; maintainer to confirm the weekly job runs Fridays 15:13 ET |
+| 6 | Core SKILL.md (~60–80 lines) + new description | Agent | 3.2 | Done (`5cd81f6`) |
+| 7 | 5 reference files with content moved + examples | Agent | 3.3 | Done (`5cd81f6`) |
+| 8 | History and script-enforced rules removed from skill | Agent | 3.4 | Done (`5cd81f6`) |
+| 9 | AGENTS.md pointers only; README updated | Agent | 3.5 | Done (`5cd81f6`) |
+| 10 | `scripts/add_row.py` | Agent | 3.6 | Done (`5cd81f6`) |
+| 11 | `.claude/skills` symlinks | Agent | 3.7 | Partial: committed as plain files, not symlinks; see v2 findings |
+| 12 | Taste skill edits | Agent | 3.8 | Done (`5cd81f6`) |
+| 13 | Delete 28 Others-Marketing rows | Agent | 4.1 | Done (`6752a13`) |
+| 14 | Delete 34 more old rows | Agent | 4.2 | Done (`6752a13`) |
+| 15 | Delete 3 undated white papers; dates required | Agent | 4.3 | Done (`6752a13`) |
+| 16 | check.py: no warnings, 12-month rule, title rule, new kinds | Agent | 4.4 | Done (`6752a13`) |
+| 17 | vLLM org fix; "Legal Angle" retitle | Agent | 4.5 | Done (`6752a13`) |
+| 18 | Company dropdown "Others (small)" | Agent | 4.6 | Done (`6752a13`) |
+| 19 | Two `filed_date` formats only | Agent | 4.7 | Done (`6752a13`) |
 | 20 | Delete companies/, synthesis HTML and folders | Agent | 5.1 | Open |
-| 21 | New `_redirects` | Agent | 5.2 | Open |
-| 22 | CONTRIBUTING, registry, lattu.md updates | Agent | 5.3 | Open |
-| 23 | One DECISIONS entry | Agent | 5.4 | Open |
-| 24 | Verify (481 rows, 0/0) and push | Agent | 5.5 | Open |
+| 21 | New `_redirects` | Agent | 5.2 | Done (`ce2cef9`) |
+| 22 | CONTRIBUTING, registry, lattu.md updates | Agent | 5.3 | Done (`ce2cef9`) |
+| 23 | One DECISIONS entry | Agent | 5.4 | Done (`ce2cef9`) |
+| 24 | Verify (481 rows, 0/0) and push | Agent | 5.5 | Done (`ce2cef9`): 484 rows = 481 + 3 filed after cleanup; 0 warnings, 0 errors; build reproducible |
 | 25 | Pause schedules, fresh history, force-push | Agent | 6.1–6.3 | Open |
 | 26 | Reset all clones, resume schedules | Agent | 6.4–6.5 | Open |
 | 27 | Branch protection: block force-push and deletion | Owner | 7.1 | Parked |
 | 28 | Cloudflare build command with check | Owner | 7.2 | Parked |
 | 29 | CI workflow file | Owner | 7.3 | Parked |
+| 30 | `check.py` crashes on a null `published_date` | Agent | v2 findings | Open |
 
 ---
 

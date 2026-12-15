@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v11** |
+| Spec version | **v12** |
 | Date | 2026-12-15 |
-| Reviewed baseline | `main` at `1f51321`: 507 rows, 60 syntheses. Earlier: v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `1f51321`: 507 rows, 60 syntheses. Earlier: v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -33,6 +33,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v12 | 2026-12-15 | `294db3f` | Maintainer: split the workflow. Each cycle mixes finding, filing, writing, reading back over earlier syntheses and correcting them. Design: six stages shared by the three triggers, a new read-back stage, `## Since published` for dated corrections and "Continued in" links, synthesis permalinks, `builds_on`, and a correlation-versus-causation wording rule. New #41–#44. |
 | v11 | 2026-12-15 | `1f51321` | Reviewed `1f51321`. #37 Done (`DECISIONS.md` entry added). #40 Done: `.pdf`, `vN`, trailing slash and old-style ids (`cs/0112017v1`) all normalise to `/abs/<id>` (tested). No open agent items except #32 (minor). Checker 0/0; `.claude/skills` still mode 120000. |
 | v10 | 2026-12-15 | `f397780` | Reviewed `f397780` (v9 fixes). #35, #36, #38, #39 Done; #37 Partial (rule in `SKILL.md` and `references/synthesis.md`, `DECISIONS.md` entry missing). New nit #40. Checker 0/0; `.claude/skills` still mode 120000. |
 | v9 | 2026-12-15 | `ec63f10` | Reviewed `53188c3` (v8 fixes) and the Deep dives through `SYNTHESIS-2026-12-15-1058-RULES-VS-AI.md`. #33, #34 Done; #35 Partial (`--date-unverified` flag missing). The 10:58 Deep dive states conclusions with no public source and attaches some to a linked paper that does not make them. Maintainer's decision: their private research is compared privately and never published. New #36–#39. Checker 0/0. |
@@ -89,9 +90,63 @@
 | 38 | 10:58 Deep dive: first link's text names the wrong article | Agent | v9 findings | Done (`f397780`) |
 | 39 | `add_row.py`: canonical arXiv URLs (no query string, no version suffix) | Agent | v9 findings | Done (`f397780`) |
 | 40 | `add_row.py`: arXiv `/pdf/<id>.pdf` keeps `.pdf` | Agent | v10 findings | Done (`1f51321`) |
+| 41 | Synthesis permalinks `#s/<id>`; checker validates them | Agent | v12 findings | Open |
+| 42 | Skill: six stages shared by three triggers; new `references/readback.md` | Agent | v12 findings | Open |
+| 43 | `## Since published` (dated continued, confirmed, contradicted, corrected) replaces See also | Agent | v12 findings | Open |
+| 44 | Meta `builds_on`; correlation vs causation wording; Weekly "What held up" | Agent | v12 findings | Open |
 
 ---
 
+
+## v12 findings: split the workflow into stages
+
+The maintainer's ask (2026-12-15): every cycle does several jobs at once: find new articles, file them, write a synthesis or Deep dive, read earlier syntheses, notice what was wrong, conclude. Today `SKILL.md` lists three procedures (Scheduled, Steered, Weekly) that each mix these jobs. Reading back is one line ("Read the last 3 syntheses"), nothing checks whether earlier syntheses still hold, and a Deep dive can't link the synthesis it builds on because syntheses have no address. The 10:48 piece linked a synthesis title to an article, and fixing that (#38) dropped the thread.
+
+**The design:** one pipeline of six stages, each with one job, one output and one reference file. The three triggers only choose the scope and which stages run. One agent runs the stages in order, loading each stage's reference only when it reaches that stage. No sub-agents: stage 3 needs what stage 2 filed, and a hand-off loses it. Stage 1 may search angles in parallel.
+
+| # | Stage | Job | Output | Reference |
+|---|---|---|---|---|
+| 1 | Find | Search: broad (all angles) or narrow (the steered link or topic) | Candidate list, not committed | `angles.md` |
+| 2 | File | Signal test and `add_row.py` for each candidate | Catalog rows | `filing.md` |
+| 3 | Read back | Read earlier syntheses against the new rows: the last 14 days, plus any older one that shares the topic (search syntheses and catalog by keyword). For each: confirms, extends, contradicts, or corrects a stated claim | Thread note, not committed: `builds_on` ids; corrections (synthesis, claim, new source, what changed) | `readback.md` (new) |
+| 4 | Write | Update (strict test), Deep dive (always) or Weekly, using the thread note | Synthesis file | `synthesis.md` + taste skill |
+| 5 | Correct | For each correction or confirmation in the thread note, add a dated bullet to that earlier synthesis's `## Since published` section | Edited earlier syntheses | `readback.md` |
+| 6 | Publish | Build, check, commit, push, verify | One commit | `SKILL.md` |
+
+| Trigger | Stages |
+|---|---|
+| Scheduled, every 5 hours | 1 broad → 2 → 3 → 4 Update if the strict test passes → 5 → 6 |
+| Steered (link, topic or domain) | 1 narrow → 2 → 3 → 4 Deep dive, always → 5 → 6 |
+| Weekly, Friday | 3 across the whole week and anything it builds on → 4 Weekly → 5 → 6. No 1 or 2 |
+
+Stage 5 runs even when stage 4 writes nothing: a correction found by a scheduled run that fails the strict test is still published.
+
+**#41. Synthesis permalinks.** Each synthesis has an id, its file name without `SYNTHESIS-` and `.md`, lowercased (e.g. `2026-12-15-1048-rules-infrastructure`). `news.ujjalb.com/#s/<id>` opens the carousel at that synthesis, switching the chip to Latest and loading `syntheses-archive.json` first if the synthesis is older. The kicker shows a copy-link control. In markdown, a link to a synthesis is `[title](#s/<id>)`; `build.py` renders it as an in-page link. `check.py` errors on a `#s/` link whose id does not exist. Acceptance: Playwright opens `#s/<id>` for a recent and an archived synthesis, and each shows the right title.
+
+**#42. Restructure the skill into stages.** `SKILL.md` gets two tables, stages and triggers, as above, replacing the three procedures. It keeps Publish and Hard rules. New `references/readback.md` holds stages 3 and 5:
+- which syntheses to read (last 14 days + older ones sharing a topic keyword);
+- the four outcomes (confirms, extends, contradicts, corrects), and that only "contradicts" and "corrects" need a new source that says so;
+- the thread note format;
+- the `## Since published` rules (#43).
+
+`synthesis.md` keeps writing rules only. Its "Build on overlap" rule becomes: open with "This builds on [title](#s/<id>)" for every id in `builds_on`. Article links are evidence only and never carry a synthesis title.
+
+**#43. `## Since published` replaces `## See also`.** This is the only section ever added to a published synthesis, and the only edit allowed to one. Its body text above stays as published. One dated bullet per item, newest last:
+- `Dec 15: Continued in [title](#s/<id>).`
+- `Dec 16: Confirmed by [source](url): <one line>.`
+- `Dec 16: Contradicted by [source](url): <the claim> no longer holds because <one line>.`
+- `Dec 16: Corrected: <the claim> → <the fix> ([source](url)).` For the synthesis's own errors (a wrong number, a wrong attribution).
+
+Rendered last, under the heading "Since published". `check.py`: the section is last; each bullet starts with a date and one of the four verbs, and has a link. "Continued in" is added in stage 5 for every id in a new synthesis's `builds_on`, so the thread reads both ways. No existing synthesis uses See also, so there is nothing to migrate. Replace See also in `build.py`, `check.py` and `synthesis.md`.
+
+**#44. `builds_on` in the meta line, and correlation versus causation.**
+- The meta line gains `"builds_on": ["<id>", …]`. It is required on new syntheses (an empty list is allowed for Updates); a Deep dive or Weekly with an empty list needs a reason in the thread note. `check.py` errors on unknown ids. Legacy files are exempt.
+- Wording rule in `synthesis.md` (procedure): a connection across syntheses or articles is written as a connection ("builds on", "points the same way", "appears alongside"). A causal claim ("led to", "caused", "because of") needs a linked source that tested the cause, such as a with-and-without comparison. Otherwise the claim is reworded or labelled as a pattern, not a cause.
+- The Weekly gains a section `## What held up`: last week's claims that new evidence confirmed, contradicted or corrected, each linked to the `Since published` bullet.
+
+Order: #41 first (the others need ids), then #44's meta field, #43, #42. One `DECISIONS.md` entry for the stage split, same batch.
+
+---
 
 ## v10 findings
 

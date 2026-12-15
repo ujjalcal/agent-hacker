@@ -36,10 +36,11 @@ Do not hardcode the org list here — it goes stale. Derive it from data:
 - **Research** — blog findings, evals, safety, warnings.
 - **Research Paper** — the paper itself (arXiv, OpenReview, proceedings, Nature/Science). Blog about a paper = Research. White papers/model cards excluded.
 - **Marketing** — product updates, launches, GA, changelogs/releases, SDK launches, customer stories, roundups, marketing jargon. Even from engineering blogs, even big labs.
+- **GitHub** — the article itself is on github.com (repo, release, PR). Fifth type (Dec 14, 2026 maintainer): every github.com row is `doc_type=GitHub`, whatever it would otherwise be; org stays real (tracked org, else `Others/GitHub`).
 
 Strict test: does it teach a reusable mechanism/measurement/failure/architecture? If main news is "shipped/launched/available/version X/customer uses it" → Marketing. When in doubt, Marketing. Skip secondary coverage and Others marketing-only.
 
-GitHub is a **source, not a type**: github.com row keeps real type (usually Engineering) and real org (tracked org, else `Others/GitHub`). GitHub chip matches any `github.com` URL. Never force GitHub vs Engineering.
+GitHub chip filters `doc_type=GitHub` like every other chip. Signal test still decides whether a GitHub row is filed at all (skip marketing-only repos/releases from Others).
 
 ## Sources
 
@@ -66,7 +67,7 @@ Row fields: `published_date`, `filed_date` (date entered catalog), `org`, `doc_t
 Watch checks https://github.com/trending?since=weekly each run.
 
 - File only genuinely interesting/high-trending: roughly >1,500 stars/week or clear agent mechanism. Max ~5/run. Most runs none.
-- Dedup repo URL. Summary: stars/week + total if verified, what it does, why it matters.
+- Dedup repo URL. `doc_type=GitHub`. Summary: stars/week + total if verified, what it does, why it matters.
 - Skip awesome-lists, generic inference/UI/CRM, marketing-only, tracked-org repos unless major.
 
 ## Schedules and publishing

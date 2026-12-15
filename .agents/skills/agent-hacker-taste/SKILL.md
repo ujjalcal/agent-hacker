@@ -19,7 +19,8 @@ First draft was rejected: correct facts, but abrupt fragments — clipped bullet
 - **Plain voice.** Short sentences, plain words, explain jargon in place. Say what happened and why it matters. If a sentence needs rereading, rewrite it.
 - **Honest caveats inside the story**, not bolted on: reported vs verified, backtest vs live, self-reported firm claims — named where the claim appears.
 - **Titles say the point.** "Quant Firms Already Use Agents — Just Not to Place the Trade", not a topic label.
-- **No Evidence section, no dense paragraphs.** Inline claim links on the key phrase, number, or org. Highlight only the words that carry the point.
+- **No Evidence section, no dense paragraphs.** Inline claim links on the key phrase, number, or org.
+- **Highlight generously — look for the opportunities.** Aim for **10–14 highlights** in a synthesis, roughly one per bullet. Scan every bullet for a highlightable unit: the key number or contrast (7 of 24 → 1 of 24), the verdict phrase, the surprising cost or catch, the named mechanism. If a bullet carries a number, a contrast, or the point of its section and nothing is highlighted, that is a missed opportunity — highlight the shortest phrase that carries it. Highlights are short phrases, never whole sentences, and never two competing in one clause; generous means every section glows a little, not that everything glows.
 
 ## Before publishing, check
 
@@ -27,3 +28,4 @@ First draft was rejected: correct facts, but abrupt fragments — clipped bullet
 2. Does every bullet explain, or merely state?
 3. Is there one point, said plainly?
 4. Would the maintainer recognize the maintainer's own voice in it?
+5. Highlight scan: 10–14 highlights, roughly one per bullet — did any number, contrast, or verdict phrase go unhighlighted?

@@ -11,6 +11,16 @@
   },
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-15T10:48",
+    "org": "Others/TU Wien",
+    "doc_type": "Research Paper",
+    "tab_title": "SIRNA: SMT Solvers Check Whether Business Rules Match Their Documentation",
+    "article_url": "https://repositum.tuwien.at/bitstream/20.500.12708/230504/1/2026-Verifiable%20Checks%20for%20Business%20Rule%20Consistency-vor.pdf",
+    "summary": "SIRNA translates natural-language business-rule documentation into SMT formulas with LLMs, converts the implementation into equivalent SMT, and checks semantic alignment. It enumerates exactly where implementation and documentation diverge, turning rule drift into concrete counterexamples instead of review opinions.",
+    "filed_by": "lattu (specialization: rules infrastructure research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-15T10:13",
     "org": "Meta",
     "doc_type": "Research",
@@ -28,6 +38,16 @@
     "article_url": "https://www.anthropic.com/institute/scaling-agents",
     "summary": "Anthropic Institute report (company-measured, Mar-Oct 2026): about 43,000 agents ran at once on its most-used internal platform in October vs about 5,300 employees, and agents in teams of 10+ rose from 1% to 72%. Across 14 controlled tests the team scaling factor ran 0.38-0.91; a 100-agent team reached 95% of final score about 10x faster than a 10-agent team using 1.14x the output tokens. Smaller teams eventually match larger ones. One team asked another agent for permission 61,435 times in a day.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-15T10:48",
+    "org": "Others/UiPath",
+    "doc_type": "Engineering",
+    "tab_title": "The Agent Proposes, the Decision Table Disposes",
+    "article_url": "https://www.uipath.com/blog/ai/rules-engines-for-ai-agents",
+    "summary": "UiPath argues long-running agents should split work: the LLM proposes a structured action, a DMN decision table approves, routes, or rejects it, and a durable orchestrator executes. Decision tables are portable, readable, and executable, bringing predictability and an audit trail the model alone cannot.",
+    "filed_by": "lattu (specialization: rules infrastructure research), 2026-12-15"
   },
   {
     "published_date": "2026-12-14",
@@ -2628,6 +2648,16 @@
     "article_url": "https://www.perplexity.ai/en-GB/hub/blog/building-shared-workspaces-for-people-and-agents",
     "summary": "Perplexity Projects gives interactive, scheduled, and collaborators' agents a shared, persistent workspace backed by a Git repository rather than a plain shared folder. Each agent works in an isolated sandbox with a local checkout and submits meaningful units of work as commits through a CLI. A control plane issues short-lived credentials, while a Git service on S3-backed storage decides which concurrent submission becomes the accepted head. This provides persistence, concurrency control, and traceability across sessions, agents, and users.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-10-09",
+    "filed_date": "2026-12-15T10:48",
+    "org": "Others/ETH Zurich",
+    "doc_type": "Research Paper",
+    "tab_title": "Planted Defects Expose Weak Checks: Best Agent Kills Only 55% of Mutants",
+    "article_url": "https://arxiv.org/abs/2610.13065",
+    "summary": "TestSuiteBench plants requirement-breaking mutants across 165 applications, averaging 74 mutants each. Agent-written tests are largely valid, about 88%, yet the best suite kills only 55% of mutants and four of six agents stay below 40%. Green checks prove little without planted-defect strength testing.",
+    "filed_by": "lattu (specialization: rules infrastructure research), 2026-12-15"
   },
   {
     "published_date": "2026-10-09",

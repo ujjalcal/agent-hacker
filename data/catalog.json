@@ -250,6 +250,16 @@
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-13"
   },
   {
+    "published_date": "2026-12-13",
+    "filed_date": "2026-12-15T17:05",
+    "org": "Others/Samuel Corso",
+    "doc_type": "Opinion",
+    "tab_title": "The Model Decides What to Try. The System Decides What It May Do",
+    "article_url": "https://www.samuelcorso.com/writing/deterministic-guardrails-for-probabilistic-systems",
+    "summary": "Software engineer and technical founder Samuel Corso argues agent authority should sit outside the model: a pre-execution hook normalizes the proposed tool call, a versioned deterministic policy evaluator decides pass, warn, ask or block, and every decision is recorded. Drawing on the open-source AgentTrail Guard across Claude Code, Cursor and Codex, he separates determinism from detection quality and enforcement coverage, warns a guardrail should narrow authority never expand it, and proposes replaying candidate rules against recorded actions before blocking.",
+    "filed_by": "lattu (specialization: opinion neuro-symbolic guardrails research), 2026-12-15"
+  },
+  {
     "published_date": "2026-12-12",
     "filed_date": "2026-12-13",
     "org": "Google",
@@ -1678,6 +1688,16 @@
     "article_url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
     "summary": "Wharton professor Ethan Mollick argues AI remains single-player, one person with one model or directing many agents, while organizations are built around groups, so small teams running far more productive create strain rather than company-wide gains. With Lilach Mollick he maps four multiplayer quadrants: AI teammate, shared skills, dark and twilight factories, and an organizational operating system, citing Google placing an AI teammate on 20+ real teams for five months. Agents are getting better at working without us faster than at working with us.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-11-29",
+    "filed_date": "2026-12-15T17:05",
+    "org": "Others/Frank Coyle",
+    "doc_type": "Opinion",
+    "tab_title": "Probabilistic Inside, Logical Outside: Ontologies Are the Agent Guardrail",
+    "article_url": "https://ai.engineer/talks/438fSpJ-FjE-ontologies-as-guardrails-agents",
+    "summary": "UC Berkeley educator Frank Coyle, whose earlier career was in expert systems, argues neurosymbolic agents should put probabilistic reasoning inside and logical constraints outside: check tool arguments before execution and results against domain meaning after. His ladder runs glossary and taxonomy, ontology, knowledge graph, then enforceable constraints, reusing open vocabularies and tools — schema.org, FOAF, SKOS, RDFS, OWL, SHACL, SPARQL and Pydantic. The hard part is agreeing definitions, because a perfect check on the wrong definition still serves the wrong order.",
+    "filed_by": "lattu (specialization: opinion neuro-symbolic guardrails research), 2026-12-15"
   },
   {
     "published_date": "2026-11-27",

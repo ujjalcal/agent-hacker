@@ -171,6 +171,16 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "2026-12-14",
+    "org": "Others/Agent Memory",
+    "doc_type": "Research Paper",
+    "tab_title": "Beyond Recall: Agent Memory Across Images, Videos, and Documents",
+    "article_url": "https://arxiv.org/abs/2612.18117",
+    "summary": "Beyond Recall tests long-term agent memory when evidence is spread across sessions and formats: 1,865 images, 85 multi-page PDFs, and 314 videos in 11 fine-grained tasks. Existing memory benchmarks mostly test text recall; this one separates specific memory abilities. Why it matters: real agent memory is multimodal and scattered, not one clean transcript.",
+    "filed_by": "lattu (specialization: lab watch), 2026-12-14"
+  },
+  {
+    "published_date": "2026-12-11",
     "filed_date": "2026-12-11",
     "org": "AWS",
     "doc_type": "Marketing",
@@ -821,6 +831,16 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-14",
+    "org": "Others/Agent Skills",
+    "doc_type": "Research Paper",
+    "tab_title": "Skill Attribution: Which Skill Chunks Help or Hurt the Agent?",
+    "article_url": "https://arxiv.org/abs/2612.15898",
+    "summary": "SACD uses causal graph discovery to attribute agent success to individual skill chunks, for post-hoc diagnosis and pre-hoc prediction. Removing harmful chunks improved success 20.3% on average; pruning neutral chunks compressed skill text 31.5% with negligible loss. Why it matters: skills need measurement per chunk, not just more text.",
+    "filed_by": "lattu (specialization: lab watch), 2026-12-14"
+  },
+  {
+    "published_date": "2026-12-09",
     "filed_date": "2026-12-10",
     "org": "Others/Cloudflare",
     "doc_type": "Marketing",
@@ -1198,6 +1218,16 @@
     "article_url": "https://www.harvey.ai/blog/building-excel-understanding-for-harveys-agents",
     "summary": "Flattening workbooks to text loses formulas and cell provenance, so Harvey gave its agent a sandbox spreadsheet subagent that opens the original file, traces figures to inputs, and cites exact cells; Review Tables instead use a short agentic loop per cell. Production answer completeness rose about 6% on spreadsheet questions (16-19% on 1-4 files) while cost per query fell about 7%.",
     "filed_by": "lattu (specialization: Harvey), 2026-12-11"
+  },
+  {
+    "published_date": "2026-12-06",
+    "filed_date": "2026-12-14",
+    "org": "Others/ResearchWorld",
+    "doc_type": "Research Paper",
+    "tab_title": "ResearchWorld: Replace One Worker, Measure Local and Final Impact",
+    "article_url": "https://arxiv.org/abs/2612.09905",
+    "summary": "ResearchWorld models each study as a persistent, event-driven world of peer roles, so replacing a worker from a checkpoint measures both local and final impact. On 10 contamination-shielded NeurIPS 2026 tasks it scored 6.77 vs EvoScientist 6.45 and AI Scientist-v3 5.48, near Claude Code 6.92. Distilled skills improved both the system and single agents.",
+    "filed_by": "lattu (specialization: lab watch), 2026-12-14"
   },
   {
     "published_date": "2026-12-06",

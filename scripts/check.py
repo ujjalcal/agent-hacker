@@ -5,6 +5,8 @@ Errors fail (exit 1). Grandfathered archive rows warn only:
   - rows published >12 months before the latest filed_date
   - Others/* Marketing rows filed before 2026-12-15 (kept, flagged in
     DECISIONS.md; new Others marketing-only rows should be skipped)
+Books are exempt from the >12-month warning: the slow lane may seed an
+established older book that still carries the field (ISBN gate applies).
 """
 import csv
 import json
@@ -18,7 +20,8 @@ from urllib.parse import urlparse, parse_qsl
 ROOT = Path(__file__).resolve().parent.parent
 FIELDS = ["published_date", "filed_date", "org", "doc_type", "tab_title",
           "article_url", "summary", "filed_by"]
-TYPES = {"Engineering", "Research", "Research Paper", "Marketing", "GitHub"}
+TYPES = {"Engineering", "Research", "Research Paper", "Marketing", "GitHub",
+         "Opinion", "Books"}
 # Undated whitepapers: published_date null is honest here, nowhere else.
 UNDATED_OK = {
     "https://www.palantir.com/pcl/palantir-ai-ethics",
@@ -79,7 +82,7 @@ def main():
                 pd = date.fromisoformat(r["published_date"])
                 if pd > ref_d:
                     err(f"{tag}: published_date in future")
-                elif (ref_d - pd).days > 366:
+                elif (ref_d - pd).days > 366 and r["doc_type"] != "Books":
                     warn(f"grandfathered old row ({r['published_date']}): "
                          f"{r['tab_title'][:60]}")
             except (ValueError, TypeError):
@@ -107,6 +110,15 @@ def main():
             err(f"{tag}: single-paper topic org {r['org']}; use affiliation")
         if r["org"] == "Others":
             err(f"{tag}: bare Others org; use Others/<name>")
+        if r["doc_type"] in ("Opinion", "Books") \
+                and not r["org"].startswith("Others/"):
+            err(f"{tag}: {r['doc_type']} org must be Others/<author> "
+                f"(Books may use Others/<publisher>), got {r['org']}")
+        if r["doc_type"] == "Books":
+            if not re.search(r"ISBN[: ]?[0-9][0-9-]{9,16}[0-9Xx]", r["summary"]):
+                err(f"{tag}: Books summary must carry a verifiable ISBN")
+            if u.hostname and "amazon." in u.hostname:
+                err(f"{tag}: Books link must be publisher/author, not Amazon")
         if r["org"].startswith("Others/") and r["doc_type"] == "Marketing":
             warn(f"grandfathered Others-Marketing: {r['tab_title'][:60]}")
 
@@ -154,6 +166,12 @@ def main():
         err("index.html Date filter must use filed day in Recently added")
     if 'currentSort==="added"?40:PAGE_SIZE' not in text:
         err("index.html Recently added page size must be 40")
+    for t in sorted(TYPES):
+        if f'data-v="{t}"' not in text:
+            err(f"index.html missing filter chip for doc_type {t}")
+    for cls in ("tag opinion", "tag book"):
+        if cls not in text:
+            err(f"index.html missing card tag class {cls!r}")
     if "filed_by" in text or "doc_id" in text:
         err("index.html leaks filed_by/doc_id")
 

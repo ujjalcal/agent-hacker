@@ -63,6 +63,14 @@ architecture I can reuse?*
 - Yes → `Engineering`, `Research`, `Research Paper`, or `GitHub`
   (every github.com row is `doc_type=GitHub`; every arXiv row is
   `Research Paper`).
+- `Opinion` / `Books` are a gated slow lane, not a loophole: Opinion
+  needs a named author with a track record, an explicit thesis about
+  agentic progress, reasoning/evidence, and the primary essay/op-ed;
+  commercial intent → `Marketing`. Books need a real publisher or
+  established author, verifiable ISBN + publication date in the summary,
+  and a publisher/author link — never Amazon/affiliate, framework
+  how-to churn, or self-published slop. Org is `Others/<author>`
+  (Books may use `Others/<publisher>`).
 - Main news is “we shipped / launched / now available / version X / a
   customer uses it” → `Marketing`, even from an engineering blog.
 - When in doubt, `Marketing`. Secondary coverage: skip, file the primary.

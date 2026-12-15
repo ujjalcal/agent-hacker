@@ -40,6 +40,8 @@ ALLOWLIST = ["index.html", "feed.xml", "robots.txt", "sitemap.xml",
 EMBED_MAX = 60
 EMBED_DAYS = 30
 ARCHIVE_FILE = "syntheses-archive.json"
+DOC_TYPES = ("Research", "Research Paper", "Engineering", "Marketing",
+             "GitHub", "Opinion", "Books")
 ET = ZoneInfo("America/New_York")
 
 
@@ -304,6 +306,13 @@ def build_index(rows):
     # chip counts (JS recomputes, but static HTML must not lie)
     from collections import Counter
     counts = Counter(r["doc_type"] for r in rows)
+    unknown = set(counts) - set(DOC_TYPES)
+    if unknown:
+        raise ValueError(f"unknown doc_type(s) {sorted(unknown)}; "
+                         f"want one of {DOC_TYPES}")
+    for t in DOC_TYPES:
+        if f'data-v="{t}"' not in text:
+            raise ValueError(f"index.html missing filter chip for {t}")
     counts["all"] = len(rows)
     for v, n in counts.items():
         text = re.sub(r'(data-v="' + re.escape(v) + r'"[^>]*>[^<]*<span class="n">)\d+',

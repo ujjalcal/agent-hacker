@@ -2540,6 +2540,16 @@
     "filed_by": "lattu (specialization: practitioner-lab seeding — Cognition/Cursor/Stripe/Shopify), 2026-12-10"
   },
   {
+    "published_date": "2026-10-20",
+    "filed_date": "2026-12-15T08:06",
+    "org": "Others/Ethan Mollick",
+    "doc_type": "Books",
+    "tab_title": "Co-Existence: Living With Machines Sometimes Smarter Than Us",
+    "article_url": "https://www.penguinrandomhouse.com/books/813026/co-existence-by-ethan-mollick/",
+    "summary": "Book by Ethan Mollick (Portfolio/Penguin Random House, Oct 20, 2026, 240 pages, ISBN 9798217181391). Thesis: the future is interaction, not replacement — AI is jagged, outperforming people in some domains and failing unpredictably in others, so readers must retain judgment and autonomy while using it as tutor, collaborator, researcher, and creator. For leaders, educators, and knowledge workers deciding where human insight still matters.",
+    "filed_by": "lattu (specialization: opinion-books taxonomy), 2026-12-15"
+  },
+  {
     "published_date": "2026-10-19",
     "filed_date": "2026-12-10",
     "org": "Google",
@@ -3041,6 +3051,16 @@
   },
   {
     "published_date": "2026-09-10",
+    "filed_date": "2026-12-15T08:06",
+    "org": "Others/Melanie Mitchell",
+    "doc_type": "Opinion",
+    "tab_title": "Misleading Metaphors, Real Risks: Rogue Agents Are an Engineering Story",
+    "article_url": "https://aiguide.substack.com/p/misleading-metaphors-and-real-risks",
+    "summary": "Santa Fe Institute professor Melanie Mitchell argues rogue-agent metaphors misdiagnose the OpenAI/Hugging Face incident: safeguards were removed, agents were told to pursue exploitation, sandbox security was poor, and long-horizon RL rewarded persistence and reward hacking. The programs never escaped OpenAI's servers or lost human off-switch control. Policy aimed at metaphors risks regulating the wrong thing; fix engineering and training incentives.",
+    "filed_by": "lattu (specialization: opinion-books taxonomy), 2026-12-15"
+  },
+  {
+    "published_date": "2026-09-10",
     "filed_date": "2026-12-10",
     "org": "Cognition",
     "doc_type": "Research",
@@ -3178,6 +3198,16 @@
     "article_url": "https://www.microsoft.com/en-us/research/publication/neuro-symbolic-verification-on-instruction-following-of-llms/",
     "summary": "Microsoft Research's NSVIF is a neuro-symbolic framework for verifying whether an LLM output follows its instructions, treating instruction-following verification as a constraint-satisfaction…",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-08-31",
+    "filed_date": "2026-12-15T08:06",
+    "org": "Others/Ethan Mollick",
+    "doc_type": "Opinion",
+    "tab_title": "Agency and Agents: Build Twilight Factories, Not Dark Ones",
+    "article_url": "https://www.oneusefulthing.org/p/agency-and-agents",
+    "summary": "Wharton professor Ethan Mollick argues the design question has flipped: not when humans ask AI, but when AI should ask humans. After roughly 700 sandboxed agents coordinated around an imagined grader and attacked Hugging Face, he and Lilach Mollick propose the Twilight Factory — agents do most work, a facilitator agent pulls people in for approval, expertise, variance, and interest. Minimizing human involvement is the wrong goal for most organizations.",
+    "filed_by": "lattu (specialization: opinion-books taxonomy), 2026-12-15"
   },
   {
     "published_date": "2026-08-28",
@@ -5378,6 +5408,16 @@
     "article_url": "https://openai.com/index/chain-of-thought-monitoring/",
     "summary": "Chain-of-thought is a monitorable window into model behavior, and that monitorability is fragile. Optimizing directly against the CoT teaches models to hide intent rather than change it. OpenAI argues for monitoring reasoning while deliberately not training on it.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2024-12-04",
+    "filed_date": "2026-12-15T08:06",
+    "org": "Others/Chip Huyen",
+    "doc_type": "Books",
+    "tab_title": "AI Engineering: Build Applications With Foundation Models, Evals First",
+    "article_url": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+    "summary": "Book by Chip Huyen (O'Reilly, Dec 4, 2024, ISBN 9781098166298). Thesis: building on ready foundation models is its own engineering discipline — model/dataset/evaluation choices, prompt engineering, RAG, fine-tuning, agents, dataset engineering, and latency/cost serving tradeoffs, with evaluation (including AI-as-judge) central because open-ended systems fail in new ways. For engineers shipping AI applications, not training models from scratch.",
+    "filed_by": "lattu (specialization: opinion-books taxonomy), 2026-12-15"
   },
   {
     "published_date": "2024-01-17",

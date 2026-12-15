@@ -31,7 +31,7 @@ ln -sfn ~/workspace/agent-hacker/.agents/skills/agent-hacker-taste ~/workspace/c
 ```
 
 ## How it runs
-- One scheduled run every 5 hours: research, file new articles as catalog rows (+ GitHub trending agents), write a new timestamped synthesis for that run, never rewriting the day's file (thin window → skip, no new file), publish live same run, auto-publish no approval prompt
+- One scheduled run every 5 hours: research through company/engineering/research/GitHub/rotated-industry angles plus a slow Opinion/Books check (Books swept monthly), file new articles as catalog rows (+ GitHub trending agents), write a new timestamped synthesis for that run, never rewriting the day's file (thin window → skip, no new file), publish live same run, auto-publish no approval prompt
 - Daily separate job disabled Dec 14, 2026; weekly synthesis schedule disabled Dec 14, 2026 (history kept in prev/next; do not re-enable either)
 - Publish allowlist: Pages builds `python3 scripts/build.py --dist dist` and serves `dist` only — repo files are not site content. The `f0b0be7d….txt` file at root is the IndexNow key file; keep it, it is part of the allowlist
-- Purpose: filter signal from noise — Engineering/Research/Research Paper/GitHub are signal; product updates and announcements go to Marketing.
+- Purpose: filter signal from noise — Engineering/Research/Research Paper/GitHub are signal; Opinion/Books are a gated slow lane (named author + explicit thesis; books need a real publisher/established author, ISBN/date, and a publisher/author link); product updates and announcements go to Marketing.

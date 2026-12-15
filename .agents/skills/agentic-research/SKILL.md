@@ -37,19 +37,22 @@ Do not hardcode the org list here — it goes stale. Derive it from data:
 - **Research Paper** — the paper itself (arXiv, OpenReview, proceedings, Nature/Science). Blog about a paper = Research. White papers/model cards excluded.
 - **Marketing** — product updates, launches, GA, changelogs/releases, SDK launches, customer stories, roundups, marketing jargon. Even from engineering blogs, even big labs.
 - **GitHub** — the article itself is on github.com (repo, release, PR). Fifth type (Dec 14, 2026 maintainer): every github.com row is `doc_type=GitHub`, whatever it would otherwise be; org stays real (tracked org, else `Others/GitHub`).
+- **Opinion** — a named scholar/practitioner/lab researcher's considered thesis about agentic progress, argued from reasoning/evidence. Hard gate: author has a track record, thesis is explicit, primary source is the essay/op-ed/journal opinion piece itself, and commercial intent does not drive it. CEO vision that funnels to a product = Marketing; new findings/data = Research; arXiv position paper = Research Paper; interview/podcast only with a clear thesis; tweet/LinkedIn threads skipped. Org is `Others/<author>`. Slow lane: max ~2/run, never hunted to fill a run.
+- **Books** — a book whose thesis helps understand/build/govern agents. Hard gate: real publisher or established author, verifiable ISBN + publication date, summary states thesis + who it is for + ISBN, link is publisher/author page (never Amazon/affiliate). Exclude framework how-to churn, self-published/AI-assisted slop, and launch-only book announcements. Org is `Others/<author or publisher>`. Slow lane: sweep monthly (or when no Books row was filed in the last 30 days), not every run; an established older book may be seeded when it still carries the field.
 
-Strict test: does it teach a reusable mechanism/measurement/failure/architecture? If main news is "shipped/launched/available/version X/customer uses it" → Marketing. When in doubt, Marketing. Skip secondary coverage and Others marketing-only.
+Strict test: does it teach a reusable mechanism/measurement/failure/architecture? If main news is "shipped/launched/available/version X/customer uses it" → Marketing. When in doubt, Marketing. Skip secondary coverage and Others marketing-only. Opinion/Books are the deliberate slow-lane exception: they file on a named mind's argued thesis, not a mechanism — but the hard gates above replace the mechanism test, they do not waive quality. A book excerpt published as an essay may be an Opinion row and the book a Books row; dedup by URL keeps both.
 
 GitHub chip filters `doc_type=GitHub` like every other chip. Signal test still decides whether a GitHub row is filed at all (skip marketing-only repos/releases from Others).
 
 ## Angles
 
-Every run researches through five angles; the synthesis names the angle that actually carried the day:
+Every run researches through six angles (the sixth is slow); the synthesis names the angle that actually carried the day:
 
 - **Company** — what tracked orgs shipped, measured, or broke (orgs derived from catalog, above).
 - **Engineering** — mechanism, architecture, failure modes an engineer can reuse.
 - **Research** — findings, evals, papers; what is now known that was not.
 - **GitHub** — trending repos and code where the work shows up first.
+- **Opinion/Books** — what named scholars/practitioners argue, and the books that carry a thesis. Checked, usually thin, never padded: Opinion max ~2/run only when material; Books swept monthly / when none filed in 30 days, not hunted every run.
 - **Industry** — how a real sector is using agents, not how labs sell to it. Rotate one industry per run so coverage grows instead of repeating the maintainer's home sectors: finance (quant, mortgage, insurance, banking), healthcare, legal, then keep growing — retail/commerce, manufacturing, energy, government, education, media, logistics, real estate, cybersecurity operations. New industry enters the rotation when signal appears; log it in `DECISIONS.md`, no skill rewrite needed for each addition.
 
 Industry rotation rules:
@@ -68,6 +71,7 @@ Derive source list from catalog, don't hardcode domains here:
 - P1 practitioner/engineering blogs of tracked orgs first — where builders explain mechanism. Find them from existing rows' domains per org; prefer those domains for new checks.
 - P2 lab research blogs + paper venues (arXiv/OpenReview/proceedings).
 - P3 announcements/product pages → Marketing only.
+- Opinion/Books primary sources only: author's own essay venue/op-ed/journal for Opinion; publisher/author book page for Books. Reviews, retailer listings, and aggregator roundups are discovery only.
 - Aggregators (Hacker News etc.) discovery only; file primary source, never aggregator thread.
 - New source domain: file primary, it enters catalog; no skill edit needed unless priority rule changes.
 
@@ -78,7 +82,7 @@ Row fields (exactly these 8, in this order): `published_date` (ISO date, or `nul
 - Edit `data/catalog.json` only. `data/catalog.csv`, the site arrays, `feed.xml`, and `sitemap.xml` are generated by `python3 scripts/build.py` — never hand-edit generated output.
 - Catalog order is deterministic: `published_date` desc, undated last, then `article_url`. Keep it sorted; stable diffs, fewer PR conflicts.
 - Canonical clean URLs: https only, strip tracking params (`utm_*`, `scid`, `ref`). Dedup after cleaning.
-- arXiv rows are `Research Paper`; github.com rows are `GitHub`.
+- arXiv rows are `Research Paper`; github.com rows are `GitHub`. Opinion/Books rows use `Others/<author>` (Books may use `Others/<publisher>`); Books summaries must carry the ISBN and must not link Amazon/affiliate pages.
 - Run `python3 scripts/build.py --dist dist && python3 scripts/check.py` before every push. Validator errors block the push; grandfather warnings (pre-2026 archive rows, grandfathered Others-Marketing) do not.
 
 - Bare link = file it: open, verify date, dedup by URL, classify, summarize.
@@ -97,7 +101,7 @@ Watch checks https://github.com/trending?since=weekly each run.
 
 ## Schedules and publishing
 
-- **One scheduled run every 5 hours** (`agentic-research-lab-watch`): research through all five angles (company / engineering / research / GitHub / one rotated industry), file rows, then write a NEW timestamped synthesis for that run (never rewrite/append the previous run's or day's file), rebuild, publish live same run, one batched push to `main`, verify https://news.ujjalb.com. No approval prompt. Report only when filed or a new synthesis was written; name the industry rotated and whether it filed, folded in, earned a Special, or was thin.
+- **One scheduled run every 5 hours** (`agentic-research-lab-watch`): research through all six angles (company / engineering / research / GitHub / one rotated industry / slow Opinion-Books check), file rows, then write a NEW timestamped synthesis for that run (never rewrite/append the previous run's or day's file), rebuild, publish live same run, one batched push to `main`, verify https://news.ujjalb.com. No approval prompt. Report only when filed or a new synthesis was written; name the industry rotated and whether it filed, folded in, earned a Special, or was thin.
 - **Daily separate job disabled** (`agentic-research-feed-refresh`, Dec 14, 2026), not deleted. Do not re-enable without explicit ask; restart jobs must not touch it.
 - **Weekly synthesis schedule disabled**, not deleted. Weekly history stays in prev/next. Do not re-enable without explicit ask; restart jobs must not touch it.
 - Schedules point to this file; do not copy rules into schedule bodies beyond job locks.
@@ -112,13 +116,13 @@ One page only. No permalink/archive/category/company duplicate pages; those URLs
 - Publish allowlist only: Cloudflare Pages build command `python3 scripts/build.py --dist dist`, output directory `dist` (index/feed/robots/sitemap/llms/_redirects/_headers/IndexNow key/`syntheses-archive.json`). The repo is public on GitHub; the site must never serve repo files (`/data/*`, `/AGENTS.md`, skills). `_redirects` guards are the backstop, not the control.
 - `_headers` carries the CSP (inline script/style + Google Fonts + `connect-src 'self'` for the synthesis archive only), nosniff, referrer-policy, frame-ancestors. Synthesis bodies are sanitized at build (allowlist tags, https links only).
 - Page-size cap: only syntheses from the last 30 days, max 60, are embedded in `index.html`; older ones are generated into `syntheses-archive.json` and lazy-loaded when the reader pages back past the embedded set. Prev/next count is the full total. Never embed the whole history again — at 4–5 runs/day it grows ~750 KB/month.
-- Filters combine: All/Research/Research Paper/Engineering/Marketing/GitHub chips + Company dropdown + Date dropdown (All time/Today/This week/This month/Last 3 months, anchored to feed update date) + Sort dropdown (Published date default, 20/page / Recently added by `filed_date` desc incl. filing time, grouped Added date, 40/page so a full day's filings fit page 1). Date dropdown follows the sort: published day in Published view, filed day in Recently added — never filter Recently added by published date.
+- Filters combine: All/Research/Research Paper/Engineering/Marketing/GitHub/Opinion/Books chips + Company dropdown + Date dropdown (All time/Today/This week/This month/Last 3 months, anchored to feed update date) + Sort dropdown (Published date default, 20/page / Recently added by `filed_date` desc incl. filing time, grouped Added date, 40/page so a full day's filings fit page 1). Date dropdown follows the sort: published day in Published view, filed day in Recently added — never filter Recently added by published date.
 - Faceted counts from articles at load. Date-grouped cards.
 - Mobile: full width, compact header, chips one scroll row, dropdowns compact.
 
 ## Synthesis style
 
-Every run, after filing: write a NEW synthesis for that run — `syntheses/SYNTHESIS-YYYY-MM-DD-HHMM.md`, timestamped with the run's America/New_York time (24-hour HHMM), kind `Run`. Never rewrite, append to, or reuse the previous run's or day's synthesis file; each 5-hour run that passes the thin test adds one entry (roughly 4–5 a day), newest first in prev/next, earlier runs and Daily/Weekly history behind it. Scope is what is new/material since the last run, with just enough context to stand alone — do not re-summarize the whole day. Lead with the strongest angle of the window — company, engineering, research, GitHub, or industry — not a fixed template; the rotated industry gets its turn in the story (often the "Meanwhile…" turn) or a Special synthesis when it is the real story. Thin window (<3 signal articles new/recent since the last run, or nothing material changed) → skip synthesis that run (no new file), keep the previous one on top, never fabricate or pad; filed rows still publish. Same skip if the run's main point matches the previous synthesis's main point (taste rule) — overlapping windows must not repeat the story. Label `Run Industry Synthesis · <date> · <time> ET`.
+Every run, after filing: write a NEW synthesis for that run — `syntheses/SYNTHESIS-YYYY-MM-DD-HHMM.md`, timestamped with the run's America/New_York time (24-hour HHMM), kind `Run`. Never rewrite, append to, or reuse the previous run's or day's synthesis file; each 5-hour run that passes the thin test adds one entry (roughly 4–5 a day), newest first in prev/next, earlier runs and Daily/Weekly history behind it. Scope is what is new/material since the last run, with just enough context to stand alone — do not re-summarize the whole day. Lead with the strongest angle of the window — company, engineering, research, GitHub, industry, or a material Opinion/Books thesis — not a fixed template; the rotated industry gets its turn in the story (often the "Meanwhile…" turn) or a Special synthesis when it is the real story. Thin window (<3 signal articles new/recent since the last run, or nothing material changed) → skip synthesis that run (no new file), keep the previous one on top, never fabricate or pad; filed rows still publish. Same skip if the run's main point matches the previous synthesis's main point (taste rule) — overlapping windows must not repeat the story. Label `Run Industry Synthesis · <date> · <time> ET`.
 
 - Plain simple language, maintainer's voice: short sentences, explain jargon, say what happened and why it matters.
 - Story: opening question/story, bullets with numbers inside, one clear point, "Meanwhile…" turn, ends "What to watch".

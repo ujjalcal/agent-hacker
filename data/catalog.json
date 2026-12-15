@@ -181,6 +181,16 @@
   },
   {
     "published_date": "2026-12-11",
+    "filed_date": "2026-12-14T23:27",
+    "org": "Others/OPPO Research Institute",
+    "doc_type": "Research Paper",
+    "tab_title": "VENOM: Persistent Agent Splits Duties, Missions, Reminders, Tasks",
+    "article_url": "https://arxiv.org/abs/2612.18131",
+    "summary": "OPPO's persistent embodied agent coordinates perception, dialogue, multi-horizon work and incremental memory over shared state. It separates standing Duties, finite Missions, prospective Reminders and bounded Tasks, so a mid-route correction replaces one step without dropping the goal. Memory keeps timestamps, speaker attribution and visual evidence, and scoring separates request accuracy, timed fulfillment, verified progress, memory use and truthful reporting.",
+    "filed_by": "lattu (specialization: persistent agents research), 2026-12-14"
+  },
+  {
+    "published_date": "2026-12-11",
     "filed_date": "2026-12-11",
     "org": "AWS",
     "doc_type": "Marketing",
@@ -951,6 +961,16 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-14T23:27",
+    "org": "Others/Langchain",
+    "doc_type": "GitHub",
+    "tab_title": "Persistent Agent Template: Hourly Heartbeat, Memory Goals, Dreaming (date corroborated-only)",
+    "article_url": "https://github.com/langchain-samples/Persistent-Agent",
+    "summary": "Open-source always-on team agent (241 stars, MIT) built on Managed Deep Agents: memory-backed goals reviewed on an hourly heartbeat, overnight dreaming to reorganize memory, adoptable playbooks, background subagents and per-person browser logins. Slack thread watching with reply-or-stay-silent behavior. Date from LangChain template docs updated Dec 9.",
+    "filed_by": "lattu (specialization: persistent agents research), 2026-12-14"
+  },
+  {
+    "published_date": "2026-12-09",
     "filed_date": "2026-12-10",
     "org": "Ramp",
     "doc_type": "Engineering",
@@ -1188,6 +1208,16 @@
     "article_url": "https://shopify.engineering/rust",
     "summary": "Shopify rewrote its Storefront Renderer in Rust in 90 days with a fleet of AI agents, merging nearly 20,000 pull requests at about 1.4 million lines changed per week. The key move was building the closed-loop software factory first: a backlog of known failing specs, agents implementing against a shared spec format while discovering new requirements, every change verified against the full passing-spec suite in CI and independently agent-reviewed. Result in production: half the CPU utilization, half the median response time, pages up to 3x faster for large merchants.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-10"
+  },
+  {
+    "published_date": "2026-12-08",
+    "filed_date": "2026-12-14T23:27",
+    "org": "Others/Langchain",
+    "doc_type": "Research",
+    "tab_title": "Building Persistent Agents: Goal, Always-On, Improves, Multiplayer",
+    "article_url": "https://www.langchain.com/blog/building-persistent-agents",
+    "summary": "LangChain's white paper names the category: persistent agents work toward a goal outlasting one run, stay always-on, improve from past runs, and work multiplayer across surfaces. Behavior is designed through harness and runtime, observed through traces and evals, and governed deterministically outside the prompt — scoped identity, gateways, spend caps, kill switch. Vendor framing; improvement claims are the least evidenced.",
+    "filed_by": "lattu (specialization: persistent agents research), 2026-12-14"
   },
   {
     "published_date": "2026-12-08",

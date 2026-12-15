@@ -1,6 +1,26 @@
 [
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-15T10:13",
+    "org": "Meta",
+    "doc_type": "GitHub",
+    "tab_title": "code-proof: An Agent Skill for Bug Hunts and Lean-Checked C Proofs",
+    "article_url": "https://github.com/facebookresearch/code-proof",
+    "summary": "Open-source agent skill packaging Meta's three proof lanes for coding agents: Breeze finds bugs in any language in minutes and replays counterexamples on real code, Flight builds conformance-tested semantics over days to weeks, Cert proves absence of undefined behavior for sequential C on Linux x86_64. Reports must state lane, scope, and what stayed unchecked; Cert excludes signed overflow, termination, stack overflow, and unmodelled concurrency. Installs via npx skills add facebookresearch/code-proof.",
+    "filed_by": "lattu (specialization: code proof research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-15T10:13",
+    "org": "Meta",
+    "doc_type": "Research",
+    "tab_title": "Code Proof for Everybody: Agents Search for Proofs, Lean Checks Them",
+    "article_url": "https://research.meta.ai/blog/code-proof-for-everybody",
+    "summary": "Meta Superintelligence Labs embeds Hoare logic in Lean (Leanified Hoare Logic) so agents can search for proofs that a safety property holds for every input, not just tested cases. Three lanes trade strength for reach: Cert proves sequential C against CompCert semantics via ProofCert, Flight generates program semantics checked by conformance tests across 14 languages, Breeze maps code into a small model in minutes. Worked example: a Lean-checked proof about Apache HTTP Server 2.4.51 path handling, bounded to the path string, not filesystem symlink resolution.",
+    "filed_by": "lattu (specialization: code proof research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-15T05:56",
     "org": "Anthropic",
     "doc_type": "Research",
@@ -71,16 +91,6 @@
   },
   {
     "published_date": "2026-12-14",
-    "filed_date": "2026-12-15T10:13",
-    "org": "Meta",
-    "doc_type": "GitHub",
-    "tab_title": "code-proof: An Agent Skill for Bug Hunts and Lean-Checked C Proofs (date corroborated-only)",
-    "article_url": "https://github.com/facebookresearch/code-proof",
-    "summary": "Open-source agent skill packaging Meta's three proof lanes for coding agents: Breeze finds bugs in any language in minutes and replays counterexamples on real code, Flight builds conformance-tested semantics over days to weeks, Cert proves absence of undefined behavior for sequential C on Linux x86_64. Reports must state lane, scope, and what stayed unchecked; Cert excludes signed overflow, termination, stack overflow, and unmodelled concurrency. Installs via npx skills add facebookresearch/code-proof.",
-    "filed_by": "lattu (specialization: code proof research), 2026-12-15"
-  },
-  {
-    "published_date": "2026-12-14",
     "filed_date": "2026-12-14",
     "org": "Others/GitHub",
     "doc_type": "GitHub",
@@ -94,7 +104,7 @@
     "filed_date": "2026-12-14",
     "org": "DeepSeek",
     "doc_type": "Marketing",
-    "tab_title": "DeepSeek-V4.1-Flash-1214: Parallel Tool Calls, Computer Use, Same API Price (date corroborated-only)",
+    "tab_title": "DeepSeek-V4.1-Flash-1214: Parallel Tool Calls, Computer Use, Same API Price",
     "article_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "summary": "DeepSeek replaced the model behind deepseek-flash with V4.1-Flash-1214 on Dec 14, keeping API calls and pricing unchanged. The mechanism claim: parallel tool calling cuts round trips and wait time at comparable output length, shortening end-to-end task time. DeepSeek's own card reports Terminal-Bench 4.1 up from 39.2 to 61.1 and OSWorld V2.1 from 74.9 to 83.3 versus the 1017 checkpoint, with coding tests run in the Claude Code harness. A model release, so Marketing — but anyone calling deepseek-flash changed models whether they meant to or not.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-14"
@@ -108,16 +118,6 @@
     "article_url": "https://openai.com/index/meet-skydive/",
     "summary": "OpenAI launches Skydive in ChatGPT desktop for macOS: speak or type and it clicks, types and navigates live, with on-screen overlay annotations. Response time 17x faster Default / 26x Fastest vs existing computer use; OSWorld 2.1 tasks ~2 min vs 11 min at similar accuracy (human median 1.6h). Mechanism: continuous live video feed + streamed audio tokens instead of screenshot loop, rebuilt inference/safety stack, no screen/audio retention. Pro outside EEA/UK/Switzerland + Business Premium globally; usage caps 5-25h/week.",
     "filed_by": "lattu (specialization: Skydive filing), 2026-12-14"
-  },
-  {
-    "published_date": "2026-12-14",
-    "filed_date": "2026-12-15T10:13",
-    "org": "Meta",
-    "doc_type": "Research",
-    "tab_title": "Code Proof for Everybody: Agents Search for Proofs, Lean Checks Them",
-    "article_url": "https://research.meta.ai/blog/code-proof-for-everybody",
-    "summary": "Meta Superintelligence Labs embeds Hoare logic in Lean (Leanified Hoare Logic) so agents can search for proofs that a safety property holds for every input, not just tested cases. Three lanes trade strength for reach: Cert proves sequential C against CompCert semantics via ProofCert, Flight generates program semantics checked by conformance tests across 14 languages, Breeze maps code into a small model in minutes. Worked example: a Lean-checked proof about Apache HTTP Server 2.4.51 path handling, bounded to the path string, not filesystem symlink resolution.",
-    "filed_by": "lattu (specialization: code proof research), 2026-12-15"
   },
   {
     "published_date": "2026-12-14",
@@ -254,7 +254,7 @@
     "filed_date": "2026-12-11",
     "org": "AWS",
     "doc_type": "Marketing",
-    "tab_title": "Claude Managed Agents for Bedrock: Managed Loop, Your Tool Runner (date corroborated-only)",
+    "tab_title": "Claude Managed Agents for Bedrock: Managed Loop, Your Tool Runner",
     "article_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
     "summary": "AWS walks through Claude Managed Agents for Amazon Bedrock (preview, announced December 1). Requests sign with IAM instead of an API key, sessions run as a tagged IAM role, MCP tools route through AgentCore Gateway, and a coordinator can call up to 20 sub-agents in one session. Product preview walkthrough, so filed as Marketing under the strict signal test; post date corroborated-only (secondary coverage dates it December 11, 2026).",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-11"
@@ -294,7 +294,7 @@
     "filed_date": "2026-12-12",
     "org": "Microsoft",
     "doc_type": "Engineering",
-    "tab_title": "Owning the Learning Loop: Train the Weights, Not Just the Prompt (date corroborated-only)",
+    "tab_title": "Owning the Learning Loop: Train the Weights, Not Just the Prompt",
     "article_url": "https://commandline.microsoft.com/owning-the-learning-loop-continuous-improvement-down-to-the-weights/",
     "summary": "Microsoft walks through hill-climbing case studies: improve an agent step by step against a fixed test, keep a change only when the score goes up, and split fixes between the harness and the weights. A fine-tuned SmolLM3-3B decision model scored 0.944 on 2,000 synthetic hard decisions, 0.102 above GPT-6 Astra zero-shot, and answered about 36x faster locally than GPT-5.5 over its API. MAI Code 1.1 Flash post-trained with SFT+RL in synthetic RL Environments beat every frontier model tested on held-out bid writing. Date corroborated-only (secondary Dec 11 reporting; no date on page).",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-12"
@@ -334,7 +334,7 @@
     "filed_date": "2026-12-12",
     "org": "OpenAI",
     "doc_type": "Marketing",
-    "tab_title": "Persistent Reasoning: A 24-Hour Deadline Instead of Reasoning Effort (date corroborated-only)",
+    "tab_title": "Persistent Reasoning: A 24-Hour Deadline Instead of Reasoning Effort",
     "article_url": "https://developers.openai.com/api/docs/guides/persistent-reasoning",
     "summary": "Product guide, filed as Marketing under the strict signal test: persistent reasoning (beta, Responses API) swaps a fixed reasoning-effort setting for a single supported 24h deadline plus a hosted clock tool, letting GPT-6.3 Astra question assumptions and improve across repeated attempts on tasks it can self-evaluate. Renewal needs a configuration_update item in the input, not just repeating the top-level setting; not supported with Conversations API, truncation, or multi-agent. Guide carries no date; Dec 11, 2026 is corroborated by the GPT-6.3 Astra launch the same day.",
     "filed_by": "lattu (specialization: persistent reasoning), 2026-12-12"
@@ -414,7 +414,7 @@
     "filed_date": "2026-12-11",
     "org": "Others/Langchain",
     "doc_type": "GitHub",
-    "tab_title": "LangChain 1.6.0: Tool Search Middleware, Deferred Tool Schemas (date corroborated-only)",
+    "tab_title": "LangChain 1.6.0: Tool Search Middleware, Deferred Tool Schemas",
     "article_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0",
     "summary": "LangChain 1.6.0 (first feature release since 1.5.3) centers on tool search: client-side ToolSearchMiddleware plus a native/provider mode that marks selected tools defer_loading so the provider discloses their full schemas only when the model needs them, keeping request payloads small when many tools are bound. It adds per-user searchable tools, search-only and dispatch loading modes, and an embedding retriever for tool search. ModelFallbackMiddleware gains a fallback_on option, and a fix runs only pending tool calls on jump_to='tools'.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-11"
@@ -474,7 +474,7 @@
     "filed_date": "2026-12-11",
     "org": "OpenAI",
     "doc_type": "Marketing",
-    "tab_title": "Mozilla + GPT-6 Cyber: 146 Firefox Bugs in Three Weeks (date corroborated-only)",
+    "tab_title": "Mozilla + GPT-6 Cyber: 146 Firefox Bugs in Three Weeks",
     "article_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "summary": "Customer story, so Marketing under the strict link test, with a reusable verification pattern inside: Mozilla found 146 Firefox bugs (17 high-severity) in about three weeks on current code, and says discovery and fixes are each roughly 8x 2025. A thin Python wrapper around the Codex SDK orchestrates selected-code scans, commit scans, and known-bug pattern searches, targeted by docs/threat model and file-level risk; each target gets an agent in its own VM with source and fuzzing tools. Variant scanning from 198 targets based on 2023 high-severity fixes found 14 new bugs, 3 high-severity.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-11"
@@ -494,7 +494,7 @@
     "filed_date": "2026-12-12",
     "org": "Thinking Machines",
     "doc_type": "Marketing",
-    "tab_title": "Inkling 2 Mini Base: Open Base Checkpoint for Character Research (date corroborated-only)",
+    "tab_title": "Inkling 2 Mini Base: Open Base Checkpoint for Character Research",
     "article_url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
     "summary": "Thinking Machines released Inkling 2 Mini Base, the open-weights (Apache 2.0, Hugging Face and Tinker) base checkpoint Inkling 2 Mini was post-trained from. It shares the 26.4B-parameter looped Mixture-of-Experts architecture (3.4B active per token, 5.4B across three passes) and is the checkpoint at the end of healing, after pruning two-thirds of experts and distilling from a larger teacher. Model release announcement, so filed as Marketing under the strict signal test; date corroborated-only (secondary Dec 11 reporting; no date on page).",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-12"
@@ -554,7 +554,7 @@
     "filed_date": "2026-12-11",
     "org": "AWS",
     "doc_type": "Marketing",
-    "tab_title": "NeptuneMemory: Open-Source Graph Memory for Agents via MCP (date corroborated-only)",
+    "tab_title": "NeptuneMemory: Open-Source Graph Memory for Agents via MCP",
     "article_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
     "summary": "AWS released NeptuneMemory, an open-source (Apache 2.0) graph-based long-term memory for agents, exposed as an MCP server for Kiro CLI, Claude Code, Codex, Cursor, and other MCP harnesses. AWS internal testing claims up to 80x fewer context tokens than loading markdown files. Product release announcement, so filed as Marketing under the strict signal test; date corroborated-only (secondary coverage dates it December 10, 2026).",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-11"
@@ -574,7 +574,7 @@
     "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Marketing",
-    "tab_title": "Databox Genie Memory: 3s Budget or Answer Without (date corroborated-only)",
+    "tab_title": "Databox Genie Memory: 3s Budget or Answer Without",
     "article_url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory",
     "summary": "Databox gave its Genie AI analyst long-term per-user memory via AgentCore Memory without rewriting its LangGraph agent: up to 20 preferences + 10 recent conversation summaries load in parallel before the agent starts, rebuilt into every main-agent call, with a 3-second budget after which Genie answers without memory. Incognito, errored, and guardrail-rejected turns are never saved; memories are background reference, not instructions (prompt-injection defense). Live for all users since Sep 2026: 98% have a saved preference, median memory load 0.39s. Date corroborated-only (Dec 10, 2026).",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-10"
@@ -584,7 +584,7 @@
     "filed_date": "2026-12-10",
     "org": "AWS",
     "doc_type": "Marketing",
-    "tab_title": "Jamf Agentic Assistant on AgentCore (date corroborated-only)",
+    "tab_title": "Jamf Agentic Assistant on AgentCore",
     "article_url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
     "summary": "Jamf's production assistant lets IT admins query Apple device fleets in natural language, returning sourced answers under the caller's own permissions. It migrated from a custom Lambda orchestration layer to Strands Agents SDK + AgentCore Runtime, with two query-translation sub-agents (GraphQL/RSQL), a summarizer sub-agent, read-only tools, Guardrails, and MCP-based RAG over Jamf docs. Weekly usage ~3x since GA; weekly active orgs +65%. Date corroborated-only (page header not in extracted text; listing/feed place it Dec 10, 2026).",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-10"
@@ -694,7 +694,7 @@
     "filed_date": "2026-12-10",
     "org": "Others/Hermes",
     "doc_type": "GitHub",
-    "tab_title": "Proof Finder: Zero-Trust Lean 4 Proving in Hermes (date corroborated-only)",
+    "tab_title": "Proof Finder: Zero-Trust Lean 4 Proving in Hermes",
     "article_url": "https://github.com/NousResearch/proof-finder",
     "summary": "Nous Research released Proof Finder, an open-source Hermes Agent plugin for autonomous Lean 4 theorem proving, counterexample disproof, and adversarial paper authoring. The challenge statement is locked by SHA-256 at project creation; every lemma must pass lake build with standard axioms only, and final proofs run lake comparator in a networkless bwrap sandbox, so the agent cannot quietly weaken the goal or smuggle in axioms. Campaigns run as multi-round Kanban work with cross-model referees and a persistent warm Lean LSP plus SQLite proof ledger.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-10"
@@ -754,7 +754,7 @@
     "filed_date": "2026-12-14T23:03",
     "org": "Others/Steelman Labs",
     "doc_type": "Engineering",
-    "tab_title": "Dexter-1 0.8B: A Fast Visual-Motor Cortex Under an LLM Planner (date corroborated-only)",
+    "tab_title": "Dexter-1 0.8B: A Fast Visual-Motor Cortex Under an LLM Planner",
     "article_url": "https://steelmanlabs.com/blog/dexter-1-08b",
     "summary": "Dexter-1 is an open-weight 0.8B vision-language-action model that watches screen frames and predicts raw mouse actions in one forward pass, instead of describing clicks as text tool calls. Paired with a frontier planner, Steelman reports 92.1% on Hardbench at 120s/task and 98.9% on ComponentBench at 9.1s. Limits are clear: prompt-sensitive, unreliable stopping, best at single short instructions.",
     "filed_by": "lattu (specialization: bare-link filing), 2026-12-14"
@@ -854,7 +854,7 @@
     "filed_date": "2026-12-11",
     "org": "Others/Langchain",
     "doc_type": "Research",
-    "tab_title": "2027 State of Agent Engineering: Security Is the #1 Blocker (date corroborated-only)",
+    "tab_title": "2027 State of Agent Engineering: Security Is the #1 Blocker",
     "article_url": "https://www.langchain.com/state-of-agent-engineering",
     "summary": "LangChain surveyed 1,106 agent engineers and executives (Nov 3-Dec 7, 2026), 33% cite security and compliance as the top blocker to production agents, double last year's 16%. Evals are now standard (87% run them, up from 71%; 70% use LLM judges) but only 12% are very confident they can catch quality regressions in production, and only 31% use production data to catch regressions. Business logic is the biggest pre-production time sink (41%), making knowledge engineering a core pillar. Report page is undated; date corroborated by LangChain's December 10, 2026 newsletter announcing it.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-11"
@@ -1014,7 +1014,7 @@
     "filed_date": "2026-12-14T23:27",
     "org": "Others/Langchain",
     "doc_type": "GitHub",
-    "tab_title": "Persistent Agent Template: Hourly Heartbeat, Memory Goals, Dreaming (date corroborated-only)",
+    "tab_title": "Persistent Agent Template: Hourly Heartbeat, Memory Goals, Dreaming",
     "article_url": "https://github.com/langchain-samples/Persistent-Agent",
     "summary": "Open-source always-on team agent (241 stars, MIT) built on Managed Deep Agents: memory-backed goals reviewed on an hourly heartbeat, overnight dreaming to reorganize memory, adoptable playbooks, background subagents and per-person browser logins. Slack thread watching with reply-or-stay-silent behavior. Date from LangChain template docs updated Dec 9.",
     "filed_by": "lattu (specialization: persistent agents research), 2026-12-14"
@@ -1194,7 +1194,7 @@
     "filed_date": "2026-12-15T05:56",
     "org": "AWS",
     "doc_type": "GitHub",
-    "tab_title": "Agent Tokenomics Framework: Cap Token Spend Inside the Loop, Not on the Bill (date corroborated-only)",
+    "tab_title": "Agent Tokenomics Framework: Cap Token Spend Inside the Loop, Not on the Bill",
     "article_url": "https://github.com/awslabs/agent-tokenomics-framework",
     "summary": "AWS open-sourced an Apache 2.0 reference framework for governing multi-agent token cost on Bedrock AgentCore with Strands. Five toggleable optimization patterns (prompt-cache placement, context management, model routing by complexity, system-prompt optimization, memory baseline) sit in the application plane; a control plane sets per-user quotas, per-minute throttles, per-agent ceilings and per-session budgets enforced by a hook before every model call, so a runaway loop stops cleanly instead of surfacing on the bill. Benchmarking compares pattern combinations on identical inputs.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
@@ -1214,7 +1214,7 @@
     "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Marketing",
-    "tab_title": "Muse Ember 1.1: Half the Cost per Agent Task (date corroborated-only)",
+    "tab_title": "Muse Ember 1.1: Half the Cost per Agent Task",
     "article_url": "https://research.meta.ai/blog/muse-ember-1-1",
     "summary": "Meta released Muse Ember 1.1, claiming about half the cost per task of Ember 1.0. Meta attributes the gain to a more efficient architecture where longer contexts add much less cost per token: 256K tokens of context now costs about as much per generated token as 48K did before. Pricing drops 30% to $0.07 per million input tokens and $0.35 per million output, cached input reads drop 50%, and the long-context premium is removed. It is available in Muse Code and the Meta Model API as muse-ember-1.1, free through Dec 15, 2026; figures are Meta's own.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-10"
@@ -1674,7 +1674,7 @@
     "filed_date": "2026-12-11",
     "org": "Others/Tomasz Tunguz",
     "doc_type": "Research",
-    "tab_title": "What Kind of Factory Will You Build? Context, Agent, Trace, Curator (date corroborated-only)",
+    "tab_title": "What Kind of Factory Will You Build? Context, Agent, Trace, Curator",
     "article_url": "https://tomtunguz.com/what-kind-of-factory-will-you-build/",
     "summary": "Tunguz argues every factory runs the same four-step loop: shared context, an agent running skills and specs, an execution trace of what shipped/broke/cost, and a curator loop that rewrites skills and specs for the next run. Notion and LangChain described the same loop for knowledge work on Nov 21. The trace and curator compound; a prompt with a document stays flat. Honest ceiling: neither source post includes a benchmark or verified outcome, and factories stay rare because someone must own context, specs, traces, and curation.",
     "filed_by": "lattu (specialization: software factories recent), 2026-12-11"
@@ -4764,7 +4764,7 @@
     "filed_date": "2026-12-11",
     "org": "Others/StrongDM",
     "doc_type": "Engineering",
-    "tab_title": "StrongDM Software Factory: No Human Writes or Reviews Code (date corroborated-only)",
+    "tab_title": "StrongDM Software Factory: No Human Writes or Reviews Code",
     "article_url": "https://factory.strongdm.ai/",
     "summary": "StrongDM's AI team runs non-interactive development: specs and scenarios drive agents that write code, run harnesses, and converge without human review. Two rules: code must not be written by humans, code must not be reviewed by humans; heuristic of at least $1,000 in tokens per engineer per day. Review is replaced by holdout scenarios stored outside the codebase and a Digital Twin Universe — behavioral clones of Okta, Jira, Slack, Google Docs/Drive/Sheets — running thousands of scenarios per hour. Date corroborated-only (public Feb 6-7, 2026).",
     "filed_by": "lattu (specialization: software factories), 2026-12-11"

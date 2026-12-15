@@ -82,6 +82,9 @@ def main():
                 err(f"{tag}: bad published_date {r['published_date']!r}")
         if re.match(r"^(\w+ )?Angle:|^Industry:", r["tab_title"]):
             err(f"{tag}: title starts with an internal angle label")
+        if re.search(r"corroborated|date (?:note|unverified|unknown)",
+                     r["tab_title"], re.I):
+            err(f"{tag}: title carries a date note")
         u = urlparse(r["article_url"])
         if u.scheme != "https":
             err(f"{tag}: URL not https")

@@ -88,7 +88,11 @@ Derive the source list from the catalog; do not hardcode domains.
   marketing-only, tracked-org repos unless major. Summary: stars/week +
   total if verified, what it does, why it matters.
 - Bare link = file it: open, verify the date on the page, dedup by
-  cleaned URL, classify, summarize. Flag corroborated-only dates.
+  cleaned URL, classify, summarize.
+- **Unverifiable date:** never guess early. If the page shows no date,
+  `published_date` is the first-seen date (the day we found/filed it),
+  so a link sent today surfaces under Published → Today. No date notes
+  in titles; note corroboration in the summary only if it matters.
 - Re-read the latest catalog before writing (concurrent agents).
 - Titles state the point; never an internal angle label ("Legal
   Angle:", "Industry:").

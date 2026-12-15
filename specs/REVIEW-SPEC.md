@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v9** |
+| Spec version | **v10** |
 | Date | 2026-12-15 |
-| Reviewed baseline | `main` at `ec63f10`: 507 rows, 60 syntheses. Earlier: v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `f397780`: 507 rows, 60 syntheses. Earlier: v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -33,6 +33,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v10 | 2026-12-15 | `f397780` | Reviewed `f397780` (v9 fixes). #35, #36, #38, #39 Done; #37 Partial (rule in `SKILL.md` and `references/synthesis.md`, `DECISIONS.md` entry missing). New nit #40. Checker 0/0; `.claude/skills` still mode 120000. |
 | v9 | 2026-12-15 | `ec63f10` | Reviewed `53188c3` (v8 fixes) and the Deep dives through `SYNTHESIS-2026-12-15-1058-RULES-VS-AI.md`. #33, #34 Done; #35 Partial (`--date-unverified` flag missing). The 10:58 Deep dive states conclusions with no public source and attaches some to a linked paper that does not make them. Maintainer's decision: their private research is compared privately and never published. New #36–#39. Checker 0/0. |
 | v8 | 2026-12-15 | `ff6079e` | The maintainer clarified the screenshot report: a link they sent today (Meta "Code Proof for Everybody", published today) does not appear under Published → Today. Cause: unverifiable dates are guessed early and labelled "(date corroborated-only)" in the title (27 rows). New #33–#35. #32 (v7) was a misreading of that report; it stays as a real but minor layout item. |
 | v7 | 2026-12-15 | `8b96fda` | The maintainer reported (phone screenshots) that the Sort dropdown is cut off on mobile. Reproduced at 390 px: Sort 69 px wide ("Publi"), Company 36 px (no text visible). New item #32 with a tested fix. `.claude/skills` still mode 120000; checker 0/0. |
@@ -81,14 +82,27 @@
 | 32 | Mobile: Sort/Date/Company dropdowns squeezed into one row | Agent | v7 findings | Open (minor) |
 | 33 | Fix the two Meta code-proof rows: `published_date` 2026-12-15, drop the title flag | Agent | v8 findings | Done (`53188c3`) |
 | 34 | Rule: an unverifiable date is never guessed early; use the first-seen date | Agent | v8 findings | Done (`53188c3`) |
-| 35 | Remove "(date corroborated-only)" from all 27 titles; checker forbids date notes in titles | Agent | v8 findings | Partial: titles clean, checker guard in; `add_row.py --date-unverified` missing |
-| 36 | Rewrite the 10:58 Deep dive: remove every claim without a public source | Agent | v9 findings | Open |
-| 37 | Hard rule: the maintainer's private research never enters the site, even unnamed | Agent | v9 findings | Open |
-| 38 | 10:58 Deep dive: first link's text names the wrong article | Agent | v9 findings | Open (minor) |
-| 39 | `add_row.py`: canonical arXiv URLs (no query string, no version suffix) | Agent | v9 findings | Open (minor) |
+| 35 | Remove "(date corroborated-only)" from all 27 titles; checker forbids date notes in titles | Agent | v8 findings | Done (`f397780`) |
+| 36 | Rewrite the 10:58 Deep dive: remove every claim without a public source | Agent | v9 findings | Done (`f397780`) |
+| 37 | Hard rule: the maintainer's private research never enters the site, even unnamed | Agent | v9 findings | Partial: rule in skill; `DECISIONS.md` entry missing |
+| 38 | 10:58 Deep dive: first link's text names the wrong article | Agent | v9 findings | Done (`f397780`) |
+| 39 | `add_row.py`: canonical arXiv URLs (no query string, no version suffix) | Agent | v9 findings | Done (`f397780`) |
+| 40 | `add_row.py`: arXiv `/pdf/<id>.pdf` keeps `.pdf` | Agent | v10 findings | Open (nit) |
 
 ---
 
+
+## v10 findings
+
+Reviewed `f397780`. Checker: 507 rows, 60 syntheses, 0 warnings, 0 errors.
+
+- **#36 Done.** The 10:58 Deep dive is rewritten: new title and `point`, every finding sits in a bullet with a link that supports it, the rules-versus-AI line is stated as an open question, and the unsourced lines are gone.
+- **#35 Done.** `--date-unverified` sets `published_date` to today (ET) and appends "Date not shown on the page; first seen <date>."; with neither date option, `add_row.py` exits 1. Tested on a scratch copy.
+- **#38, #39 Done.** First link describes UiPath's design. Both arXiv rows are canonical; `add_row.py` normalises `abs`/`html`/`pdf`, query strings and `vN`, and the duplicate check now catches `/abs/` against an existing `/html/` row and `v2` against an existing unversioned row (tested).
+- **#37 Partial.** The rule is in `SKILL.md` Hard rules and `references/synthesis.md`. Add the `DECISIONS.md` row (maintainer's decision, 2026-12-15), as the skill's own hard rule requires for a behavior change.
+- **#40 (nit).** `https://arxiv.org/pdf/2611.31190v1.pdf` becomes `https://arxiv.org/abs/2611.31190v1.pdf`. Strip a trailing `.pdf` before the version suffix.
+
+---
 
 ## v9 findings
 

@@ -2,7 +2,7 @@
 
 What helped in AI and agents. Live: https://news.ujjalb.com
 
-- Read `.agents/skills/agentic-research/SKILL.md` first — full rules: sources, signal-vs-noise filing, story style, privacy, schedules.
+- Read `.agents/skills/agentic-research/SKILL.md` first — full rules: sources, signal-vs-noise filing, story style, privacy, schedules. Read `TASTE.md` before writing any synthesis — voice judgment (flowing story, not abrupt fragments).
 - Single home: this repo (`ujjalcal/agent-hacker`, local `~/workspace/agent-hacker/`). Drive backup only.
 - `index.html` — site (Cloudflare Pages deploys main; keep at root)
 - `data/catalog.json` + `data/catalog.csv` — catalog rows, source of truth

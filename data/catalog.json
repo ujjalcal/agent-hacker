@@ -4011,6 +4011,16 @@
   },
   {
     "published_date": "2026-06-05",
+    "filed_date": "2026-12-15T09:26",
+    "org": "Others/Extend AI",
+    "doc_type": "Research Paper",
+    "tab_title": "RealDocBench: Mortgage and Medical Fields Are Where Document Agents Break",
+    "article_url": "https://arxiv.org/abs/2606.07401",
+    "summary": "Benchmark on real regulated documents: 1,356 field-level questions over 581 mortgage, finance, supply-chain and medical documents, plus 1,500 human-verified layout pages. Eighteen commercial parsers, VLMs and open OCR systems were scored per field and per question with cost and latency. Performance spread is wide, medical stays persistently hard, and single OCR/markdown scores hide the field errors downstream agents act on. Vendor-authored benchmark.",
+    "filed_by": "lattu (specialization: geometric invariance research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-06-05",
     "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Research Paper",
@@ -4521,6 +4531,16 @@
   },
   {
     "published_date": "2026-04-09",
+    "filed_date": "2026-12-15T09:26",
+    "org": "Others/LlamaIndex",
+    "doc_type": "Research Paper",
+    "tab_title": "ParseBench: Insurance and Finance Parsing Must Preserve Structure, Not Just Text",
+    "article_url": "https://arxiv.org/abs/2604.08538",
+    "summary": "About 2,000 human-verified enterprise pages from insurance, finance and government, scored on tables, charts, content faithfulness, semantic formatting and visual grounding with 169K+ test rules. Best system (the authors own LlamaParse Agentic) reached 84.88% overall, so roughly one in seven checks still fails. Semantic correctness — row/column binding, reading order, source location — is the agent requirement, not text similarity.",
+    "filed_by": "lattu (specialization: geometric invariance research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-04-09",
     "filed_date": "2026-12-10",
     "org": "Others/Vercel",
     "doc_type": "Marketing",
@@ -4568,6 +4588,16 @@
     "article_url": "https://arxiv.org/abs/2604.04759",
     "summary": "A real-world safety evaluation of live OpenClaw with Gmail, Stripe, and filesystem access, organized by a Capability/Identity/Knowledge taxonomy of persistent state. Across 12 attack scenarios and four backbone models, poisoning any single dimension raises average attack success from 24.6% to 64-74%. Persistent personal agents turn state poisoning into asset compromise.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-04-02",
+    "filed_date": "2026-12-15T09:26",
+    "org": "Others/Boston University",
+    "doc_type": "Research Paper",
+    "tab_title": "VLMs Look Invariant Until the Symbols Get Sparse: Rotation Breaks Them First",
+    "article_url": "https://arxiv.org/abs/2604.01848",
+    "summary": "Systematic test of vision-language models under rotation, scaling and identity matching across photos, sketches and symbolic scripts. Gemini-2.5-Pro fell from 92.67% on photos to 76.49% on symbolic sketches for rotation, and 99.81% to 82.56% for scale; rotation was consistently hardest. Apparent invariance on rich images is largely dataset familiarity and prompt sensitivity, not geometric reasoning — a warning for form-like pages.",
+    "filed_by": "lattu (specialization: geometric invariance research), 2026-12-15"
   },
   {
     "published_date": "2026-04-01",
@@ -5138,6 +5168,36 @@
     "article_url": "https://antigravity.google/blog/introducing-google-antigravity",
     "summary": "Google Antigravity is an agent-first development platform built around Gemini 3: an Editor surface (AI IDE with agent side panel) plus a Manager surface for spawning and observing multiple agents across workspaces asynchronously. Agents communicate through Artifacts (task lists, plans, walkthroughs, screenshots, browser recordings), accept inline feedback, and accumulate a knowledge base from past work. Public preview launch, so Marketing.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2025-11-18",
+    "filed_date": "2026-12-15T09:26",
+    "org": "Others/Recruit",
+    "doc_type": "Research Paper",
+    "tab_title": "Perspective Distortion Breaks Document Structure Before It Breaks Characters",
+    "article_url": "https://arxiv.org/abs/2511.17607",
+    "summary": "Gemini-1.5-Pro extraction on synthetically distorted documents, reducing perspective distortion from eight parameters to two: rotation angle and distortion ratio. Structure-recognition accuracy (correct reading order and field assignment) degraded significantly more than character recognition, and a simple rotational correction improved it. The model can still read the words while attaching values to the wrong fields.",
+    "filed_by": "lattu (specialization: geometric invariance research), 2026-12-15"
+  },
+  {
+    "published_date": "2025-11-12",
+    "filed_date": "2026-12-15T09:26",
+    "org": "Others/Harvard University",
+    "doc_type": "Research Paper",
+    "tab_title": "Navier-Stokes Closures With Symmetry Built In: The Equivariance Precedent",
+    "article_url": "https://arxiv.org/abs/2511.09769v1",
+    "summary": "Reynolds-averaged Navier-Stokes turbulence closures built as equivariant neural networks, with algebraic tensor relations enforced as hard architectural constraints rather than learned from data. The models meet or exceed existing closures on rapid pressure-strain prediction and stay physically consistent under the equations symmetries. Same design principle document agents need — invariance/equivariance by construction — proven in fluids, not documents.",
+    "filed_by": "lattu (specialization: geometric invariance research), 2026-12-15"
+  },
+  {
+    "published_date": "2025-11-06",
+    "filed_date": "2026-12-15T09:26",
+    "org": "Others/Krutrim AI",
+    "doc_type": "Research Paper",
+    "tab_title": "Seeing Straight: Fix Document Orientation First, OCR Gains Up to 4x",
+    "article_url": "https://arxiv.org/abs/2511.04161",
+    "summary": "OCR-Rotation-Bench plus a lightweight Phi-3.5-Vision orientation classifier for scanned/photographed documents, including 11 Indic languages. Orientation accuracy reached 96% (English) and 92% (Indic); correcting rotation boosted downstream OCR up to 14% for closed-source models and up to 4x for open-weights models. Canonicalizing geometry before reading beats hoping the model is rotation-invariant.",
+    "filed_by": "lattu (specialization: geometric invariance research), 2026-12-15"
   },
   {
     "published_date": "2025-11-04",

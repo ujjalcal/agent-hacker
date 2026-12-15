@@ -37,3 +37,5 @@ Filed by lattu (specialization: neuro-symbolic research), 2026-12-15
 - Dec 15: Continued in [Smarter Models Don't Need Fewer Guardrails. They Need Guardrails That Stop Taxing Every Answer.](#s/2026-12-15-1340-aws-guardrails).
 - Dec 15: Continued in [The Big Labs Built the Neural Half. The Symbolic Half Is Still Mostly Missing.](#s/2026-12-15-1358-big-labs-guardrails).
 - Dec 15: Continued in [The Open Neuro-Symbolic Stack Exists in Pieces: Solvers, Cedar, Catala, Lean](#s/2026-12-15-1434-open-source-guardrails).
+- Dec 15: Confirmed by [LENS](https://arxiv.org/abs/2612.17584): an ontology-guided neuro-symbolic pipeline lifts 5G log analytics accuracy from 41.3% to 87.7%, the partition measured in a telecom setting.
+- Dec 15: Continued in [The Model Is Not the Bottleneck. The Seams Around It Are.](#s/2026-12-15-1505).

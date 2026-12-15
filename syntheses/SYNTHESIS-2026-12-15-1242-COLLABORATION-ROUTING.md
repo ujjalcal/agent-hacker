@@ -29,3 +29,8 @@
 - Training for collaboration: [Perplexity](https://www.perplexity.ai/hub/blog/collaboration-beats-routing) got these results from prompting and harness alone and expects better from models trained to delegate and to be delegated to. A lead that knows its own boundary is the neuro-symbolic lesson again, learned instead of ruled.
 
 — Filed by lattu (specialization: collaboration routing research), 2026-12-15
+
+## Since published
+
+- Dec 15: Confirmed by [AS1Bench](https://arxiv.org/abs/2612.22634): the small in-run decisions under a lead model score only 44.3% to 76.2% across 18 decision models, so where authority sits inside the task remains the measured question.
+- Dec 15: Continued in [The Model Is Not the Bottleneck. The Seams Around It Are.](#s/2026-12-15-1505).

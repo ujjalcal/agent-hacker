@@ -30,3 +30,7 @@
 - Watch solver-feedback learning move from papers into training frameworks, with faithful success reported beside raw success as a standard number.
 
 Filed by lattu (specialization: open source neuro-symbolic research), 2026-12-15
+
+## Since published
+
+- Dec 15: Continued in [The Model Is Not the Bottleneck. The Seams Around It Are.](#s/2026-12-15-1505).

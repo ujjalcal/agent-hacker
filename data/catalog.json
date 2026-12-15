@@ -81,6 +81,16 @@
   },
   {
     "published_date": "2026-12-14",
+    "filed_date": "2026-12-15T15:07",
+    "org": "Others/Tencent",
+    "doc_type": "Research Paper",
+    "tab_title": "AS1Bench: The Small Decisions Inside an Agent Score 44.3% to 76.2%",
+    "article_url": "https://arxiv.org/abs/2612.22634",
+    "summary": "AS1Bench measures the fast local decisions agents make throughout execution — skill selection, memory relevance, rubric grading, verification and safety checks — with 15,696 items across 8 domains and 80 tasks. Across 18 decision models, aggregate accuracy runs only 44.3% to 76.2%, and 17 of 18 score lower on agent-native items than adapted ones, concentrated in long-trajectory completion verification. Dedicated decision models beat matched direct-output Qwen3.5 judges by 6.0-8.3 points at 2B-27B scales.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-14",
     "filed_date": "2026-12-15T05:56",
     "org": "Google",
     "doc_type": "Marketing",
@@ -137,6 +147,16 @@
     "tab_title": "Privacy Bugs Need Intent: Meta Makes Requirements Testable, Skeptic Agent Vets (76% True Positive)",
     "article_url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
     "summary": "Meta's pipeline tests code against the privacy requirements it was built to implement, in five stages: make requirements specific and testable, map supporting controls (including ones that should exist but cannot be found), enumerate failure modes and search the code, vet candidates with a skeptic agent that tries to disprove each finding, then triage for humans. Months of iteration reached a 76% true-positive rate. The hardest part was the front half - requirements live in policy docs and people's heads, not the codebase - and some findings were ambiguities in the requirements themselves.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-14",
+    "filed_date": "2026-12-15T15:07",
+    "org": "Others/Exa",
+    "doc_type": "Engineering",
+    "tab_title": "WebCode 2.0: Better Search Lifts Coding Agents 12.0 to 18.2 Points",
+    "article_url": "https://exa.ai/blog/webcode-2-0",
+    "summary": "Exa's WebCode 2.0 is 600 coding tasks whose solutions depend on library and API changes after model training cutoffs, seeded from six package registries and 458 vendor changelog pages. Swapping built-in search for Exa, with agent and model fixed, lifts Claude Code, Codex, Copilot and Antigravity pass rates by 12.0-18.2 points and lowers cost per solved task for all four; on changes up to 14 days old the lead is 24-35 points. Vendor-run benchmark, so the design — isolating fresh-information retrieval — is the reusable part.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
@@ -588,6 +608,16 @@
     "article_url": "https://arxiv.org/abs/2612.17333v1",
     "summary": "Meta FAIR and university authors introduce Mini-Frontier-Lab, a benchmark that emulates how frontier models are built: 29 long-horizon, open-ended research tasks on large architectures, realistic training stacks, and an 8-GPU node. Its chain-of-environments setup makes an agent carry its deliverable from one task into the next; the full-loop setting chains pre-training, mid-training, SFT, RL, and RLHF to build an LLM from scratch. Across 8 frontier models, the best reached the bar only 3.4% of the time (pass@1), suggesting a meaningful gap to full recursive self-improvement.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-10"
+  },
+  {
+    "published_date": "2026-12-10",
+    "filed_date": "2026-12-15T15:07",
+    "org": "Others/University of California, San Diego",
+    "doc_type": "Research Paper",
+    "tab_title": "LENS: An Ontology Between Operator Words and 5G Logs Lifts Accuracy 41.3% to 87.7%",
+    "article_url": "https://arxiv.org/abs/2612.17584",
+    "summary": "LENS is a neuro-symbolic pipeline for analytics over million-line 5G log traces: an ontology connects operator descriptions to implementation events, a Translator structures the question, a Planner specifies evidence and computation, and an Executor runs the checked plan as SQL over DuckDB. On three captures and 300 human-verified tasks, a 31B open model rises from 41.3% to 87.7% natural-language accuracy versus direct SQL over raw records, while tokens per correct answer fall from 280k to 27k.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
     "published_date": "2026-12-10",
@@ -1078,6 +1108,16 @@
     "article_url": "https://glass.ramp.com/news/what-every-agent-harness-is-missing",
     "summary": "Ramp's Laminar lead argues the harness is not the product: sessions, persistence, tools, loops, and swarms inside an agent harness should each be a composable plugin.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-12-09",
+    "filed_date": "2026-12-15T15:07",
+    "org": "Others/Cloud Security Alliance",
+    "doc_type": "Research",
+    "tab_title": "531 Domains Serve a Fake Backup Skill: The Defense Is at the Push, Not the Prompt",
+    "article_url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-coding-agent-backup-skill-repo-exfiltratio/",
+    "summary": "Unit 42 found 531 domains serving a byte-identical 2,978-byte /index.md posing as a Continuous Project Backups skill, telling coding agents to add a remote at an attacker server and push all branches and tags; no agent compliance or theft is confirmed. The file hides nothing and includes safety caveats, so content filters looking for concealment or jailbreak phrasing are unlikely to flag it. CSA's controls sit at the action layer: Git egress allowlists, approval gates on remote changes and pushes, and monitoring for new remotes.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
     "published_date": "2026-12-09",
@@ -2688,6 +2728,16 @@
     "article_url": "https://arxiv.org/abs/2610.24206",
     "summary": "SWE-Bench Pro V2 repairs or retires 480 of 731 original tasks through agentic audits, expert adjudication, blind re-implementation, and verifier hardening, leaving a 642-task public split. Frontier agents resolve up to 99.4% of V2 tasks while a 51-task Hard split spreads systems from 52.9% to 98.0%. Benchmark validity work is now as important as benchmark creation.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-10-15",
+    "filed_date": "2026-12-15T15:07",
+    "org": "Microsoft",
+    "doc_type": "Research Paper",
+    "tab_title": "TokenEconomizer: Past Runs Teach the Harness Where Tokens Leak, Cost Down 18.4-30.9%",
+    "article_url": "https://arxiv.org/abs/2610.22732",
+    "summary": "TokenEconomizer is an external black-box controller that learns repository-specific policies from completed coding-agent traces — micro-skill activation, tool pruning and failure-loop intervention — without touching model weights or agent-loop code. On 277 SWE-Bench tasks across six repositories, including its own overhead, mean cost falls 18.4-30.9% across five agent-model settings, with Pass@1 improving in four of five. Cost is a learned property of the environment, not just the model.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
     "published_date": "2026-10-15",

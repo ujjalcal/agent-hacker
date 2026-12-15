@@ -1,0 +1,43 @@
+# Angles
+
+Read during a scheduled run's research. Every run researches through
+six angles (the sixth is slow); the synthesis names the angle that
+actually carried the window.
+
+- **Company** — what tracked orgs shipped, measured, or broke (orgs
+  derived from the catalog; see `filing.md`).
+- **Engineering** — mechanism, architecture, failure modes an engineer
+  can reuse.
+- **Research** — findings, evals, papers; what is now known that was not.
+- **GitHub** — trending repos and code where the work shows up first.
+- **Opinion/Books** — what named scholars/practitioners argue, and the
+  books that carry a thesis. Checked, usually thin, never padded:
+  Opinion max ~2/run only when material; Books swept monthly or when
+  none filed in 30 days, not hunted every run.
+- **Industry** — how a real sector is using agents, not how labs sell
+  to it. Rotate one industry per run so coverage grows instead of
+  repeating the home sectors: finance (quant, mortgage, insurance,
+  banking), healthcare, legal, then keep growing — retail/commerce,
+  manufacturing, energy, government, education, media, logistics, real
+  estate, cybersecurity operations. A new industry enters the rotation
+  when signal appears; log it in `DECISIONS.md`.
+
+## Industry rotation rules
+
+- Pick the industry least recently covered: check recent syntheses and
+  filed rows first; do not repeat the last industry unless genuinely
+  material news forces it.
+- Industry is an angle, not a type or an org: rows keep their real
+  `doc_type` and real org (`Others/<firm>` for untracked firms). Never
+  invent an industry `doc_type`.
+- Same strict signal test: deployed systems, measured results, evals,
+  failure modes, hiring for agent roles as corroboration. Vendor case
+  studies, partnership announcements, and "AI transformation" press
+  releases are Marketing or skipped.
+- Prefer primary sources inside the industry: firm engineering/research
+  pages, regulator guidance, court/clinical/actuarial bodies, papers
+  with real deployment data. Trade press is discovery only.
+- Thin industry window: file nothing, say so in the report, rotate on.
+  Never pad a rotation slot with marketing.
+- A strong industry find becomes a Deep dive only if the maintainer
+  asks. Otherwise it is the Update's industry turn.

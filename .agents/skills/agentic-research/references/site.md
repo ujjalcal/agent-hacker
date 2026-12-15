@@ -1,0 +1,39 @@
+# Site and build
+
+Read only when changing the site or build. `check.py` enforces the data
+rules; fix what it reports.
+
+- One page only. No permalink/archive/category/company duplicate pages;
+  those URLs redirect home (`_redirects`).
+- Synthesis chips above the card: Latest (default, all kinds) · Deep
+  dives · Weekly. Prev/next and "N of M" count within the selected
+  chip. Selecting Deep dives or Weekly loads `syntheses-archive.json`
+  so older items are included.
+- Page-size cap: only syntheses from the last 30 days, max 60, are
+  embedded in `index.html`; older ones are generated into
+  `syntheses-archive.json` and lazy-loaded when the reader pages back.
+- Plain `Synthesis · Articles` line under the tagline.
+- Filters combine: type chips + Company dropdown + Date dropdown (All
+  time/Today/This week/This month/Last 3 months, anchored to the feed
+  update date) + Sort dropdown (Published date default, 20/page /
+  Recently added by `filed_date`, 40/page). The Date dropdown follows
+  the sort: published day in Published view, filed day in Recently
+  added.
+- Company dropdown: orgs with 3+ rows listed by count; the rest grouped
+  as one "Others (small)" entry. Display only; rows keep their real org.
+- Faceted counts from articles at load. Date-grouped cards.
+- Mobile: full width, compact header, chips one scroll row, dropdowns
+  compact.
+- Publish allowlist only: Cloudflare Pages build command
+  `python3 scripts/build.py --dist dist`, output directory `dist`. The
+  site must never serve repo files; `_redirects` guards are the
+  backstop, not the control.
+- `_headers` carries the CSP, nosniff, referrer-policy,
+  frame-ancestors. Synthesis bodies are sanitized at build (allowlist
+  tags, https links only).
+- Keep `robots.txt`, `sitemap.xml` (homepage only), `llms.txt`,
+  `feed.xml`, meta/JSON-LD; the build updates sitemap/RSS on publish.
+- Never hand-edit generated files: `index.html` data arrays,
+  `data/catalog.csv`, `feed.xml`, `sitemap.xml`,
+  `syntheses-archive.json`. Edit `data/catalog.json` and
+  `syntheses/*.md`; run the build.

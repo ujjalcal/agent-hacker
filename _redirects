@@ -1,4 +1,22 @@
+# One page only: duplicate/archive paths go home.
+# Guard: repo-internal paths are never site content. The publish allowlist
+# (scripts/build.py --dist) is the primary control; these redirects are the
+# backstop if the Pages output directory is ever reset to the repo root.
 /syntheses/* / 301
 /syntheses / 301
 /companies/* / 301
 /categories/* / 301
+/data/* / 301
+/agents/* / 301
+/scripts/* / 301
+/.agents/* / 301
+/.claude/* / 301
+/.github/* / 301
+/AGENTS.md / 301
+/CLAUDE.md / 301
+/README.md / 301
+/DECISIONS.md / 301
+/AGENT_REGISTRY.md / 301
+/CONTRIBUTING-AGENTS.md / 301
+/TASTE.md / 301
+/LICENSE / 301

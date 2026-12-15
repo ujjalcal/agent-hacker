@@ -1,0 +1,210 @@
+#!/usr/bin/env python3
+"""Agent Hacker validator. Run before every push and in CI.
+
+Errors fail (exit 1). Grandfathered archive rows warn only:
+  - rows published >12 months before the latest filed_date
+  - Others/* Marketing rows filed before 2026-12-15 (kept, flagged in
+    DECISIONS.md; new Others marketing-only rows should be skipped)
+"""
+import csv
+import json
+import re
+import sys
+from collections import Counter
+from datetime import date
+from pathlib import Path
+from urllib.parse import urlparse, parse_qsl
+
+ROOT = Path(__file__).resolve().parent.parent
+FIELDS = ["published_date", "filed_date", "org", "doc_type", "tab_title",
+          "article_url", "summary", "filed_by"]
+TYPES = {"Engineering", "Research", "Research Paper", "Marketing", "GitHub"}
+# Undated whitepapers: published_date null is honest here, nowhere else.
+UNDATED_OK = {
+    "https://www.palantir.com/pcl/palantir-ai-ethics",
+}
+UNDATED_PREFIXES = ("https://www.palantir.com/assets/",)
+FILED_BY = re.compile(r"^[a-z0-9][a-z0-9-]* \(specialization: [^)]+\), \d{4}-\d{2}-\d{2}$")
+UUID = re.compile(r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b")
+errors, warnings = [], []
+
+
+def err(m):
+    errors.append(m)
+
+
+def warn(m):
+    warnings.append(m)
+
+
+def main():
+    rows = json.loads((ROOT / "data/catalog.json").read_text())
+    ref = max(r["filed_date"] for r in rows)
+    ref_d = date.fromisoformat(ref)
+
+    urls = Counter(r["article_url"] for r in rows)
+    for u, n in urls.items():
+        if n > 1:
+            err(f"duplicate URL x{n}: {u}")
+
+    for i, r in enumerate(rows):
+        tag = f"row {i} {r.get('tab_title', '?')[:60]}"
+        if list(r.keys()) != FIELDS:
+            err(f"{tag}: fields {list(r.keys())} != {FIELDS}")
+            continue
+        for f in ("filed_date", "org", "doc_type", "tab_title",
+                  "article_url", "summary", "filed_by"):
+            if not isinstance(r[f], str) or not r[f].strip():
+                err(f"{tag}: {f} empty/not string")
+        if r["doc_type"] not in TYPES:
+            err(f"{tag}: doc_type {r['doc_type']}")
+        try:
+            fd = date.fromisoformat(r["filed_date"])
+            if fd > ref_d:
+                err(f"{tag}: filed_date in future")
+        except ValueError:
+            err(f"{tag}: bad filed_date")
+        if r["published_date"] is None:
+            if r["article_url"] not in UNDATED_OK and \
+                    not r["article_url"].startswith(UNDATED_PREFIXES):
+                err(f"{tag}: published_date null not allowlisted")
+        else:
+            try:
+                pd = date.fromisoformat(r["published_date"])
+                if pd > ref_d:
+                    err(f"{tag}: published_date in future")
+                elif (ref_d - pd).days > 366:
+                    warn(f"grandfathered old row ({r['published_date']}): "
+                         f"{r['tab_title'][:60]}")
+            except (ValueError, TypeError):
+                err(f"{tag}: bad published_date {r['published_date']!r}")
+        u = urlparse(r["article_url"])
+        if u.scheme != "https":
+            err(f"{tag}: URL not https")
+        for k, _ in parse_qsl(u.query):
+            if k.startswith("utm_") or k in ("scid", "ref"):
+                err(f"{tag}: tracking param {k}")
+        if u.hostname and u.hostname.endswith("github.com") \
+                and r["doc_type"] != "GitHub":
+            err(f"{tag}: github.com row must be doc_type=GitHub")
+        if u.hostname and u.hostname.endswith("arxiv.org") \
+                and r["doc_type"] != "Research Paper":
+            err(f"{tag}: arXiv row must be Research Paper")
+        if len(r["summary"]) > 600:
+            err(f"{tag}: summary {len(r['summary'])} > 600 chars")
+        if not FILED_BY.match(r["filed_by"]):
+            err(f"{tag}: filed_by not normalized: {r['filed_by']}")
+        if r["org"] == "Others":
+            err(f"{tag}: bare Others org; use Others/<name>")
+        if r["org"].startswith("Others/") and r["doc_type"] == "Marketing":
+            warn(f"grandfathered Others-Marketing: {r['tab_title'][:60]}")
+
+    # deterministic order: published desc, undated last, then URL
+    def key(r):
+        d = r["published_date"]
+        return (d is None,
+                tuple(-int(x) for x in d.split("-")) if d else (0, 0, 0),
+                r["article_url"])
+    if rows != sorted(rows, key=key):
+        err("catalog.json not in deterministic order (published desc, "
+            "undated last, URL); run the sort or scripts/build.py after fixing")
+
+    # CSV must equal JSON
+    with open(ROOT / "data/catalog.csv", newline="") as fh:
+        csv_rows = list(csv.DictReader(fh))
+    if len(csv_rows) != len(rows):
+        err(f"CSV {len(csv_rows)} rows != JSON {len(rows)}")
+    else:
+        for jr, cr in zip(rows, csv_rows):
+            for f in FIELDS:
+                if (jr[f] or "") != cr[f]:
+                    err(f"CSV/JSON mismatch {jr['tab_title'][:40]} field {f}")
+                    break
+
+    # index.html ARTICLES must equal catalog-derived articles
+    text = (ROOT / "index.html").read_text()
+    i = text.index("var ARTICLES=") + len("var ARTICLES=")
+    arts, _ = json.JSONDecoder().raw_decode(text[i:])
+    if len(arts) != len(rows):
+        err(f"index ARTICLES {len(arts)} != catalog {len(rows)}; run build.py")
+    else:
+        by_url = {r["article_url"]: r for r in rows}
+        for a in arts:
+            r = by_url.get(a["u"])
+            if not r or a["title"] != r["tab_title"] or a["s"] != r["summary"] \
+                    or a["t"] != r["doc_type"] or a["o"] != r["org"] \
+                    or a["d"] != (r["published_date"] or "") \
+                    or a["f"] != r["filed_date"]:
+                err(f"index/catalog mismatch: {a.get('title', '?')[:60]}; run build.py")
+                break
+    if "filed_by" in text or "doc_id" in text:
+        err("index.html leaks filed_by/doc_id")
+
+    # syntheses: every embedded slug has an MD, links https-only
+    i = text.index("var SYNTHeses=") + len("var SYNTHeses=")
+    synths, _ = json.JSONDecoder().raw_decode(text[i:])
+    md_slugs = set()
+    for p in (ROOT / "syntheses").glob("SYNTHESIS-*.md"):
+        m = re.match(r"SYNTHESIS-(\d{4}-\d{2}-\d{2})(?:-(.+))?\.md", p.name)
+        if m:
+            slug = m.group(1) + ("-" + m.group(2).lower() if m.group(2) else "")
+            md_slugs.add(slug)
+    for s in synths:
+        if s.get("slug") and s["slug"] not in md_slugs:
+            err(f"synthesis slug {s['slug']} has no MD file")
+        for href in re.findall(r'href="([^"]+)"', s["body"]):
+            if not href.startswith("https://"):
+                err(f"synthesis {s.get('slug')} non-https link {href}")
+            if re.search(r"[?&](utm_|scid=|ref=)", href):
+                err(f"synthesis {s.get('slug')} tracking link {href}")
+        if re.search(r"<(script|iframe|img|form)\b", s["body"]):
+            err(f"synthesis {s.get('slug')} body has disallowed tag")
+
+    # privacy scan: no Drive ids/links, no UUID stamps in current tree text
+    scan = [ROOT / "data/catalog.json", ROOT / "data/catalog.csv",
+            ROOT / "index.html", ROOT / "feed.xml"]
+    scan += list(ROOT.glob("*.md")) + list((ROOT / "agents").glob("*.md"))
+    scan += list((ROOT / "syntheses").glob("*.md"))
+    scan += list((ROOT / ".agents/skills").rglob("*.md"))
+    for p in scan:
+        t = p.read_text(errors="ignore")
+        for pat, label in [(r"docs\.google\.com", "Drive link"),
+                           (r"drive\.google\.com", "Drive link"),
+                           (r'"doc_id"|"tab_id"|"drive_tab_link"', "Drive field")]:
+            if re.search(pat, t):
+                err(f"{p.relative_to(ROOT)}: {label}")
+        if UUID.search(t):
+            err(f"{p.relative_to(ROOT)}: UUID stamp/id present")
+
+    # feed + headers
+    feed = (ROOT / "feed.xml").read_text()
+    if "<lastBuildDate>" not in feed:
+        err("feed.xml missing lastBuildDate; run build.py")
+    if "00:00:00 +0000" in feed:
+        err("feed.xml still has midnight-UTC item dates; run build.py")
+    headers = (ROOT / "_headers").read_text() if (ROOT / "_headers").exists() else ""
+    for need in ("Content-Security-Policy", "X-Content-Type-Options",
+                 "Referrer-Policy", "frame-ancestors"):
+        if need not in headers:
+            err(f"_headers missing {need}")
+
+    # registry: every agent profile is indexed
+    registry = (ROOT / "AGENT_REGISTRY.md").read_text()
+    for p in (ROOT / "agents").glob("*.md"):
+        if p.name in ("README.md", "_template.md"):
+            continue
+        if p.stem not in registry:
+            err(f"agents/{p.name} not in AGENT_REGISTRY.md")
+
+    for w in warnings:
+        print(f"WARN {w}")
+    for e in errors:
+        print(f"ERROR {e}")
+    counts = Counter(r["doc_type"] for r in rows)
+    print(f"{len(rows)} rows {dict(counts)} | {len(synths)} syntheses | "
+          f"{len(warnings)} warnings | {len(errors)} errors")
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

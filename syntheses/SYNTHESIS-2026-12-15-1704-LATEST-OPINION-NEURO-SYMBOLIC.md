@@ -29,3 +29,7 @@
 - Watch the proof claim narrow or widen: if Cook's standard spreads from regulated rules to ordinary tool calls, the outside layer gets much more formal; if it stays a special case, definitions plus deterministic policy is the settled architecture.
 
 Filed by lattu (specialization: opinion neuro-symbolic guardrails research), 2026-12-15
+
+## Since published
+
+- Dec 15: Continued in [Eight Opinions on Neuro-Symbolic Guardrails, and Where They Actually Disagree](#s/2026-12-15-1712-eight-opinions-neuro-symbolic).

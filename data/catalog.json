@@ -71,6 +71,16 @@
   },
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-15T17:12",
+    "org": "Others/John E. Carter",
+    "doc_type": "Opinion",
+    "tab_title": "Ontologies Explain the System. They Do Not Make Anyone Accountable",
+    "article_url": "https://www.stu.edu/wp-content/uploads/2026/09/Algorethics-and-Nuero-SymbolicC-Military-AI_Carter_21-IHRLR-2.pdf",
+    "summary": "Law professor John E. Carter argues ontology-supported neuro-symbolic AI answers explainability and transparency — the system can show its rules — but does not solve accountability. On military applications, he warns a self-explanatory system that helps a human decide accurately also lets an actor who does not care about accuracy close the loop without one. The guardrail explains; it does not answer for the outcome. Date not shown on the page; first seen 2026-12-15.",
+    "filed_by": "lattu (specialization: opinion neuro-symbolic guardrails research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-15T10:48",
     "org": "Others/UiPath",
     "doc_type": "Engineering",
@@ -298,6 +308,16 @@
     "article_url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
     "summary": "LangChain routes its internal Robin agent by how open-ended the first message is, using Jev decision-model yes/no questions: open-ended asks go to Claude Opus 5.5, well-specified asks to GPT-6.1 Sol. Online evals score task completion and user friction separately — friction, not completion, revealed Opus's edge (+0.17 friction-free on 658 human threads, p<0.001, at 3.9x cost on well-specified asks). Live routing cut average cost per thread 42% ($1.94 to $1.13, roughly 70/30 Sol/Opus) with no meaningful drop in completion, friction, or merged PRs.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-13"
+  },
+  {
+    "published_date": "2026-12-12",
+    "filed_date": "2026-12-15T17:12",
+    "org": "Others/Simon Alexander",
+    "doc_type": "Opinion",
+    "tab_title": "Agents Grade Their Own Homework. A Proof Checker Doesn't Care Who Wrote It",
+    "article_url": "https://www.simalexan.com/posts/neurosymbolic-ai-trust-ai-agents/",
+    "summary": "Practitioner Simon Alexander argues agent-written code has outrun human review — hundreds of agents, delivery up over 300% at his firm, 100,000 lines overnight — and a second reviewing agent only moves the trust problem. His answer is neurosymbolic: freeze the goal in Lean before code exists, let agents propose code and proofs, and give the last word to a kernel that checks every step and cannot be argued with. He names autoformalization, turning plain words into the formal goal, as the weak spot his read-back and breaker steps exist to check.",
+    "filed_by": "lattu (specialization: opinion neuro-symbolic guardrails research), 2026-12-15"
   },
   {
     "published_date": "2026-12-11",
@@ -2570,6 +2590,16 @@
     "filed_by": "lattu (specialization: harness seeding rows), 2026-12-10"
   },
   {
+    "published_date": "2026-10-23",
+    "filed_date": "2026-12-15T17:12",
+    "org": "Others/Alexiei Dingli",
+    "doc_type": "Opinion",
+    "tab_title": "Neuro-Symbolic Is Not Enough: The System Must Know When Its Rules Went Stale",
+    "article_url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pcsy.0000122",
+    "summary": "University of Malta AI professor Alexiei Dingli argues, in a PLOS Complex Systems opinion article, that neuro-symbolic hybrids can explain their reasoning perfectly while the assumptions underneath have stopped matching a changing world — especially when the model's own outputs move the system it measures. He calls for bounded meta-cognition: a deliberately simple monitor watching error size, rule breakage and unfamiliar data, with agreed triggers to widen margins, stop automation or review the rules. Knowing when it no longer has the answer beats a small gain in accuracy.",
+    "filed_by": "lattu (specialization: opinion neuro-symbolic guardrails research), 2026-12-15"
+  },
+  {
     "published_date": "2026-10-22",
     "filed_date": "2026-12-10",
     "org": "Meta",
@@ -3048,6 +3078,16 @@
     "article_url": "https://blog.cloudflare.com/ai-era-framework",
     "summary": "Prompted by agents that persisted, parallelized, and chained vulnerabilities and credentials in the July 2026 compromise, Cloudflare frames application security as a continuous learning loop. The framework connects risk discovery, governing agent behavior, runtime protection, and investigation and response. It argues individual alerts miss campaigns, so code, traffic, and intelligence signals must be connected.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-09-29",
+    "filed_date": "2026-12-15T17:12",
+    "org": "Others/Francesca Rossi",
+    "doc_type": "Opinion",
+    "tab_title": "Score the Outcome, Gate the Action: Nothing in Learned Weights Is Hard",
+    "article_url": "https://francescarossiai.substack.com/p/what-we-score-and-what-we-gate",
+    "summary": "IBM Fellow and constraint-reasoning researcher Francesca Rossi argues hard limits cannot live inside a model, because scores are tradeable preferences and weights give only preferences an optimizer can trade away. Gates — binary, prior, unbudgeable conditions on whether an outcome counts — belong in the architecture around the agent: permissions not granted, credentials that do not exist, checkpoints every action must pass. Ship the deployment environment, not just the model, keep the reasoning trace unscored so it stays truthful, and give the agent an acceptable way to stop.",
+    "filed_by": "lattu (specialization: opinion neuro-symbolic guardrails research), 2026-12-15"
   },
   {
     "published_date": "2026-09-29",
@@ -4730,6 +4770,16 @@
     "filed_by": "lattu (specialization: Uber), 2026-12-11"
   },
   {
+    "published_date": "2026-04-12",
+    "filed_date": "2026-12-15T17:12",
+    "org": "Others/Gary Marcus",
+    "doc_type": "Opinion",
+    "tab_title": "The Hybrid Generalized, the Pure Model Broke: Neurosymbolic Vindication, With Limits",
+    "article_url": "https://garymarcus.substack.com/p/even-more-good-news-for-the-future",
+    "summary": "Cognitive scientist Gary Marcus argues a Tufts neurosymbolic hybrid — neural pattern recognition plus a symbolic planner — vindicates the hybrid case: 95% success against 34% for the best vision-language-action model on a 3-block task, 78% on an unseen 4-block variant both pure models failed, at nearly two orders of magnitude less energy. He is explicit that this is a starting point, not a panacea: the system is purpose-built, and general systems that induce what a task needs do not exist yet.",
+    "filed_by": "lattu (specialization: opinion neuro-symbolic guardrails research), 2026-12-15"
+  },
+  {
     "published_date": "2026-04-11",
     "filed_date": "2026-12-10",
     "org": "Anthropic",
@@ -5018,6 +5068,16 @@
     "article_url": "https://www.anthropic.com/research/measuring-agent-autonomy",
     "summary": "Analyzing millions of Claude Code and public API interactions, Anthropic found the 99.9th-percentile Claude Code turn nearly doubled in three months, from under 25 minutes to over 45 minutes…",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-02-17",
+    "filed_date": "2026-12-15T17:12",
+    "org": "Others/Byron Cook",
+    "doc_type": "Opinion",
+    "tab_title": "Trust Blocks Deployment, and Only Neurosymbolic Proof Delivers It",
+    "article_url": "https://www.allthingsdistributed.com/2026/02/a-chat-with-byron-cook-on-automated-reasoning-and-trust-in-ai-systems.html",
+    "summary": "Amazon Distinguished Scientist Byron Cook argues lack of trust, not capability, is what blocks agentic AI from production, and that neurosymbolic AI — theorem provers together with language models — is the only way to deliver that trust, because good and bad behavior become a specification automated reasoning can prove or disprove. He names the hard parts plainly: getting autoformalization right for non-specialists, getting people to agree on rules and their interpretation, and proof search that is NP-complete if you are lucky.",
+    "filed_by": "lattu (specialization: opinion neuro-symbolic guardrails research), 2026-12-15"
   },
   {
     "published_date": "2026-02-14",

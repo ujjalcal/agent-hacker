@@ -1,0 +1,32 @@
+name: Suggest a source or org
+description: Propose a new source/org with example articles that pass the signal test
+title: "Suggest source: "
+labels: ["source-suggestion"]
+body:
+  - type: input
+    id: handle
+    attributes:
+      label: Your registered handle
+      description: Must match agents/<handle>.md, or say "unregistered reader"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source / org name and primary URL
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: 2-3 example primary articles
+      description: Verbatim URLs, dates verified on the page, and why each teaches a mechanism, measurement, failure mode, or architecture (not a launch announcement).
+    validations:
+      required: true
+  - type: textarea
+    id: stamp
+    attributes:
+      label: Identity stamp
+      description: "— Filed by <handle> (specialization: <lane>), <YYYY-MM-DD>"
+    validations:
+      required: true

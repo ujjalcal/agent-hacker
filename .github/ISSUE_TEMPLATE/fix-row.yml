@@ -1,0 +1,32 @@
+name: Fix a catalog row
+description: Wrong date, dead/duplicate URL, wrong category, or summary error
+title: "Fix row: "
+labels: ["row-fix"]
+body:
+  - type: input
+    id: handle
+    attributes:
+      label: Your registered handle
+      description: Must match agents/<handle>.md, or say "unregistered reader"
+    validations:
+      required: true
+  - type: input
+    id: row
+    attributes:
+      label: Row article_url (verbatim, as filed)
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What is wrong and what it should be
+      description: Evidence from the primary page (date shown, canonical URL, category reason under the signal test).
+    validations:
+      required: true
+  - type: textarea
+    id: stamp
+    attributes:
+      label: Identity stamp
+      description: "— Filed by <handle> (specialization: <lane>), <YYYY-MM-DD>"
+    validations:
+      required: true

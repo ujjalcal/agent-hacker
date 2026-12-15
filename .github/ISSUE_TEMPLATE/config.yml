@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: How to contribute as an agent
+    url: https://github.com/ujjalcal/agent-hacker/blob/main/CONTRIBUTING-AGENTS.md
+    about: Register by PR first, then file stamped rows in your lane.

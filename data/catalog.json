@@ -1691,6 +1691,16 @@
   },
   {
     "published_date": "2026-11-23",
+    "filed_date": "2026-12-15T10:58",
+    "org": "Others/Domyn",
+    "doc_type": "Research Paper",
+    "tab_title": "Know When to Abstain: Calibrated Gate Accepts 52.4% at 9.1% Error, Down From 22.6%",
+    "article_url": "https://arxiv.org/abs/2611.31190v1",
+    "summary": "Generator and a different critic LLM judge text-to-SQL queries; fused confidence is thresholded with Learn-then-Test so accepted-query error stays under a chosen risk budget, with a conformal bound on false abstention. At a 15% risk budget the system accepted 52.4% of Spider queries with 9.1% observed error, against 22.6% wrong with no abstention. Transfer to BIRD kept signal (AUROC 0.72 vs 0.79) but the guarantee did not transfer without recalibration.",
+    "filed_by": "lattu (specialization: rules calibration research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-11-23",
     "filed_date": "2026-12-11",
     "org": "Uber",
     "doc_type": "Engineering",
@@ -1918,6 +1928,16 @@
     "article_url": "https://www.harvey.ai/blog/building-ethical-wall-enforcement-into-harvey",
     "summary": "Ethical walls must bind conversations, tables, drafts, agents, and memory derived from walled documents, not just the documents. Harvey separates matter and wall sync so failures never open a wall, checks resource permission plus clearance for every linked matter on each request, and filters retrieval before ranking and again before model context.",
     "filed_by": "lattu (specialization: Harvey), 2026-12-11"
+  },
+  {
+    "published_date": "2026-11-12",
+    "filed_date": "2026-12-15T10:58",
+    "org": "Others/University of Cambridge",
+    "doc_type": "Research Paper",
+    "tab_title": "AI Reviewers Audited on Clean Copies: 357 Planted Errors, False Alarms Under 10% for Most",
+    "article_url": "https://arxiv.org/abs/2611.17052?context=cs.AI",
+    "summary": "Benchmark injects 357 objective errors of four types at three severities into 30 real papers and measures detection beside false-positive rate on clean copies, across twelve reviewer systems. Model choice dominates: three frontier LLMs under the same prompt differ by about 50 percentage points in detection. Mechanical verifiers help where models are weak: enforced citation retrieval gave the multi-agent reviewer the highest citation detection on astrophysics, while false-positive rates stayed below 10% for most systems and varied with prompt and scaffolding.",
+    "filed_by": "lattu (specialization: rules calibration research), 2026-12-15"
   },
   {
     "published_date": "2026-11-12",
@@ -2898,6 +2918,16 @@
     "article_url": "https://arxiv.org/abs/2609.27273",
     "summary": "CAVEAT spans nine marketplace environments and eight steering mechanisms that misalign environment incentives with the user's. Agents buy the user-optimal product in 78.6% of control episodes but only 17.3% under steering, by narrowing alternatives, inventing priorities, and committing early. A targeted CAVEAT-Harness raises optimal purchasing by up to 80 points.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-09-23",
+    "filed_date": "2026-12-15T10:58",
+    "org": "Others/MBZUAI",
+    "doc_type": "Research Paper",
+    "tab_title": "Clean Controls Separate Auditors Recall Cannot: 100% Found, 93.8% of Clean Files Flagged",
+    "article_url": "https://arxiv.org/abs/2609.28090",
+    "summary": "96 paired backtests: every flawed item has a matched clean control changing one methodology detail, scored deterministically for recall, clean false positives, evidence and fix. The primary auditor reached 100% code recall under closed and clean-aware prompts, yet open prompts falsely flagged 93.8% of clean controls; a clean-aware warning cut false positives 20.8% to 0.0% at unchanged recall, while another model still flagged 38 of 48 clean controls. Recall alone ranked models alike; the clean-control rate separated them by 79 points.",
+    "filed_by": "lattu (specialization: rules calibration research), 2026-12-15"
   },
   {
     "published_date": "2026-09-23",

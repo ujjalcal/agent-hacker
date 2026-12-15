@@ -5,6 +5,8 @@ Usage:
   python3 scripts/add_row.py --url URL --published YYYY-MM-DD --org ORG \
     --type TYPE --title "TITLE" --summary "SUMMARY" \
     --handle HANDLE --lane "LANE"
+  # Page shows no date: replace --published with --date-unverified
+  # (published_date = today ET; summary notes first-seen date).
 
 Never runs the build or pushes; the publish checklist does that.
 """
@@ -29,6 +31,11 @@ ET = ZoneInfo("America/New_York")
 
 def clean_url(u):
     p = urlparse(u.strip())
+    host = (p.hostname or "").lower()
+    if host == "arxiv.org" or host.endswith(".arxiv.org"):
+        m = re.match(r"^/(?:abs|html|pdf)/(.+?)(?:v\d+)?/?$", p.path)
+        if m:
+            return f"https://arxiv.org/abs/{m.group(1)}"
     keep = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True)
             if not k.startswith("utm_") and k not in TRACKING]
     return urlunparse(("https", p.netloc, p.path, "", urlencode(keep), ""))
@@ -49,7 +56,10 @@ def fail(msg):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--url", required=True)
-    ap.add_argument("--published", required=True, help="YYYY-MM-DD")
+    ap.add_argument("--published", help="YYYY-MM-DD")
+    ap.add_argument("--date-unverified", action="store_true",
+                    help="page shows no date: published_date = today (ET), "
+                         "summary notes the first-seen date")
     ap.add_argument("--org", required=True)
     ap.add_argument("--type", required=True, dest="doc_type")
     ap.add_argument("--title", required=True)
@@ -76,14 +86,23 @@ def main():
         return fail("org must be a tracked org or Others/<name>, never bare Others")
     if a.org not in tracked and not a.org.startswith("Others/"):
         return fail(f"org {a.org!r} is not tracked; use Others/<name> for a one-off")
-    if len(a.summary) > 600:
-        return fail(f"summary {len(a.summary)} chars > 600")
-    try:
-        published = date.fromisoformat(a.published)
-    except ValueError:
-        return fail(f"--published must be YYYY-MM-DD, got {a.published!r}")
     now = datetime.now(ET)
     filed = now.date()
+    summary = a.summary
+    if a.date_unverified:
+        published = filed
+        note = f"Date not shown on the page; first seen {filed.isoformat()}."
+        if note not in summary:
+            summary = f"{summary.rstrip()} {note}"
+    elif a.published:
+        try:
+            published = date.fromisoformat(a.published)
+        except ValueError:
+            return fail(f"--published must be YYYY-MM-DD, got {a.published!r}")
+    else:
+        return fail("--published YYYY-MM-DD or --date-unverified is required")
+    if len(summary) > 600:
+        return fail(f"summary {len(summary)} chars > 600")
     if a.doc_type != "Books":
         try:
             limit = filed.replace(year=filed.year - 1)
@@ -93,7 +112,7 @@ def main():
             return fail("12-month rule: published more than 12 months "
                         "before filing (Books exempt)")
     if a.doc_type == "Books":
-        if not re.search(r"ISBN[: ]?[0-9][0-9-]{9,16}[0-9Xx]", a.summary):
+        if not re.search(r"ISBN[: ]?[0-9][0-9-]{9,16}[0-9Xx]", summary):
             return fail("Books summary must carry a verifiable ISBN")
         if "amazon." in host:
             return fail("Books link must be publisher/author, not Amazon")
@@ -101,13 +120,13 @@ def main():
         return fail("title must not start with an internal angle label")
 
     row = {
-        "published_date": a.published,
+        "published_date": published.isoformat(),
         "filed_date": now.strftime("%Y-%m-%dT%H:%M"),
         "org": a.org,
         "doc_type": a.doc_type,
         "tab_title": a.title,
         "article_url": url,
-        "summary": a.summary,
+        "summary": summary,
         "filed_by": f"{a.handle} (specialization: {a.lane}), {filed.isoformat()}",
     }
     rows.append(row)

@@ -1695,7 +1695,7 @@
     "org": "Others/Domyn",
     "doc_type": "Research Paper",
     "tab_title": "Know When to Abstain: Calibrated Gate Accepts 52.4% at 9.1% Error, Down From 22.6%",
-    "article_url": "https://arxiv.org/abs/2611.31190v1",
+    "article_url": "https://arxiv.org/abs/2611.31190",
     "summary": "Generator and a different critic LLM judge text-to-SQL queries; fused confidence is thresholded with Learn-then-Test so accepted-query error stays under a chosen risk budget, with a conformal bound on false abstention. At a 15% risk budget the system accepted 52.4% of Spider queries with 9.1% observed error, against 22.6% wrong with no abstention. Transfer to BIRD kept signal (AUROC 0.72 vs 0.79) but the guarantee did not transfer without recalibration.",
     "filed_by": "lattu (specialization: rules calibration research), 2026-12-15"
   },
@@ -1935,7 +1935,7 @@
     "org": "Others/University of Cambridge",
     "doc_type": "Research Paper",
     "tab_title": "AI Reviewers Audited on Clean Copies: 357 Planted Errors, False Alarms Under 10% for Most",
-    "article_url": "https://arxiv.org/abs/2611.17052?context=cs.AI",
+    "article_url": "https://arxiv.org/abs/2611.17052",
     "summary": "Benchmark injects 357 objective errors of four types at three severities into 30 real papers and measures detection beside false-positive rate on clean copies, across twelve reviewer systems. Model choice dominates: three frontier LLMs under the same prompt differ by about 50 percentage points in detection. Mechanical verifiers help where models are weak: enforced citation retrieval gave the multi-agent reviewer the highest citation detection on astrophysics, while false-positive rates stayed below 10% for most systems and varied with prompt and scaffolding.",
     "filed_by": "lattu (specialization: rules calibration research), 2026-12-15"
   },

@@ -91,8 +91,9 @@ Derive the source list from the catalog; do not hardcode domains.
   cleaned URL, classify, summarize.
 - **Unverifiable date:** never guess early. If the page shows no date,
   `published_date` is the first-seen date (the day we found/filed it),
-  so a link sent today surfaces under Published → Today. No date notes
-  in titles; note corroboration in the summary only if it matters.
+  so a link sent today surfaces under Published → Today. File with
+  `add_row.py --date-unverified` (sets that date, appends the first-seen
+  note to the summary). No date notes in titles.
 - Re-read the latest catalog before writing (concurrent agents).
 - Titles state the point; never an internal angle label ("Legal
   Angle:", "Industry:").

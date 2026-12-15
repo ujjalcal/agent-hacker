@@ -93,3 +93,8 @@ kind and date-only names.
 - Confirmed vs unconfirmed kept separate; verified numbers/dates.
 - English only. Neutral public tone.
 - Privacy: no maintainer's private work or strategy, in any industry.
+- The maintainer's own research, experiments, results and conclusions
+  never appear on the site: not quoted, not paraphrased, not unnamed,
+  not as "the pattern". A synthesis states only what its linked sources
+  show. If the maintainer shares private results to steer a Deep dive,
+  they decide what to search for, never what the synthesis concludes.

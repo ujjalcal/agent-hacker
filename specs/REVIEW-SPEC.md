@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v8** |
+| Spec version | **v9** |
 | Date | 2026-12-15 |
-| Reviewed baseline | `main` at `ff6079e`: 496 rows. Earlier: v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `ec63f10`: 507 rows, 60 syntheses. Earlier: v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -33,6 +33,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v9 | 2026-12-15 | `ec63f10` | Reviewed `53188c3` (v8 fixes) and the Deep dives through `SYNTHESIS-2026-12-15-1058-RULES-VS-AI.md`. #33, #34 Done; #35 Partial (`--date-unverified` flag missing). The 10:58 Deep dive states conclusions with no public source and attaches some to a linked paper that does not make them. Maintainer's decision: their private research is compared privately and never published. New #36–#39. Checker 0/0. |
 | v8 | 2026-12-15 | `ff6079e` | The maintainer clarified the screenshot report: a link they sent today (Meta "Code Proof for Everybody", published today) does not appear under Published → Today. Cause: unverifiable dates are guessed early and labelled "(date corroborated-only)" in the title (27 rows). New #33–#35. #32 (v7) was a misreading of that report; it stays as a real but minor layout item. |
 | v7 | 2026-12-15 | `8b96fda` | The maintainer reported (phone screenshots) that the Sort dropdown is cut off on mobile. Reproduced at 390 px: Sort 69 px wide ("Publi"), Company 36 px (no text visible). New item #32 with a tested fix. `.claude/skills` still mode 120000; checker 0/0. |
 | v6 | 2026-12-15 | `8dc0bd0` | The maintainer approved #20; the reviewer did it. Deleted `companies/` (32 files) and 93 synthesis HTML copies; the 54 `SYNTHESIS-*.md` files are untouched. Checker 0/0, build reproducible. `.claude/skills` still mode 120000. #31 open (branch deletion is blocked for the reviewer's session; the maintainer will delete the branches on GitHub). |
@@ -78,12 +79,42 @@
 | 30 | `check.py` crashes on a null `published_date` | Agent | v2 findings | Done (`3ea1589`) |
 | 31 | Delete leftover branches `spec-v3-symlink-test` and `claude/review-spec` | Owner | v4 | Open (minor): GitHub → Branches → delete both. The reviewer's session can't delete branches (403) |
 | 32 | Mobile: Sort/Date/Company dropdowns squeezed into one row | Agent | v7 findings | Open (minor) |
-| 33 | Fix the two Meta code-proof rows: `published_date` 2026-12-15, drop the title flag | Agent | v8 findings | Open |
-| 34 | Rule: an unverifiable date is never guessed early; use the first-seen date | Agent | v8 findings | Open |
-| 35 | Remove "(date corroborated-only)" from all 27 titles; checker forbids date notes in titles | Agent | v8 findings | Open |
+| 33 | Fix the two Meta code-proof rows: `published_date` 2026-12-15, drop the title flag | Agent | v8 findings | Done (`53188c3`) |
+| 34 | Rule: an unverifiable date is never guessed early; use the first-seen date | Agent | v8 findings | Done (`53188c3`) |
+| 35 | Remove "(date corroborated-only)" from all 27 titles; checker forbids date notes in titles | Agent | v8 findings | Partial: titles clean, checker guard in; `add_row.py --date-unverified` missing |
+| 36 | Rewrite the 10:58 Deep dive: remove every claim without a public source | Agent | v9 findings | Open |
+| 37 | Hard rule: the maintainer's private research never enters the site, even unnamed | Agent | v9 findings | Open |
+| 38 | 10:58 Deep dive: first link's text names the wrong article | Agent | v9 findings | Open (minor) |
+| 39 | `add_row.py`: canonical arXiv URLs (no query string, no version suffix) | Agent | v9 findings | Open (minor) |
 
 ---
 
+
+## v9 findings
+
+Reviewed `ec63f10`. Checker: 507 rows, 60 syntheses, 0 warnings, 0 errors. `.claude/skills` entries still mode 120000.
+
+**#35 (Partial).** Titles are clean and `check.py` rejects date notes in titles. Still missing: `add_row.py --date-unverified` (sets `published_date` to today, ET, and appends "Date not shown on the page; first seen <date>." to the summary). Existing summary notes worded "corroborated-only" can stay; new rows use the flag.
+
+**#36. Rewrite `SYNTHESIS-2026-12-15-1058-RULES-VS-AI.md`.** Every claim in a synthesis must rest on a linked catalog row. This one doesn't:
+- The headline and `point` ("rules own exact limits, the AI judges the rest") are stated as settled ("The pattern is clear"), but none of the 7 linked articles compares rules against AI deciding on document files. Reframe as an open question the sources raise, or drop it.
+- "Tell the checker the whole scope, define what counts as a finding, state the date of the check" sits in a paragraph linked to arXiv 2611.17052, which reports that prompt, model and scaffolding move false-positive rates. The three named instructions are not from that paper. Remove them, or keep only what the paper says.
+- Unlinked: "A checked quote is real, not right", the answer-keys paragraph ("an AI made the key and no person checked it"), and "the same file, checked twice, can draw two verdicts". Remove, or support each with a linked catalog row that says it.
+- Keep: the clean-control benchmark, the abstention gate, the FinVerBench and Webcite contrast, TestSuiteBench, and the call for clean-control false-alarm rates.
+
+Acceptance: every sentence that states a finding has a link in its bullet, and the linked article says it.
+
+**#37. Hard rule: private research stays private.** Add to `SKILL.md` Hard rules and to `references/synthesis.md`:
+
+> The maintainer's own research, experiments, results and conclusions never appear on the site: not quoted, not paraphrased, not unnamed, not as "the pattern". A synthesis states only what its linked sources show. If the maintainer shares private results to steer a Deep dive, they decide what to search for, never what the synthesis concludes.
+
+Plus a `DECISIONS.md` entry (maintainer's decision, 2026-12-15).
+
+**#38 (minor).** The first link reads "The Rules Engine Is Not Dying" (the 10:48 synthesis's title) but points to UiPath's blog. Either link the UiPath row with words that describe it, or refer to the earlier synthesis without a link.
+
+**#39 (minor).** Two rows carry non-canonical arXiv URLs: `https://arxiv.org/abs/2611.17052?context=cs.AI` and `https://arxiv.org/abs/2611.31190v1`. Fix both to `https://arxiv.org/abs/<id>`, update the synthesis links, and make `add_row.py` normalise arXiv URLs (drop the query string and a trailing `vN`; `/html/<id>` and `/pdf/<id>` become `/abs/<id>`) so the duplicate check catches the same paper filed twice. Note: existing rows use `/html/` too (e.g. FinVerBench); normalise new rows only, unless a duplicate is found.
+
+---
 
 ## Step 1: Commit email (owner) — PARKED
 

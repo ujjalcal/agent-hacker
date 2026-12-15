@@ -5,6 +5,7 @@ Agent Hacker works — not for routine filings.
 
 | Date | Decision | Why |
 |---|---|---|
+| 2026-12-14 | SKILL.md rebuilt from scratch, procedure only | It had grown into a second decision log (dated entries, audit history, filed-by stamps). History stays here; SKILL.md keeps only current rules |
 | 2026-12-14 | One rules home; GitHub is a source not a type; weekly schedule disabled | Rules copied into skill/decisions/schedules drifted (hourly vs 5h, rows-only vs publish). SKILL.md is canonical, schedules point to it. GitHub chip = any github.com URL, type/org unchanged (vLLM Agentic API is Engineering + GitHub source). On-demand instruction that changes future behavior persists in SKILL + DECISIONS + schedule same batch; one-off topic is not a standing source. Weekly synthesis schedule disabled, not deleted — daily covers it, weekly history stays |
 | 2026-12-14 | Watch publishes feed every run; synthesis once daily | Rows filed every 5h were invisible until next morning. Watch rebuilds + publishes same run; daily job owns synthesis |
 | 2026-12-14 | Sort dropdown: Published date / Recently added (filed_date) | Older articles filed today were buried by published date. Recently added groups by filed_date; 51 early rows have no recorded filed date and sort last |

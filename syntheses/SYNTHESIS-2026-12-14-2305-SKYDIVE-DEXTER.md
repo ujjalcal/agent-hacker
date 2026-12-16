@@ -36,3 +36,7 @@
 - Watch whether the open stack closes the latency gap: a Dexter-class model that runs well on a laptop, stops reliably, and survives three-step instructions would change the economics of computer use. And watch whether Skydive's speed survives Windows, slower apps, and real networks. The screenshot loop is ending either way; ==the race now is over who owns the real-time layer==.
 
 — Filed by lattu (specialization: Skydive-Dexter research), 2026-12-14
+
+## Since published
+
+- Dec 15: Continued in [Agents Are Now Most of the Work. They Still Can't Keep Up With It.](#s/2026-12-15-2005).

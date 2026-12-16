@@ -1,6 +1,26 @@
 [
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-15T20:08",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "/eval-builder: Your Repo's Past Bugs Become the Code-Review Eval, a Third Held Out",
+    "article_url": "https://code.claude.com/docs/en/eval-builder",
+    "summary": "Claude Code's /eval-builder mines Git history or incident records for PRs that introduced bugs later fixed, pairs them with healthy PRs, and replays /code-review on each as merged (3x at high effort by default), scoring recall (bug caught if >half of reviews rate it important) and noise on healthy PRs. At 20 bug PRs about a third is held out as a final check; docs advise >=20 buggy plus as many healthy, pinned model, run twice before changing REVIEW.md. Also tests Approvals classifiers. Date not shown on the page; first seen 2026-12-15.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-15T20:08",
+    "org": "Others/NVIDIA",
+    "doc_type": "Engineering",
+    "tab_title": "Nemotron 3.5 Decision: An 8B Model That Scores Options in ~18ms, Writes Nothing",
+    "article_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
+    "summary": "NVIDIA launches an open 8B decision model: given state, question and options it returns a probability per option with no text generation, in fast (read once, answer all) or accurate (re-read per question) mode. Median ~18ms/decision on one RTX PRO 6000, fastest 5-10B model on the Decision Index; decision models were >20% of OpenRouter requests by late Oct 2026. Post-training gains reported: Docusign F1 ~66% to 82%, Plurai 37.6% to 52.3%. Mechanism is the reusable part; partner numbers are vendor-reported.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-15T14:35",
     "org": "Others/GitHub",
     "doc_type": "GitHub",
@@ -28,6 +48,16 @@
     "article_url": "https://github.com/openai/openai-guardrails-python",
     "summary": "Preview open-source guardrails library wrapping the OpenAI client and Agents SDK: configurable input, output and tool checks that raise a tripwire to halt execution. Checks are developer-configured functions and classifiers, not formal policy proof; the mechanism is where the check sits and that failure stops the run. Date not shown on the page; first seen 2026-12-15.",
     "filed_by": "lattu (specialization: big labs guardrails research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-15T20:08",
+    "org": "OpenAI",
+    "doc_type": "Research",
+    "tab_title": "Frontier Firms Use Agents 8.1x More: 76% of Enterprise Tokens Are Agentic",
+    "article_url": "https://openai.com/index/enterprise-ai-in-2027/",
+    "summary": "OpenAI's enterprise telemetry: by Nov 2026 agentic products produced 76% of enterprise output tokens, up from 38% six months earlier and 3% a year earlier, and over half in every industry studied (62% finance/insurance to 82% manufacturing). Frontier firms (top 10%) generated 8.1x the output tokens per active user of typical firms, up from 4.9x in May; regular computer-use agent use was 7x as common at frontier firms. Usage is not outcome, but the adoption gap is widening, not closing. Date not shown on the page; first seen 2026-12-15.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
     "published_date": "2026-12-15",
@@ -67,6 +97,16 @@
     "tab_title": "43,000 Agents, 5,300 People: Bigger Teams Buy Time, Not a Higher Ceiling",
     "article_url": "https://www.anthropic.com/institute/scaling-agents",
     "summary": "Anthropic Institute report (company-measured, Mar-Oct 2026): about 43,000 agents ran at once on its most-used internal platform in October vs about 5,300 employees, and agents in teams of 10+ rose from 1% to 72%. Across 14 controlled tests the team scaling factor ran 0.38-0.91; a 100-agent team reached 95% of final score about 10x faster than a 10-agent team using 1.14x the output tokens. Smaller teams eventually match larger ones. One team asked another agent for permission 61,435 times in a day.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-15T20:08",
+    "org": "Others/Langchain",
+    "doc_type": "Engineering",
+    "tab_title": "Open-Weight Agents Design Protein Binders: Match Frontier on Small Targets, Lag on Complex",
+    "article_url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
+    "summary": "LangChain ran its Deep Agents harness with open-weight Kimi K3 and GLM-5.3 on five disease protein targets Anthropic had evaluated: 30 runs, 24 hours each, 30 binders per run, controller on CPU EC2 with an H100 sandbox and LangSmith tracing. On the two small single-subunit targets open models often matched frontier Claude models (only Opus 5 consistently higher, often narrowly); on complex multimeric targets they lagged but kept improving through hour 24. No wet-lab test: ipSAE is a computational proxy.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
@@ -1470,6 +1510,16 @@
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-10"
   },
   {
+    "published_date": "2026-12-05",
+    "filed_date": "2026-12-15T20:08",
+    "org": "Others/Carnegie Mellon University",
+    "doc_type": "Research Paper",
+    "tab_title": "LiveWorldBench: When the World Won't Wait, Agents Pass 3.7% — Mostly Too Late",
+    "article_url": "https://arxiv.org/abs/2612.08593",
+    "summary": "Real-time tasks in real software, unmodified games and live robot physics, checked by task verifiers not judge models, with a gateway putting looks, inputs and world events on one clock. Across 18 frontier/open-weight configurations only 3.7% of trials pass and no open-weight model passes any; in 60% of frontier trials the agent acts too late or too rarely. Tempo sweep: closed models pass 22.9% paused, 12.2% half speed, 7.6% native, 0.3% double speed. Pace, not knowledge, is the binding constraint.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
     "published_date": "2026-12-04",
     "filed_date": "2026-12-10",
     "org": "AWS",
@@ -1601,6 +1651,16 @@
   },
   {
     "published_date": "2026-12-02",
+    "filed_date": "2026-12-15T20:08",
+    "org": "Others/Neurosymbolic",
+    "doc_type": "Research Paper",
+    "tab_title": "Solver Counterexamples Fix LLM Optimisation Models: Accuracy 82.3% to 96.8%",
+    "article_url": "https://arxiv.org/abs/2612.02965",
+    "summary": "Neuro-symbolic verification for LLM-generated optimisation models: requirements are extracted as human-checkable text rules, turned into symbolic rules, and checked against the model with a satisfiability solver; each violation returns a counterexample that guides the LLM's next revision. On two benchmarks accuracy rises 82.3% to 96.8% and 30.9% to 49.1%, beating four feedback-based refinement methods. The second number is the honest one: where the base model is weak, the checker helps and still leaves half wrong.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-02",
     "filed_date": "2026-12-14T23:05",
     "org": "Others/Xiaohongshu-HUST",
     "doc_type": "Research Paper",
@@ -1618,6 +1678,16 @@
     "article_url": "https://labs.scale.com/blog/rsi-bench",
     "summary": "RSI Bench tests a prerequisite for recursive self-improvement: 45 tasks across 10 areas of LLM research and development where agents choose experiments under a fixed sandbox GPU/time budget and…",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-12-01",
+    "filed_date": "2026-12-15T20:08",
+    "org": "Others/Georgia Institute of Technology",
+    "doc_type": "Research Paper",
+    "tab_title": "EnterpriseSim: Agents Pass the Ticket and Break the Database; a Commit Gate Stops It",
+    "article_url": "https://arxiv.org/abs/2612.01881",
+    "summary": "83 PostgreSQL tasks across six departments (53 multi-hazard), 3,619 episodes, SQL state graded with no LLM judge. Guided pass rates span 47.2-98.1% across 7 models, yet none passes a concurrent security-patch race unguarded; vague alerts, 55-tool consoles and live contention drop every model 10-30 points (top model 95% to 65%). A commit gate before PostgreSQL prevented all observed single-agent unsafe writes, 0% false blocking, <10ms p99; multi-writer caps still need database locks.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
     "published_date": "2026-12-01",

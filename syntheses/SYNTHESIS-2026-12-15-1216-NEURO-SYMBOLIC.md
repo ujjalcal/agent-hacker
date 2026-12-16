@@ -39,3 +39,4 @@ Filed by lattu (specialization: neuro-symbolic research), 2026-12-15
 - Dec 15: Continued in [The Open Neuro-Symbolic Stack Exists in Pieces: Solvers, Cedar, Catala, Lean](#s/2026-12-15-1434-open-source-guardrails).
 - Dec 15: Confirmed by [LENS](https://arxiv.org/abs/2612.17584): an ontology-guided neuro-symbolic pipeline lifts 5G log analytics accuracy from 41.3% to 87.7%, the partition measured in a telecom setting.
 - Dec 15: Continued in [The Model Is Not the Bottleneck. The Seams Around It Are.](#s/2026-12-15-1505).
+- Dec 15: Continued in [Agents Are Now Most of the Work. They Still Can't Keep Up With It.](#s/2026-12-15-2005).

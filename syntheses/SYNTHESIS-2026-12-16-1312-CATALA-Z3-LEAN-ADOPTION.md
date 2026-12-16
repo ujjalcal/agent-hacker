@@ -32,6 +32,8 @@ The incumbent counter-argument is real, and it should be weighed, not obeyed. [M
 
 That is program-owned invariants, not BPM's pre-modeled process. The goal-driven answer bounds blast radius and authority, not necessarily path: deterministic decision, authorization gate, audit record; free decomposition inside.
 
+Separate the transient from the structural. Token explosion, context accumulation and unreliable completion are current limits, already shrinking: [task-decoupled planning](https://arxiv.org/abs/2601.07577) reports up to 82% fewer tokens by replanning locally. Qi's diagnosis may hold today; the prescription risks freezing today's limitation into permanent architecture. Deterministic decision, applicability, authorization and audit do not vanish when models get efficient.
+
 So the frontier is not LLM judgment inside a workflow that can prove where it has been. It is ==an agent free to find the path, inside guardrails that make the outcome provable==. The workflow stops being the product. The goal, the constraints and the record are.
 
 ## Where Catala sits

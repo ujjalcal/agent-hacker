@@ -35,3 +35,4 @@
 
 Filed by lattu (specialization: rules calibration research), 2026-12-15
 - Dec 15: Continued in [Smarter Models Don't Need Fewer Guardrails. They Need Guardrails That Stop Taxing Every Answer.](#s/2026-12-15-1340-aws-guardrails).
+- Dec 16: Continued in ["Trust Is a Review Queue. Risk Grading Decides Who Waits in It."](#s/2026-12-16-0355-trust-verification).

@@ -1161,6 +1161,16 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-16T03:55",
+    "org": "Others/Roblox",
+    "doc_type": "Research Paper",
+    "tab_title": "Roblox Auto-Merged 15,000 PRs by Separating Correctness From Blast Radius",
+    "article_url": "https://arxiv.org/abs/2612.17494",
+    "summary": "Roblox's AI code reviewer has reviewed over 400,000 PRs and 350M lines, runs over 30,000 reviews a week, and autonomously landed more than 15,000 PRs under engineer-defined guardrails. Engineers act on 73% of findings and 91% of clean sign-offs hold up, author-reported. The mechanism: teams encode their own standards and risk boundaries, and correctness is scored separately from blast radius to govern which changes may merge without a human.",
+    "filed_by": "lattu (specialization: trust-verification), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-09",
     "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
@@ -2188,6 +2198,16 @@
     "article_url": "https://arxiv.org/abs/2611.18856",
     "summary": "When a model or benchmark changes, an evolved agent harness alone cannot explain why earlier edits were made or how they performed, so re-optimization starts partly blind. The paper proposes Self-Improvement Memory (SIM) for the harness optimizer: edits grouped by recurring problem, with rationale, predicted and observed outcomes, and evaluation context recorded before and after testing. Across four domains SIM beat harness-only continuation, including a mean +2.36-point gain over ten paired coding runs.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-11-13",
+    "filed_date": "2026-12-16T03:55",
+    "org": "Microsoft",
+    "doc_type": "Research Paper",
+    "tab_title": "AI Review Alone Does Not Fix the Review Bottleneck: 2,590 Developers",
+    "article_url": "https://arxiv.org/abs/2611.18939",
+    "summary": "Interviews (n=24) and a survey (n=2,590) at a large software company find AI authoring increases reviewer burden through PR volume, size, and weak author stewardship. AI review usage was not correlated with less difficulty keeping up. What developers rated useful: resourcing review, pushing burden upstream, and prioritizing reviewer attention on design and intent — attention allocation, not just another reviewer agent.",
+    "filed_by": "lattu (specialization: trust-verification), 2026-12-16"
   },
   {
     "published_date": "2026-11-13",

@@ -64,3 +64,7 @@ What nobody has measured is the second team. The [repository](https://github.com
 If 0.5–2.2% holds on other people's systems, proof stops being a specialist ritual for distributed code, as it is stopping for library code. The argument then shifts, permanently, to who writes the spec — the question [ReFlex](https://arxiv.org/abs/2612.17672) leaves open.
 
 Filed by lattu (specialization: reflex verification research), 2026-12-16
+
+## Since published
+
+- Dec 16: Continued in ["Trust Is a Review Queue. Risk Grading Decides Who Waits in It."](#s/2026-12-16-0355-trust-verification).

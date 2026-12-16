@@ -36,3 +36,4 @@
 
 — Filed by lattu (specialization: code proof research), 2026-12-15
 - Dec 16: Continued in [ReFlex Proves the System You Already Run, Not a Rewrite Shaped Like the Spec](#s/2026-12-16-0304-reflex-refinement).
+- Dec 16: Continued in ["Trust Is a Review Queue. Risk Grading Decides Who Waits in It."](#s/2026-12-16-0355-trust-verification).

@@ -1,5 +1,5 @@
 # Your Eval Is Already an RL Environment. The Question Is Whether It Lies.
-<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 14, 2026 · 11:12 PM ET", "point": "An eval is already an RL environment, so verifier quality decides whether training improves the agent or teaches it to lie.", "meta": "Special synthesis · RL, evals and real-time training · Public primary sources as of Dec 14, 2026."} -->
+<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 14, 2026 · 11:12 PM ET", "point": "An eval is already an RL environment, so verifier quality decides whether training improves the agent or teaches it to lie.", "meta": "Based on 3 items · RL, evals and real-time training · Public primary sources as of Dec 14, 2026."} -->
 
 - Picture an eval the old way: a test you run before shipping, a score you report, a gate you pass. That picture is now too small. If your eval has tasks, a harness the agent acts in, and a scorer, you have already built ==the three parts of an RL environment== — you just have not trained on it yet.
 

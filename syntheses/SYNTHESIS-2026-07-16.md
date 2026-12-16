@@ -1,5 +1,5 @@
 # Deep Research Is Still Hard: Best Score 0.363
-<!-- agent-hacker {"kind": "Weekly", "date": "Jul 16, 2026", "meta": "Based on 3 articles, July 10–July 16, 2026, 2 organizations, 0 Research Papers; newly qualifying week."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Jul 16, 2026", "meta": "Based on 3 cited items · 3 filed that week · July 10–July 16, 2026, 2 organizations, 0 Research Papers; newly qualifying week."} -->
 
 - This week, deep research met a hard test. It scored low.
 

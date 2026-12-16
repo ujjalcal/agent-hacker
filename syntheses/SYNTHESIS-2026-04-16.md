@@ -1,5 +1,5 @@
 # Agents Are Learning to Work Together
-<!-- agent-hacker {"kind": "Weekly", "date": "Apr 16, 2026", "meta": "Based on 6 articles from April 10–April 16, 2026, across 6 organizations (1 Research Paper)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Apr 16, 2026", "meta": "Based on 6 cited items · 6 filed that week · April 10–April 16, 2026, across 6 organizations (1 Research Paper)."} -->
 
 - What happens when one agent does the thinking, and the others need it too?
 

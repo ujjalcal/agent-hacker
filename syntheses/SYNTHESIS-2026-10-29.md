@@ -1,5 +1,5 @@
 # Normal Requests, Risky Actions; Analysts Follow the Agent 86% of the Time
-<!-- agent-hacker {"kind": "Weekly", "date": "Oct 29, 2026", "meta": "Based on 7 articles from October 23–October 29, 2026, across 6 organizations (4 Research Papers)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Oct 29, 2026", "meta": "Based on 7 cited items · 7 filed that week · October 23–October 29, 2026, across 6 organizations (4 Research Papers)."} -->
 
 - This week, the danger did not come from bad requests. It came from normal work.
 

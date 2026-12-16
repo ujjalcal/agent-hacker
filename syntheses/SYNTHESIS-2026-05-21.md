@@ -1,5 +1,5 @@
 # Six Papers, One Warning: More Can Be Worse
-<!-- agent-hacker {"kind": "Weekly", "date": "May 21, 2026", "meta": "9 articles, May 15–May 21, 2026, 8 organizations (6 papers)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "May 21, 2026", "meta": "Based on 7 cited items · 9 filed that week · May 15–May 21, 2026, 8 organizations (6 papers)."} -->
 
 - This week, six papers asked a simple question: is more always better? Often, no. It was the most paper-dense week so far.
 

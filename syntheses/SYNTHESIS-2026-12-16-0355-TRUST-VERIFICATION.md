@@ -1,6 +1,6 @@
 # Trust Is a Review Queue. Risk Grading Decides Who Waits in It.
 
-<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 16, 2026 · 3:55 AM ET", "point": "The trust bottleneck is human review capacity: risk grading allocates that attention, evidence artifacts make low-risk work checkable, and post-hoc evaluation of the grader is what earns autonomy — a video is evidence, not proof.", "meta": "Based on 2 articles", "builds_on": ["2026-12-15-1013-code-proof", "2026-12-15-1058-rules-vs-ai", "2026-12-16-0304-reflex-refinement"]} -->
+<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 16, 2026 · 3:55 AM ET", "point": "The trust bottleneck is human review capacity: risk grading allocates that attention, evidence artifacts make low-risk work checkable, and post-hoc evaluation of the grader is what earns autonomy — a video is evidence, not proof.", "meta": "Based on 2 items", "builds_on": ["2026-12-15-1013-code-proof", "2026-12-15-1058-rules-vs-ai", "2026-12-16-0304-reflex-refinement"]} -->
 
 Zach Lloyd, who founded and leads Warp, wrote on Dec 2 that the biggest blocker to more automation is ==a lack of trust in agentic work==, per [his essay](https://www.warp.dev/blog/next-hard-problems-software-engineering). Agents write code faster than people can review it. The result is a pileup of pull requests — proposed code changes — waiting for a human.
 

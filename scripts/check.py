@@ -499,6 +499,51 @@ def main():
             for u in entry["urls"]:
                 if u not in catalog_url_set:
                     err(f"CITED {slug} URL not in catalog: {u}")
+        # Based-on counts (2026-12-16): the meta's cited N is the
+        # number of catalog rows linked in the body (Since-published
+        # excluded) — exactly what /news?s=<slug> shows — for every
+        # synthesis, no exceptions. Weekly/Daily also state the
+        # period count explicitly in the meta ("P filed that
+        # week/day/period"); it is stored, not derived, because the
+        # catalog is cleaned over time and period definitions vary,
+        # so the guard validates its shape and that it covers the
+        # cited set. The rendered meta must link the cited phrase.
+        body_by_slug = {x["slug"]: x["body"] for x in derived}
+        for slug, (meta, _fd, _hh) in synth_meta.items():
+            kind = meta.get("kind")
+            meta_text = meta.get("meta") or ""
+            cited_n = len(want_map.get(slug, {}).get("urls", []))
+            if kind == "Weekly":
+                mm = re.match(r"Based on (\d+) cited items? · "
+                              r"(\d+) filed that week(?: · .+)?$",
+                              meta_text)
+            elif kind == "Daily":
+                mm = re.match(r"Based on (\d+) cited items? · "
+                              r"(\d+) (?:signal items? filed that day|"
+                              r"filed in that period)(?: · .+)?$",
+                              meta_text)
+            else:
+                mm = re.match(r"Based on (\d+) items?(?: · .+)?$",
+                              meta_text)
+            if not mm:
+                err(f"synthesis {slug}: meta must state cited count "
+                    f"('Based on N items', Weekly/Daily 'Based on N "
+                    f"cited items · P filed ...'): {meta_text[:80]!r}")
+                continue
+            if int(mm.group(1)) != cited_n:
+                err(f"synthesis {slug}: meta cited {mm.group(1)} != "
+                    f"{cited_n} catalog rows linked in body "
+                    f"(/news?s={slug} count)")
+            if kind in ("Weekly", "Daily"):
+                period_n = int(mm.group(2))
+                if period_n < cited_n:
+                    err(f"synthesis {slug}: meta period count "
+                        f"{period_n} < cited {cited_n}")
+            link = (f'<a href="/news?s={slug}">Based on '
+                    f'{mm.group(1)}')
+            if link not in body_by_slug.get(slug, ""):
+                err(f"synthesis {slug}: rendered meta missing "
+                    f"Based-on link to /news?s={slug}")
         for a in arts:
             want_c = want_by_url.get(a["u"], [])[:3]
             if a.get("c", []) != want_c:

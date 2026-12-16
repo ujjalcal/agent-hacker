@@ -1,5 +1,5 @@
 # Agents Never See Real Passwords, and Strict Tests Score 0%
-<!-- agent-hacker {"kind": "Weekly", "date": "Sep 10, 2026", "meta": "Based on 9 articles, September 4–September 10, 2026, 9 organizations, 0 Research Papers."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Sep 10, 2026", "meta": "Based on 7 cited items · 9 filed that week · September 4–September 10, 2026, 9 organizations, 0 Research Papers."} -->
 
 - This week, the safest agent was the one that never saw the secret.
 

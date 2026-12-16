@@ -1,5 +1,5 @@
 # One Poisoned Memory Can Break an Agent
-<!-- agent-hacker {"kind": "Weekly", "date": "Apr 9, 2026", "meta": "Based on 5 articles from April 3–April 9, 2026, across 4 organizations (1 Research Paper)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Apr 9, 2026", "meta": "Based on 5 cited items · 5 filed that week · April 3–April 9, 2026, across 4 organizations (1 Research Paper)."} -->
 
 - What if an agent remembers the wrong thing, and then acts on it?
 

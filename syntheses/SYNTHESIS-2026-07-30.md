@@ -1,5 +1,5 @@
 # Health Agents Miss Quiet Risks; Setups Shrink as Models Improve
-<!-- agent-hacker {"kind": "Weekly", "date": "Jul 30, 2026", "meta": "Based on 5 articles, July 24–July 30, 2026, 5 organizations, 0 Research Papers."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Jul 30, 2026", "meta": "Based on 4 cited items · 5 filed that week · July 24–July 30, 2026, 5 organizations, 0 Research Papers."} -->
 
 - This week, health agents missed the quiet risks.
 

@@ -134,10 +134,21 @@ Every new synthesis markdown starts with:
 Updates; a Deep dive or Weekly with an empty list needs a reason in
 the thread note). Legacy files are exempt.
 
-`meta` is reader-facing: only "Based on N items" (build links it to `/news?s=<slug>`) plus an optional
-plain topic phrase. Never run notes — no rotation, angle, lane, thin,
-folded in, or run wording; `check.py` errors on those. If an angle is
-worth showing, the body says it in a reader's words.
+`meta` is reader-facing and count-exact. Update/Deep dive: "Based on
+N items" plus an optional plain topic phrase, where N is the number
+of catalog rows linked in the body (Since-published tail excluded) —
+exactly what the build-linked `/news?s=<slug>` view shows.
+Weekly/Daily: "Based on N cited items · P filed that week" (Daily:
+"P signal items filed that day", or "P filed in that period" when
+the piece spans more than a day) plus the period's date range and
+organization/paper counts; N is the cited count as above, P is the
+period count stored explicitly in the meta at writing time (the
+catalog is cleaned over time, so P is never re-derived later).
+`check.py` errors when N drifts from the linked-row count, when a
+Weekly/Daily meta omits either count, or when P < N. Never run
+notes — no rotation, angle, lane, thin, folded in, or run wording;
+`check.py` errors on those too. If an angle is worth showing, the
+body says it in a reader's words.
 
 Kicker labels on the site: `Update · <date>`, `Deep dive · <date>`,
 `Weekly review · Week ending <date>`. Legacy Daily files keep their

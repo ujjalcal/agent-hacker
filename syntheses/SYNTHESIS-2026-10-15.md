@@ -1,5 +1,5 @@
 # Attackers Who Adapt Beat Fixed Detectors; Merges Outgrow Git
-<!-- agent-hacker {"kind": "Weekly", "date": "Oct 15, 2026", "meta": "Based on 10 articles from October 9–October 15, 2026, across 7 organizations (2 Research Papers)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Oct 15, 2026", "meta": "Based on 7 cited items · 10 filed that week · October 9–October 15, 2026, across 7 organizations (2 Research Papers)."} -->
 
 - This week, a near-perfect detector met an attacker who learned.
 

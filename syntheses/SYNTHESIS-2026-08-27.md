@@ -1,5 +1,5 @@
 # Newer Models Can Score Lower on Real Work Steps
-<!-- agent-hacker {"kind": "Weekly", "date": "Aug 27, 2026", "meta": "Based on 5 articles, August 21–August 27, 2026, 5 organizations, 2 Research Papers."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Aug 27, 2026", "meta": "Based on 5 cited items · 5 filed that week · August 21–August 27, 2026, 5 organizations, 2 Research Papers."} -->
 
 - This week, a newer model scored lower. The setup stayed steady.
 

@@ -1,5 +1,5 @@
 # Newer Models Make More Tool Mistakes
-<!-- agent-hacker {"kind": "Weekly", "date": "Jul 9, 2026", "meta": "7 articles, July 3–July 9, 2026, 7 organizations (0 papers)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Jul 9, 2026", "meta": "Based on 5 cited items · 7 filed that week · July 3–July 9, 2026, 7 organizations (0 papers)."} -->
 
 - This week, a newer model made a simple mistake more often. [Pi found Opus 4.8](https://lucumr.pocoo.org/2026/7/4/better-models-worse-tools/) failing ==[~20% of the time](https://lucumr.pocoo.org/2026/7/4/better-models-worse-tools/)== on nested tool continuations. It [made up extra fields](https://lucumr.pocoo.org/2026/7/4/better-models-worse-tools/).
 

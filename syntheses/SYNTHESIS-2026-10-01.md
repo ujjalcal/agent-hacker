@@ -1,5 +1,5 @@
 # Control Is a Skill; One Coordinator Beats Agent Teams
-<!-- agent-hacker {"kind": "Weekly", "date": "Oct 1, 2026", "meta": "Based on 11 articles from September 25–October 1, 2026, across 10 organizations (3 Research Papers)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Oct 1, 2026", "meta": "Based on 7 cited items · 11 filed that week · September 25–October 1, 2026, across 10 organizations (3 Research Papers)."} -->
 
 - This week, controlling the agent mattered as much as the agent itself.
 

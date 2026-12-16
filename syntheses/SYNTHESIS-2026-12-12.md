@@ -1,5 +1,5 @@
 # Judgment Is the Bottleneck
-<!-- agent-hacker {"kind": "Daily", "date": "Dec 12, 2026", "meta": "Based on 24 articles from December 11–December 12, 2026, across 12 organizations."} -->
+<!-- agent-hacker {"kind": "Daily", "date": "Dec 12, 2026", "meta": "Based on 10 cited items · 24 filed in that period · December 11–December 12, 2026, across 12 organizations."} -->
 
 - Can a personal agent run your life for a month? Meta tested it. The best model [passed only 27.6% of runs](https://research.meta.ai/blog/psival) — about ==one in four==.
 

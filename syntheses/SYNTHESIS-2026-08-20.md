@@ -1,5 +1,5 @@
 # Rules Plus Search: Under One-Third Alone, Over 95% Together
-<!-- agent-hacker {"kind": "Weekly", "date": "Aug 20, 2026", "meta": "Based on 6 articles, August 14–August 20, 2026, 5 organizations, 2 Research Papers."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Aug 20, 2026", "meta": "Based on 6 cited items · 6 filed that week · August 14–August 20, 2026, 5 organizations, 2 Research Papers."} -->
 
 - This week, rules plus search beat size.
 

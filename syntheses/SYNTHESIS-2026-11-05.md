@@ -1,5 +1,5 @@
 # Searching for Better Setups; Tests Miss Real Use; $1.2M Bug Bounty
-<!-- agent-hacker {"kind": "Weekly", "date": "Nov 5, 2026", "meta": "Based on 20 articles from October 30–November 5, 2026, across 12 organizations (4 Research Papers)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Nov 5, 2026", "meta": "Based on 10 cited items · 20 filed that week · October 30–November 5, 2026, across 12 organizations (4 Research Papers)."} -->
 
 - This week, researchers stopped hand-tuning setups. They searched for better ones.
 

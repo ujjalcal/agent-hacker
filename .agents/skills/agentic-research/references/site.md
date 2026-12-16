@@ -68,10 +68,13 @@ rules; fix what it reports.
   lives in URL params (`type`, `company`, `date`, `sort`, `page`,
   `s`) so a filtered News view is shareable; changing a filter
   rewrites the URL in place.
-- Cross-links: a synthesis meta "Based on N items" links
+- Cross-links: a synthesis meta "Based on N items" (Weekly/Daily:
+  "Based on N cited items · P filed that week/day/period") links
   `/news?s=<slug>`, filtering News to the catalog rows linked in the
   synthesis body (Since-published tail excluded), with a banner and
-  Clear link. News cards cited by a synthesis carry "Cited in:"
+  Clear link. N always equals that filtered count — `check.py`
+  guards it for every synthesis; P is the period count stored in
+  the meta. News cards cited by a synthesis carry "Cited in:"
   links to `/#s/<id>`, newest first, capped at three. Both are
   build-derived (`CITED` map + card `c` field) and checker-verified
   against the markdown.

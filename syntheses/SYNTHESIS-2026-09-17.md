@@ -1,5 +1,5 @@
 # 1,393 Agents Clean Up Code for About $19,300
-<!-- agent-hacker {"kind": "Weekly", "date": "Sep 17, 2026", "meta": "Based on 5 articles, September 11–September 17, 2026, 5 organizations, 0 Research Papers."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Sep 17, 2026", "meta": "Based on 5 cited items · 5 filed that week · September 11–September 17, 2026, 5 organizations, 0 Research Papers."} -->
 
 - This week, a swarm cleaned up real code. Then reviewers found what tests missed.
 

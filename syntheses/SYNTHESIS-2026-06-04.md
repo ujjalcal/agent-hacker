@@ -1,5 +1,5 @@
 # Controls Built Into Systems, and Search Written as Code
-<!-- agent-hacker {"kind": "Weekly", "date": "Jun 4, 2026", "meta": "7 articles, May 29–June 4, 2026, 5 organizations (0 papers)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Jun 4, 2026", "meta": "Based on 6 cited items · 7 filed that week · May 29–June 4, 2026, 5 organizations (0 papers)."} -->
 
 - This week, the question was simple: who controls the agent?
 

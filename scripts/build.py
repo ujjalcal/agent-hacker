@@ -521,7 +521,7 @@ def parse_synthesis(path):
     meta_html = html.escape(meta_text, quote=False)
     if links:
         meta_html = re.sub(
-            r"(Based on \d+ items?)",
+            r"(Based on \d+ (?:cited )?items?)",
             rf'<a href="/news?s={slug}">\1</a>', meta_html, count=1)
     parts = [f'<p class="synth-meta">{label}{meta_html}</p>']
     for heading, items in blocks:

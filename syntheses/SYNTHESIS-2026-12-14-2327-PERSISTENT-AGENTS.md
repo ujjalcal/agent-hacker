@@ -1,5 +1,5 @@
 # A Persistent Agent Is Not a Longer Chat. It Is Identity, Schedule, and Memory.
-<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 14, 2026 · 11:27 PM ET", "point": "A persistent agent is identity, schedule, and memory in a runtime, not a longer chat.", "meta": "Special synthesis · Persistent agents · Public primary sources as of Dec 14, 2026."} -->
+<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 14, 2026 · 11:27 PM ET", "point": "A persistent agent is identity, schedule, and memory in a runtime, not a longer chat.", "meta": "Based on 4 items · Persistent agents · Public primary sources as of Dec 14, 2026."} -->
 
 - Picture a persistent agent as a chat that never closes. That picture misses the work. In [LangChain's rebuild of LangSmith Chat](https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent), the hard problems were not longer answers — they were ==who the agent acts as==, ==when it wakes up==, and ==when it should stay quiet== in a shared Slack thread.
 

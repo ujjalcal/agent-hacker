@@ -1,5 +1,5 @@
 # Agents Coordinate Through Git, Not Chat
-<!-- agent-hacker {"kind": "Weekly", "date": "Apr 30, 2026", "meta": "3 articles, April 24–April 30, 2026, 2 organizations (0 papers)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Apr 30, 2026", "meta": "Based on 3 cited items · 3 filed that week · April 24–April 30, 2026, 2 organizations (0 papers)."} -->
 
 - This week, agents stopped chatting. They coordinated through git.
 

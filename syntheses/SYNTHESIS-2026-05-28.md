@@ -1,5 +1,5 @@
 # Limit What Agents Can Do, and Judge Them in Real Use
-<!-- agent-hacker {"kind": "Weekly", "date": "May 28, 2026", "meta": "5 articles, May 22–May 28, 2026, 5 organizations (1 paper)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "May 28, 2026", "meta": "Based on 5 cited items · 5 filed that week · May 22–May 28, 2026, 5 organizations (1 paper)."} -->
 
 - This week, the safest move was not to watch harder. It was to limit what agents can do.
 

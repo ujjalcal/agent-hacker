@@ -1,5 +1,5 @@
 # 1,024 Agents Organize Themselves; Good Buying Falls to 17.3%
-<!-- agent-hacker {"kind": "Weekly", "date": "Sep 24, 2026", "meta": "Based on 7 articles, September 18–September 24, 2026, 4 organizations, 2 Research Papers."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Sep 24, 2026", "meta": "Based on 5 cited items · 7 filed that week · September 18–September 24, 2026, 4 organizations, 2 Research Papers."} -->
 
 - This week, agents got big. And then someone steered them.
 

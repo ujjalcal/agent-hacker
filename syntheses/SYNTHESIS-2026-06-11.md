@@ -1,5 +1,5 @@
 # Agents Change What Work People Try, Not Just How Fast
-<!-- agent-hacker {"kind": "Weekly", "date": "Jun 11, 2026", "meta": "3 articles, June 5–June 11, 2026, 3 organizations (1 paper)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Jun 11, 2026", "meta": "Based on 3 cited items · 3 filed that week · June 5–June 11, 2026, 3 organizations (1 paper)."} -->
 
 - This week, agents did not just make work faster. They changed what work people tried.
 

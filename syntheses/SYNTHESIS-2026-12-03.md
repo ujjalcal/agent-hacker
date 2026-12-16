@@ -1,5 +1,5 @@
 # Simple Setups Win; Fake Secrets Stop 93% of Escapes
-<!-- agent-hacker {"kind": "Weekly", "date": "Dec 3, 2026", "meta": "Based on 15 articles from November 27–December 3, 2026, across 12 organizations (5 Research Papers)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Dec 3, 2026", "meta": "Based on 12 cited items · 15 filed that week · November 27–December 3, 2026, across 12 organizations (5 Research Papers)."} -->
 
 - This week, the story was simple: less machinery, better results.
 

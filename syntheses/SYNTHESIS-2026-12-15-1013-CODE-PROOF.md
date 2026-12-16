@@ -1,6 +1,6 @@
 # The Agent Finds the Bug. Now It Has to Prove There Isn't One.
 
-<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 15, 2026 · 10:13 AM ET", "point": "Coding agents are moving from finding counterexamples to searching for machine-checked proofs, and the guarantee is only as strong as the specification and semantics underneath.", "meta": "Based on 3 new articles and catalog context on verification."} -->
+<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 15, 2026 · 10:13 AM ET", "point": "Coding agents are moving from finding counterexamples to searching for machine-checked proofs, and the guarantee is only as strong as the specification and semantics underneath.", "meta": "Based on 4 items · catalog context on verification."} -->
 
 - Picture how we check agent-written code today: tests, reviews, maybe a second agent grading the first. All of it samples. A test shows the code behaved on the inputs someone thought to try, and says nothing about the input an attacker will actually send. Meta's new work starts from that gap: as agents get better at finding inputs that exploit vulnerabilities, [the same reasoning can search for a proof](https://research.meta.ai/blog/code-proof-for-everybody) that a stated safety property holds for ==every input==, checked by the Lean proof assistant rather than trusted because the model sounded confident.
 

@@ -1,5 +1,5 @@
 # Agents Code Alone. Proof Checks Them
-<!-- agent-hacker {"kind": "Weekly", "date": "Feb 12, 2026", "meta": "Based on 5 articles from February 6–February 12, 2026, across 5 organizations (2 Research Papers)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Feb 12, 2026", "meta": "Based on 5 cited items · 5 filed that week · February 6–February 12, 2026, across 5 organizations (2 Research Papers)."} -->
 
 - What happens when agents code alone, all week?
 

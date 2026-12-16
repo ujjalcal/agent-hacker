@@ -1,5 +1,5 @@
 # The Harness and the Test Both Matter
-<!-- agent-hacker {"kind": "Weekly", "date": "Feb 5, 2026", "meta": "Based on 6 articles from January 30–February 5, 2026, across 6 organizations (2 Research Papers)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Feb 5, 2026", "meta": "Based on 6 cited items · 6 filed that week · January 30–February 5, 2026, across 6 organizations (2 Research Papers)."} -->
 
 - Is the score about the model, or about everything around it?
 

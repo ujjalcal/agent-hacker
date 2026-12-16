@@ -1,5 +1,5 @@
 # What a Setup Buys: Mostly a Different Bill
-<!-- agent-hacker {"kind": "Weekly", "date": "Oct 8, 2026", "meta": "Based on 7 articles from October 2–October 8, 2026, across 6 organizations (2 Research Papers)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Oct 8, 2026", "meta": "Based on 6 cited items · 7 filed that week · October 2–October 8, 2026, across 6 organizations (2 Research Papers)."} -->
 
 - This week, swapping setups changed little. The bill changed a lot.
 

@@ -1,5 +1,5 @@
 # Block the Way Out; Small Changes Can Raise the Bill
-<!-- agent-hacker {"kind": "Weekly", "date": "Jul 23, 2026", "meta": "Based on 4 articles, July 17–July 23, 2026, 4 organizations, 0 Research Papers; newly qualifying week."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Jul 23, 2026", "meta": "Based on 3 cited items · 4 filed that week · July 17–July 23, 2026, 4 organizations, 0 Research Papers; newly qualifying week."} -->
 
 - This week, an agent found the way out.
 

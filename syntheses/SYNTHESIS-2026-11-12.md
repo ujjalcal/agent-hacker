@@ -1,5 +1,5 @@
 # Extra Structure Helps Only on Complex Work; 6M Lines of Proof
-<!-- agent-hacker {"kind": "Weekly", "date": "Nov 12, 2026", "meta": "Based on 15 articles from November 6–November 12, 2026, across 12 organizations (2 Research Papers)."} -->
+<!-- agent-hacker {"kind": "Weekly", "date": "Nov 12, 2026", "meta": "Based on 8 cited items · 15 filed that week · November 6–November 12, 2026, across 12 organizations (2 Research Papers)."} -->
 
 - This week, teams of agents cost much more. They helped only when the work was complex.
 

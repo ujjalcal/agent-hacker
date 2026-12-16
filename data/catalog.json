@@ -11,6 +11,16 @@
   },
   {
     "published_date": "2026-12-16",
+    "filed_date": "2026-12-16T14:03",
+    "org": "Others/FPSOT",
+    "doc_type": "Engineering",
+    "tab_title": "Rules as Code Maturity, Levels 0-4: Hidden, Cited, Dated and Tested, Published, Co-Drafted",
+    "article_url": "https://fpsot.org/decisions/maturity/",
+    "summary": "FPSOT (Foundation for Public Sector Open Technology) defines its own rules-as-code maturity scale, explicitly not an OECD scale: level 0 Hidden, 1 Cited, 2 Dated and tested (rule versions carry both clocks, parameters in dated files, frozen scenario corpus), 3 Published, 4 Co-drafted (law drafters and rule authors write together and test each draft before adoption). A foundation specification, Canada/Quebec-oriented and early stage, not measured adoption. Date not shown on the page; first seen 2026-12-16.",
+    "filed_by": "lattu (specialization: catala-z3-lean-workflow), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-16",
     "filed_date": "2026-12-16T03:05",
     "org": "Others/GitHub",
     "doc_type": "GitHub",
@@ -47,6 +57,16 @@
     "tab_title": "PolicyEngine US: Over 1,000 Dated Parameters, Each Value Effective Until the Next",
     "article_url": "https://policyengine.github.io/policyengine-us/usage/parameter-discovery.html",
     "summary": "PolicyEngine US encodes over 1,000 tax and benefit parameters as dated values; each applies from its date until the next specified date, with state overrides and inflation uprating metadata. The calendar is part of the rulebook's data model. Date not shown on the page; first seen 2026-12-16.",
+    "filed_by": "lattu (specialization: catala-z3-lean-workflow), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-16T14:03",
+    "org": "Others/Federal Reserve Bank of Atlanta",
+    "doc_type": "Engineering",
+    "tab_title": "Atlanta Fed Policy Rules Database: US Benefit Rules in One Common Structure",
+    "article_url": "https://www.atlantafed.org/what-we-study/workforce-development/advancing-careers-for-low-income-families/policy-rules-database",
+    "summary": "The Federal Reserve Bank of Atlanta Policy Rules Database puts major US public assistance programs and tax credits into a common structure and terminology, distilling eligibility into logical or numeric fields for research and benefits-cliff modeling. Programs span SNAP, Medicaid/CHIP, SSI, TANF, housing vouchers and childcare subsidies, varying by state and year. Research and modeling infrastructure, not an official eligibility determination system. Date not shown on the page; first seen 2026-12-16.",
     "filed_by": "lattu (specialization: catala-z3-lean-workflow), 2026-12-16"
   },
   {

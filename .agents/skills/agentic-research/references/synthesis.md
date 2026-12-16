@@ -157,3 +157,4 @@ workflow, a small ```mermaid sequenceDiagram fence (rendered to inline
 SVG at build time, see references/site.md) may carry the sequence.
 Diagram labels stay short; evidence tags and references stay in the
 step-by-step text. One diagram per loop/clock, not decoration.
+Proper sequence form and the self-render check: references/site.md.

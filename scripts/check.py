@@ -399,6 +399,20 @@ def main():
             err(f"synthesis {s.get('slug')} svg references external asset")
     # mermaid fences must parse and render to inline SVG (build-time,
     # no JS/CDN); page must stay sane with diagrams embedded
+    _reg = _build.render_mermaid(
+        ["sequenceDiagram", "participant Orch as Orchestrator",
+         "participant Extract", "Orch->>Extract: extract typed facts",
+         "Extract-->>Orch: facts + citations"], "regression")
+    _labels = re.findall(r'class="seq-actor-label"[^>]*>([^<]+)<', _reg)
+    if _labels != ["Orchestrator", "Extract"]:
+        err(f"mermaid regression: reply invented actors {_labels}")
+    try:
+        _build.render_mermaid(
+            ["sequenceDiagram", "participant A", "A->>B: hi"],
+            "regression")
+        err("mermaid regression: undeclared participant accepted")
+    except ValueError:
+        pass
     for slug, txt in synth_text.items():
         fences = re.findall(r"```mermaid\n(.*?)```", txt, re.S)
         for fence in fences:
@@ -409,6 +423,24 @@ def main():
                 continue
             if "<svg" not in svg or "seq-diagram" not in svg:
                 err(f"synthesis {slug}: mermaid fence did not render SVG")
+            # regression (2026-12-16): -->> replies once invented
+            # phantom participants ("Extract-") because the actor-id
+            # regex ate an arrow dash. Rendered actor labels must be
+            # exactly the declared participants, in order, no more.
+            try:
+                parts, order, _ev = _build.parse_mermaid(
+                    fence.splitlines(), slug)
+                labels = re.findall(
+                    r'class="seq-actor-label"[^>]*>([^<]+)<', svg)
+                want = [parts[a] for a in order]
+                if labels != want:
+                    err(f"synthesis {slug}: sequence actors {labels} "
+                        f"!= declared participants {want}")
+                if any(lbl.endswith("-") for lbl in labels):
+                    err(f"synthesis {slug}: phantom hyphen actor "
+                        f"in {labels}")
+            except Exception as e:
+                err(f"synthesis {slug}: mermaid parse check: {e}")
         if fences:
             body = next((x["body"] for x in synths + archive
                          if x.get("slug") == slug), "")

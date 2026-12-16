@@ -77,10 +77,20 @@ rules; fix what it reports.
 
 ## Sequence diagrams (2026-12-16, maintainer-requested)
 Synthesis markdown may carry ```mermaid sequenceDiagram fences. build.py
-renders the subset (participants, ->> messages, -->> replies, Note lines)
-to inline SVG at build time — pure Python, no JS, no CDN (CSP forbids
-external scripts). Sanitizer admits only generated SVG tags/attrs with
-regex-validated values; author HTML never passes through. CSS:
+renders the subset to inline SVG at build time — pure Python, no JS, no
+CDN (CSP forbids external scripts). Supported: declared participants
+(`participant Id as Label`), `->>` calls (solid), `-->>` replies
+(dashed), `Note over A,B:`, and `opt`/`alt`/`loop`/`else`/`end` frames.
+Conventions, learned from a broken first render (maintainer screenshot
+2026-12-16): actor ids are `[A-Za-z][A-Za-z0-9_]*` — no hyphens, because
+a hyphen-eating id regex turned `Extract-->>Orch` into a phantom
+participant `Extract-`; messages/notes may reference only participants
+declared above them (undeclared = build error, never a new lifeline);
+check.py asserts rendered actor labels equal the declared list.
+Keep actors few and labels short; references and evidence tags stay in
+the step-by-step text. Sanitizer admits only generated SVG tags/attrs
+with regex-validated values; author HTML never passes through. CSS:
 .seq-diagram (responsive, horizontal-scroll fallback, theme variables).
-check.py guards fence parse, rendered SVG presence, no external assets,
-index.html <= 900KB. Keep actor names short; references stay in text.
+Before publishing any diagram change, self-render the built page to
+images at desktop and phone widths, light and dark, and inspect them —
+grep for SVG presence is not verification.

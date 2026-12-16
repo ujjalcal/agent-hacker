@@ -3170,6 +3170,16 @@
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
   },
   {
+    "published_date": "2026-10-18",
+    "filed_date": "2026-12-16T13:58",
+    "org": "Others/Purdue University",
+    "doc_type": "Research Paper",
+    "tab_title": "Fix, Not Just Resample: Compiler Errors Repair Lean Proofs in Place",
+    "article_url": "https://arxiv.org/abs/2610.26942",
+    "summary": "Instead of discarding tactics Lean rejects, a bounded repair model receives the compiler error and fixes the failed step in place. Across candidate budgets it beat sampling-only by up to 32% relative, solving 82 additional theorems on a 1,990-theorem LeanDojo subset; the first repair captured 84-96% of the gain. Repair costs extra runtime and mainly fixes shallow execution errors, not structural ones.",
+    "filed_by": "lattu (specialization: catala-z3-lean-workflow), 2026-12-16"
+  },
+  {
     "published_date": "2026-10-16",
     "filed_date": "2026-12-10",
     "org": "Scale AI",
@@ -4338,6 +4348,16 @@
     "article_url": "https://arxiv.org/abs/2511.09008",
     "summary": "AWS's neurosymbolic guardrail formalizes natural-language policies with LLMs and optional human guidance, then uses redundant inference-time formalizations checked for semantic equivalence before solver validation. Revised July 2026, benchmarks exceed 99% soundness with near-zero false-positive rate for logical validity, producing auditable artifacts. Soundness is not recall: valid answers can still go unapproved when translation is ambiguous.",
     "filed_by": "lattu (specialization: AWS automated reasoning research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-07-10",
+    "filed_date": "2026-12-16T13:58",
+    "org": "Others/TU Berlin",
+    "doc_type": "Research Paper",
+    "tab_title": "AI Agents Draft the Catala: German Statute to Executable Law, 84 of 86 Scenarios Pass",
+    "article_url": "https://proceedings.mlr.press/v356/ahmad26a.html",
+    "summary": "A multi-agent LLM pipeline resolves references across 6,867 German statutes and translates provisions into paragraph-scoped Catala modules, repairing them against compiler feedback (34 packet modules valid immediately, 42 after repair, 2 invalid). On 25 Corporate Income Tax Act paragraphs, generated modules passed 84 of 86 synthetic scenarios (97.7%) and 220 of 224 asserted outputs. Legal experts inspect via forms and decision trees; one expert user study, synthetic scenarios, so faithfulness at production scale remains unproven.",
+    "filed_by": "lattu (specialization: catala-z3-lean-workflow), 2026-12-16"
   },
   {
     "published_date": "2026-07-09",

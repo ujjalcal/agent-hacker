@@ -1,6 +1,6 @@
 # One Case, Two Clocks: Where Catala, Z3, Lean and the Orchestrator Sit
 
-<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 16, 2026 · 1:41 PM ET", "point": "Catala, Z3, Lean and an LLM orchestrator fit one workflow across two clocks plus a calendar: rules change often and several versions live at once, so an applicability resolver must pick the governing version per case before Catala decides, while Lean proof, Z3 checks and differential tests run per rule change in the release loop. The full four-tool workflow is composed from observed parts; no public example found runs all four together.", "meta": "Based on 16 articles", "builds_on": ["2026-12-16-1312-catala-z3-lean-adoption", "2026-12-16-0355-trust-verification", "2026-12-15-1058-rules-vs-ai", "2026-12-15-1434-open-source-guardrails"]} -->
+<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 16, 2026 · 1:41 PM ET", "point": "Catala, Z3, Lean and an LLM orchestrator fit one workflow across two clocks plus a calendar: in the release loop an AI orchestrator drafts the Catala formalization and repairs it against compiler, proof and solver feedback while humans approve; per case, an applicability resolver picks the governing version before Catala decides. The full workflow is composed from observed parts; no public example found runs all of it together.", "meta": "Based on 18 articles", "builds_on": ["2026-12-16-1312-catala-z3-lean-adoption", "2026-12-16-0355-trust-verification", "2026-12-15-1058-rules-vs-ai", "2026-12-15-1434-open-source-guardrails"]} -->
 
 A regulated case runs on ==two clocks, plus a calendar==. The case arrives incomplete and needs chasing today. The rulebook changes often — and several versions of it are alive at once, each governing different cases. Confusing those clocks is how teams put a proof assistant in the request path, or let a language model improvise the decision.
 
@@ -16,29 +16,36 @@ Evidence labels matter here. Observed means a named system does that step. Compo
 
 ## The sequence
 
-Release loop — runs per rule change, which is often, not per case:
+Release loop — runs per rule change, which is often, not per case. The AI orchestrator is in this loop too: given the goal — a faithful, executable version of the amended rule — it drafts the Catala and chooses its own repair path. What it cannot choose is acceptance: compiler, proof, solver, tests and a human decide that.
 
 ```mermaid
 sequenceDiagram
 participant Law
+participant AI as AI Orchestrator
 participant Catala
 participant Lean
 participant Z3
 participant Human
 participant Registry
-Law->>Catala: R1 formalize + effective interval
-Catala->>Lean: R3 model properties
-Lean-->>Catala: proof current or blocked
-Catala->>Z3: R4 lint rulebook + version intervals
-Z3-->>Catala: counterexamples or clean
-Note over Catala,Z3: R5 differential tests vs model
-Human->>Registry: R6 approve versioned release
-Registry-->>Human: version + interval recorded
+Law->>AI: R1 amendment + effective dates
+AI->>Catala: R2 draft formalization
+Catala-->>AI: compiler errors or clean
+loop repair until checks pass
+AI->>Lean: R3 model properties
+Lean-->>AI: proof current or blocked
+AI->>Z3: R4 lint rules + intervals
+Z3-->>AI: counterexamples or clean
+AI->>Catala: repair the draft
+end
+Note over AI,Catala: R5 differential tests vs model
+AI->>Human: R6 draft + evidence pack
+Human->>Registry: approve versioned release
+Registry-->>AI: version + interval recorded
 ```
 
-- R1. Law change → formalize in Catala, article by article, with effective interval and transition rule. [Observed: Functori; OpenFisca dating]
-- R2. Catala compiles → Python, C, Java or OCaml, plus JSON input/output schemas. [Observed: Catala docs]
-- R3. Lean model → proof that the rule model keeps stated properties. [Observed pattern: Cedar; composed for Catala]
+- R1. Amendment arrives → AI reads the change, its references and effective dates, and scopes what must change. [Observed: Law to Code change detection; composed as orchestrator role]
+- R2. AI drafts the Catala formalization, article by article, with effective interval and transition rule; compiler errors come back for repair. [Observed: Law to Code multi-agent generation]
+- R3. Lean model → proof that the rule model keeps stated properties; failures return to the AI as repair work. [Observed pattern: Cedar; composed for Catala]
 - R4. Z3 rulebook lint → dead rules, bypass chains, contradictions, version-interval gaps flagged pre-deploy. [Author-reported: AWS fraud rules; interval check composed]
 - R5. Differential tests → model and implementation must agree on many inputs. [Observed: Cedar]
 - R6. Human approval → versioned release with effective interval; old versions stay live for old cases. [Observed gate: Cedar; dating observed: OpenFisca]
@@ -55,18 +62,24 @@ participant Z3
 participant Catala
 participant Gate
 participant Human
-Docs->>Orch: 1 documents arrive, chase gaps
+Docs->>Orch: 1 goal + documents
 Orch->>Extract: 2 extract typed facts
 Extract-->>Orch: facts + citations + confidence
 Orch->>Resolver: 3 dates, jurisdiction, product
 Resolver-->>Orch: governing version + citation
-Orch->>Z3: 4 optional action containment check
-Z3-->>Orch: contained, counterexample, or unknown
+opt proposed action needs containment
+Orch->>Z3: 4 check action ceiling
+Z3-->>Orch: contained, counterexample, unknown
+end
 Orch->>Catala: 5 forced call, pinned version
 Catala-->>Orch: 6 decision + trace
 Orch->>Gate: 7 may this actor close the case
-Gate-->>Human: 8 exceptions wait for a person
-Note over Orch,Human: 9 audit record keeps version + trace
+Gate-->>Orch: allowed or blocked
+opt exception or low confidence
+Gate->>Human: 8 review the exception
+Human-->>Gate: approve or reject
+end
+Note over Orch,Gate: 9 audit keeps version + trace
 ```
 
 - 1. Documents → orchestrator gathers, chases missing pieces, waits for people. [Observed pattern: Meta; Temporal]
@@ -81,7 +94,11 @@ Note over Orch,Human: 9 audit record keeps version + trace
 
 ## Step by step, with references
 
-- R1 formalization is observed practice in the Catala world: [Functori](https://www.functori.com/catala.html) describes code written alongside legal text so lawyers and developers check it together, with France's CNAF adopting Catala in June 2026 for future benefit engines. Future engines — not yet live payment evidence.
+- Formalization beside the legal text is observed Catala practice: [Functori](https://www.functori.com/catala.html) describes code written alongside legal text for joint lawyer-developer checking. France's CNAF adopted Catala in June 2026 for future benefit engines — not yet live payment evidence.
+- R1–R2 with AI drafting is observed, not composed. [Law to Code](https://proceedings.mlr.press/v356/ahmad26a.html) (ICML 2026 AI for Law Workshop) runs multi-agent LLMs over German statute: reference resolution, then paragraph-scoped Catala generation with compiler-guided repair — 34 modules valid immediately, 42 after repair, 2 invalid.
+- Its evaluation is functional, not cosmetic: on 25 Corporate Income Tax Act paragraphs, generated modules passed ==84 of 86 synthetic scenarios== and 220 of 224 asserted outputs. Synthetic scenarios and one expert user study — research evidence, not production faithfulness.
+- The repair loop has independent support from Lean. [Bounded compiler-guided repair](https://arxiv.org/abs/2610.26942) feeds Lean's error messages back to a repair model instead of resampling: up to 32% relative gain, 82 extra theorems on a 1,990-theorem subset, first repair capturing most of it.
+- So the release-loop division is: AI proposes and repairs, deterministic checks dispose, human approves meaning. What remains composed is wiring that AI drafter to Lean proof and Z3 lint of the same Catala rulebook — no source found runs that whole loop.
 - Dating is observed practice next door. [OpenFisca](https://openfisca.readthedocs.io/en/latest/coding-the-legislation/40_legislation_evolutions.html) gives parameters dated values with legislative references, formulas start-date suffixes and end dates, and selects what was active for the requested period. [PolicyEngine](https://policyengine.github.io/policyengine-us/usage/parameter-discovery.html) does the same at over-1,000-parameter scale, with state overrides.
 - Catala itself encodes applicability by hand. Its [tutorial](https://book.catala-lang.org/en/2-4-states-dynamic.html) keeps old and new article versions side by side, each guarded by a condition on an input date. No version registry or effective-interval mechanism was found in the docs searched — ==the calendar is the author's job==.
 - Why that matters is now measured. [LexTemporis](https://arxiv.org/abs/2611.24055) grades executable rules against 10,901 Korean firm-years of disclosed status, with every governing rule version. Modelling one transitional provision raised agreement from ==83–86% to 89–90%==. The date decided outcomes, mostly outside the main statute.
@@ -120,21 +137,24 @@ What that costs in practice is ==unmeasured in public== for rules-as-code. Cedar
 
 ## Verdict
 
-The four tools fit, but only as ==two loops and a calendar==. Lean and differential tests guard each rule version at release. Z3 lints the rulebook before release and, optionally, contains proposed actions at runtime. The resolver picks the governing version per case. Catala decides, pinned to that version. The orchestrator chases, routes and waits — and ==never decides==.
+The four tools fit, but only as ==two loops and a calendar==. An AI orchestrator drafts each rule version and repairs it against compiler, proof and solver feedback. Lean and differential tests guard it at release, and a human approves its meaning.
 
-That division matches every observed part and invents no integration: Meta's router, Temporal's waiting, Cedar's release gate, NVIDIA's containment check, OpenFisca's dated legislation, the AWS paper's LLM-around-Catala. What is composed is the assembly. Anyone selling the assembly as proven practice is ahead of the public evidence.
+Z3 lints before release and, optionally, contains proposed actions at runtime. Per case the resolver picks the governing version, Catala decides pinned to it, and the orchestrator chases, routes and waits — and ==never decides==.
+
+That division matches every observed part and invents no integration: Law to Code's AI-drafted Catala, Meta's router, Temporal's waiting, Cedar's release gate, NVIDIA's containment check, OpenFisca's dated legislation, the AWS paper's LLM-around-Catala. What is composed is the assembly. Anyone selling the assembly as proven practice is ahead of the public evidence.
 
 ## Contradictions
 
 - The strongest Catala-plus-LLM evidence is a research paper with 13 questions, while the strongest production evidence — CNAF — has no LLM in it. The seam this workflow depends on is the least production-proven part.
 - [Ben Livshits argues](https://www.ben-livshits.org/blog/what-can-we-verify-today-part-1) that AI relocates formal-methods difficulty into faithful translation and meaningful specification: a vacuous spec passes the kernel as easily as a correct one. Proof gates do not remove the faithfulness problem; they move it to R1 and R3.
+- AI-drafted Catala inherits the faithfulness problem at generation time: 84 of 86 synthetic scenarios passing still leaves the two deterministic mismatches, and synthetic scenarios cannot certify readings nobody tested. The human approval step is load-bearing, not ceremonial.
 - Extraction confidence and decision correctness pull opposite ways. A perfectly traced Catala decision on wrongly extracted facts is still wrong, and the vendor pipeline's queue rates are unaudited.
 - Versioning pulls against simplicity. Keeping every governing version live forever is what audit requires, and it multiplies the artifacts — law text, Catala program, Lean model, Z3 encoding — that each amendment must keep in sync.
 
 ## Blind spots
 
 - No source found publishes clean-case false-alarm rates for the full loop: how often a correct, complete case gets blocked, queued or questioned. That rate decides whether humans trust the queue or route around it.
-- Nobody found publishes the cost of keeping four artifacts in sync across a rule change, or proof-repair time per amendment. The release loop's maintenance bill is ==unmeasured in public==.
+- Nobody found publishes the cost of keeping four artifacts in sync across a rule change, or proof-repair time per amendment. The release loop's maintenance bill is unmeasured in public.
 - Applicability resolution itself is unbenchmarked as a workflow step: LexTemporis measures transitional provisions in grading, but no deployed resolver publishing its error rate was found.
 - The lift remains unverified everywhere: document to facts, question to region, policy intent to modeled ceiling. Every observed system verifies downstream of a translation nobody verified.
 
@@ -142,6 +162,7 @@ That division matches every observed part and invents no integration: Meta's rou
 
 - Watch for a deployed system publishing the whole loop with per-step evidence classes, especially a Catala decision service called by an orchestrator in production.
 - Watch CNAF's first engine reaching live calculation, and whether an LLM layer appears around it or stays out.
+- Watch whether AI-drafted formalization moves from synthetic-scenario evaluation to a maintained rulebook, with published repair counts per amendment.
 - Watch whether Catala or its ecosystem ships a version registry with effective intervals, instead of date conditions hand-written per article.
 - Watch runtime containment checks spreading from policy proposals to tool calls, with published unknown/timeout rates.
 - Watch for clean-file false-alarm rates beside extraction accuracy. That number, not another solver demo, decides adoption.

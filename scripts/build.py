@@ -79,7 +79,8 @@ ALLOWED_CLASSES = {"synth-meta", "synth-list", "intro-list", "notes-list",
                    "verdict-list", "synth-h", "synth-p", "seq-diagram",
                    "seq-actor", "seq-life", "seq-msg", "seq-reply",
                    "seq-label", "seq-actor-label", "seq-note",
-                   "seq-note-label", "seq-arrow"}
+                   "seq-note-label", "seq-arrow", "seq-frame",
+                   "seq-frame-label"}
 # Attributes the build-time Mermaid renderer may emit. Values are
 # regex-validated; author HTML never passes through raw (synthesis
 # markdown has no raw-HTML path), so this only admits generated SVG.
@@ -226,87 +227,185 @@ def inline_md(text):
 # --- Mermaid sequenceDiagram subset -> inline SVG at build time ---
 # Maintainer-requested 2026-12-16. No JS, no CDN (CSP script-src
 # 'unsafe-inline' only): synthesis markdown carries ```mermaid source,
-# build.py renders participants, ->> / -->> messages and Note lines
-# to generated SVG. Anything outside the subset is a build error.
-def render_mermaid(lines, source_name="synthesis"):
+# build.py renders declared participants, ->> calls, -->> replies,
+# Note lines and opt/alt/loop frames to generated SVG. Anything
+# outside the subset is a build error. Actor ids are [A-Za-z]\w* —
+# hyphens are NOT allowed in ids: with [\w-]* the reply arrow in
+# "Extract-->>Orch" was eaten into a phantom participant "Extract-"
+# (maintainer screenshot 2026-12-16). Messages and notes may only
+# reference participants declared above them, so a typo is a build
+# error, never a new lifeline.
+_ACTOR = r"[A-Za-z][A-Za-z0-9_]*"
+
+def parse_mermaid(lines, source_name="synthesis"):
     participants, order, events = {}, [], []
-    def actor(aid, label=None):
-        if aid not in participants:
-            participants[aid] = label or aid
-            order.append(aid)
-        elif label:
-            participants[aid] = label
     body = [ln.strip() for ln in lines if ln.strip()
             and not ln.strip().startswith("%%")]
     if not body or body[0] != "sequenceDiagram":
         raise ValueError(f"{source_name}: mermaid fence must start "
                          "with sequenceDiagram")
+    depth = 0
     for ln in body[1:]:
-        m = re.match(r"participant\s+([A-Za-z][\w-]*)(?:\s+as\s+(.+))?$", ln)
+        m = re.match(rf"participant\s+({_ACTOR})(?:\s+as\s+(.+))?$", ln)
         if m:
-            actor(m.group(1), m.group(2)); continue
-        m = re.match(r"Note\s+(?:over|left of|right of)\s+"
-                     r"([A-Za-z][\w-]*)(?:\s*,\s*([A-Za-z][\w-]*))?\s*:\s*(.+)$", ln)
+            if m.group(1) in participants:
+                raise ValueError(f"{source_name}: duplicate participant "
+                                 f"{m.group(1)!r}")
+            participants[m.group(1)] = m.group(2) or m.group(1)
+            order.append(m.group(1)); continue
+        m = re.match(r"(opt|alt|loop)\s+(.+)$", ln)
         if m:
-            actor(m.group(1))
-            if m.group(2): actor(m.group(2))
-            events.append(("note", m.group(1), m.group(2), m.group(3))); continue
-        m = re.match(r"([A-Za-z][\w-]*)\s*(-->>|->>)\s*"
-                     r"([A-Za-z][\w-]*)\s*:\s*(.+)$", ln)
+            depth += 1
+            events.append(("frame", m.group(1), m.group(2))); continue
+        m = re.match(r"else\s+(.+)$", ln)
         if m:
-            actor(m.group(1)); actor(m.group(3))
+            if depth == 0:
+                raise ValueError(f"{source_name}: else outside frame")
+            events.append(("else", m.group(1))); continue
+        if ln == "end":
+            if depth == 0:
+                raise ValueError(f"{source_name}: end without frame")
+            depth -= 1
+            events.append(("end",)); continue
+        m = re.match(rf"Note\s+(?:over|left of|right of)\s+"
+                     rf"({_ACTOR})(?:\s*,\s*({_ACTOR}))?\s*:\s*(.+)$", ln)
+        if m:
+            for aid in (m.group(1), m.group(2)):
+                if aid and aid not in participants:
+                    raise ValueError(f"{source_name}: note references "
+                                     f"undeclared participant {aid!r}")
+            events.append(("note", m.group(1), m.group(2), m.group(3)))
+            continue
+        m = re.match(rf"({_ACTOR})\s*(-->>|->>)\s*"
+                     rf"({_ACTOR})\s*:\s*(.+)$", ln)
+        if m:
+            for aid in (m.group(1), m.group(3)):
+                if aid not in participants:
+                    raise ValueError(f"{source_name}: message references "
+                                     f"undeclared participant {aid!r} "
+                                     f"in {ln!r}")
             events.append(("msg", m.group(1), m.group(3), m.group(4),
                            m.group(2) == "-->>")); continue
         raise ValueError(f"{source_name}: unsupported mermaid line {ln!r}")
-    if len(order) < 2 or not events:
+    if depth != 0:
+        raise ValueError(f"{source_name}: unclosed opt/alt/loop frame")
+    if len(order) < 2 or not any(e[0] == "msg" for e in events):
         raise ValueError(f"{source_name}: mermaid needs >=2 participants "
                          "and >=1 message")
-    col_w, top, row_h = 132, 46, 34
-    width = col_w * len(order)
-    height = top + row_h * len(events) + 18
-    x = {aid: col_w * i + col_w // 2 for i, aid in enumerate(order)}
-    uid = "seq" + __import__("hashlib").md5("\n".join(body).encode()).hexdigest()[:8]
+    return participants, order, events
+
+
+def render_mermaid(lines, source_name="synthesis"):
+    participants, order, events = parse_mermaid(lines, source_name)
+    body = [ln.strip() for ln in lines if ln.strip()]
+    # Column width fits the widest actor label; capped so 8 actors
+    # stay near card width. Labels in messages are short by rule.
+    longest = max(len(participants[a]) for a in order)
+    col_w = max(96, min(124, longest * 8 + 28))
+    top = 52
+    heights = {"msg": 38, "note": 36, "frame": 30, "else": 26, "end": 16}
+    width = col_w * len(order) + 16
+    height = top + sum(heights[e[0]] for e in events) + 14
+    x = {aid: 8 + col_w * i + col_w // 2 for i, aid in enumerate(order)}
+    uid = "seq" + __import__("hashlib").md5(
+        "\n".join(body).encode()).hexdigest()[:8]
     out = [f'<div class="seq-diagram"><svg viewBox="0 0 {width} {height}" '
            f'role="img" aria-label="Sequence diagram">'
            f'<defs><marker id="{uid}" markerWidth="8" markerHeight="8" '
            f'refX="7" refY="3" orient="auto">'
            f'<path class="seq-arrow" d="M0,0 L8,3 L0,6 z"></path>'
            f'</marker></defs>']
+    # frames first (behind lifelines/messages), matched by stack
+    ys, y = [], top
+    for ev in events:
+        ys.append(y); y += heights[ev[0]]
+    # frame spans cover only the actors active inside the frame
+    spans, stack = {}, []
+    for i, ev in enumerate(events):
+        if ev[0] == "frame":
+            stack.append([i, set()])
+        elif ev[0] == "msg" and stack:
+            for fr in stack:
+                fr[1].update((ev[1], ev[2]))
+        elif ev[0] == "note" and stack:
+            for fr in stack:
+                fr[1].add(ev[1])
+                if ev[2]: fr[1].add(ev[2])
+        elif ev[0] == "end" and stack:
+            fi, actors = stack.pop()
+            xs = [x[a] for a in actors] or [width // 2]
+            spans[fi] = (max(6, min(xs) - 52), min(width - 6, max(xs) + 52))
+    stack = []
+    for i, ev in enumerate(events):
+        if ev[0] == "frame":
+            stack.append((i, ev))
+        elif ev[0] == "else" and stack:
+            fi, fev = stack[-1]
+            lo, hi = spans.get(fi, (14, width - 14))
+            out.append(f'<line class="seq-frame" x1="{lo}" '
+                       f'y1="{ys[i] + 4}" x2="{hi}" '
+                       f'y2="{ys[i] + 4}"></line>'
+                       f'<text class="seq-frame-label" x="{lo + 8}" '
+                       f'y="{ys[i] + 18}">[{html.escape(ev[1], quote=False)}]'
+                       f'</text>')
+        elif ev[0] == "end" and stack:
+            fi, fev = stack.pop()
+            fy = ys[fi] + 2
+            fh = ys[i] + heights["end"] - fy - 2
+            lo, hi = spans.get(fi, (6, width - 6))
+            lo += 7 * len(stack); hi -= 7 * len(stack)
+            out.append(f'<rect class="seq-frame" x="{lo}" y="{fy}" '
+                       f'width="{hi - lo}" height="{fh}" '
+                       f'rx="6"></rect>'
+                       f'<text class="seq-frame-label" x="{lo + 8}" '
+                       f'y="{fy + 16}">{fev[1]} '
+                       f'[{html.escape(fev[2], quote=False)}]</text>')
     for aid in order:
         label = html.escape(participants[aid], quote=False)
-        out.append(f'<rect class="seq-actor" x="{x[aid]-58}" y="6" '
-                   f'width="116" height="26" rx="6"></rect>'
-                   f'<text class="seq-actor-label" x="{x[aid]}" y="23" '
+        bw = min(col_w - 10, max(64, len(participants[aid]) * 8 + 20))
+        out.append(f'<rect class="seq-actor" x="{x[aid] - bw // 2}" y="8" '
+                   f'width="{bw}" height="28" rx="6"></rect>'
+                   f'<text class="seq-actor-label" x="{x[aid]}" y="26" '
                    f'text-anchor="middle">{label}</text>'
-                   f'<line class="seq-life" x1="{x[aid]}" y1="32" '
-                   f'x2="{x[aid]}" y2="{height-8}"></line>')
+                   f'<line class="seq-life" x1="{x[aid]}" y1="36" '
+                   f'x2="{x[aid]}" y2="{height - 8}"></line>')
     for i, ev in enumerate(events):
-        y = top + row_h * i + 16
+        y = ys[i] + 24
         if ev[0] == "note":
             _, a, b, text = ev
             x1, x2 = x[a], x[b] if b else x[a]
             lo, hi = min(x1, x2), max(x1, x2)
-            if lo == hi: lo, hi = lo - 58, hi + 58
-            out.append(f'<rect class="seq-note" x="{lo}" y="{y-13}" '
-                       f'width="{hi-lo}" height="24" rx="4"></rect>'
-                       f'<text class="seq-note-label" x="{(lo+hi)//2}" '
-                       f'y="{y+3}" text-anchor="middle">'
+            if lo == hi: lo, hi = lo - 62, hi + 62
+            else: lo, hi = lo - 30, hi + 30
+            lo, hi = max(10, lo), min(width - 10, hi)
+            out.append(f'<rect class="seq-note" x="{lo}" y="{y - 15}" '
+                       f'width="{hi - lo}" height="26" rx="4"></rect>'
+                       f'<text class="seq-note-label" x="{(lo + hi) // 2}" '
+                       f'y="{y + 2}" text-anchor="middle">'
                        f'{html.escape(text, quote=False)}</text>')
-        else:
+        elif ev[0] == "msg":
             _, a, b, text, reply = ev
             cls = "seq-reply" if reply else "seq-msg"
             if a == b:
-                out.append(f'<path class="{cls}" d="M{x[a]},{y-8} '
-                           f'h34 v14 h-30" marker-end="url(#{uid})"></path>'
-                           f'<text class="seq-label" x="{x[a]+40}" y="{y+3}">'
+                out.append(f'<path class="{cls}" d="M{x[a]},{y - 10} '
+                           f'h36 v16 h-32" marker-end="url(#{uid})"></path>'
+                           f'<text class="seq-label" x="{x[a] + 42}" '
+                           f'y="{y + 2}">'
                            f'{html.escape(text, quote=False)}</text>')
             else:
+                # label sits above the arrow, nudged toward the sender
+                # so long replies do not centre over other lifelines
+                lx = (2 * x[a] + x[b]) // 3 if abs(x[b] - x[a]) > col_w \
+                    else (x[a] + x[b]) // 2
+                anchor = "middle"
+                if lx < 90: anchor, lx = "start", max(12, lx - 70)
+                if lx > width - 90:
+                    anchor, lx = "end", min(width - 12, lx + 70)
                 out.append(f'<line class="{cls}" x1="{x[a]}" y1="{y}" '
                            f'x2="{x[b]}" y2="{y}" '
                            f'marker-end="url(#{uid})"></line>'
-                           f'<text class="seq-label" '
-                           f'x="{(x[a]+x[b])//2}" y="{y-5}" '
-                           f'text-anchor="middle">'
+                           f'<text class="seq-label" x="{lx}" y="{y - 6}" '
+                           f'text-anchor="{anchor}">'
                            f'{html.escape(text, quote=False)}</text>')
     out.append("</svg></div>")
     return "".join(out)

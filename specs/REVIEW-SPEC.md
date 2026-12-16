@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v21** |
+| Spec version | **v22** |
 | Date | 2026-12-16 |
-| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v22 | 2026-12-16 | `5540653` | The maintainer's phone screenshot (06:05 Update, dark mode) confirms #56 on a real device (still open). It also shows run notes in the reader-facing meta line: "Based on 4 articles · Healthcare rotated". New #57. |
 | v21 | 2026-12-16 | `4694f94` | Maintainer: too much space at the top, desktop and mobile. Measured: the first line of a synthesis starts at 562 of 900 px on desktop (62% of the first screen) and 536 of 664 px on an iPhone 13 (81%). New #56, a maintainer request, so the styling freeze (#53) doesn't apply. |
 | v20 | 2026-12-16 | `5c511cd` | #54 Done (`5f586b0`): the Updates chip pages through all 10 (7 Updates, then 3 legacy Dailies) newest first, no page errors (Playwright at 1440 px); the maintainer's laptop shows it live. #55 still Open. |
 | v19 | 2026-12-16 | `f1fc618` | Reviewed the Dec 16 formatting changes (`7af08d7`, `00e325a`, `f20f918`, highlight commits) at the maintainer's request. The new format works: plain opening, short builds-on bullets, paragraphs for story. But the walls moved into paragraphs (ReFlex: 7 paragraphs over 80 words, up to 105), the paragraph rule has no number, and nothing enforces either limit: the first piece after the rules (06:05 Update) has bullets of 62 and 64 words. New #55. |
@@ -116,9 +117,31 @@
 | 54 | Synthesis chips: add Updates (the 5-hour scheduled runs) | Agent | v18 findings | Done (`5f586b0`) |
 | 55 | Length limits for new syntheses: paragraphs ≤ 70 words, bullets ≤ 45; `check.py` enforces | Agent | v19 findings | Open |
 | 56 | Less space above the synthesis: first line within 340 px on desktop, 300 px on a phone | Agent | v21 findings | Open |
+| 57 | Meta line shows run notes to readers ("Healthcare rotated", "Run Industry Synthesis"); remove and guard | Agent | v22 findings | Open |
 
 ---
 
+
+## v22 findings
+
+**#57. Run notes in the reader-facing meta line.** The meta line's `meta` text renders under the title. In the 6 Updates it carries the agent's own working notes about the industry rotation, which mean nothing to a reader and break the hard rule against internal ops on the site:
+
+| File | `meta` today |
+|---|---|
+| `SYNTHESIS-2026-12-15-0005.md` | Run Industry Synthesis · Dec 15, 2026 · 12:05 AM ET · Healthcare rotated, folded in. |
+| `SYNTHESIS-2026-12-15-0556.md` | Run Industry Synthesis · Dec 15, 2026 · 5:56 AM ET · Legal rotated, folded in. |
+| `SYNTHESIS-2026-12-15-1005.md` | Run Industry Synthesis · Dec 15, 2026 · 10:05 AM ET · Retail/commerce rotated, folded in. |
+| `SYNTHESIS-2026-12-15-2005.md` | Based on 7 articles · Manufacturing rotated, folded in |
+| `SYNTHESIS-2026-12-16-0105.md` | Based on 7 articles · Energy rotated, thin — no fresh signal filed |
+| `SYNTHESIS-2026-12-16-0605.md` | Based on 4 articles · Healthcare rotated |
+
+Fix:
+- Set each to `Based on N articles` (count the linked articles; the first three need it worked out). This edits the meta line only; bodies stay as published.
+- In `references/synthesis.md` (meta line section): `meta` is for readers, only "Based on N articles" plus an optional plain topic phrase, never run notes (rotation, angle, lane, thin, folded in, run).
+- `check.py`: error when `meta` matches `rotated|folded in|\bthin\b|\brun\b|angle|lane` (case-insensitive).
+- If the industry rotation is worth showing, the body can say it in a reader's words ("This run looked closely at healthcare").
+
+---
 
 ## v21 findings
 

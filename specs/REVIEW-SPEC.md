@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v15** |
-| Date | 2026-12-15 |
-| Reviewed baseline | `main` at `339dd10`: 556 rows, 74 syntheses. Earlier: v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Spec version | **v16** |
+| Date | 2026-12-16 |
+| Reviewed baseline | `main` at `339dd10`: 556 rows, 74 syntheses. Earlier: v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -26,13 +26,15 @@
    - `Parked`: the maintainer deferred it;
    - `Dropped`: the maintainer decided against it.
 5. **The maintainer's decisions override this spec.** The reviewer records each one in the next version rather than arguing it again.
-6. **Only the reviewer marks items `Done`,** after checking them on `main`. An implementer's report is not verification.
-7. **`specs/` is not site content.** It is never in the publish allowlist and `build.py` ignores it. The fresh history in Step 6 keeps it like any other file.
+6. **The reviewer reviews; it does not design.** New features come only from the maintainer's requests. A review finding is a bug, a broken rule or drift from the purpose: an industry-wide news page on agentic advances, kept simple.
+7. **Only the reviewer marks items `Done`,** after checking them on `main`. An implementer's report is not verification.
+8. **`specs/` is not site content.** It is never in the publish allowlist and `build.py` ignores it. The fresh history in Step 6 keeps it like any other file.
 
 ## Version log
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v16 | 2026-12-16 | `2151e7a` | Drift check with the maintainer. The site was drifting from "an industry-wide news page, don't complicate it": 16 of 23 syntheses since Dec 15 on one topic (rules, proof, checkers, guardrails), 17 of 23 steered Deep dives with no repeat test, skill text up from 408 to 573 lines in a day, 7 of 71 commits on styling, and the reviewer proposing features. Decision: v15 cut to its bug fix plus one plain-text Weekly step (#49–#51 Dropped); Deep dives get a repeat test (#52); styling frozen (#53); the reviewer reviews and proposes features only when asked. |
 | v15 | 2026-12-16 | `339dd10` | Dreaming pass over all 74 syntheses at the maintainer's request. The thread's memory is 48 hours: all 40 `builds_on` links reach at most 2 days back; the 41 catch-up Weeklies (added Dec 14, covering articles from Jan 29 to Dec 10) and the Dec 11 Mortgage piece are unlinked. 15 verified connections plus 1 corroboration to add. `main` has a checker error: `catalog.csv` stale since `b88b9e6`. New #47–#51. |
 | v14 | 2026-12-15 | `3b27c57` | Reviewed `3b27c57`. #45 Done: the Dec 15 thread reads both ways (10:13 → 10:32, 10:48, 10:58; 10:37 → 10:48, 10:58; 10:48 → 10:58), and the 10:48 mislabelled link is fixed by a dated Corrected note, the first real use of stage 5. #46 Done: on an open page an unknown id now falls back to the latest synthesis and the URL follows (browser-tested). Checker 0/0; build reproducible; `.claude/skills` mode 120000. Open agent items: #32 (minor) only. |
 | v13 | 2026-12-15 | `d56a064` | Reviewed `d56a064`. #41–#44 Done: permalinks, six-stage skill with `readback.md`, `## Since published`, `builds_on`, wording rule, stopgap See also folded in. Tested in a browser and with negative checker tests. New minor #45 (backfill the Dec 15 thread and correct the 10:48 mislabelled link through Since published) and nit #46. |
@@ -100,15 +102,38 @@
 | 45 | Backfill the Dec 15 thread; correct the 10:48 mislabelled link via Since published | Agent | v13 findings | Done (`3b27c57`) |
 | 46 | Unknown `#s/` id on an open page keeps the current synthesis | Agent | v13 findings | Done (`3b27c57`) |
 | 47 | `catalog.csv` stale on `main` (checker error since `b88b9e6`) | Agent | v15 findings | Open |
-| 48 | Add the 15 Earlier/Later links and 1 corroboration found by the dreaming pass | Agent | v15 findings | Open |
-| 49 | `scripts/related.py` dot finder; backfill `point` on 44 legacy syntheses | Agent | v15 findings | Open |
-| 50 | Checker: `Earlier:` / `Later:` verbs, paired | Agent | v15 findings | Open |
-| 51 | Read-back over the whole archive; Friday Weekly runs the dreaming pass | Agent | v15 findings | Open |
+| 48 | Friday Weekly reads the whole archive and links what connects, in plain text (replaces the v15 machinery) | Agent | v16 findings | Open |
+| 49 | `scripts/related.py` dot finder; backfill `point` on 44 legacy syntheses | Agent | v15 findings | Dropped (v16) |
+| 50 | Checker: `Earlier:` / `Later:` verbs, paired | Agent | v15 findings | Dropped (v16) |
+| 51 | Read-back over the whole archive; Friday Weekly runs the dreaming pass | Agent | v15 findings | Dropped (v16) |
+| 52 | Deep dives get a repeat test: same topic within 24 hours joins the earlier piece | Agent | v16 findings | Open |
+| 53 | Styling frozen: no look changes unless something is broken | Agent | v16 findings | Open |
 
 ---
 
 
-## v15 findings: a dreaming pass over the whole archive
+## v16 findings: drift check, and v15 cut down
+
+The maintainer asked whether the work is drifting from the original approach: "an experiment of how a news page can be built, focused on agentic advancements, industry-wide. Do not complicate it." It is drifting:
+- **Topic.** 16 of 23 syntheses since Dec 15 are about rules, proof, checkers or guardrails. 17 of 23 are steered Deep dives, which skip the "is this new?" test. Three opinion pieces on the same topic went out at 17:04, 17:12 and 17:22. The rows filed stay varied; the front page doesn't.
+- **Machinery.** Skill text grew from 408 to 573 lines in a day. v15 would have added two note types, a script, a 44-file backfill and a "dreaming pass".
+- **Styling.** 7 of 71 commits since Dec 15 retuned highlights and palette.
+
+**#47 stays (bug).** Rebuild so `catalog.csv` matches the catalog.
+
+**#48 (replaces v15 #48–#51). The Friday Weekly connects the dots in plain text.** Add one rule to the Weekly section of `references/synthesis.md`: before writing, search the whole `syntheses/` folder, not only the week, for earlier pieces on the week's themes (shared article links, same subject). Where one connects, link it in the Weekly's text with `#s/<id>`, and say in `## What held up` what the week confirmed or contradicted. Nothing else: no new note types, no new script, no backfill. The table under v15 #48 below is input for the Dec 18 Weekly; use the connections that hold after re-reading both pieces.
+
+**#49, #50, #51 Dropped.** `related.py`, the `point` backfill, the `Earlier:`/`Later:` verbs and the dreaming pass are not needed.
+
+**#52. Repeat test for Deep dives.** Add to "Deep dives always publish" in `references/synthesis.md`: if a synthesis on the same topic was published in the last 24 hours, the new material joins it as dated `## Since published` bullets (`Confirmed by`, `Contradicted by`, `Corrected:`), and no new synthesis is written, unless its `point` differs from that piece's (the same test as Updates, rule 2). A steered request still files its rows and still gets a reply naming what was added. Example: 17:04, 17:12 and 17:22 on Dec 15 would have been one piece plus bullets.
+
+**#53. Styling freeze.** `DECISIONS.md` row: no changes to colors, highlights, fonts or layout unless something is broken or the maintainer asks. Existing open layout bug #32 is "broken" and stays.
+
+Order: #47, #52, #48, #53, then #32.
+
+---
+
+## v15 findings: a dreaming pass over the whole archive (superseded in part by v16)
 
 Reviewed `339dd10` (24 commits since v14: 556 rows, 74 syntheses). The maintainer asked for a "dreaming" pass: read everything at once and connect the dots the cycles missed.
 

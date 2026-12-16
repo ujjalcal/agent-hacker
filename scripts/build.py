@@ -41,7 +41,7 @@ EMBED_MAX = 60
 EMBED_DAYS = 30
 ARCHIVE_FILE = "syntheses-archive.json"
 DOC_TYPES = ("Research", "Research Paper", "Engineering", "Marketing",
-             "GitHub", "Opinion", "Books")
+             "GitHub", "Opinion", "Books", "Competitions", "Conferences")
 ET = ZoneInfo("America/New_York")
 
 
@@ -578,6 +578,7 @@ def build_index(rows):
     for t in DOC_TYPES:
         if f'data-v="{t}"' not in text:
             raise ValueError(f"index.html missing filter chip for {t}")
+        counts.setdefault(t, 0)
     counts["all"] = len(rows)
     for v, n in counts.items():
         text = re.sub(r'(data-v="' + re.escape(v) + r'"[^>]*>[^<]*<span class="n">)\d+',

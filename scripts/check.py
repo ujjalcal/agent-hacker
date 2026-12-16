@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 FIELDS = ["published_date", "filed_date", "org", "doc_type", "tab_title",
           "article_url", "summary", "filed_by"]
 TYPES = {"Engineering", "Research", "Research Paper", "Marketing", "GitHub",
-         "Opinion", "Books"}
+         "Opinion", "Books", "Competitions", "Conferences"}
 FILED_BY = re.compile(r"^[a-z0-9][a-z0-9-]* \(specialization: [^)]+\), \d{4}-\d{2}-\d{2}$")
 UUID = re.compile(r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b")
 errors = []
@@ -239,7 +239,7 @@ def main():
     for t in sorted(TYPES):
         if f'data-v="{t}"' not in text:
             err(f"index.html missing filter chip for doc_type {t}")
-    for cls in ("tag opinion", "tag book"):
+    for cls in ("tag opinion", "tag book", "tag comp", "tag conf"):
         if cls not in text:
             err(f"index.html missing card tag class {cls!r}")
     if "filed_by" in text or "doc_id" in text:

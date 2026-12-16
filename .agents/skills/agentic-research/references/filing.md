@@ -32,15 +32,36 @@ URL, rejects duplicates, validates, stamps, and inserts in order.
   how-to churn, self-published/AI-assisted slop, launch-only book
   announcements. Org is `Others/<author or publisher>`. Slow lane: sweep
   monthly, not every run; an established older book may be seeded.
+- **Competitions** — a contest, challenge or prize that tests agents or
+  AI systems, with a named organizer, rules and a deadline or results
+  date (ARC Prize, Kaggle agent competitions, DARPA challenges,
+  benchmark leaderboards run as a contest). Link the official
+  competition page, or its official results report once results are
+  out. `published_date` is the announcement date (or the results date
+  for a results row). Skip sponsored hackathons that only promote a
+  product (Marketing). Org is the real organizer when tracked,
+  otherwise `Others/<organizer>`. Slow lane: max ~2/run.
+- **Conferences** — an event about agents or AI research and
+  engineering: a conference, a workshop, or its call for papers (a
+  NeurIPS or ICML agents workshop, AI Engineer events). Link the
+  official event page. `published_date` is the date the page or call
+  was announced; the summary states the event dates, place and who it
+  is for. A vendor's own product event (keynotes, launches) is
+  Marketing. A single talk or paper from a conference keeps its own
+  type (Opinion, Research, Research Paper); the Conferences row is the
+  event itself. Org is the real organizer when tracked, otherwise
+  `Others/<organizer>`. Slow lane: max ~2/run.
 
 ## Strict signal test
 
 Does it teach a reusable mechanism, measurement, failure mode, or
 architecture? If the main news is "shipped/launched/available/version
 X/customer uses it" → Marketing. When in doubt, Marketing. Skip
-secondary coverage and Others marketing-only. Opinion/Books are the
-slow-lane exception: they file on a named mind's argued thesis, and the
-hard gates replace the mechanism test without waiving quality. A book
+secondary coverage and Others marketing-only. Opinion/Books/
+Competitions/Conferences are the slow-lane exception: they file on a
+named mind's argued thesis, a real contest, or a real event, and their
+hard gates replace the mechanism test without waiving quality or the
+signal bar for relevance to agents. A book
 excerpt published as an essay may be an Opinion row and the book a Books
 row; dedup by URL keeps both.
 
@@ -72,8 +93,9 @@ Derive the source list from the catalog; do not hardcode domains.
 - P2 lab research blogs + paper venues (arXiv/OpenReview/proceedings).
 - P3 announcements/product pages → Marketing only.
 - Opinion/Books primary sources only: the author's essay venue/op-ed/
-  journal; publisher/author book page. Reviews, retailer listings and
-  aggregator roundups are discovery only.
+  journal; publisher/author book page. Competitions/Conferences:
+  official competition/event page or official results report only.
+  Reviews, retailer listings and aggregator roundups are discovery only.
 - Aggregators (Hacker News etc.) are discovery only; file the primary
   source, never the aggregator thread.
 

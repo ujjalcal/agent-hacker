@@ -1,7 +1,8 @@
 # Angles
 
 Read during a scheduled run's research. Every run researches through
-seven angles (Opinion/Books and neuro-symbolic are slow). The run's
+seven angles (Opinion/Books/Competitions/Conferences and
+neuro-symbolic are slow). The run's
 report to the maintainer names the angle that carried the window; the
 synthesis mentions an industry only in plain reader words, and only
 when it matters — never as a run note in the meta line (spec #57/#60).
@@ -12,10 +13,13 @@ when it matters — never as a run note in the meta line (spec #57/#60).
   can reuse.
 - **Research** — findings, evals, papers; what is now known that was not.
 - **GitHub** — trending repos and code where the work shows up first.
-- **Opinion/Books** — what named scholars/practitioners argue, and the
-  books that carry a thesis. Checked, usually thin, never padded:
-  Opinion max ~2/run only when material; Books swept monthly or when
-  none filed in 30 days, not hunted every run.
+- **Opinion/Books/Competitions/Conferences** — what named
+  scholars/practitioners argue, the books that carry a thesis, contests
+  that test agents, and events where the field gathers. Checked,
+  usually thin, never padded: Opinion, Competitions and Conferences
+  max ~2 each/run only when material; Books swept monthly or when none
+  filed in 30 days, not hunted every run. Definitions and gates in
+  `filing.md`.
 - **Neuro-symbolic** — where the neural model and the symbolic layer
   (rules, decision tables, solvers, planners, proof checkers) meet:
   who proposes, who decides, who checks, and what is measured when

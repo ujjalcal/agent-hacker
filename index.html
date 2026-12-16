@@ -49,6 +49,10 @@
   --opinion-ink:#8a4b12;
   --book-bg:#e2efd9;
   --book-ink:#2f5d23;
+  --comp-bg:#fde2e4;
+  --comp-ink:#8a2432;
+  --conf-bg:#dff3f0;
+  --conf-ink:#14594f;
   --shadow:0 1px 2px rgba(18,35,58,.05),0 8px 28px rgba(18,35,58,.06);
   color-scheme:light;
 }
@@ -84,6 +88,10 @@
   --opinion-ink:#f0bd84;
   --book-bg:#16283d;
   --book-ink:#9cc8f5;
+  --comp-bg:#382027;
+  --comp-ink:#f3b8c2;
+  --conf-bg:#17332f;
+  --conf-ink:#9fd8cb;
   --shadow:none;
   color-scheme:dark;
 }
@@ -117,6 +125,10 @@
     --opinion-ink:#f0bd84;
     --book-bg:#16283d;
     --book-ink:#9cc8f5;
+    --comp-bg:#382027;
+    --comp-ink:#f3b8c2;
+    --conf-bg:#17332f;
+    --conf-ink:#9fd8cb;
     color-scheme:dark;
   }
 }
@@ -227,6 +239,7 @@ a{color:inherit}
 .tag.mkt{background:var(--mkt-bg);color:var(--mkt-ink)}
 .tag.paper{background:var(--paper-tag-bg);color:var(--paper-tag-ink)}
 .tag.opinion{background:var(--opinion-bg);color:var(--opinion-ink)} .tag.book{background:var(--book-bg);color:var(--book-ink)}
+.tag.comp{background:var(--comp-bg);color:var(--comp-ink)} .tag.conf{background:var(--conf-bg);color:var(--conf-ink)}
 .cardtitle{font-family:"Archivo",sans-serif;font-size:1.14rem;font-weight:700;line-height:1.35;letter-spacing:-.01em;color:var(--navy-deep);margin:9px 0 0}
 .cardtitle a{text-decoration:none;color:inherit}
 .cardtitle a:hover{text-decoration:underline;text-decoration-color:var(--green);text-decoration-thickness:2px;text-underline-offset:3px}
@@ -496,6 +509,8 @@ a{color:inherit}
       <button class="chip" type="button" data-kind="type" data-v="GitHub" aria-pressed="false">GitHub <span class="n">36</span></button>
       <button class="chip" type="button" data-kind="type" data-v="Opinion" aria-pressed="false">Opinion <span class="n">13</span></button>
       <button class="chip" type="button" data-kind="type" data-v="Books" aria-pressed="false">Books <span class="n">2</span></button>
+      <button class="chip" type="button" data-kind="type" data-v="Competitions" aria-pressed="false">Competitions <span class="n">0</span></button>
+      <button class="chip" type="button" data-kind="type" data-v="Conferences" aria-pressed="false">Conferences <span class="n">0</span></button>
     </div>
     <div class="selectbars"><div class="companybar sortbar"><label for="sortfilter">Sort</label><select id="sortfilter" aria-label="Sort articles"><option value="published">Published date</option><option value="added">Recently added</option></select></div><div class="companybar datebar"><label for="datefilter">Date</label><select id="datefilter" aria-label="Filter by date"></select></div>
     <div class="companybar"><label for="company">Company</label><select id="company" aria-label="Filter by company"></select></div></div>
@@ -646,7 +661,7 @@ var PAGE_SIZE=20,flat=[],currentType="all",currentCompany="all",currentDate="all
 function pageSize(){return currentSort==="added"?40:PAGE_SIZE;}
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
 function cardHTML(a){
-  var cls=a.t==="Research"?"tag res":a.t==="Research Paper"?"tag paper":a.t==="Marketing"?"tag mkt":a.t==="GitHub"?"tag gh":a.t==="Opinion"?"tag opinion":a.t==="Books"?"tag book":"tag eng";
+  var cls=a.t==="Research"?"tag res":a.t==="Research Paper"?"tag paper":a.t==="Marketing"?"tag mkt":a.t==="GitHub"?"tag gh":a.t==="Opinion"?"tag opinion":a.t==="Books"?"tag book":a.t==="Competitions"?"tag comp":a.t==="Conferences"?"tag conf":"tag eng";
   var title=(a.u&&a.u.indexOf("https://")===0)?'<a href="'+esc(a.u)+'" target="_blank" rel="noopener">'+esc(a.title)+"</a>":esc(a.title);
   var dom="";
   if(a.u){try{dom=new URL(a.u).hostname.replace(/^www\./,"");}catch(e){dom="";}}

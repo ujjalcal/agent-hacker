@@ -11,13 +11,14 @@ First draft was rejected: correct facts, but abrupt fragments — clipped bullet
 
 ## Rules
 
-- **Story, not fragments.** Bullets carry full, connected thoughts — each bullet explains, it does not just state. If a bullet reads like a telegram, rewrite it.
-- **Bullet-first density: one idea per bullet.** No bullet longer than ~35–45 words (about 2–3 lines on mobile). Split compound bullets: a claim, its number, its caveat, and its meaning are separate bullets when together they form a wall. A wall-of-text bullet is a defect, however good the prose — the reader meets it on a phone first. More, shorter bullets beat fewer, denser ones; flow comes from ordering and connectives, not from cramming.
-- **Builds-on opening stays short.** One predecessor per bullet: linked title plus one correlation clause. Never stack every `builds_on` title, their summaries, and this piece's thesis into one opening bullet — the thesis gets its own bullet after the thread is named.
+- **Story, not fragments.** Connected thoughts that explain, not telegrams. If a line reads like notes, rewrite it.
+- **Mixed format: bullets where applicable, paragraphs where meaningful** (maintainer, 2026-12-16). Not every paragraph needs to be a bullet. Bullets for scan points — lists, numbers, comparisons, caveats, builds-on links. Paragraphs for story, explanation, and verdict flow, where connected prose carries the reader better than fragments. A piece that is all bullets reads like notes; a piece that is all paragraphs cannot be scanned. Use both, on purpose.
+- **Bullet density, where bullets are used: one idea per bullet.** No bullet longer than ~35–45 words (about 2–3 lines on mobile). Split compound bullets: a claim, its number, its caveat, and its meaning are separate bullets when together they form a wall. A wall-of-text bullet is a defect, however good the prose — the reader meets it on a phone first. Paragraphs carry the same duty in prose form: short, one movement of thought, no wall.
+- **Builds-on opening stays short.** One predecessor per bullet: linked title plus one correlation clause. Never stack every `builds_on` title, their summaries, and this piece's thesis into one opening bullet — the thesis gets its own line after the thread is named.
 - **Open with the picture, then correct it.** Start from what the reader probably imagines, then show what is actually happening. ("Picture a quant firm… an agent deciding what to buy and sell. That is not what is happening.")
 - **Plain explanation first.** Open by re-grounding the reader in concrete terms — who built or found what, and the key number — before any abstraction. Simple explanation is what lets a reader follow a complex topic; the verdict and thread language come after the concrete thing is clear.
 - **Thread language is allowed when it means something.** Coined phrases from earlier pieces ("division of authority", "audit the boundary") may stay — they carry the running story — but define each in plain words at first use in the piece. Never assume the reader has read the previous four; a reader may go back to an earlier piece, so the link must make that trip worthwhile, not mandatory.
-- **Uncompress packed bullets.** If a bullet packs several ideas into noun phrases the reader must unpack, split it: one idea, stated as a plain sentence, per bullet. Compression is not clarity.
+- **Uncompress packed lines.** If a bullet or sentence packs several ideas into noun phrases the reader must unpack, split it into plain sentences. Compression is not clarity.
 - **Continuation, not isolated pieces — but never forced.** Looking back is mandatory: before writing, read back over the recent syntheses and check whether this piece genuinely extends, confirms, contradicts, or corrects an earlier one (most things here are related somehow). Linking is earned: only a real relation goes in the opening and `builds_on`. If it is not related, it is not related — an empty `builds_on` is correct, never decorate a piece with a forced connection. The thread lives in the opening ("This builds on …") and in `builds_on` — not in a closing list.
 - **Updates:** if the main point matches any of the last 3 syntheses, skip the Update (stage 5 corrections still publish) — but when a new point grows out of an earlier one, reference that earlier synthesis explicitly instead of presenting the point as standalone.
 - **Deep dives:** link the overlapping synthesis in the opening, state the connection, and write only what is different.
@@ -27,17 +28,17 @@ First draft was rejected: correct facts, but abrupt fragments — clipped bullet
 - **Plain voice.** Short sentences, plain words, explain jargon in place. Say what happened and why it matters. If a sentence needs rereading, rewrite it.
 - **Honest caveats inside the story**, not bolted on: reported vs verified, backtest vs live, self-reported firm claims — named where the claim appears.
 - **Titles say the point.** "Quant Firms Already Use Agents — Just Not to Place the Trade", not a topic label. Never an internal angle label ("Legal Angle:", "Industry:").
-- **No Evidence section, no dense paragraphs.** Inline claim links on the key phrase, number, or org.
+- **No Evidence section, no dense paragraphs.** Inline claim links on the key phrase, number, or org. Paragraphs are welcome; walls are not.
 - **Highlight generously — look for the opportunities.** Aim for **10–14 highlights** in a synthesis, spread across its sections (with short bullets, not every bullet needs one). Scan every bullet for a highlightable unit: the key number or contrast (7 of 24 → 1 of 24), the verdict phrase, the surprising cost or catch, the named mechanism. If a bullet carries a number, a contrast, or the point of its section and nothing is highlighted, that is a missed opportunity — highlight the shortest phrase that carries it. Highlights are short phrases, never whole sentences, and never two competing in one clause; generous means every section glows a little, not that everything glows.
 
 ## Before publishing, check
 
 1. Read it aloud in your head — does it flow, or stutter?
-2. Does every bullet explain, or merely state?
+2. Mixed-format check: bullets where applicable (numbers, lists, caveats), paragraphs where meaningful (story, explanation, verdict)? Does every line explain, or merely state?
 3. Is there one point, said plainly?
 4. Would the maintainer recognize the maintainer's own voice in it?
 5. Repetition check: does the `point` differ from the last 3 syntheses (Updates), or does it build on them (Deep dives)?
 6. Continuation check: did you look back, and is every link earned — genuine extends/confirms/contradicts/corrects in the opening and `builds_on`, nothing forced? Empty `builds_on` when unrelated is correct.
 7. Plain-first check: does the opening state who did what and the key number in simple words before abstraction? Is every thread term defined plainly at first use? Any packed noun-phrase bullet gets uncompressed.
 8. Highlight scan: 10–14 highlights across the piece, for scanning — did any number, contrast, or verdict phrase go unhighlighted?
-9. Density scan: is every bullet one idea and ≤ ~45 words? Is the builds-on opening one predecessor per bullet, thesis separate? Any wall-of-text bullet gets split before publishing.
+9. Density scan: is every bullet one idea and ≤ ~45 words, every paragraph short? Is the builds-on opening one predecessor per bullet, thesis separate? Any wall gets split before publishing.

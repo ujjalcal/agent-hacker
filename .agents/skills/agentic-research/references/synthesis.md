@@ -111,16 +111,21 @@ kind and date-only names.
 
 ## Format and style (procedure, not taste)
 
-- `# Title`, meta line, intro bullets (opening builds-on links),
-  `## Verdict`, `## Contradictions`, `## Blind spots`,
-  `## What to watch`, filed-by line last (not rendered).
+- `# Title`, meta line, intro (plain-first opening; builds-on links
+  as short bullets), `## Verdict`, `## Contradictions`,
+  `## Blind spots`, `## What to watch`, filed-by line last
+  (not rendered).
   `## Since published` is added later by stage 5 and renders last.
 - Inline claim links on the key phrase, number, or org, in site and
   markdown. No Evidence section.
 - 10–14 `==highlights==`, spread across sections; short phrases only.
-- Bullet density (taste skill is the home): one idea per bullet,
-  ≤ ~35–45 words, builds-on opening one predecessor per bullet with
-  the thesis in its own bullet. A wall-of-text bullet is a defect.
+- Mixed format (taste skill is the home): bullets where applicable
+  (lists, numbers, comparisons, caveats, builds-on), paragraphs
+  where meaningful (story, explanation, verdict flow) — plain lines
+  in the markdown render as paragraphs, `- ` lines as bullets.
+  Bullet density: one idea per bullet, ≤ ~35–45 words, builds-on
+  opening one predecessor per bullet, thesis separate. A wall of
+  text, bullet or paragraph, is a defect.
 - Plain explanation first (taste skill is the home): concrete
   who-did-what + key number before abstraction; thread terms defined
   plainly at first use; packed bullets uncompressed; highlights

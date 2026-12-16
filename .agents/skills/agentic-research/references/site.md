@@ -18,6 +18,12 @@ rules; fix what it reports.
   embedded in `index.html`; older ones are generated into
   `syntheses-archive.json` and lazy-loaded when the reader pages back.
 - Plain `Synthesis · Articles` line under the tagline.
+- Calm typography (maintainer, 2026-12-16, vs Meta research page):
+  title/brand weight ≤800, generous padding and line-height, readable
+  measure (~72ch body), quiet borders/chips. Kicker shows kind + date
+  once; the position control shows count only (`1 of 73`) — never
+  repeat the kicker line. Synthesis bodies render mixed format:
+  markdown paragraphs as paragraphs, `- ` lines as bullets.
 - Dark mode: CSS variables only (`:root` light, `:root[data-theme="dark"]`
   dark, `prefers-color-scheme` copy as no-JS fallback — keep the two dark
   blocks identical). Head inline script sets `data-theme` before paint from

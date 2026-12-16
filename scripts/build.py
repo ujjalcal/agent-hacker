@@ -75,7 +75,7 @@ def write_csv(rows):
 # --- synthesis body sanitizer: allowlist tags/attrs, https links only ---
 ALLOWED_TAGS = {"p", "ul", "li", "a", "strong", "em", "mark", "br"}
 ALLOWED_CLASSES = {"synth-meta", "synth-list", "intro-list", "notes-list",
-                   "verdict-list", "synth-h"}
+                   "verdict-list", "synth-h", "synth-p"}
 
 
 class Sanitizer(HTMLParser):
@@ -223,29 +223,41 @@ def parse_synthesis(path):
         elif line.startswith("- "):
             if cur is None:
                 cur = (None, []); blocks.append(cur)
-            cur[1].append(line[2:].strip())
-        elif line.startswith("— Filed by"):
+            cur[1].append(("li", line[2:].strip()))
+        elif line.startswith(("— Filed by", "Filed by ")):
             continue
         elif line.strip():
-            # plain paragraph (e.g. legacy meta line): intro bullet
+            # plain paragraph: story/explanation prose (mixed format,
+            # maintainer 2026-12-16); bullets are for scan points
             if cur is None:
                 cur = (None, []); blocks.append(cur)
-            cur[1].append(line.strip())
+            cur[1].append(("p", line.strip()))
     if not title or not meta or not blocks:
         raise ValueError(f"{path.name}: need # title, agent-hacker meta "
                          "comment, and bullets")
     # ## Since published always renders last (spec v12 #43)
     blocks.sort(key=lambda b: b[0] == "Since published")
     parts = [f'<p class="synth-meta">{html.escape(meta["meta"], quote=False)}</p>']
-    for heading, bullets in blocks:
+    for heading, items in blocks:
         if heading:
             parts.append(f'<p class="synth-h">{html.escape(heading, quote=False)}</p>')
             cls = "verdict-list" if heading == "Verdict" else "notes-list"
         else:
             cls = "intro-list"
-        parts.append(f'<ul class="synth-list {cls}">')
-        parts += [f"<li>{inline_md(b)}</li>" for b in bullets]
-        parts.append("</ul>")
+        run = []
+        def flush(run=run, cls=cls):
+            if run:
+                parts.append(f'<ul class="synth-list {cls}">')
+                parts.extend(run)
+                parts.append("</ul>")
+                run.clear()
+        for kind, text_ in items:
+            if kind == "li":
+                run.append(f"<li>{inline_md(text_)}</li>")
+            else:
+                flush()
+                parts.append(f'<p class="synth-p">{inline_md(text_)}</p>')
+        flush()
     minutes = int(hhmm[:2]) * 60 + int(hhmm[2:]) if hhmm else -1
     return {"date": meta["date"], "title": title,
             "body": sanitize("\n".join(parts)),
@@ -347,7 +359,7 @@ def build_index(rows):
     text = re.sub(r'(<span class="kicker" id="synthKicker">)[^<]*',
                   lambda m: m.group(1) + label, text)
     text = re.sub(r'(<span class="synthpos mono" id="synthPos" role="status">)[^<]*',
-                  lambda m: m.group(1) + f"{label} · 1 of {len(synths)}", text)
+                  lambda m: m.group(1) + f"1 of {len(synths)}", text)
     text = re.sub(r'(<h2 id="synthTitle">)[^<]*',
                   lambda m: m.group(1) + html.escape(first["title"]), text)
     text = re.sub(r'(<div id="synthBody">).*?(\n</div>\n</section>)',

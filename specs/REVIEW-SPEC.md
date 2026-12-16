@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v18** |
+| Spec version | **v19** |
 | Date | 2026-12-16 |
-| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v19 | 2026-12-16 | `f1fc618` | Reviewed the Dec 16 formatting changes (`7af08d7`, `00e325a`, `f20f918`, highlight commits) at the maintainer's request. The new format works: plain opening, short builds-on bullets, paragraphs for story. But the walls moved into paragraphs (ReFlex: 7 paragraphs over 80 words, up to 105), the paragraph rule has no number, and nothing enforces either limit: the first piece after the rules (06:05 Update) has bullets of 62 and 64 words. New #55. |
 | v18 | 2026-12-16 | `c4b19e5` | Maintainer request: the synthesis chips show Latest, Deep dives and Weekly, but not the third mode, the scheduled Update. New #54: an Updates chip. The name "Update" stays (the maintainer considered "Brief" and kept "Update"). A maintainer request, so the styling freeze (#53) doesn't apply. |
 | v17 | 2026-12-16 | `8e7a1b5` | Reviewed `8e7a1b5`. #47 Done (checker 0/0, build reproducible). #52 Done (repeat test in `synthesis.md`). #48 Done (Weekly searches the whole archive, plain-text links, no new machinery). #53 Done (`DECISIONS.md` row). #32 Done: at 320, 390 and 412 px the Sort and Date dropdowns share a row, Company takes its own, no text is cut and the page doesn't scroll sideways (Playwright); `check.py` guards the grid. No open agent items. |
 | v16 | 2026-12-16 | `2151e7a` | Drift check with the maintainer. The site was drifting from "an industry-wide news page, don't complicate it": 16 of 23 syntheses since Dec 15 on one topic (rules, proof, checkers, guardrails), 17 of 23 steered Deep dives with no repeat test, skill text up from 408 to 573 lines in a day, 7 of 71 commits on styling, and the reviewer proposing features. Decision: v15 cut to its bug fix plus one plain-text Weekly step (#49–#51 Dropped); Deep dives get a repeat test (#52); styling frozen (#53); the reviewer reviews and proposes features only when asked. |
@@ -111,9 +112,31 @@
 | 52 | Deep dives get a repeat test: same topic within 24 hours joins the earlier piece | Agent | v16 findings | Done (`8e7a1b5`) |
 | 53 | Styling frozen: no look changes unless something is broken | Agent | v16 findings | Done (`8e7a1b5`) |
 | 54 | Synthesis chips: add Updates (the 5-hour scheduled runs) | Agent | v18 findings | Open |
+| 55 | Length limits for new syntheses: paragraphs ≤ 70 words, bullets ≤ 45; `check.py` enforces | Agent | v19 findings | Open |
 
 ---
 
+
+## v19 findings: the Dec 16 formatting
+
+Reviewed the formatting changes of Dec 16, 03:09–03:59 (`7af08d7`, `00e325a`, `f20f918`, `93480a1`, `9198d16`, `339dd10`), plus every synthesis since Dec 15, measured and screenshotted at 390 px.
+
+**What works.** The new rules in the taste skill (mixed format, plain explanation first, one predecessor per builds-on bullet, uncompress packed lines) make a clear difference. ReFlex (03:04) opens with who built what and the three key numbers in plain words, then one short bullet per earlier piece. The Dec 15 pieces open with a single 70–160-word bullet stacking three titles and a thesis.
+
+**#55. Give the limits a number, and enforce them.**
+- **The walls moved into paragraphs.** "Every paragraph short" has no number. ReFlex has 7 paragraphs over 80 words (longest 105, about 14 lines on a phone); Trust-verification (03:55) has 3 (longest 93).
+- **Nothing enforces either limit.** The first piece written after the rules, the 06:05 Update, has bullets of 62 and 64 words against the ~45 limit.
+- **Fix:**
+  - In the taste skill and `references/synthesis.md`, state the limits once as numbers: a bullet at most 45 words, a paragraph at most 70 words. Count words with links and `==` marks stripped.
+  - Keep the rule text in one place, the taste skill, with one pointer line in `synthesis.md` instead of the current near-duplicate.
+  - `check.py` errors on any bullet over 45 or paragraph over 70 words, in syntheses created after this change (by file timestamp, like `builds_on`).
+  - Split the over-limit lines in the 06:05 Update and in ReFlex and Trust-verification. These three were written under the new rules, so splitting is finishing them, not rewriting them: same words, shorter units.
+- **Leave the 21 Dec 15 pieces as published.** They predate the rules and the body-stays rule covers them. They move into the archive over time.
+- **Acceptance:** `check.py` passes on `main` and rejects a test synthesis with a 46-word bullet or a 71-word paragraph.
+
+Highlights (14–18 per Deep dive) and colours are the maintainer's choice and are frozen (#53); no finding.
+
+---
 
 ## v18 findings
 

@@ -131,7 +131,7 @@
 | 60 | Skill text: root cause of run notes in `angles.md`; "angle:" labels in 2 summaries; stale taste check; PLOS URL re-encoding | Agent | v24 findings | Done (`dc29b31`) |
 | 61 | Revisions after publication only at the maintainer's request, each with a dated "Revised" note | Agent | v27 findings | Done (`dc29b31`) |
 | 62 | Proposals may be published, labelled as proposals, public sources only; never private information | Agent | v28 findings | Done (`dc29b31`, `6a82e8f`) |
-| 63 | Three "Based on N articles" counts still higher than the filed sources linked | Agent | v29 findings | Open |
+| 63 | Three "Based on N articles" counts still higher than the filed sources linked | Agent | v29 findings | Done (`e3cae70`) |
 | 64 | New article types: Competitions and Conferences | Agent | v30 findings | Open |
 
 ---
@@ -167,7 +167,7 @@ Verified on `6a82e8f`: checker 601 rows, 78 syntheses, 0 warnings, 0 errors; reb
 - **#62 Done.** 13:41 point starts `Proposal:`, and the page shows "Proposal · Based on 19 articles" on desktop and phone. A new Deep dive over 1,500 words errors (tested with 3,314).
 - **#55–#58 Done.** Length checks and meta guard in `check.py`; no run notes left in any meta. First text line 324 px desktop (target 340), 267 px phone (target 300); phone text 358 px wide; title uses the full text width.
 
-**#63 (new, small). Three Based-on counts.** "Based on N articles" should equal the filed rows the piece links. Three still overstate: 10:48 Rules Infrastructure says 6, links 4; 13:05 Solver RL says 6, links 4; 17:22 Opinions Open Stack says 20, links 18 (all Dec 15). Correct the three numbers. No new check.
+**#63 Done (`e3cae70`, verified in v30): counts now 4, 4, 18.** Three Based-on counts. "Based on N articles" should equal the filed rows the piece links. Three still overstate: 10:48 Rules Infrastructure says 6, links 4; 13:05 Solver RL says 6, links 4; 17:22 Opinions Open Stack says 20, links 18 (all Dec 15). Correct the three numbers. No new check.
 
 ---
 

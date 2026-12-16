@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v14** |
+| Spec version | **v15** |
 | Date | 2026-12-15 |
-| Reviewed baseline | `main` at `3b27c57`: 507 rows, 60 syntheses. Earlier: v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `339dd10`: 556 rows, 74 syntheses. Earlier: v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -33,6 +33,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v15 | 2026-12-16 | `339dd10` | Dreaming pass over all 74 syntheses at the maintainer's request. The thread's memory is 48 hours: all 40 `builds_on` links reach at most 2 days back; the 41 Weeklies and the Dec 11 Mortgage piece are unlinked. 15 verified connections plus 1 corroboration to add. `main` has a checker error: `catalog.csv` stale since `b88b9e6`. New #47–#51. |
 | v14 | 2026-12-15 | `3b27c57` | Reviewed `3b27c57`. #45 Done: the Dec 15 thread reads both ways (10:13 → 10:32, 10:48, 10:58; 10:37 → 10:48, 10:58; 10:48 → 10:58), and the 10:48 mislabelled link is fixed by a dated Corrected note, the first real use of stage 5. #46 Done: on an open page an unknown id now falls back to the latest synthesis and the URL follows (browser-tested). Checker 0/0; build reproducible; `.claude/skills` mode 120000. Open agent items: #32 (minor) only. |
 | v13 | 2026-12-15 | `d56a064` | Reviewed `d56a064`. #41–#44 Done: permalinks, six-stage skill with `readback.md`, `## Since published`, `builds_on`, wording rule, stopgap See also folded in. Tested in a browser and with negative checker tests. New minor #45 (backfill the Dec 15 thread and correct the 10:48 mislabelled link through Since published) and nit #46. |
 | v12 | 2026-12-15 | `294db3f` | Maintainer: split the workflow. Each cycle mixes finding, filing, writing, reading back over earlier syntheses and correcting them. Design: six stages shared by the three triggers, a new read-back stage, `## Since published` for dated corrections and "Continued in" links, synthesis permalinks, `builds_on`, and a correlation-versus-causation wording rule. New #41–#44. |
@@ -98,9 +99,61 @@
 | 44 | Meta `builds_on`; correlation vs causation wording; Weekly "What held up" | Agent | v12 findings | Done (`d56a064`) |
 | 45 | Backfill the Dec 15 thread; correct the 10:48 mislabelled link via Since published | Agent | v13 findings | Done (`3b27c57`) |
 | 46 | Unknown `#s/` id on an open page keeps the current synthesis | Agent | v13 findings | Done (`3b27c57`) |
+| 47 | `catalog.csv` stale on `main` (checker error since `b88b9e6`) | Agent | v15 findings | Open |
+| 48 | Add the 15 Earlier/Later links and 1 corroboration found by the dreaming pass | Agent | v15 findings | Open |
+| 49 | `scripts/related.py` dot finder; backfill `point` on 44 legacy syntheses | Agent | v15 findings | Open |
+| 50 | Checker: `Earlier:` / `Later:` verbs, paired | Agent | v15 findings | Open |
+| 51 | Read-back over the whole archive; Friday Weekly runs the dreaming pass | Agent | v15 findings | Open |
 
 ---
 
+
+## v15 findings: a dreaming pass over the whole archive
+
+Reviewed `339dd10` (24 commits since v14: 556 rows, 74 syntheses). The maintainer asked for a "dreaming" pass: read everything at once and connect the dots the cycles missed.
+
+**What the pass found.** The thread has a 48-hour memory. The 40 `builds_on` links in the archive all point at most 2 days back. The 41 Weeklies (Jan 29 to Dec 10) and the Dec 11 Mortgage Deep dive are linked by nothing, though they hold the earliest evidence for most of today's threads. Read-back searches the last 14 days plus keywords, but the legacy files have no `point`, so a keyword search hardly finds them. Example: the Dec 15 neuro-symbolic chain cites arXiv 2608.16794 twice but never links the Aug 20 Weekly that first reported it.
+
+**#47. `catalog.csv` stale on `main`.** `b88b9e6` (03:55 Trust-verification Deep dive) was pushed with `check.py` failing (`CSV 554 rows != JSON 556`). A rebuild fixes it; nothing else is stale. The Publish checklist already says "Never push with errors"; that step was skipped.
+
+**#48. Add the missing links.** Two new `## Since published` verbs, used only for connections found after publication (#50): `Earlier:` on the newer synthesis, `Later:` on the older one, always as a pair. Bullet text: `Dec 16: Earlier: [<old title>](#s/<old id>): <the line below>.` and `Dec 16: Later: [<new title>](#s/<new id>): <the line below>.`
+
+| Newer | Older | The connection (one line, as written) |
+|---|---|---|
+| `2026-12-15-1216-neuro-symbolic` | `2026-08-20` | The same paper measured the split: rules or search alone solved under a third of ALFWorld, together over 95% |
+| `2026-12-15-1058-rules-vs-ai` | `2026-08-20` | The catalog's nearest measured rules-plus-model comparison, on embodied planning, not documents; the document question stays open |
+| `2026-12-16-0355-trust-verification` | `2026-10-29` | Analysts followed a secretly random agent lean 86% of the time: review capacity is not the only limit, reviewer independence is another |
+| `2026-12-16-0355-trust-verification` | `2026-11-26` | Writing outran checking a month earlier: checking was already the slow part |
+| `2026-12-16-0355-trust-verification` | `2026-12-12` | The same thesis four days earlier: judgment and checking, not the model, are the bottleneck |
+| `2026-12-16-0355-trust-verification` | `2026-12-15-1340-aws-guardrails` | Risk grading and certainty triage are the same move: spend checking where it is uncertain |
+| `2026-12-15-1340-aws-guardrails` | `2026-12-10` | Blanket checking cost 23% to 89% more without helping; triage by certainty is the answer this piece describes |
+| `2026-12-16-0105` | `2026-10-15` | An adaptive attacker beat a 98.29-F1 fixed detector two months earlier: the same pattern as gates passed while blind-attack violations rose |
+| `2026-12-15-2005` | `2026-04-23` | One writer beat a swarm in April; the concurrency and shared-state failures here are the same seam |
+| `2026-12-15-2005` | `2026-10-01` | One coordinator beat per-user agent teams in all four shared-resource environments |
+| `2026-12-15-0556` | `2026-11-19` | Agents safe alone became unsafe in teams: checking grows with the team in more than cost |
+| `2026-12-15-1005` | `2026-06-18` | Success-only logs taught an agent to improvise; refusal had to be made learnable, a mechanism for why stopping is hard |
+| `2026-12-14-2327-persistent-agents` | `2026-04-09` | Poisoning one part of persistent state raised attack success from 24.6% to 64–74%: memory is a persistent agent's attack surface |
+| `2026-12-15-0005` | `2026-08-13` | English-only tests flattered agents: an earlier case of the verdict depending on what is counted |
+| `2026-12-15-1032-regulated-decisions` | `2026-12-11-mortgage` | The thread's first question, "can an agent decide under rules?", answered "not yet on its own" |
+
+One corroboration, with the existing verb, on `2026-12-10`: `Dec 15: Confirmed by [OpenAI enterprise telemetry](https://openai.com/index/enterprise-ai-in-2027/) (in [Agents Are Now Most of the Work](#s/2026-12-15-2005)): agentic products at 76% of enterprise output tokens. A different measure from 89% of spend, pointing the same way.`
+
+Before adding each line, re-read both pieces. Drop any connection that doesn't hold, and keep the wording a connection, not a cause.
+
+**#49. `scripts/related.py`, a dot finder over the whole archive.** `python3 scripts/related.py <synthesis file | "keywords">` lists older syntheses, newest first, with the reason for each:
+- they share an article URL (after URL cleaning);
+- two or more keywords match their title or `point`;
+- they are already in the same thread (`builds_on`, `Continued in`, `Earlier`/`Later`).
+
+No AI, no network. Backfill `point` on the 44 legacy syntheses (41 Weeklies, 3 Dailies): meta only, one sentence taken from the piece's own first "The pattern is clear" or opening bullet. Bodies are untouched. Acceptance: `related.py syntheses/SYNTHESIS-2026-12-15-1216-NEURO-SYMBOLIC.md` lists `2026-08-20` (shared arXiv 2608.16794), and `related.py "review checking bottleneck"` lists `2026-11-26` and `2026-12-12`.
+
+**#50. Checker: `Earlier:` and `Later:`.** Add both to the allowed verbs. `Earlier:` must link an older synthesis and `Later:` a newer one, and each needs its partner bullet on the other side. Error otherwise.
+
+**#51. Read-back reaches the whole archive.** `references/readback.md` stage 3: replace "last 14 days, plus keyword search" with "run `related.py` on the draft, plus the last 14 days". Every hit gets a decision: builds_on, Earlier/Later, or not related. Friday Weekly runs a dreaming pass: `related.py` on each of the week's syntheses, then add Earlier/Later pairs for every real connection older than 14 days. `## What held up` names old claims the week confirmed or contradicted, from any month.
+
+Order: #47, #50, #49 (with the `point` backfill), #48, #51. One `DECISIONS.md` row for the dreaming pass.
+
+---
 
 ## v13 findings
 

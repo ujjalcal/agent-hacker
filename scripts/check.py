@@ -303,7 +303,7 @@ def main():
             err("index.html missing Latest/Deep dives/Weekly synthesis chips")
         if "__small" not in text or "Others (small)" not in text:
             err("index.html missing Others (small) company grouping")
-        if "fetch(SYNTH_ARCHIVE)" not in text:
+        if 'fetch(SYNTH_ARCHIVE,{cache:"no-cache"})' not in text:
             err("index.html missing lazy archive fetch")
         for need in ('id="synthCopy"', "gotoSynth", "synthHashId",
                      "hashchange", "synthFallback"):
@@ -360,7 +360,8 @@ def main():
     headers = (ROOT / "_headers").read_text() if (ROOT / "_headers").exists() else ""
     for need in ("Content-Security-Policy", "connect-src 'self'",
                  "X-Content-Type-Options",
-                 "Referrer-Policy", "frame-ancestors"):
+                 "Referrer-Policy", "frame-ancestors",
+                 "Cache-Control: no-cache, must-revalidate"):
         if need not in headers:
             err(f"_headers missing {need}")
 

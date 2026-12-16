@@ -48,7 +48,7 @@
   --book-ink:#2f5d23;
   color-scheme:light;
 }
-/* Dark theme: same variables, near-black blue-grey (maintainer, 2026-12-16, Meta-research tone). The media-query copy is the
+/* Dark theme: same variables, near-black blue-grey, Meta dark-blue accent (maintainer, 2026-12-16). The media-query copy is the
    no-JS fallback (the head script normally sets data-theme before paint);
    keep the two blocks identical. */
 :root[data-theme="dark"]{
@@ -60,14 +60,14 @@
   --muted:#9fadb8;
   --line:#2a343d;
   --line-soft:#20282f;
-  --green:#45b97f;
-  --green-dark:#6fd3a0;
-  --green-soft:#122b20;
-  --mark:#175c38;
+  --green:#3d9bff;
+  --green-dark:#6cb8ff;
+  --green-soft:#12283d;
+  --mark:#123a63;
   --res-bg:#1a2733;
   --mkt-bg:#2e2517;
   --mkt-ink:#e8b96f;
-  --pressed-bg:#1f6b4a;
+  --pressed-bg:#0b5cad;
   --on-pressed:#fdfbf3;
   --gh-bg:#dbe2e8;
   --gh-ink:#141a20;
@@ -75,8 +75,8 @@
   --paper-tag-ink:#cdbcf5;
   --opinion-bg:#332416;
   --opinion-ink:#f0bd84;
-  --book-bg:#1d2f1a;
-  --book-ink:#a9d69a;
+  --book-bg:#16283d;
+  --book-ink:#9cc8f5;
   color-scheme:dark;
 }
 @media (prefers-color-scheme:dark){
@@ -89,14 +89,14 @@
     --muted:#9fadb8;
     --line:#2a343d;
     --line-soft:#20282f;
-    --green:#45b97f;
-    --green-dark:#6fd3a0;
-    --green-soft:#122b20;
-    --mark:#175c38;
+    --green:#3d9bff;
+    --green-dark:#6cb8ff;
+    --green-soft:#12283d;
+    --mark:#123a63;
     --res-bg:#1a2733;
     --mkt-bg:#2e2517;
     --mkt-ink:#e8b96f;
-    --pressed-bg:#1f6b4a;
+    --pressed-bg:#0b5cad;
     --on-pressed:#fdfbf3;
     --gh-bg:#dbe2e8;
     --gh-ink:#141a20;
@@ -104,8 +104,8 @@
     --paper-tag-ink:#cdbcf5;
     --opinion-bg:#332416;
     --opinion-ink:#f0bd84;
-    --book-bg:#1d2f1a;
-    --book-ink:#a9d69a;
+    --book-bg:#16283d;
+    --book-ink:#9cc8f5;
     color-scheme:dark;
   }
 }
@@ -517,7 +517,7 @@ function loadSynthArchive(done){
   if(synthArchiveLoaded||SYNTHeses.length>=Math.max(SYNTH_TOTAL,SYNTHeses.length)){synthArchiveLoaded=true;done(true);return;}
   if(synthArchiveLoading){synthArchiveWaiters.push(done);return;}
   synthArchiveLoading=true;renderSynth();
-  fetch(SYNTH_ARCHIVE).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(older){
+  fetch(SYNTH_ARCHIVE,{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(older){
     var seen={};SYNTHeses.forEach(function(s){seen[s.slug]=1;});
     older.forEach(function(s){if(!seen[s.slug])SYNTHeses.push(s);});
     synthArchiveLoaded=true;synthArchiveLoading=false;

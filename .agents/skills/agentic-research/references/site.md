@@ -23,7 +23,11 @@ rules; fix what it reports.
   blocks identical). Head inline script sets `data-theme` before paint from
   `localStorage` `agent-hacker-theme`, else system preference; toggle at
   the right end of the masthead nav line. New colors go in variables, never
-  hardcoded, so both themes stay readable.
+  hardcoded, so both themes stay readable. Dark accent is Meta-like blue
+  (maintainer 2026-12-16; light keeps green). HTML + archive JSON serve
+  `Cache-Control: no-cache, must-revalidate` and the archive fetch uses
+  `cache:"no-cache"` — a stale cached page once made a palette change look
+  applied to the first synthesis only; all syntheses share one stylesheet.
 - Filters combine: type chips + Company dropdown + Date dropdown (All
   time/Today/This week/This month/Last 3 months, anchored to the feed
   update date) + Sort dropdown (Published date default, 20/page /

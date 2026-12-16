@@ -565,7 +565,8 @@ def main():
                            (r'"doc_id"|"tab_id"|"drive_tab_link"', "Drive field")]:
             if re.search(pat, t):
                 err(f"{p.relative_to(ROOT)}: {label}")
-        if UUID.search(t):
+        # UUIDs inside public article URLs are links, not private stamps
+        if UUID.search(re.sub(r"https?://\S+", "", t)):
             err(f"{p.relative_to(ROOT)}: UUID stamp/id present")
 
     # feed + headers

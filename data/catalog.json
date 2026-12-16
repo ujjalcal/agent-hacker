@@ -5520,6 +5520,16 @@
     "filed_by": "lattu (specialization: opinion neuro-symbolic guardrails research), 2026-12-15"
   },
   {
+    "published_date": "2026-02-15",
+    "filed_date": "2026-12-16T13:52",
+    "org": "Microsoft",
+    "doc_type": "Research Paper",
+    "tab_title": "CORPGEN: Goal-Driven Digital Employees Decompose Objectives Across Months, Days and Cycles",
+    "article_url": "https://arxiv.org/abs/2602.14229",
+    "summary": "Microsoft's CORPGEN gives agents strategic objectives, not pre-modeled workflows: hierarchical planning decomposes monthly goals into daily tactical plans and per-cycle actions across 45+ interleaved tasks and 500-1500+ steps. Up to 3.5x improvement over baselines (15.2% vs 4.3%) on OSWorld Office.",
+    "filed_by": "lattu (specialization: catala-z3-lean-workflow), 2026-12-16"
+  },
+  {
     "published_date": "2026-02-14",
     "filed_date": "2026-12-10",
     "org": "Others/DSPy",
@@ -5728,6 +5738,16 @@
     "article_url": "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations",
     "summary": "Anthropic's performance-engineering take-home — optimizing code for a simulated accelerator, completed by over 1,000 candidates — was defeated in stages: Claude 3.7 Sonnet beat over 50% of…",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-01-12",
+    "filed_date": "2026-12-16T13:52",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "Task-Decoupled Planning: Agent Decomposes the Goal, Replans Locally, Cuts Tokens up to 82%",
+    "article_url": "https://arxiv.org/abs/2601.07577",
+    "summary": "A Supervisor decomposes a long-horizon goal into a DAG of sub-goals; Planner and Executor work in scoped contexts and confine replanning to the active sub-task. Beats strong baselines on TravelPlanner, ScienceWorld and HotpotQA while reducing token consumption by up to 82%.",
+    "filed_by": "lattu (specialization: catala-z3-lean-workflow), 2026-12-16"
   },
   {
     "published_date": "2026-01-09",

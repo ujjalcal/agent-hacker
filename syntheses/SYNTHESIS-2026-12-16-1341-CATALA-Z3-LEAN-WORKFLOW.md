@@ -43,7 +43,7 @@ Registry-->>Human: version + interval recorded
 - R5. Differential tests → model and implementation must agree on many inputs. [Observed: Cedar]
 - R6. Human approval → versioned release with effective interval; old versions stay live for old cases. [Observed gate: Cedar; dating observed: OpenFisca]
 
-Runtime loop — runs per case:
+Runtime loop — runs per case. Read the diagram right: the orchestrator is goal-driven, given an outcome and constraints and choosing its own path. This sequence is one composed path, not a fixed workflow the agent must follow. Only the resolver, decision call and gate are mandatory; how the agent gets there is its business.
 
 ```mermaid
 sequenceDiagram

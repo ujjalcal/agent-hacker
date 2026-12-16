@@ -48,3 +48,12 @@ actually carried the window.
   Never pad a rotation slot with marketing.
 - A strong industry find becomes a Deep dive only if the maintainer
   asks. Otherwise it is the Update's industry turn.
+
+## Beyond-workflow angle (2026-12-16)
+Every run also checks for goal-driven, beyond-BPM agent architectures:
+planning, dynamic task decomposition, replanning, agent-initiated work,
+long-horizon goal pursuit. Editorial lens lives in the taste skill.
+LLM-inside-BPM/workflow material files only when its mechanism or
+measurement is genuinely new; otherwise Marketing or skip (strict test,
+`filing.md`). Incumbent workflow defenses are counter-evidence, filed
+when they carry real measurement, never padded as the story.

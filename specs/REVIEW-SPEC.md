@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v27** |
+| Spec version | **v28** |
 | Date | 2026-12-16 |
-| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v28 | 2026-12-16 | `a88fe06` | Maintainer decision: proposals may be published on the site, labelled as proposals and built only from public sources. The hard line is private information, not the proposal format. #62 rewritten. |
 | v27 | 2026-12-16 | `39cac95` | Correction from the maintainer: the Catala rewrites (#61) and the proposed architecture (#62) were done at their request. #61 rewritten: maintainer-requested revisions are allowed and get a dated "Revised" note; no checker. #62 rewritten: proposals are welcome but go to the maintainer privately, never published; no new category. |
 | v26 | 2026-12-16 | `9b84f80` | Maintainer asked the reviewer to decide where design essays like the 13:41 piece belong. Decision: not on the site. Deep dives report what sources show, at most 1,500 words; proposed architectures and workflow designs stay in the maintainer's private work. New #62. |
 | v25 | 2026-12-16 | `19a99a4` | Maintainer: #59 (sources cited but not filed) is important. It is now first in the order, with the full list: 25 unfiled links across 11 syntheses since Dec 15, 11 of them in the two Catala Deep dives. Also new #61: the 13:12 and 13:41 Catala Deep dives were rewritten after publication (13:41 six times, 1,647 → 3,400+ words), against the body-stays rule. |
@@ -127,12 +128,26 @@
 | 59 | **Priority.** Sources cited in syntheses but not in the catalog: 25 links in 11 syntheses; file them, and `check.py` enforces for new syntheses | Agent | v25 findings | Open |
 | 60 | Skill text: root cause of run notes in `angles.md`; "angle:" labels in 2 summaries; stale taste check; PLOS URL re-encoding | Agent | v24 findings | Open (minor) |
 | 61 | Revisions after publication only at the maintainer's request, each with a dated "Revised" note | Agent | v27 findings | Open |
-| 62 | Proposals go to the maintainer privately, not on the site; Deep dives report what sources show, at most 1,500 words | Agent | v27 findings | Open |
+| 62 | Proposals may be published, labelled as proposals, public sources only; never private information | Agent | v28 findings | Open |
 
 ---
 
 
-## v27 findings (replaces v25 #61 and v26 #62)
+## v28 findings (replaces v27 #62)
+
+Maintainer decision: publishing a proposal is fine and common practice, as long as it is labelled as one. What must never reach the site is the maintainer's private information.
+
+**#62 (rewritten). Proposals on the site.**
+- A proposal the maintainer asks for is published as a Deep dive. No new kind or chip.
+- It says it is a proposal: the `point` starts with `Proposal:` and the body opens by saying which parts are observed in sources and which are composed by the article. The 13:41 piece already does the second; add the `Proposal:` prefix to its point.
+- Built only from public sources, each filed as a row (#59). Nothing from the maintainer's private research or internal work, not even paraphrased or unnamed: no internal results, test counts, designs, document names or conclusions. This is the existing private-research rule (#37) and it applies to proposals in full.
+- Reviewer check on Dec 16: the 13:12 and 13:41 pieces contain no private information; every named system (Catala, Cedar, Z3, Lean, OpenFisca, Temporal, NVIDIA, AWS) comes from a public link.
+- Length: new Deep dives, proposals included, at most 1,500 words; `check.py` errors above that. Existing pieces are not cut.
+- The v27 instruction to deliver proposals privately is withdrawn. Record the decision in `DECISIONS.md`.
+
+---
+
+## v27 findings (#62 superseded by v28)
 
 The maintainer corrected two v25–v26 findings: the Catala Deep dives were revised because the maintainer asked, and the 13:41 architecture was a proposal the maintainer asked to see. Neither was the agent acting alone.
 

@@ -11,6 +11,16 @@
   },
   {
     "published_date": "2026-12-16",
+    "filed_date": "2026-12-16T14:06",
+    "org": "Others/Apache KIE",
+    "doc_type": "Engineering",
+    "tab_title": "Drools DMN Engine: Decision Tables at Conformance Level 3, the US Enterprise Incumbent",
+    "article_url": "https://docs.drools.org/latest/drools-docs/drools/DMN/index.html",
+    "summary": "Drools documentation: the DMN engine runs Decision Model and Notation models at conformance level 3, with FEEL expressions, decision tables and fully executable decision models, authored in editors or imported for deployment. This is the incumbent deterministic decision layer in US enterprise stacks: standardized tables and rule services, not law-text formalization. Static analysis checks tables for gaps and overlaps. Date not shown on the page; first seen 2026-12-16.",
+    "filed_by": "lattu (specialization: catala-z3-lean-workflow), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-16",
     "filed_date": "2026-12-16T14:03",
     "org": "Others/FPSOT",
     "doc_type": "Engineering",
@@ -2068,6 +2078,16 @@
     "article_url": "https://docs.langchain.com/langsmith/agent-server",
     "summary": "LangChain's agent server splits API servers from queue workers sharing Postgres and Redis. Postgres holds assistants, threads, runs, checkpoints and long-term store; Redis only carries streams and cancel signals. Runs resume from the last checkpoint, pause for human review, and expose MCP and A2A. Updated Nov 30, 2026. This is the clearest public blueprint of an agent server.",
     "filed_by": "lattu (specialization: agentic server research), 2026-12-14"
+  },
+  {
+    "published_date": "2026-11-30",
+    "filed_date": "2026-12-16T14:06",
+    "org": "Others/Swinburne University of Technology",
+    "doc_type": "Research Paper",
+    "tab_title": "LLM Clause Checking Hits 94.3% Accuracy, Still 11 False Positives: Detection Is Not Determination",
+    "article_url": "https://www.mdpi.com/2075-5309/16/23/4797",
+    "summary": "Controlled pilot: GPT-4o checked construction QA documents against a regulatory specification clause by clause. Decomposing clauses into decision-oriented items raised accuracy 85.47% to 94.30% and specificity 76.19% to 82.54% across 351 scored cells, but the better method still produced 11 false positives, the safety-critical error. Nine simulated documents, no held-out set, human verification retained: LLM document-versus-guideline comparison is strong detection, not yet determination.",
+    "filed_by": "lattu (specialization: catala-z3-lean-workflow), 2026-12-16"
   },
   {
     "published_date": "2026-11-30",

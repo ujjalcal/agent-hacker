@@ -1,6 +1,6 @@
 # One Case, Two Clocks: Where Catala, Z3, Lean and the Orchestrator Sit
 
-<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 16, 2026 · 1:41 PM ET", "point": "Catala, Z3, Lean and an LLM orchestrator fit one workflow across two clocks plus a calendar: in the release loop an AI orchestrator drafts the Catala formalization and repairs it against compiler, proof and solver feedback while humans approve; per case, an applicability resolver picks the governing version before Catala decides. The full workflow is composed from observed parts; no public example found runs all of it together.", "meta": "Based on 22 articles", "builds_on": ["2026-12-16-1312-catala-z3-lean-adoption", "2026-12-16-0355-trust-verification", "2026-12-15-1058-rules-vs-ai", "2026-12-15-1434-open-source-guardrails"]} -->
+<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 16, 2026 · 1:41 PM ET", "point": "Catala, Z3, Lean and an LLM orchestrator fit one workflow across two clocks plus a calendar: in the release loop an AI orchestrator drafts the Catala formalization and repairs it against compiler, proof and solver feedback while humans approve; per case, an applicability resolver picks the governing version before Catala decides. The full workflow is composed from observed parts; no public example found runs all of it together.", "meta": "Based on 26 articles", "builds_on": ["2026-12-16-1312-catala-z3-lean-adoption", "2026-12-16-0355-trust-verification", "2026-12-15-1058-rules-vs-ai", "2026-12-15-1434-open-source-guardrails"]} -->
 
 A regulated case runs on ==two clocks, plus a calendar==. The case arrives incomplete and needs chasing today. The rulebook changes often — and several versions of it are alive at once, each governing different cases. Confusing those clocks is how teams put a proof assistant in the request path, or let a language model improvise the decision.
 
@@ -118,13 +118,21 @@ Note over Orch,Gate: 9 audit keeps version + trace
 
 Applicability is where frequent change bites. A new version rarely replaces the old one for everyone: transition rules preserve old positions, grandfathering keeps earlier cases under earlier rules, and jurisdiction splits the same date into different answers.
 
-LexTemporis shows the cost of getting it wrong: one transitional provision, outside the main statutory text, moved agreement with real disclosures by roughly ==four to six points==. A workflow that always runs the latest rules would silently mis-decide exactly those cases.
+LexTemporis shows the cost of getting it wrong: one transitional provision, outside the main statutory text, moved agreement with real disclosures by roughly four to six points. A workflow that always runs the latest rules would silently mis-decide exactly those cases.
 
 That is why the resolver sits before the Catala call, and why its output — governing version plus the citation that selected it — enters the audit record. If applicability is contested, that contest is a human-queue reason, like low extraction confidence.
 
 Frequent change also reprices verification. Lean proof, Z3 lint and differential tests per amendment are only viable incrementally: re-check what the diff touches, reuse proofs for untouched articles, and let parameter-only changes skip formula proof entirely, as OpenFisca's dated parameters allow.
 
 What that costs in practice is ==unmeasured in public== for rules-as-code. Cedar publishes its gate, not its per-change bill. Nobody found publishes proof-repair time per legislative amendment, so the release loop's maintenance cost stays an open number.
+
+## Finding the problem is not deciding the case
+
+- If AI can compare documents against guidelines, is Catala needed at all? Detection and determination are different jobs. Detection flags what looks wrong; determination produces the outcome someone can appeal.
+- Detection is genuinely strong. In a [controlled clause-checking pilot](https://www.mdpi.com/2075-5309/16/23/4797), GPT-4o reached 94.30% accuracy after clauses were decomposed into decision items — and still produced ==11 false positives==, the safety-critical error, on nine simulated documents.
+- False positives on clean files are the price. A detector tuned to miss nothing flags compliant cases; each flag costs human review, and adverse action on a flag alone needs specific, accurate reasons the flag cannot supply.
+- Reproducibility is the deeper gap. Same documents, same guideline version, same answer, every run, with the governing version cited — that is an executable rulebook's property, not a prompt's. Applicability makes it worse: the model must also pick the right version.
+- So a deterministic decision layer is needed; Catala specifically is not. Catala earns its place where law text and code must be checked side by side. Where they need not, the incumbents below do the deciding.
 
 ## What is happening in the USA?
 
@@ -137,10 +145,15 @@ What that costs in practice is ==unmeasured in public== for rules-as-code. Cedar
 - No official federal rules-as-code standard, or official machine-consumable eligibility code published by the rule-owning agencies, was found in sources searched. The 2022 call to action and 2025 experiments both read as advocacy and prototyping, not adoption.
 - Mapped honestly onto FPSOT's scale — our mapping, not FPSOT's — the US sits around level 2 outside government: dated, tested, external coding. Government-published (level 3) and co-drafted (level 4) were not found.
 
+- What US teams run is older and plainer: business rules engines and DMN decision tables — [Drools](https://docs.drools.org/latest/drools-docs/drools/DMN/index.html) at conformance level 3, [IBM Operational Decision Manager](https://www.ibm.com/docs/en/odmoc?topic=work-decision-tables) tables with overlap checks. Vendor adoption claims beyond that are marketing.
+- Policy engines cover authorization, not eligibility arithmetic. [Open Policy Agent](https://www.cncf.io/announcements/2021/02/04/cloud-native-computing-foundation-announces-open-policy-agent-graduation/) graduated in CNCF in 2021 with production use at Goldman Sachs, Netflix, Pinterest and T-Mobile; Cedar plays the same gate role in the diagram above.
+- The rest is custom code and dated-parameter models: PolicyEngine and OpenFisca for tax and benefits, hand-written eligibility logic inside agency and insurer systems, and LLM extraction feeding deterministic rules, as in the vendor-reported insurance pipeline above.
+- None of that makes Catala the US default; it makes the decision layer non-negotiable and its implementation contested. The orchestrator, resolver, gate and audit record stay identical whichever engine sits in the Catala seat — ==swap the engine, keep the architecture==.
+
 ## Runtime Z3: yes, no, and when
 
 - Yes looks like NVIDIA's pattern: an agent proposes a policy or action, and [Z3 checks containment](https://github.com/nvidia/openshell-research/blob/HEAD/docs/dev-notes/posts/2026-09-10-learning-formal-methods-agent-policy-prover.md) against an approved maximum. Satisfiable means a concrete violating example exists; unsatisfiable means contained; unknown means ==fail closed== and ask a human.
-- NVIDIA reports those checks run in the order of milliseconds with no tokens required. That is the runtime case for Z3: ==cheap, deterministic, and aimed at proposed actions==, where a counterexample is immediately actionable.
+- NVIDIA reports those checks run in the order of milliseconds with no tokens required. That is the runtime case for Z3: cheap, deterministic, and aimed at proposed actions, where a counterexample is immediately actionable.
 - No looks like the fraud-rules split: Z3 only in the release loop, deterministic engines deciding at runtime. Per-case decisions then cost a function call, and solver timeouts never sit in a customer's path.
 - Runtime Z3 fails when the model drifts from intent. NVIDIA states the limit plainly: proof is against the modeled policy, not the intent behind it, and logic checks do not understand context.
 - Runtime Z3 also fails as a second decision-maker. If Z3 re-decides eligibility per case, two systems own the answer and disagreements have no referee. The Catala call must own the decision; Z3 guards proposals around it.

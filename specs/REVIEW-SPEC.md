@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v28** |
+| Spec version | **v29** |
 | Date | 2026-12-16 |
-| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v29 | 2026-12-16 | `6a82e8f` | Reviewed `663cf2f`, `dc29b31`, `6a82e8f`: #55–#62 Done. One small leftover, #63 (three Based-on counts). |
 | v28 | 2026-12-16 | `a88fe06` | Maintainer decision: proposals may be published on the site, labelled as proposals and built only from public sources. The hard line is private information, not the proposal format. #62 rewritten. |
 | v27 | 2026-12-16 | `39cac95` | Correction from the maintainer: the Catala rewrites (#61) and the proposed architecture (#62) were done at their request. #61 rewritten: maintainer-requested revisions are allowed and get a dated "Revised" note; no checker. #62 rewritten: proposals are welcome but go to the maintainer privately, never published; no new category. |
 | v26 | 2026-12-16 | `9b84f80` | Maintainer asked the reviewer to decide where design essays like the 13:41 piece belong. Decision: not on the site. Deep dives report what sources show, at most 1,500 words; proposed architectures and workflow designs stay in the maintainer's private work. New #62. |
@@ -121,17 +122,32 @@
 | 52 | Deep dives get a repeat test: same topic within 24 hours joins the earlier piece | Agent | v16 findings | Done (`8e7a1b5`) |
 | 53 | Styling frozen: no look changes unless something is broken | Agent | v16 findings | Done (`8e7a1b5`) |
 | 54 | Synthesis chips: add Updates (the 5-hour scheduled runs) | Agent | v18 findings | Done (`5f586b0`) |
-| 55 | Length limits for new syntheses: paragraphs ≤ 70 words, bullets ≤ 45; `check.py` enforces | Agent | v19 findings | Open |
-| 56 | Less space above the synthesis: first line within 340 px on desktop, 300 px on a phone | Agent | v21 findings | Open |
-| 57 | Meta line shows run notes to readers ("Healthcare rotated", "Run Industry Synthesis"); remove and guard | Agent | v22 findings | Open |
-| 58 | Use the width: phone text 320 → about 358 px; desktop card fits the text, no empty right side | Agent | v23 findings | Open |
-| 59 | **Priority.** Sources cited in syntheses but not in the catalog: 25 links in 11 syntheses; file them, and `check.py` enforces for new syntheses | Agent | v25 findings | Open |
-| 60 | Skill text: root cause of run notes in `angles.md`; "angle:" labels in 2 summaries; stale taste check; PLOS URL re-encoding | Agent | v24 findings | Open (minor) |
-| 61 | Revisions after publication only at the maintainer's request, each with a dated "Revised" note | Agent | v27 findings | Open |
-| 62 | Proposals may be published, labelled as proposals, public sources only; never private information | Agent | v28 findings | Open |
+| 55 | Length limits for new syntheses: paragraphs ≤ 70 words, bullets ≤ 45; `check.py` enforces | Agent | v19 findings | Done (`663cf2f`) |
+| 56 | Less space above the synthesis: first line within 340 px on desktop, 300 px on a phone | Agent | v21 findings | Done (`663cf2f`) |
+| 57 | Meta line shows run notes to readers ("Healthcare rotated", "Run Industry Synthesis"); remove and guard | Agent | v22 findings | Done (`663cf2f`) |
+| 58 | Use the width: phone text 320 → about 358 px; desktop card fits the text, no empty right side | Agent | v23 findings | Done (`663cf2f`) |
+| 59 | **Priority.** Sources cited in syntheses but not in the catalog: 25 links in 11 syntheses; file them, and `check.py` enforces for new syntheses | Agent | v25 findings | Done (`dc29b31`) |
+| 60 | Skill text: root cause of run notes in `angles.md`; "angle:" labels in 2 summaries; stale taste check; PLOS URL re-encoding | Agent | v24 findings | Done (`dc29b31`) |
+| 61 | Revisions after publication only at the maintainer's request, each with a dated "Revised" note | Agent | v27 findings | Done (`dc29b31`) |
+| 62 | Proposals may be published, labelled as proposals, public sources only; never private information | Agent | v28 findings | Done (`dc29b31`, `6a82e8f`) |
+| 63 | Three "Based on N articles" counts still higher than the filed sources linked | Agent | v29 findings | Open |
 
 ---
 
+
+## v29 findings
+
+Verified on `6a82e8f`: checker 601 rows, 78 syntheses, 0 warnings, 0 errors; rebuild reproduces committed files.
+
+- **#59 Done.** Audit prints `TOTAL 0`: every external link in every synthesis is a row or on `BACKGROUND_LINKS` (52 entries, each with a reason). Negative test: a new unfiled link errors.
+- **#60 Done.** Angle-label summaries error; PLOS URL keeps `/`; taste check aligned.
+- **#61 Done.** Both Catala Deep dives carry a "Revised at the editor's request" bullet; the checker accepts the verb.
+- **#62 Done.** 13:41 point starts `Proposal:`, and the page shows "Proposal · Based on 19 articles" on desktop and phone. A new Deep dive over 1,500 words errors (tested with 3,314).
+- **#55–#58 Done.** Length checks and meta guard in `check.py`; no run notes left in any meta. First text line 324 px desktop (target 340), 267 px phone (target 300); phone text 358 px wide; title uses the full text width.
+
+**#63 (new, small). Three Based-on counts.** "Based on N articles" should equal the filed rows the piece links. Three still overstate: 10:48 Rules Infrastructure says 6, links 4; 13:05 Solver RL says 6, links 4; 17:22 Opinions Open Stack says 20, links 18 (all Dec 15). Correct the three numbers. No new check.
+
+---
 
 ## v28 findings (replaces v27 #62)
 

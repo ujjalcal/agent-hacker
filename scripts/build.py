@@ -300,13 +300,18 @@ def render_mermaid(lines, source_name="synthesis"):
     body = [ln.strip() for ln in lines if ln.strip()]
     # Column width fits the widest actor label; capped so 8 actors
     # stay near card width. Labels in messages are short by rule.
-    longest = max(len(participants[a]) for a in order)
-    col_w = max(96, min(124, longest * 8 + 28))
+    # Per-actor column widths: long labels (Resolver (Z3/SMT),
+    # Gate (Dogwood/Cedar)) get room without widening every column.
+    col_ws = {a: max(96, min(184, len(participants[a]) * 8 + 28))
+              for a in order}
     top = 52
     heights = {"msg": 38, "note": 36, "frame": 30, "else": 26, "end": 16}
-    width = col_w * len(order) + 16
+    width = sum(col_ws.values()) + 16
     height = top + sum(heights[e[0]] for e in events) + 14
-    x = {aid: 8 + col_w * i + col_w // 2 for i, aid in enumerate(order)}
+    x, _cx = {}, 8
+    for aid in order:
+        x[aid] = _cx + col_ws[aid] // 2
+        _cx += col_ws[aid]
     uid = "seq" + __import__("hashlib").md5(
         "\n".join(body).encode()).hexdigest()[:8]
     out = [f'<div class="seq-diagram"><svg viewBox="0 0 {width} {height}" '
@@ -362,7 +367,7 @@ def render_mermaid(lines, source_name="synthesis"):
                        f'[{html.escape(fev[2], quote=False)}]</text>')
     for aid in order:
         label = html.escape(participants[aid], quote=False)
-        bw = min(col_w - 10, max(64, len(participants[aid]) * 8 + 20))
+        bw = min(col_ws[aid] - 10, max(64, len(participants[aid]) * 8 + 20))
         out.append(f'<rect class="seq-actor" x="{x[aid] - bw // 2}" y="8" '
                    f'width="{bw}" height="28" rx="6"></rect>'
                    f'<text class="seq-actor-label" x="{x[aid]}" y="26" '
@@ -395,7 +400,7 @@ def render_mermaid(lines, source_name="synthesis"):
             else:
                 # label sits above the arrow, nudged toward the sender
                 # so long replies do not centre over other lifelines
-                lx = (2 * x[a] + x[b]) // 3 if abs(x[b] - x[a]) > col_w \
+                lx = (2 * x[a] + x[b]) // 3 if abs(x[b] - x[a]) > 124 \
                     else (x[a] + x[b]) // 2
                 anchor = "middle"
                 if lx < 90: anchor, lx = "start", max(12, lx - 70)

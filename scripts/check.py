@@ -57,6 +57,7 @@ BACKGROUND_LINKS = {
     "https://developers.openai.com/api/docs/guides/agents-api/observability": "docs",
     "https://developers.openai.com/api/docs/guides/agents/integrations-observability": "docs",
     "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability.html": "docs",
+    "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-core-concepts.html": "docs page, cited for Dogwood/Cedar choice",
     "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html": "docs",
     "https://docs.cloud.google.com/gemini-enterprise-agent-platform/agents": "docs",
     "https://docs.cloud.google.com/gemini-enterprise-agent-platform/optimize/observability/traces": "docs",

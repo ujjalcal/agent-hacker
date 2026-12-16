@@ -1,6 +1,6 @@
 # One Case, Two Clocks: Where Catala, Z3, Lean and the Orchestrator Sit
 
-<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 16, 2026 · 1:41 PM ET", "point": "Proposal: Catala, Z3, Lean and an LLM orchestrator fit one workflow across two clocks plus a calendar: in the release loop an AI orchestrator drafts the Catala formalization and repairs it against compiler, proof and solver feedback while humans approve; per case, an applicability resolver picks the governing version before Catala decides. The full workflow is composed from observed parts; no public example found runs all of it together.", "meta": "Based on 19 articles", "builds_on": ["2026-12-16-1312-catala-z3-lean-adoption", "2026-12-16-0355-trust-verification", "2026-12-15-1058-rules-vs-ai", "2026-12-15-1434-open-source-guardrails"]} -->
+<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 16, 2026 · 1:41 PM ET", "point": "Proposal: Catala, Z3, Lean and an LLM orchestrator fit one workflow across two clocks plus a calendar: in the release loop an AI orchestrator drafts the Catala formalization and repairs it against compiler, proof and solver feedback while humans approve; per case, an applicability resolver picks the governing version per requirement before Catala decides. The full workflow is composed from observed parts; no public example found runs all of it together.", "meta": "Based on 20 articles", "builds_on": ["2026-12-16-1312-catala-z3-lean-adoption", "2026-12-16-0355-trust-verification", "2026-12-15-1058-rules-vs-ai", "2026-12-15-1434-open-source-guardrails"]} -->
 
 A regulated case runs on ==two clocks, plus a calendar==. The case arrives incomplete and needs chasing today. The rulebook changes often — and several versions of it are alive at once, each governing different cases. Confusing those clocks is how teams put a proof assistant in the request path, or let a language model improvise the decision.
 
@@ -10,7 +10,9 @@ So the hard question is often not what the rule says. It is ==which version gove
 
 This continues ["The Process Went Dynamic. The Decision Cannot."](#s/2026-12-16-1312-catala-z3-lean-adoption), which split dynamic process from rigid decision. It also builds on ["Trust Is a Review Queue. Risk Grading Decides Who Waits in It."](#s/2026-12-16-0355-trust-verification) for the human queue, and ["Finding Planted Defects Is Easy. Passing the Clean File Is the Test."](#s/2026-12-15-1058-rules-vs-ai) for false alarms on clean cases.
 
-Plain terms first. Catala turns law or policy text into executable rules written beside the articles they implement. Z3 is a solver: given logical constraints, it finds a counterexample or proves none exists. Lean is a proof assistant: humans and machines prove properties of a model. The orchestrator is the LLM-driven coordinator deciding what happens next.
+Plain terms first. Catala turns law or policy text into executable rules written beside the articles they implement. Z3 is an SMT solver — SMT is the category, Z3 the technology: given constraints, it finds a counterexample or proves none exists. Resolver is a role, not a technology; here Z3 sits behind it.
+
+Lean is a proof assistant: humans and machines prove properties of a model. The orchestrator is the LLM-driven coordinator deciding what happens next.
 
 Evidence labels matter here. Observed means a named system does that step. Composed means this article assembles observed parts into an architecture nobody was found running whole. Vendor- or author-reported means the source claims it without independent audit. No public example found runs Catala, Z3, Lean and an LLM orchestrator together in one deployed workflow.
 
@@ -24,17 +26,21 @@ participant Law
 participant AI as AI Orchestrator
 participant Catala
 participant Lean
-participant Z3
+participant Z3 as Z3 (SMT)
 participant Human
 participant Registry
 Law->>AI: R1 amendment + effective dates
 AI->>Catala: R2 draft formalization
 Catala-->>AI: compiler errors or clean
 loop repair until checks pass
+opt property worth proving
 AI->>Lean: R3 model properties
 Lean-->>AI: proof current or blocked
-AI->>Z3: R4 lint rules + intervals
+end
+opt overlap, gap or exception question
+AI->>Z3: R4 API: lint rules + intervals
 Z3-->>AI: counterexamples or clean
+end
 AI->>Catala: repair the draft
 end
 Note over AI,Catala: R5 differential tests vs model
@@ -45,52 +51,53 @@ Registry-->>AI: version + interval recorded
 
 - R1. Amendment arrives → AI reads the change, its references and effective dates, and scopes what must change. [Observed: Law to Code change detection; composed as orchestrator role]
 - R2. AI drafts the Catala formalization, article by article, with effective interval and transition rule; compiler errors come back for repair. [Observed: Law to Code multi-agent generation]
-- R3. Lean model → proof that the rule model keeps stated properties; failures return to the AI as repair work. [Observed pattern: Cedar; composed for Catala]
-- R4. Z3 rulebook lint → dead rules, bypass chains, contradictions, version-interval gaps flagged pre-deploy. [Author-reported: AWS fraud rules; interval check composed]
-- R5. Differential tests → model and implementation must agree on many inputs. [Observed: Cedar]
+- R3. Lean, when a specific property is worth proving → proof the rule model keeps it; failures return to the AI as repair work. [Observed pattern: Cedar; composed for Catala]
+- R4. Z3 rulebook lint, when a concrete question exists → overlapping versions, exception gaps, dead rules, contradictions flagged pre-deploy. [Author-reported: AWS fraud rules; interval check composed]
+- R5. Boundary, property and differential tests on every change → approved cases at each threshold and date edge must agree. [Observed: Cedar differential tests]
 - R6. Human approval → versioned release with effective interval; old versions stay live for old cases. [Observed gate: Cedar; dating observed: OpenFisca]
 
-Runtime loop — runs per case. Read the diagram right: the orchestrator is goal-driven, given an outcome and constraints and choosing its own path. This sequence is one composed path, not a fixed workflow the agent must follow. Only the resolver, decision call and gate are mandatory; how the agent gets there is its business.
+Runtime loop — runs per case. Read the diagram right: the orchestrator is goal-driven, given an outcome and constraints and choosing its own path. This sequence is one composed path, not a fixed workflow the agent must follow.
+
+Only the required steps are mandatory — version selection, rule evaluation, authorization, audit — and the application enforces them. The AI drafts, gathers and suggests, but cannot skip them. How the agent gets there is its business.
 
 ```mermaid
 sequenceDiagram
 participant Docs
 participant Orch as Orchestrator
 participant Extract
-participant Resolver
-participant Z3
+participant Resolver as Resolver (Z3/SMT)
 participant Catala
-participant Gate
+participant Gate as Gate (Dogwood/Cedar)
 participant Human
 Docs->>Orch: 1 goal + documents
 Orch->>Extract: 2 extract typed facts
 Extract-->>Orch: facts + citations + confidence
-Orch->>Resolver: 3 dates, jurisdiction, product
-Resolver-->>Orch: governing version + citation
+Orch->>Resolver: 3 API: effective-date lookup per requirement
+Resolver-->>Orch: version set + dates + citations
 opt proposed action needs containment
-Orch->>Z3: 4 check action ceiling
-Z3-->>Orch: contained, counterexample, unknown
+Orch->>Resolver: 4 API: check action ceiling
+Resolver-->>Orch: contained, counterexample, unknown
 end
-Orch->>Catala: 5 forced call, pinned version
+Orch->>Catala: 5 forced call, pinned versions
 Catala-->>Orch: 6 decision + trace
-Orch->>Gate: 7 may this actor close the case
+Orch->>Gate: 7 API: may this actor close the case
 Gate-->>Orch: allowed or blocked
 opt exception or low confidence
 Gate->>Human: 8 review the exception
 Human-->>Gate: approve or reject
 end
-Note over Orch,Gate: 9 audit keeps version + trace
+Note over Orch,Gate: 9 audit: date + transition per requirement
 ```
 
 - 1. Documents → orchestrator gathers, chases missing pieces, waits for people. [Observed pattern: Meta; Temporal]
 - 2. Extraction → typed facts with citations and confidence scores. [Vendor-reported: insurance pipeline]
-- 3. Applicability resolver → case dates and jurisdiction in, ==governing rule version plus citation== out. [Observed dating: OpenFisca, PolicyEngine; resolver composed]
-- 4. Optional Z3 check → proposed action tested against a policy ceiling. [Observed: NVIDIA]
-- 5. Forced Catala call → schema-validated facts, pinned to the resolved version. [Research-observed: AWS paper; composed here]
+- 3. Applicability resolver API → effective-date lookup per requirement: each requirement turns on its own event date, so out comes a ==version set, with the date and transition rule that selected each==. [Observed dating: OpenFisca, PolicyEngine; resolver composed]
+- 4. Optional containment query to the same Resolver (Z3/SMT) → proposed action tested against a policy ceiling. [Observed: NVIDIA]
+- 5. Forced Catala call → schema-validated facts, pinned to the resolved version set. The application requires this call; the AI cannot substitute its own answer. [Research-observed: AWS paper; composed here]
 - 6. Decision + trace → which articles fired, under which version, recorded. [Observed: Catala docs]
-- 7. Authorization gate → may this actor close or change the case? [Observed guide: AWS Cedar gateway]
+- 7. Authorization gate API → may this actor close or change the case? [Observed guide: AWS Cedar gateway; Dogwood below]
 - 8. Human exception queue → low confidence, contested applicability, or adverse outcomes wait. [Vendor-reported: insurance pipeline]
-- 9. Audit record → facts, citations, governing version, decision, trace, gate result. [Vendor-reported; author-reported artifacts]
+- 9. Audit record → facts, citations, and per requirement: governing version, the date used, transition rule, decision, trace, gate result. [Vendor-reported; author-reported artifacts]
 
 ## Step by step, with references
 
@@ -114,13 +121,22 @@ Note over Orch,Gate: 9 audit keeps version + trace
 - That paper also uses Z3 at runtime-adjacent work: Z3 proves the cited answer partition complete for the lifted region, across 13 questions on four French and US statutes. Its stated limit matters: the lift from question to region remains unverified. Research system, not deployment.
 - Step 7 is an observed pattern in guide form: the [AWS Cedar gateway guide](https://aws.amazon.com/aws-startups/learn/prove-it-part-3-a-step-by-step-guide-to-automated-reasoning-implementation) puts Cedar evaluation between agent and tools, ==default-deny, forbid wins==, starting log-only before enforcement. The agent cannot talk its way past a gate it does not control.
 
+- Verification is tiered, not maximal on every change. Cedar proves its engine model and differential-tests every release — a small, stable spec, expensive bugs.
+- A rulebook amended weekly is the opposite shape: proof upkeep per amendment is the cost, and nobody found publishes it.
+- So cheap checks run always: compiler, approved boundary tests at each threshold and date edge, property and differential tests.
+- Z3 runs when a concrete question exists — do versions overlap, does this exception open a gap. Lean runs when a specific property is worth proving.
+- One correction to that tiering: solver runs themselves are cheap — NVIDIA reports milliseconds. The expensive part is maintaining the encoding the solver checks. ==Tier the encoding work, not the query==: once intervals are encoded, ask on every change.
+- Applicability is per requirement, not per case. [OpenFisca](https://openfisca.readthedocs.io/en/latest/coding-the-legislation/40_legislation_evolutions.html) dates each parameter and each formula separately; PolicyEngine dates each of its 1,000-plus parameters. Different requirements turn on different event dates, so one case date cannot select one version for everything.
+- The gate has a named technology too. [Dogwood](https://github.com/dogwood-policy/dogwood) is a Cedar-compatible superset — every valid Cedar policy is valid Dogwood — adding session-aware temporal conditions and information providers, lowering to standard Cedar.
+- [AWS AgentCore docs](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-core-concepts.html) recommend writing Dogwood, so policies need no migration when a rule outgrows the current request. The public repo is a reference interpreter, not a production engine.
+
 ## The calendar problem
 
 Applicability is where frequent change bites. A new version rarely replaces the old one for everyone: transition rules preserve old positions, grandfathering keeps earlier cases under earlier rules, and jurisdiction splits the same date into different answers.
 
 LexTemporis shows the cost of getting it wrong: one transitional provision, outside the main statutory text, moved agreement with real disclosures by roughly four to six points. A workflow that always runs the latest rules would silently mis-decide exactly those cases.
 
-That is why the resolver sits before the Catala call, and why its output — governing version plus the citation that selected it — enters the audit record. If applicability is contested, that contest is a human-queue reason, like low extraction confidence.
+That is why the resolver sits before the Catala call, and why its output — per requirement, the governing version, the date used, the transition rule and citation that selected it — enters the audit record. If applicability is contested, that contest is a human-queue reason, like low extraction confidence.
 
 Frequent change also reprices verification. Lean proof, Z3 lint and differential tests per amendment are only viable incrementally: re-check what the diff touches, reuse proofs for untouched articles, and let parameter-only changes skip formula proof entirely, as OpenFisca's dated parameters allow.
 
@@ -157,13 +173,13 @@ What that costs in practice is unmeasured in public for rules-as-code. Cedar pub
 - No looks like the fraud-rules split: Z3 only in the release loop, deterministic engines deciding at runtime. Per-case decisions then cost a function call, and solver timeouts never sit in a customer's path.
 - Runtime Z3 fails when the model drifts from intent. NVIDIA states the limit plainly: proof is against the modeled policy, not the intent behind it, and logic checks do not understand context.
 - Runtime Z3 also fails as a second decision-maker. If Z3 re-decides eligibility per case, two systems own the answer and disagreements have no referee. The Catala call must own the decision; Z3 guards proposals around it.
-- Verdict on this step: ==release-loop Z3 always; runtime Z3 only for action containment== — proposed tool calls, policy changes, permission widening — with unknown failing closed into the human queue.
+- Verdict on this step: ==Z3 when a concrete question exists== — release-loop overlap, gap and exception checks, runtime action containment — with unknown failing closed into the human queue. Boundary and property tests carry the straightforward changes.
 
 ## Verdict
 
 The four tools fit, but only as ==two loops and a calendar==. An AI orchestrator drafts each rule version and repairs it against compiler, proof and solver feedback. Lean and differential tests guard it at release, and a human approves its meaning.
 
-Z3 lints before release and, optionally, contains proposed actions at runtime. Per case the resolver picks the governing version, Catala decides pinned to it, and the orchestrator chases, routes and waits — and ==never decides==.
+Z3 answers concrete overlap, gap and containment questions; boundary tests carry routine changes. Per case the resolver picks the governing version per requirement, Catala decides pinned to that set, and the orchestrator chases, routes and waits — and ==never decides==.
 
 That division matches every observed part and invents no integration: Law to Code's AI-drafted Catala, Meta's router, Temporal's waiting, Cedar's release gate, NVIDIA's containment check, OpenFisca's dated legislation, the AWS paper's LLM-around-Catala. What is composed is the assembly. Anyone selling the assembly as proven practice is ahead of the public evidence.
 
@@ -197,5 +213,6 @@ That division matches every observed part and invents no integration: Law to Cod
 
 ## Since published
 - Dec 16: Revised at the editor's request: applicability resolver and calendar framing, sequence diagrams, AI orchestrator in the release loop, FPSOT/US context, detection-vs-determination and US-alternatives sections added.
+- Dec 16: Revised at the editor's request: Resolver and Z3 merged into one Resolver (Z3/SMT) participant with API-call step labels, Gate labelled Dogwood/Cedar, applicability made per-requirement, verification tiered by concrete question instead of maximal on every change.
 
 Filed by lattu (specialization: catala-z3-lean-workflow), 2026-12-16

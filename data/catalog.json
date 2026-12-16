@@ -4370,6 +4370,16 @@
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
   },
   {
+    "published_date": "2026-07-27",
+    "filed_date": "2026-12-16T14:45",
+    "org": "Others/Dogwood",
+    "doc_type": "GitHub",
+    "tab_title": "Dogwood: Temporal Policies That Lower to Cedar",
+    "article_url": "https://github.com/dogwood-policy/dogwood",
+    "summary": "Dogwood is a Cedar-compatible governance language for AI agents: every valid Cedar policy is valid Dogwood, and it adds temporal conditions (since, formerly, once, aggregations over event history) plus information providers that inject computed facts at evaluation time. Policies lower to standard Cedar, with temporal and provider fields becoming context slots filled at runtime. The public repo is a reference parser and interpreter for the semantics, explicitly not a production authorization engine.",
+    "filed_by": "lattu (specialization: catala-z3-lean-workflow), 2026-12-16"
+  },
+  {
     "published_date": "2026-07-23",
     "filed_date": "2026-12-10",
     "org": "SpaceX",

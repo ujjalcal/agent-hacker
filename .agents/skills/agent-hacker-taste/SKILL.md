@@ -38,7 +38,7 @@ First draft was rejected: correct facts, but abrupt fragments — clipped bullet
 2. Mixed-format check: bullets where applicable (numbers, lists, caveats), paragraphs where meaningful (story, explanation, verdict)? Does every line explain, or merely state?
 3. Is there one point, said plainly?
 4. Would the maintainer recognize the maintainer's own voice in it?
-5. Repetition check: does the `point` differ from the last 3 syntheses (Updates), or does it build on them (Deep dives)?
+5. Repetition check: does the `point` differ from the last 3 syntheses (Updates)? For a Deep dive on the same topic as a piece from the last 24 hours, same point → join it as Since published bullets instead of a new piece (repeat test, spec #52/#60); different point → build on it and write only what is different.
 6. Continuation check: did you look back, and is every link earned — genuine extends/confirms/contradicts/corrects in the opening and `builds_on`, nothing forced? Empty `builds_on` when unrelated is correct.
 7. Problem-first check: does the opening start with the problem people are solving and name the confusion, with who did what and the key number in simple words — and nowhere read as answers to the maintainer's questions? Is every key term defined plainly at first use? Any packed noun-phrase bullet gets uncompressed.
 8. Highlight scan: 14–18 highlights in a Deep dive (10–14 Update), every section, for scanning — did any number, contrast, or verdict phrase go unhighlighted?

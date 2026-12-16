@@ -1,6 +1,6 @@
 # In Regulated Decisions, the Agent Proposes and the Proof Disposes
 
-<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 15, 2026 · 10:32 AM ET", "point": "For rule-bound decisions, proof works as a fence around the agent: compile the rulebook into checked policy, block violating actions before they run, and keep human judgment for facts and ambiguity.", "meta": "Based on 3 new articles and catalog context on code proof and policy verification."} -->
+<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 15, 2026 · 10:32 AM ET", "point": "For rule-bound decisions, proof works as a fence around the agent: compile the rulebook into checked policy, block violating actions before they run, and keep human judgment for facts and ambiguity.", "meta": "Based on 4 articles"} -->
 
 - This builds on the code-proof story, where [agents search for proofs that Lean checks](https://research.meta.ai/blog/code-proof-for-everybody) instead of asking us to trust a confident model. Picture the same move in a regulated decision — a benefits calculation, a tax rule, an eligibility check, a permission to act. The reader probably imagines the agent reading the rulebook and deciding. The work below says that is the wrong shape: the agent can gather, draft and explain, but the ==decision itself should pass through checked rules== it cannot talk its way around.
 

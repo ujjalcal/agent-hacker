@@ -16,7 +16,7 @@ import re
 import sys
 from datetime import date, datetime
 from pathlib import Path
-from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
+from urllib.parse import urlparse, urlunparse
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -36,9 +36,13 @@ def clean_url(u):
         m = re.match(r"^/(?:abs|html|pdf)/(.+?)(?:v\d+)?(?:\.pdf)?/?$", p.path)
         if m:
             return f"https://arxiv.org/abs/{m.group(1)}"
-    keep = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True)
-            if not k.startswith("utm_") and k not in TRACKING]
-    return urlunparse(("https", p.netloc, p.path, "", urlencode(keep), ""))
+    # spec #60: filter tracking params from the raw query string
+    # without re-encoding values that were already valid
+    # (id=10.1371/journal.pdig.0001870 must not become %2F).
+    keep = [seg for seg in p.query.split("&") if seg
+            and not seg.split("=", 1)[0].startswith("utm_")
+            and seg.split("=", 1)[0] not in TRACKING]
+    return urlunparse(("https", p.netloc, p.path, "", "&".join(keep), ""))
 
 
 def sort_key(r):

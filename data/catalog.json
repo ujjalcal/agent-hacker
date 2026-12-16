@@ -91,6 +91,16 @@
   },
   {
     "published_date": "2026-12-16",
+    "filed_date": "2026-12-16T14:20",
+    "org": "Others/Langchain",
+    "doc_type": "Engineering",
+    "tab_title": "SmithDB: An Object-Storage LSM Database Built for Agent Traces",
+    "article_url": "https://www.langchain.com/blog/introducing-smithdb",
+    "summary": "LangChain built SmithDB in Rust on DataFusion/Vortex: an object-storage LSM database for LangSmith traces with progressive querying and compaction. Trace-tree query P50 of 92ms in their latency table; trace storage as its own database problem. Date not shown on the page; first seen 2026-12-16.",
+    "filed_by": "lattu (specialization: spec-v28), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-16",
     "filed_date": "2026-12-16T13:38",
     "org": "AWS",
     "doc_type": "Research Paper",
@@ -1916,7 +1926,7 @@
     "doc_type": "Research Paper",
     "tab_title": "Discharge Agent Preferred Over Clinicians, but Its Safety Risks Run More Severe",
     "article_url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001870",
-    "summary": "Healthcare angle: a blinded PLOS Digital Health evaluation compared clinician answers with 8 configurations of a personalised post-discharge QA agent (GPT-4o/Qwen) on 128 expert questions from de-identified discharge summaries. Patient representatives preferred AI answers with domain context (rank 3.38 vs 4.13), and the best configuration had potential safety risks in 3.6% of responses vs 6.3% for clinicians - but more AI risks were moderate or high severity. ROUGE/BERTScore did not correlate with preference or empathy.",
+    "summary": "A blinded PLOS Digital Health evaluation compared clinician answers with 8 configurations of a personalised post-discharge QA agent (GPT-4o/Qwen) on 128 expert questions from de-identified discharge summaries. Patient representatives preferred AI answers with domain context (rank 3.38 vs 4.13), and the best configuration had potential safety risks in 3.6% of responses vs 6.3% for clinicians - but more AI risks were moderate or high severity. ROUGE/BERTScore did not correlate with preference or empathy.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
@@ -1938,6 +1948,16 @@
     "article_url": "https://www.harvey.ai/blog/fine-tuning-retrieval-models-for-legal-research",
     "summary": "With Trajectory and NVIDIA, Harvey fine-tuned Nemotron 3.5 Embed 8B and Rerank 8B on synthetic legal research questions. Both together improved recall 12.7% and NDCG 13.6% on US case law, and the agent cited over 30% more relevant cases at every token budget; the recipe also transferred to MLEB (+4.6% held-out NDCG@10).",
     "filed_by": "lattu (specialization: Harvey), 2026-12-11"
+  },
+  {
+    "published_date": "2026-12-03",
+    "filed_date": "2026-12-16T14:20",
+    "org": "Others/OpenClaw",
+    "doc_type": "Engineering",
+    "tab_title": "OpenClaw on Postgres: Generated Storage, Fail-Closed, With Rollback",
+    "article_url": "https://www.openclawd.im/blog/openclaw-runs-on-postgres",
+    "summary": "Optional PostgreSQL Gateway storage generated from the SQLite schema, per-family engines, local anchors, fail-closed behavior and migration/rollback tooling. Detailed mechanism, tradeoffs and failure modes for agent state storage.",
+    "filed_by": "lattu (specialization: spec-v28), 2026-12-16"
   },
   {
     "published_date": "2026-12-03",
@@ -2150,6 +2170,16 @@
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
   },
   {
+    "published_date": "2026-11-25",
+    "filed_date": "2026-12-16T14:20",
+    "org": "Others/Langchain",
+    "doc_type": "Engineering",
+    "tab_title": "The Agent Lake: Trace Storage Plus Intelligent Compute for Continuous Improvement",
+    "article_url": "https://www.langchain.com/blog/the-agent-lake",
+    "summary": "LangChain defines the agent lake as trace-optimized storage (SmithDB) plus intelligent compute: online evaluators, AI Search, Insights and tuning over production traces. Production traces become the training and evaluation substrate.",
+    "filed_by": "lattu (specialization: spec-v28), 2026-12-16"
+  },
+  {
     "published_date": "2026-11-24",
     "filed_date": "2026-12-10",
     "org": "Microsoft",
@@ -2158,6 +2188,16 @@
     "article_url": "https://arxiv.org/abs/2611.31794v1",
     "summary": "A coding agent used as an optimizer edits a target agent's skill and harness guided by benchmark training performance. Across five benchmarks, the unguided coding agent substantially improves every target and outperforms published skill-optimization methods. Agents themselves are now effective optimizers of other agents.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-11-24",
+    "filed_date": "2026-12-16T14:20",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "ShellBench: Model Choice Spreads Pass Rates 47.9 Points, Harness 8.3",
+    "article_url": "https://arxiv.org/abs/2611.32946",
+    "summary": "100 everyday tasks, 84,600 attempts across 19 models and 5 harnesses. Median pass-rate spread is 47.9 points across models versus 8.3 across harnesses, narrowing among top models. Model still dominates; harness matters most below the frontier.",
+    "filed_by": "lattu (specialization: spec-v28), 2026-12-16"
   },
   {
     "published_date": "2026-11-24",
@@ -3025,7 +3065,7 @@
     "org": "Others/Alexiei Dingli",
     "doc_type": "Opinion",
     "tab_title": "Neuro-Symbolic Is Not Enough: The System Must Know When Its Rules Went Stale",
-    "article_url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pcsy.0000122",
+    "article_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pcsy.0000122",
     "summary": "University of Malta AI professor Alexiei Dingli argues, in a PLOS Complex Systems opinion article, that neuro-symbolic hybrids can explain their reasoning perfectly while the assumptions underneath have stopped matching a changing world — especially when the model's own outputs move the system it measures. He calls for bounded meta-cognition: a deliberately simple monitor watching error size, rule breakage and unfamiliar data, with agreed triggers to widen margins, stop automation or review the rules. Knowing when it no longer has the answer beats a small gain in accuracy.",
     "filed_by": "lattu (specialization: opinion neuro-symbolic guardrails research), 2026-12-15"
   },
@@ -3640,6 +3680,16 @@
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
   },
   {
+    "published_date": "2026-09-22",
+    "filed_date": "2026-12-16T14:20",
+    "org": "Others/OpenClaw",
+    "doc_type": "Engineering",
+    "tab_title": "Decision Models in OpenClaw: Deterministic Code Calls the Model, Not the Agent",
+    "article_url": "https://www.openclawd.im/blog/decision-models-in-openclaw",
+    "summary": "Opt-in, plugin-first decision models called from deterministic code via api.runtime.decisions.evaluate, not exposed as agent tools. The program keeps control flow; the model answers bounded decision questions inside it.",
+    "filed_by": "lattu (specialization: spec-v28), 2026-12-16"
+  },
+  {
     "published_date": "2026-09-21",
     "filed_date": "2026-12-10",
     "org": "SpaceX",
@@ -4221,6 +4271,16 @@
   },
   {
     "published_date": "2026-08-03",
+    "filed_date": "2026-12-16T14:20",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Your Agent Needs a Computer, Not a Container",
+    "article_url": "https://blog.cloudflare.com/cloudflare-computer",
+    "summary": "Cloudflare's early-preview runtime gives each agent a durable shared filesystem and routes work between fast isolates and full Linux containers. Persistent machine state as the agent substrate, isolation chosen per task.",
+    "filed_by": "lattu (specialization: spec-v28), 2026-12-16"
+  },
+  {
+    "published_date": "2026-08-03",
     "filed_date": "2026-12-10",
     "org": "Others/DSPy",
     "doc_type": "GitHub",
@@ -4291,6 +4351,16 @@
   },
   {
     "published_date": "2026-07-29",
+    "filed_date": "2026-12-16T14:20",
+    "org": "Others/Langchain",
+    "doc_type": "Engineering",
+    "tab_title": "Deep Agents v0.7: Cutting Base Input Tokens 65% at Steady Reward",
+    "article_url": "https://www.langchain.com/blog/deep-agents-v0-7",
+    "summary": "Leaner harness: no base system prompt, trimmed tool descriptions, opt-in todos. Base input tokens fall about 65% (roughly 6k to 2k) at steady eval reward across 4 models. Harness subtraction as measured engineering.",
+    "filed_by": "lattu (specialization: spec-v28), 2026-12-16"
+  },
+  {
+    "published_date": "2026-07-29",
     "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Research",
@@ -4348,6 +4418,16 @@
     "article_url": "https://addyosmani.com/blog/software-factories/",
     "summary": "A software factory is many harnessed agent loops fed by a work queue and drained through a review gate. Light factory keeps humans judging; dark factory ships code no human read. The cost of dark is comprehension debt — code grows faster than anyone's understanding, tests green the whole way. Rule: hand a loop only as much autonomy as you can cheaply and reliably verify, not one inch more. Verification, not generation, is the bottleneck.",
     "filed_by": "lattu (specialization: software factories), 2026-12-11"
+  },
+  {
+    "published_date": "2026-07-15",
+    "filed_date": "2026-12-16T14:20",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "Harness Engineering: 11 Production Coding Harnesses, 7 Subsystems, 29 Patterns",
+    "article_url": "https://arxiv.org/abs/2609.00006",
+    "summary": "Source-code study of 11 production coding-agent harnesses: 7 subsystems and 29 patterns. None imports a general agentic framework or uses vector-embedding code retrieval. Harnesses are hand-built systems, not framework configurations.",
+    "filed_by": "lattu (specialization: spec-v28), 2026-12-16"
   },
   {
     "published_date": "2026-07-15",
@@ -4656,7 +4736,7 @@
     "doc_type": "Research Paper",
     "tab_title": "Who Checks the Citations? Best Agent Checker Still Misses Subtle Errors",
     "article_url": "https://arxiv.org/abs/2606.21155",
-    "summary": "Legal angle: Princeton researchers found over 1,000 court filings with fabricated citations, growing year over year, and hallucination rates across eight ChatGPT generations did not consistently decline. Their LEPHANTOMCITE benchmark injects errors into 1,300 legal brief excerpts; the best agentic checker, GPT-5, reached 84.4% recall but only 55.0% F1, averaging 15.3 steps per excerpt, and all models struggled with subtle errors like wrong pincites and misrepresented holdings. Checking is not solved by adding an agent.",
+    "summary": "Princeton researchers found over 1,000 court filings with fabricated citations, growing year over year, and hallucination rates across eight ChatGPT generations did not consistently decline. Their LEPHANTOMCITE benchmark injects errors into 1,300 legal brief excerpts; the best agentic checker, GPT-5, reached 84.4% recall but only 55.0% F1, averaging 15.3 steps per excerpt, and all models struggled with subtle errors like wrong pincites and misrepresented holdings. Checking is not solved by adding an agent.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
   },
   {
@@ -5230,6 +5310,16 @@
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
   },
   {
+    "published_date": "2026-04-16",
+    "filed_date": "2026-12-16T14:20",
+    "org": "Others/Vercel",
+    "doc_type": "Engineering",
+    "tab_title": "Durable Execution as a Programming Model: use workflow, use step",
+    "article_url": "https://vercel.com/blog/a-new-programming-model-for-durable-execution",
+    "summary": "Vercel Workflows GA with 'use workflow'/'use step' directives over an event log, Fluid compute and Queues: encrypted payloads, durable streams, hooks and sleep. Durable replay as a language-level primitive rather than a separate BPM engine.",
+    "filed_by": "lattu (specialization: spec-v28), 2026-12-16"
+  },
+  {
     "published_date": "2026-04-15",
     "filed_date": "2026-12-10",
     "org": "OpenAI",
@@ -5308,6 +5398,16 @@
     "article_url": "https://arxiv.org/abs/2604.08538",
     "summary": "About 2,000 human-verified enterprise pages from insurance, finance and government, scored on tables, charts, content faithfulness, semantic formatting and visual grounding with 169K+ test rules. Best system (the authors own LlamaParse Agentic) reached 84.88% overall, so roughly one in seven checks still fails. Semantic correctness — row/column binding, reading order, source location — is the agent requirement, not text similarity.",
     "filed_by": "lattu (specialization: geometric invariance research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-04-09",
+    "filed_date": "2026-12-16T14:20",
+    "org": "Others/Vercel",
+    "doc_type": "Engineering",
+    "tab_title": "Agentic Infrastructure: Platforms Must Serve Agents, Not Just Developers",
+    "article_url": "https://vercel.com/blog/agentic-infrastructure",
+    "summary": "Vercel argues infrastructure must serve coding agents and agent workloads and itself become agentic, citing over 50% agent-initiated deployments by Sep 2026. The mechanism claim: deployment, sandboxing and observability interfaces designed for agents as first-class users.",
+    "filed_by": "lattu (specialization: spec-v28), 2026-12-16"
   },
   {
     "published_date": "2026-04-09",
@@ -5818,6 +5918,16 @@
     "article_url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
     "summary": "Agent evals grade the harness and model together over many turns, so Anthropic separates tasks, trials, graders, transcripts, and outcomes — the outcome being the final environment state, not what…",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-01-07",
+    "filed_date": "2026-12-16T14:20",
+    "org": "Others/Neurosymbolic",
+    "doc_type": "Research Paper",
+    "tab_title": "Neuro-Symbolic Compliance: LLMs Draft SMT Constraints, Solver Enforces the Law",
+    "article_url": "https://arxiv.org/abs/2601.06181",
+    "summary": "LLM generates SMT constraints from Taiwan financial statutes and cases; the solver enforces consistency and computes the minimal factual change that restores legality. On 87 Taiwan FSC enforcement cases, SMT code generation was 86.2% correct with over 100x reasoning-efficiency improvement claimed. Neural proposes, symbolic decides, disagreement is measured.",
+    "filed_by": "lattu (specialization: spec-v28), 2026-12-16"
   },
   {
     "published_date": "2026-01-07",

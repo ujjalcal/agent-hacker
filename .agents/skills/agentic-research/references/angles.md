@@ -1,8 +1,10 @@
 # Angles
 
 Read during a scheduled run's research. Every run researches through
-seven angles (Opinion/Books and neuro-symbolic are slow); the synthesis names the angle that
-actually carried the window.
+seven angles (Opinion/Books and neuro-symbolic are slow). The run's
+report to the maintainer names the angle that carried the window; the
+synthesis mentions an industry only in plain reader words, and only
+when it matters — never as a run note in the meta line (spec #57/#60).
 
 - **Company** — what tracked orgs shipped, measured, or broke (orgs
   derived from the catalog; see `filing.md`).

@@ -1,6 +1,6 @@
 # A Document Agent Should Ignore the Scan, Not the Layout
 
-<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 15, 2026 · 9:26 AM ET", "point": "A document agent needs invariant answers and equivariant evidence: ignore scan geometry, never layout meaning.", "meta": "Special Synthesis · Dec 15, 2026 · Geometric invariance, agents, and document industries."} -->
+<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 15, 2026 · 9:26 AM ET", "point": "A document agent needs invariant answers and equivariant evidence: ignore scan geometry, never layout meaning.", "meta": "Based on 3 articles"} -->
 
 - Picture the same mortgage Closing Disclosure arriving four ways: a clean PDF, a phone photo taken at an angle, a scan rotated 90 degrees, and the lender's newer form version with the boxes moved. A human underwriter reads all four as the same document, because the cash-to-close figure means the same thing in each one. That sameness has a name in mathematics — ==invariance==: transform the input, and the answer does not change. The question for document agents is whether they actually have it, or only appear to on clean pages.
 

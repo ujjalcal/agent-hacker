@@ -67,7 +67,12 @@ the claim is reworded or labelled as a pattern, not a cause.
 ## Deep dives always publish
 
 1. Every claim links to a source: a new article, or an existing catalog
-   row's URL.
+   row's URL. Every article a claim rests on is filed as a catalog row
+   (spec #59); background links that are not articles (docs, product
+   pages, government notices) may stay unfiled only on the
+   `BACKGROUND_LINKS` allowlist in `check.py`, with a reason. The
+   checker errors on any other unfiled external link, in every
+   synthesis.
 2. New first, background labelled. Lead with what is new; older catalog
    rows are context, introduced as such ("Earlier work showed…",
    "Already in the catalog:…").
@@ -83,6 +88,16 @@ the claim is reworded or labelled as a pattern, not a cause.
    what was added.
 5. Otherwise never skipped. If the search finds little new, the deep
    dive says so plainly and synthesizes from the catalog.
+6. At most 1,500 words (spec #62; `check.py` enforces on new Deep
+   dives). Existing pieces are not cut.
+7. Proposals (spec #62): a proposal the maintainer asks for — an
+   architecture, a workflow, how to build something — is published as
+   a Deep dive, labelled as a proposal: the `point` starts with
+   `Proposal:` and the body opens by saying which parts are observed
+   in sources and which are composed by the article. Built only from
+   public sources, each filed as a row. Nothing from the maintainer's
+   private research or internal work, not even paraphrased or unnamed
+   (the private-research rule applies in full). No new kind or chip.
 
 ## Weekly review
 

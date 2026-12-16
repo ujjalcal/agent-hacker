@@ -47,14 +47,21 @@ week's rows and syntheses):
 ## Stage 5: correct
 
 `## Since published` is the only section ever added to a published
-synthesis, and the only edit allowed to one. Its body text above stays
-as published. One dated bullet per item, newest last, rendered last:
+synthesis, and the only edit the agent makes to one on its own
+initiative. Its body text above stays as published. One dated bullet
+per item, newest last, rendered last:
 
 - `Dec 15: Continued in [title](#s/<id>).`
 - `Dec 16: Confirmed by [source](url): <one line>.`
 - `Dec 16: Contradicted by [source](url): <the claim> no longer holds because <one line>.`
 - `Dec 16: Corrected: <the claim> → <the fix> ([source](url)).` For
   the synthesis's own errors (a wrong number, a wrong attribution).
+- `Dec 16: Revised at the editor's request: <what changed, one line>.`
+  Only when the maintainer asked for a body revision (spec #61): the
+  agent never rewrites a published synthesis on its own initiative —
+  new material goes into Since published bullets, or a new synthesis
+  if it changes the point. A maintainer-requested revision revises
+  the body and records itself with this dated bullet.
 
 Rules:
 
@@ -65,5 +72,6 @@ Rules:
   outcome in the thread note, each with its new source linked.
 - Stage 5 runs even when stage 4 writes nothing: a correction found by
   a scheduled run that fails the Update strict test is still published.
-- Never rewrite, re-date or silently fix a published synthesis's body.
-  The dated bullet is the record.
+- Never rewrite, re-date or silently fix a published synthesis's body
+  on the agent's own initiative. The dated bullet is the record;
+  maintainer-requested revisions carry the Revised bullet above.

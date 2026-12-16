@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v23** |
+| Spec version | **v24** |
 | Date | 2026-12-16 |
-| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v24 | 2026-12-16 | `20000d4` | Alignment audit at the maintainer's request: skills against all 75 syntheses and 559 rows. Mostly aligned. Two real gaps: main sources cited in syntheses but never filed (#59), and the skill itself telling the agent to put run notes in the synthesis (root cause of #57), plus three small text fixes (#60). |
 | v23 | 2026-12-16 | `ab61acb` | Maintainer: the width is wasted too, page margins plus the card's own padding on a phone, and an empty right side of the card on desktop. Measured on the 06:05 Update. New #58, a maintainer request, so the styling freeze (#53) doesn't apply. Do it with #56. |
 | v22 | 2026-12-16 | `5540653` | The maintainer's phone screenshot (06:05 Update, dark mode) confirms #56 on a real device (still open). It also shows run notes in the reader-facing meta line: "Based on 4 articles · Healthcare rotated". New #57. |
 | v21 | 2026-12-16 | `4694f94` | Maintainer: too much space at the top, desktop and mobile. Measured: the first line of a synthesis starts at 562 of 900 px on desktop (62% of the first screen) and 536 of 664 px on an iPhone 13 (81%). New #56, a maintainer request, so the styling freeze (#53) doesn't apply. |
@@ -120,9 +121,47 @@
 | 56 | Less space above the synthesis: first line within 340 px on desktop, 300 px on a phone | Agent | v21 findings | Open |
 | 57 | Meta line shows run notes to readers ("Healthcare rotated", "Run Industry Synthesis"); remove and guard | Agent | v22 findings | Open |
 | 58 | Use the width: phone text 320 → about 358 px; desktop card fits the text, no empty right side | Agent | v23 findings | Open |
+| 59 | Sources cited in syntheses but not in the catalog (e.g. the Warp essay behind Trust-verification); file them, and check.py enforces for new syntheses | Agent | v24 findings | Open |
+| 60 | Skill text: root cause of run notes in `angles.md`; "angle:" labels in 2 summaries; stale taste check; PLOS URL re-encoding | Agent | v24 findings | Open (minor) |
 
 ---
 
+
+## v24 findings: alignment audit
+
+Audited `main` at `20000d4`: the skill files (604 lines), all 75 syntheses and all 559 rows, against each other.
+
+**Aligned (no action):**
+- Checker 0/0.
+- Rows: no duplicates after URL cleaning, no 12-month violations, no Drive or doc links, no date notes or angle labels in titles, no bare `Others`, Books carry ISBNs, GitHub typing is consistent.
+- Syntheses: every piece since 11:32 Dec 15 has `builds_on`. Highlight counts in the pieces written after the Dec 16 rules are in range. All 7 Updates had at least 3 new signal rows since the previous Update. No private-research leaks.
+- The neuro-symbolic research angle is a recorded maintainer decision (`DECISIONS.md`, Dec 15), so it is intended.
+- 36 older arXiv rows keep versioned or `/html/` URLs, as #39 allowed; the duplicate check normalises them.
+
+**#59. Sources cited but never filed.** `synthesis.md` says every claim links to "a new article, or an existing catalog row's URL". Since Dec 15, 8 pieces link 14 URLs that are not catalog rows. Some are the piece's main source:
+
+| Synthesis | Uncatalogued link | Times cited |
+|---|---|---|
+| 03:55 Trust-verification | `https://www.warp.dev/blog/next-hard-problems-software-engineering` (Lloyd's essay, the piece's main source) | 3 |
+| 03:04 ReFlex | `https://reflex-prover.github.io` | 3 |
+| 06:05 Update | `https://sakana.ai/sakana-code-release/` | 2 |
+| 13:40 AWS guardrails | `https://aws.amazon.com/greenlight/`, `https://aws.amazon.com/security/provable-security/` | 2, 1 |
+| 12:16 Neuro-symbolic | `https://arxiv.org/html/2601.06181v1` | 2 |
+| 13:58 Big labs | LlamaFirewall (ai.meta.com), IBM agentic control plane | 1, 1 |
+| 10:32 Regulated decisions | AWS Automated Reasoning GA (Aug 2025), Inria–CNAF Catala | 1, 1 |
+| 09:26 Geometric invariance | three arXiv 2511.* papers, Clay Institute page | 1 each |
+
+- Readers of the Articles table never see these sources, and the "Based on N articles" count doesn't match the table.
+- File each one that passes the signal test (the Warp essay is an Opinion row; ReFlex's page goes with its paper row if it has one). Those that fail it (e.g. older than 12 months, or a background page like the Clay Institute's) stay as links, and the rule in `synthesis.md` says so: "background links that are not articles may stay unfiled; every article a claim rests on is filed".
+- `check.py`, for syntheses created after this change: error on an external link that is neither a catalog row (after URL cleaning) nor on a short allowlist of background hosts kept in `check.py`.
+
+**#60 (minor). Small text fixes.**
+- **Root cause of #57.** `references/angles.md` line 4: "the synthesis names the angle that actually carried the window". This is why "Healthcare rotated" lands in the meta line. Reword: the run's report to the maintainer names the angle; the synthesis mentions an industry only in plain reader words, and only when it matters.
+- **Two summaries start with internal labels:** "Healthcare angle: a blinded PLOS Digital Health evaluation…" and "Legal angle: Princeton researchers found…". Drop the labels. `check.py` already rejects angle labels in titles; extend it to summaries.
+- **Stale taste check.** `agent-hacker-taste/SKILL.md` check 5: "or does it build on them (Deep dives)" predates the Deep dive repeat test (#52). Reword to: same point as a piece from the last 24 hours on the same topic → join it as Since published bullets.
+- **`add_row.py` URL cleaning re-encodes valid URLs.** `https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001870` becomes `…id=10.1371%2Fjournal.pdig.0001870`. Rebuild the query string without re-encoding characters that were already valid, and keep only the drop-tracking-parameters behaviour.
+
+---
 
 ## v23 findings
 

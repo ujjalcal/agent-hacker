@@ -128,13 +128,13 @@ the claim is reworded or labelled as a pattern, not a cause.
 Every new synthesis markdown starts with:
 
     # <Title that states the point>
-    <!-- agent-hacker {"kind": "Update|Deep dive|Weekly", "date": "Dec 15, 2026 · 5:56 AM ET", "point": "<one sentence>", "meta": "Based on N articles ...", "builds_on": ["<synthesis id>", ...]} -->
+    <!-- agent-hacker {"kind": "Update|Deep dive|Weekly", "date": "Dec 15, 2026 · 5:56 AM ET", "point": "<one sentence>", "meta": "Based on N items ...", "builds_on": ["<synthesis id>", ...]} -->
 
 `builds_on` is required on new syntheses (empty list allowed for
 Updates; a Deep dive or Weekly with an empty list needs a reason in
 the thread note). Legacy files are exempt.
 
-`meta` is reader-facing: only "Based on N articles" plus an optional
+`meta` is reader-facing: only "Based on N items" (build links it to `/news?s=<slug>`) plus an optional
 plain topic phrase. Never run notes — no rotation, angle, lane, thin,
 folded in, or run wording; `check.py` errors on those. If an angle is
 worth showing, the body says it in a reader's words.

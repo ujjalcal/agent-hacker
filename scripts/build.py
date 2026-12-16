@@ -4,15 +4,19 @@
 Regenerates, from data/catalog.json + syntheses/SYNTHESIS-*.md (the
 synthesis source of truth; index.html bodies are generated, never edited):
   - data/catalog.csv          (generated; contributors edit JSON only)
-  - index.html ARTICLES array, chip counts, REF dates, footer, static
-    first-synthesis block (synced to SYNTHeses[0], bodies sanitized);
-    only recent syntheses embedded (last 30 days, max 60 — page-size cap)
+  - index.html (Analysis): SYNTHeses, Recently filed strip, footer,
+    static first-synthesis block (synced to SYNTHeses[0], bodies
+    sanitized); only recent syntheses embedded (last 30 days, max 60)
+  - news.html (News): ARTICLES array with Cited-in links, CITED map
+    (synthesis slug -> cited catalog URLs for /news?s=<slug>),
+    chip counts, REF dates, footer
   - syntheses-archive.json    (older syntheses, lazy-loaded by the page)
   - feed.xml                  (items preserved; URLs cleaned, dates given a
                                real America/New_York offset, lastBuildDate set)
   - sitemap.xml lastmod
 With --dist DIR, also writes the publish allowlist into DIR:
-  index.html feed.xml robots.txt sitemap.xml llms.txt _redirects _headers
+  index.html news.html feed.xml robots.txt sitemap.xml llms.txt
+  _redirects _headers
   syntheses-archive.json and the IndexNow key file. Nothing else published.
 
 Usage: python3 scripts/build.py [--dist dist]
@@ -33,7 +37,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 FIELDS = ["published_date", "filed_date", "org", "doc_type", "tab_title",
           "article_url", "summary", "filed_by"]
-ALLOWLIST = ["index.html", "feed.xml", "robots.txt", "sitemap.xml",
+ALLOWLIST = ["index.html", "news.html", "feed.xml", "robots.txt", "sitemap.xml",
              "llms.txt", "_redirects", "_headers", "syntheses-archive.json"]
 # Page-size cap: embedding every synthesis grows index.html ~750 KB/month
 # at 4-5 runs/day. Embed recent only; archive the rest as lazy JSON.
@@ -54,13 +58,50 @@ def sort_key(r):
             r["article_url"])
 
 
-def articles(rows):
+def articles(rows, cited_by_url=None):
     rows = sorted(rows, key=sort_key)
     n = len(rows)
-    return [{"d": r["published_date"], "o": r["org"], "t": r["doc_type"],
-             "title": r["tab_title"], "u": r["article_url"], "s": r["summary"],
-             "f": r["filed_date"], "q": n - 1 - i}
-            for i, r in enumerate(rows)]
+    out = []
+    for i, r in enumerate(rows):
+        a = {"d": r["published_date"], "o": r["org"], "t": r["doc_type"],
+             "title": r["tab_title"], "u": r["article_url"],
+             "s": r["summary"], "f": r["filed_date"], "q": n - 1 - i}
+        cited = (cited_by_url or {}).get(r["article_url"])
+        if cited:
+            a["c"] = cited[:3]  # newest first, capped for card display
+        out.append(a)
+    return out
+
+
+def clean_link_key(u):
+    """Canonical key matching check.py clean_link: arXiv html/pdf and
+    version suffixes collapse to the filed /abs/ URL."""
+    u = re.sub(r"arxiv\.org/(?:html|pdf)/", "arxiv.org/abs/", u)
+    return re.sub(r"(arxiv\.org/abs/[\w.]+)v\d+$", r"\1", u)
+
+
+def citations(rows, synths):
+    """(CITED map for /news?s=<slug>, cited-by-url for card links).
+
+    A synthesis cites the catalog rows linked in its body, excluding
+    the ## Since published tail (continuation links are not the
+    evidence the piece rests on). Syntheses arrive newest first, so
+    cited-by lists are newest first."""
+    by_key = {clean_link_key(r["article_url"]): r["article_url"]
+              for r in rows}
+    cited_map, cited_by_url = {}, {}
+    for s in synths:
+        urls = []
+        for link in s.get("_links", []):
+            u = by_key.get(clean_link_key(link))
+            if u and u not in urls:
+                urls.append(u)
+        if urls:
+            cited_map[s["slug"]] = {"title": s["title"], "urls": urls}
+            for u in urls:
+                cited_by_url.setdefault(u, []).append(
+                    [s["slug"], s["title"]])
+    return cited_map, cited_by_url
 
 
 def write_csv(rows):
@@ -104,6 +145,10 @@ class Sanitizer(HTMLParser):
             if re.fullmatch(r"#s/[a-z0-9-]+", href):
                 # synthesis permalink (spec v12 #41): in-page link
                 self.out.append(f'<a href="{href}" class="synth-link">')
+                return
+            if re.fullmatch(r"/news\?s=[a-z0-9-]+", href):
+                # Based-on cross-link to the News page (2026-12-16)
+                self.out.append(f'<a href="{href}">')
                 return
             if not href.startswith("https://"):
                 return
@@ -427,7 +472,10 @@ def parse_synthesis(path):
         raise ValueError(f"{path.name}: bad HHMM timestamp {hhmm}")
     slug = m.group(1) + (f"-{hhmm}" if hhmm else "") + \
         ("-" + m.group(3).lower() if m.group(3) else "")
-    lines = path.read_text().splitlines()
+    raw = path.read_text()
+    links = re.findall(r"\]\((https://[^)\s]+)\)",
+                       raw.split("## Since published")[0])
+    lines = raw.splitlines()
     title = meta = None
     blocks, cur = [], None  # (heading|None, [bullets])
     i = 0
@@ -468,7 +516,14 @@ def parse_synthesis(path):
     # spec v28 #62: a proposal is labelled where readers see it —
     # the point field is not rendered, so the label joins the meta line
     label = "Proposal \u00b7 " if meta.get("point", "").startswith("Proposal:") else ""
-    parts = [f'<p class="synth-meta">{label}{html.escape(meta["meta"], quote=False)}</p>']
+    meta_text = re.sub(r"\barticles\b", "items", meta["meta"])
+    meta_text = re.sub(r"\barticle\b", "item", meta_text)
+    meta_html = html.escape(meta_text, quote=False)
+    if links:
+        meta_html = re.sub(
+            r"(Based on \d+ items?)",
+            rf'<a href="/news?s={slug}">\1</a>', meta_html, count=1)
+    parts = [f'<p class="synth-meta">{label}{meta_html}</p>']
     for heading, items in blocks:
         if heading:
             parts.append(f'<p class="synth-h">{html.escape(heading, quote=False)}</p>')
@@ -497,6 +552,7 @@ def parse_synthesis(path):
             "body": sanitize("\n".join(parts)),
             "kind": meta["kind"], "slug": slug,
             "builds_on": meta.get("builds_on", []),
+            "_links": links,
             "_file_date": m.group(1), "_minutes": minutes}
 
 
@@ -538,21 +594,22 @@ def synth_label(s):
     return f"{s['kind']} · {s['date']}"
 
 
+def _footer(text, ref):
+    return re.sub(r"Agent Hacker · Updated [^<]+",
+                  f"Agent Hacker · Updated {fmt_date(ref)}", text)
+
+
 def build_index(rows):
-    path = ROOT / "index.html"
-    text = path.read_text()
-    arts = articles(rows)
+    """Analysis home (/) + News page (/news), split 2026-12-16."""
     ref = max(r["filed_date"][:10] for r in rows)  # filed_date may carry ET time
     yest = (date.fromisoformat(ref) - timedelta(days=1)).isoformat()
     week = (date.fromisoformat(ref) - timedelta(days=7)).isoformat()
-
-    # ARTICLES array
-    _, a0, a1 = extract_array(text, "ARTICLES")
-    text = text[:a0] + json.dumps(arts, ensure_ascii=False) + text[a1:]
-
-    # SYNTHeses: generated from syntheses/*.md (source of truth), recent
-    # embedded only; older go to the lazy-loaded archive JSON.
     synths = load_syntheses()
+    cited_map, cited_by_url = citations(rows, synths)
+
+    # --- Analysis home: syntheses + Recently filed strip, no full feed
+    path = ROOT / "index.html"
+    text = path.read_text()
     embedded, archive = split_syntheses(synths)
     _, s0, s1 = extract_array(text, "SYNTHeses")
     text = text[:s0] + json.dumps([public_synth(s) for s in embedded],
@@ -563,32 +620,21 @@ def build_index(rows):
     (ROOT / ARCHIVE_FILE).write_text(
         json.dumps([public_synth(s) for s in archive],
                    ensure_ascii=False) + "\n")
-
-    # REF dates
-    text = re.sub(r'var REF="[^"]*", YEST="[^"]*", WEEKSTART="[^"]*";',
-                  f'var REF="{ref}", YEST="{yest}", WEEKSTART="{week}";', text)
-
-    # chip counts (JS recomputes, but static HTML must not lie)
-    from collections import Counter
-    counts = Counter(r["doc_type"] for r in rows)
-    unknown = set(counts) - set(DOC_TYPES)
-    if unknown:
-        raise ValueError(f"unknown doc_type(s) {sorted(unknown)}; "
-                         f"want one of {DOC_TYPES}")
-    for t in DOC_TYPES:
-        if f'data-v="{t}"' not in text:
-            raise ValueError(f"index.html missing filter chip for {t}")
-        counts.setdefault(t, 0)
-    counts["all"] = len(rows)
-    for v, n in counts.items():
-        text = re.sub(r'(data-v="' + re.escape(v) + r'"[^>]*>[^<]*<span class="n">)\d+',
-                      r"\g<1>" + str(n), text)
-
-    # footer
-    text = re.sub(r"Agent Hacker · Updated [^<]+",
-                  f"Agent Hacker · Updated {fmt_date(ref)}", text)
-
-    # static first-synthesis block synced to SYNTHeses[0]
+    recent = sorted(rows, key=lambda r: (r["filed_date"],
+                                         r["published_date"],
+                                         r["tab_title"]),
+                    reverse=True)[:5]
+    items = "".join(
+        f'<li><a href="/news?sort=added">{html.escape(r["tab_title"])}</a>'
+        f'<span class="rmeta">{html.escape(r["org"])} · '
+        f'{html.escape(r["doc_type"])} · {fmt_date(r["published_date"])}'
+        f'</span></li>' for r in recent)
+    text, n = re.subn(r'(<ul id="recentList">).*?(</ul>)',
+                      lambda m: m.group(1) + items + m.group(2),
+                      text, flags=re.S)
+    if n != 1:
+        raise ValueError("index.html missing Recently filed strip")
+    text = _footer(text, ref)
     first = synths[0]
     label = synth_label(first)
     text = re.sub(r'(<span class="kicker" id="synthKicker">)[^<]*',
@@ -600,7 +646,33 @@ def build_index(rows):
     text = re.sub(r'(<div id="synthBody">).*?(\n</div>\n</section>)',
                   lambda m: m.group(1) + "\n" + first["body"] + m.group(2),
                   text, flags=re.S)
+    path.write_text(text)
 
+    # --- News page: full filed library
+    path = ROOT / "news.html"
+    text = path.read_text()
+    _, a0, a1 = extract_array(text, "ARTICLES")
+    text = text[:a0] + json.dumps(articles(rows, cited_by_url),
+                                  ensure_ascii=False) + text[a1:]
+    _, c0, c1 = extract_array(text, "CITED")
+    text = text[:c0] + json.dumps(cited_map, ensure_ascii=False) + text[c1:]
+    text = re.sub(r'var REF="[^"]*", YEST="[^"]*", WEEKSTART="[^"]*";',
+                  f'var REF="{ref}", YEST="{yest}", WEEKSTART="{week}";', text)
+    from collections import Counter
+    counts = Counter(r["doc_type"] for r in rows)
+    unknown = set(counts) - set(DOC_TYPES)
+    if unknown:
+        raise ValueError(f"unknown doc_type(s) {sorted(unknown)}; "
+                         f"want one of {DOC_TYPES}")
+    for t in DOC_TYPES:
+        if f'data-v="{t}"' not in text:
+            raise ValueError(f"news.html missing filter chip for {t}")
+        counts.setdefault(t, 0)
+    counts["all"] = len(rows)
+    for v, n in counts.items():
+        text = re.sub(r'(data-v="' + re.escape(v) + r'"[^>]*>[^<]*<span class="n">)\d+',
+                      r"\g<1>" + str(n), text)
+    text = _footer(text, ref)
     path.write_text(text)
     return ref, synths
 
@@ -656,9 +728,14 @@ def build_feed(rows, synths, ref):
 
 
 def build_sitemap(ref):
-    p = ROOT / "sitemap.xml"
-    p.write_text(re.sub(r"<lastmod>[^<]*</lastmod>",
-                        f"<lastmod>{ref}</lastmod>", p.read_text()))
+    (ROOT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f'<url><loc>https://news.ujjalb.com/</loc>'
+        f'<lastmod>{ref}</lastmod></url>\n'
+        f'<url><loc>https://news.ujjalb.com/news</loc>'
+        f'<lastmod>{ref}</lastmod></url>\n'
+        '</urlset>\n')
 
 
 def write_dist(dist):

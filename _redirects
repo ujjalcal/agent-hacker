@@ -1,4 +1,4 @@
-# One page only. The publish allowlist (scripts/build.py --dist) is the control;
+# Two pages: / (Analysis) and /news (News). The publish allowlist (scripts/build.py --dist) is the control;
 # these guard repo paths if the Pages output directory is ever reset.
 /syntheses/* / 301
 /data/* / 301

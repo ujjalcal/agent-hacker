@@ -1,6 +1,7 @@
 # Agent Hacker
 
-> What helped in AI and agents. Signal-filtered AI and agent engineering, research and papers, with daily industry synthesis — all on one page.
+> What helped in AI and agents. Signal-filtered AI and agent engineering, research and papers, with analysis of what they mean together.
 
-- [Agent Hacker](https://news.ujjalb.com/): latest articles and synthesis, filterable by type, company and date
+- [Analysis](https://news.ujjalb.com/): latest analysis (Updates, Deep dives, Weekly), each based on filed items
+- [News](https://news.ujjalb.com/news): filed items, filterable by type, company and date
 - [RSS](https://news.ujjalb.com/feed.xml)

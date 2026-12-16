@@ -3,8 +3,15 @@
 Read only when changing the site or build. `check.py` enforces the data
 rules; fix what it reports.
 
-- One page only. No permalink/archive/category/company duplicate pages;
-  those URLs redirect home (`_redirects`).
+- Two pages (maintainer, 2026-12-16, superseding the Dec 14 one-page
+  rule): `/` Analysis — synthesis reader + Recently filed strip (5
+  titles linking `/news?sort=added`), no full feed; `/news` News —
+  the full filed library with type/company/date/sort filters. Nav
+  `Analysis · News` on both, current page marked. No
+  archive/category/company duplicate pages; repo-path URLs redirect
+  home (`_redirects`), `/news` never redirects. Style blocks in
+  `index.html`/`news.html` must stay identical (checker-enforced):
+  one design system, layout split only.
 - Synthesis chips above the card: Latest (default, all kinds) ·
   Updates (`Update` + legacy `Daily`) · Deep dives · Weekly.
   Prev/next and "N of M" count within the selected chip. Selecting
@@ -19,7 +26,7 @@ rules; fix what it reports.
   embedded in `index.html`; older ones are generated into
   `syntheses-archive.json` and lazy-loaded when the reader pages back.
 - Compact masthead (spec #56): desktop brand + tagline on one line
-  with `Synthesis · Articles` and the theme toggle on the same row,
+  with `Analysis · News` and the theme toggle on the same row,
   right-aligned, no divider; phone smaller brand, tagline small
   under it, links + toggle on one row. Card header is one row:
   kicker + Copy link left, position and arrows right (phone: compact
@@ -28,8 +35,8 @@ rules; fix what it reports.
   1440×900, ≤300 px on iPhone 13.
 - Width (spec #58): desktop synthesis card fits the text — card
   about 810 px (72ch text + padding), centered, masthead and chips
-  aligned to the same column, no empty right panel; articles below
-  keep the wider wrap. Phone (≤760 px): no card frame (no border,
+  aligned to the same column, no empty right panel; News cards keep
+  the wider wrap. Phone (≤760 px): no card frame (no border,
   shadow or inner padding), one 16 px page margin each side, chips,
   title, kicker row and body on that same edge (~358 px text at
   390 px). Title uses the full text width (`max-width:72ch`).
@@ -49,7 +56,7 @@ rules; fix what it reports.
   `Cache-Control: no-cache, must-revalidate` and the archive fetch uses
   `cache:"no-cache"` — a stale cached page once made a palette change look
   applied to the first synthesis only; all syntheses share one stylesheet.
-- Filters combine: type chips + Company dropdown + Date dropdown (All
+- News filters combine: type chips + Company dropdown + Date dropdown (All
   time/Today/This week/This month/Last 3 months, anchored to the feed
   update date) + Sort dropdown (Published date default, 20/page /
   Recently added by `filed_date`, 40/page). The Date dropdown follows
@@ -57,7 +64,17 @@ rules; fix what it reports.
   added.
 - Company dropdown: orgs with 3+ rows listed by count; the rest grouped
   as one "Others (small)" entry. Display only; rows keep their real org.
-- Faceted counts from articles at load. Date-grouped cards.
+- Faceted counts from items at load. Date-grouped cards. Filter state
+  lives in URL params (`type`, `company`, `date`, `sort`, `page`,
+  `s`) so a filtered News view is shareable; changing a filter
+  rewrites the URL in place.
+- Cross-links: a synthesis meta "Based on N items" links
+  `/news?s=<slug>`, filtering News to the catalog rows linked in the
+  synthesis body (Since-published tail excluded), with a banner and
+  Clear link. News cards cited by a synthesis carry "Cited in:"
+  links to `/#s/<id>`, newest first, capped at three. Both are
+  build-derived (`CITED` map + card `c` field) and checker-verified
+  against the markdown.
 - Mobile: full width inside the 16 px margin, compact header,
   chips wrap, dropdowns compact; no horizontal scroll at
   320/390/412 px.
@@ -67,10 +84,11 @@ rules; fix what it reports.
   backstop, not the control.
 - `_headers` carries the CSP, nosniff, referrer-policy,
   frame-ancestors. Synthesis bodies are sanitized at build (allowlist
-  tags; https article links and `#s/<id>` permalink links only).
-- Keep `robots.txt`, `sitemap.xml` (homepage only), `llms.txt`,
+  tags; https article links, `#s/<id>` permalink links and
+  `/news?s=<slug>` Based-on links only).
+- Keep `robots.txt`, `sitemap.xml` (`/` and `/news`), `llms.txt`,
   `feed.xml`, meta/JSON-LD; the build updates sitemap/RSS on publish.
-- Never hand-edit generated files: `index.html` data arrays,
+- Never hand-edit generated files: `index.html`/`news.html` data arrays,
   `data/catalog.csv`, `feed.xml`, `sitemap.xml`,
   `syntheses-archive.json`. Edit `data/catalog.json` and
   `syntheses/*.md`; run the build.

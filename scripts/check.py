@@ -214,12 +214,44 @@ def main():
                     err(f"CSV/JSON mismatch {jr['tab_title'][:40]} field {f}")
                     break
 
-    # index.html ARTICLES must equal catalog-derived articles
+    # Analysis home (index.html) + News page (news.html), split
+    # 2026-12-16: home carries syntheses + Recently filed strip only;
+    # the full filed library lives on /news.
     text = (ROOT / "index.html").read_text()
-    i = text.index("var ARTICLES=") + len("var ARTICLES=")
-    arts, _ = json.JSONDecoder().raw_decode(text[i:])
+    news = (ROOT / "news.html").read_text() if (ROOT / "news.html").exists() else ""
+    if not news:
+        err("news.html missing; Analysis/News split incomplete")
+    for page, name in ((text, "index.html"), (news, "news.html")):
+        if '<a href="/" aria-current="page">Analysis</a>' not in page \
+                and '<a href="/">Analysis</a>' not in page:
+            err(f"{name} missing Analysis nav link")
+        if '<a href="/news" aria-current="page">News</a>' not in page \
+                and '<a href="/news">News</a>' not in page:
+            err(f"{name} missing News nav link")
+    if 'aria-current="page">Analysis</a>' not in text:
+        err("index.html nav must mark Analysis current")
+    if 'aria-current="page">News</a>' not in news:
+        err("news.html nav must mark News current")
+    if "var ARTICLES=" in text or 'id="feed"' in text:
+        err("index.html must not carry the full feed (News page owns it)")
+    if text.count('class="rmeta"') != 5 or 'id="recentList"' not in text:
+        err("index.html Recently filed strip must list 5 items")
+    if "var SYNTHeses=" in news or 'id="synthesis"' in news:
+        err("news.html must not carry the synthesis reader")
+    if 'rel="canonical" href="https://news.ujjalb.com/"' not in text:
+        err("index.html canonical must be https://news.ujjalb.com/")
+    if 'rel="canonical" href="https://news.ujjalb.com/news"' not in news:
+        err("news.html canonical must be https://news.ujjalb.com/news")
+    def style_of(page):
+        m = re.search(r"<style>(.*?)</style>", page, re.S)
+        return m.group(1) if m else ""
+    if style_of(text) != style_of(news):
+        err("index/news style blocks drifted; keep one design system")
+    # news.html ARTICLES must equal catalog-derived articles
+    i = news.index("var ARTICLES=") + len("var ARTICLES=")
+    arts, _ = json.JSONDecoder().raw_decode(news[i:])
     if len(arts) != len(rows):
-        err(f"index ARTICLES {len(arts)} != catalog {len(rows)}; run build.py")
+        err(f"news ARTICLES {len(arts)} != catalog {len(rows)}; run build.py")
     else:
         by_url = {r["article_url"]: r for r in rows}
         for a in arts:
@@ -228,22 +260,27 @@ def main():
                     or a["t"] != r["doc_type"] or a["o"] != r["org"] \
                     or a["d"] != r["published_date"] \
                     or a["f"] != r["filed_date"]:
-                err(f"index/catalog mismatch: {a.get('title', '?')[:60]}; run build.py")
+                err(f"news/catalog mismatch: {a.get('title', '?')[:60]}; run build.py")
                 break
     # Recently added must stay visible: date filter follows sort (filed
     # day, not published), Added page fits a full day's filings.
-    if '(a.f||"").slice(0,10)' not in text:
-        err("index.html Date filter must use filed day in Recently added")
-    if 'currentSort==="added"?40:PAGE_SIZE' not in text:
-        err("index.html Recently added page size must be 40")
+    if '(a.f||"").slice(0,10)' not in news:
+        err("news.html Date filter must use filed day in Recently added")
+    if 'currentSort==="added"?40:PAGE_SIZE' not in news:
+        err("news.html Recently added page size must be 40")
     for t in sorted(TYPES):
-        if f'data-v="{t}"' not in text:
-            err(f"index.html missing filter chip for doc_type {t}")
+        if f'data-v="{t}"' not in news:
+            err(f"news.html missing filter chip for doc_type {t}")
     for cls in ("tag opinion", "tag book", "tag comp", "tag conf"):
-        if cls not in text:
-            err(f"index.html missing card tag class {cls!r}")
-    if "filed_by" in text or "doc_id" in text:
-        err("index.html leaks filed_by/doc_id")
+        if cls not in news:
+            err(f"news.html missing card tag class {cls!r}")
+    for page, name in ((text, "index.html"), (news, "news.html")):
+        if "filed_by" in page or "doc_id" in page:
+            err(f"{name} leaks filed_by/doc_id")
+    for need in ("URLSearchParams", "syncURL", "matchesCited",
+                 'params.get("s")', "Cited in:"):
+        if need not in news:
+            err(f"news.html missing URL-param/cited wiring {need}")
 
     # syntheses: every embedded slug has an MD, links https-only
     i = text.index("var SYNTHeses=") + len("var SYNTHeses=")
@@ -358,7 +395,7 @@ def main():
         if re.search(r"rotated|folded in|\bthin\b|\brun\b|angle|lane",
                      meta_text, re.I):
             err(f"{name}: meta carries run notes (spec #57): "
-                f"{meta_text[:80]!r}; meta is 'Based on N articles' "
+                f"{meta_text[:80]!r}; meta is 'Based on N items' "
                 "plus an optional plain topic phrase")
         # spec v19 #55: bullet <=45 words, paragraph <=70, enforced on
         # syntheses created after the change (filename timestamp, like
@@ -446,8 +483,29 @@ def main():
                 or 'data-kind="weekly"' not in text \
                 or 's.kind==="Update"||s.kind==="Daily"' not in text:
             err("index.html missing Latest/Updates/Deep dives/Weekly synthesis chips (spec #54)")
-        if "__small" not in text or "Others (small)" not in text:
-            err("index.html missing Others (small) company grouping")
+        if "__small" not in news or "Others (small)" not in news:
+            err("news.html missing Others (small) company grouping")
+        # CITED map + card Cited-in must equal build-derived citations
+        ci = news.index("var CITED=") + len("var CITED=")
+        cited_map, _ = json.JSONDecoder().raw_decode(news[ci:])
+        want_map, want_by_url = _build.citations(
+            rows, _build.load_syntheses())
+        if cited_map != want_map:
+            err("news.html CITED map drift; run build.py")
+        catalog_url_set = {r["article_url"] for r in rows}
+        for slug, entry in cited_map.items():
+            if slug not in md_slugs:
+                err(f"CITED slug {slug} has no synthesis")
+            for u in entry["urls"]:
+                if u not in catalog_url_set:
+                    err(f"CITED {slug} URL not in catalog: {u}")
+        for a in arts:
+            want_c = want_by_url.get(a["u"], [])[:3]
+            if a.get("c", []) != want_c:
+                err(f"news card Cited-in drift: {a.get('title','?')[:50]}")
+                break
+        if "/news?s=" not in text:
+            err("index.html missing Based-on cross-link to /news?s=")
         if 'fetch(SYNTH_ARCHIVE,{cache:"no-cache"})' not in text:
             err("index.html missing lazy archive fetch")
         for need in ('id="synthCopy"', "gotoSynth", "synthHashId",
@@ -473,13 +531,14 @@ def main():
                 ('class="copy-icon"', "phone copy-link icon button")):
             if need not in text:
                 err(f"index.html missing spec #56/#58 layout: {label}")
-        if ".selectbars{width:100%;display:grid;grid-template-columns:1fr 1fr" not in text:
-            err("index.html mobile dropdowns must use two-column grid (spec #32)")
-        for need in ('id="themeToggle"', 'data-theme="dark"',
-                     "prefers-color-scheme: dark", "agent-hacker-theme",
-                     'name="color-scheme" content="light dark"'):
-            if need not in text:
-                err(f"index.html missing dark-mode wiring {need}")
+        if ".selectbars{width:100%;display:grid;grid-template-columns:1fr 1fr" not in news:
+            err("news.html mobile dropdowns must use two-column grid (spec #32)")
+        for page, name in ((text, "index.html"), (news, "news.html")):
+            for need in ('id="themeToggle"', 'data-theme="dark"',
+                         "prefers-color-scheme: dark", "agent-hacker-theme",
+                         'name="color-scheme" content="light dark"'):
+                if need not in page:
+                    err(f"{name} missing dark-mode wiring {need}")
     except Exception as e:
         err(f"synthesis markdown parse failed: {e}")
     for s in synths + archive:
@@ -489,6 +548,11 @@ def main():
             if href.startswith("#s/"):
                 if href[3:] not in md_slugs:
                     err(f"synthesis {s.get('slug')} permalink {href} "
+                        "has no synthesis")
+                continue
+            if href.startswith("/news?s="):
+                if href[len("/news?s="):] not in md_slugs:
+                    err(f"synthesis {s.get('slug')} Based-on link {href} "
                         "has no synthesis")
                 continue
             if not href.startswith("https://"):
@@ -548,12 +612,13 @@ def main():
                          if x.get("slug") == slug), "")
             if body.count("<svg") < len(fences):
                 err(f"synthesis {slug}: rendered SVG missing from body")
-    if len(text) > 900_000:
-        err(f"index.html {len(text)} bytes > 900KB page-size guard")
+    for page, name in ((text, "index.html"), (news, "news.html")):
+        if len(page) > 900_000:
+            err(f"{name} {len(page)} bytes > 900KB page-size guard")
 
     # privacy scan: no Drive ids/links, no UUID stamps in current tree text
     scan = [ROOT / "data/catalog.json", ROOT / "data/catalog.csv",
-            ROOT / "index.html", ROOT / "feed.xml",
+            ROOT / "index.html", ROOT / "news.html", ROOT / "feed.xml",
             ROOT / "syntheses-archive.json"]
     scan += list(ROOT.glob("*.md")) + list((ROOT / "agents").glob("*.md"))
     scan += list((ROOT / "syntheses").glob("*.md"))
@@ -582,6 +647,21 @@ def main():
                  "Cache-Control: no-cache, must-revalidate"):
         if need not in headers:
             err(f"_headers missing {need}")
+
+    sitemap = (ROOT / "sitemap.xml").read_text()
+    for loc in ("https://news.ujjalb.com/</loc>",
+                "https://news.ujjalb.com/news</loc>"):
+        if loc not in sitemap:
+            err(f"sitemap.xml missing {loc}; run build.py")
+    if "ujjalb.com/news" not in (ROOT / "llms.txt").read_text():
+        err("llms.txt must list the News page")
+    if "/news\n  Cache-Control: no-cache, must-revalidate" not in headers:
+        err("_headers missing /news cache rule")
+    redirects = (ROOT / "_redirects").read_text()
+    if re.search(r"^/news\b", redirects, re.M):
+        err("_redirects must not redirect /news")
+    if "news.html" not in _build.ALLOWLIST:
+        err("build ALLOWLIST missing news.html")
 
     # registry: every agent profile is indexed
     registry = (ROOT / "AGENT_REGISTRY.md").read_text()

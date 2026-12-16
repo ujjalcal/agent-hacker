@@ -1,6 +1,16 @@
 [
   {
     "published_date": "2026-12-16",
+    "filed_date": "2026-12-16T13:28",
+    "org": "AWS",
+    "doc_type": "Engineering",
+    "tab_title": "Cedar at the Gateway: The Agent Cannot Talk Its Way Past Deterministic Policy",
+    "article_url": "https://aws.amazon.com/aws-startups/learn/prove-it-part-3-a-step-by-step-guide-to-automated-reasoning-implementation",
+    "summary": "AWS's automated-reasoning guide puts Cedar policy in Bedrock AgentCore's gateway, between agent and tools: every invocation is evaluated before reaching its target, default-deny, forbid wins, enforcement outside the agent's reasoning. Automated reasoning validates policies at authoring time for overly permissive or ineffective rules. The pattern makes a deterministic engine unbypassable by construction rather than by prompt, with log-only mode before enforcement. Date not shown on the page; first seen 2026-12-16.",
+    "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-16",
     "filed_date": "2026-12-16T03:05",
     "org": "Others/GitHub",
     "doc_type": "GitHub",
@@ -1621,6 +1631,16 @@
   },
   {
     "published_date": "2026-12-08",
+    "filed_date": "2026-12-16T13:27",
+    "org": "Others/Gartner",
+    "doc_type": "Research",
+    "tab_title": "Gartner: Agents Coordinate the Workflow, Systems of Record Keep the Authority",
+    "article_url": "https://www.gartner.com/en/articles/coworking-agents-enterprise-applications",
+    "summary": "Gartner's Dec 8, 2026 coworking-agents analysis says users increasingly specify outcomes while agents coordinate information, tools and actions across enterprise applications. It does not replace those applications: systems of record remain responsible for governance, compliance, transaction management and control, in a hybrid model. Current implementations mostly assemble context, recommend, route approvals and support decisions under human oversight; governance, auditability and token-cost controls decide success.",
+    "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-08",
     "filed_date": "2026-12-14T23:27",
     "org": "Others/Langchain",
     "doc_type": "Research",
@@ -3088,6 +3108,16 @@
     "article_url": "https://blog.cloudflare.com/obsessive-inference-optimization",
     "summary": "Cloudflare cut its AI code reviewer's average cost 68% to $0.77 and median latency to 1m 32s by sharing a cached prefix across repositories and reviewers, removing unusable tools, parallelizing file reads, and skipping unchanged reviewers. Model and effort changes contributed more savings than code changes, tested with randomized splits and shadow mode. The post shows context management and prefix caching, not model price alone, dominate multi-agent harness cost.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-10-19",
+    "filed_date": "2026-12-16T13:27",
+    "org": "Meta",
+    "doc_type": "Engineering",
+    "tab_title": "Meta's Thin Orchestrator: Deterministic Router, 14 Specialist Agents, Prep From Days to Under an Hour",
+    "article_url": "https://engineering.fb.com/2026/10/19/ml-applications/thin-orchestrator-ai-agent-architecture/",
+    "summary": "Meta replaced one knowledge-loaded agent for data-column onboarding with a 1,300-line deterministic orchestrator routing 20+ workflows to 14 isolated specialist subagents. Six of seven protocol steps are deterministic; only delegation involves LLM reasoning, inside the specialist. Configuration prep fell from three to four days by hand to under an hour, and about two-thirds of changes land without significant human edits, Meta reports. Routing, it argues, is not a reasoning task.",
+    "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
   },
   {
     "published_date": "2026-10-19",
@@ -4598,6 +4628,16 @@
     "article_url": "https://shopify.engineering/sidekick-curation",
     "summary": "Production logs contain only successes, so model never learned refusal and improvised impossible queries. Four calibrated LLM judges with unanimous consensus gate relabel corpus; mutually…",
     "filed_by": "lattu (specialization: practitioner-lab seeding — Cognition/Cursor/Stripe/Shopify), 2026-12-10"
+  },
+  {
+    "published_date": "2026-06-14",
+    "filed_date": "2026-12-16T13:27",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "LLM-as-Code: Giving the Model the Orchestrator Role Causes Control-Flow Hallucination",
+    "article_url": "https://arxiv.org/abs/2606.15874",
+    "summary": "Qi et al. argue every major agent framework makes the LLM the orchestrator, and token explosion, control-flow hallucination and unreliable completion follow architecturally from assigning looping, branching and sequencing to a probabilistic system. Their Agentic Programming alternative lets the program govern all control flow, invoking the LLM only where reasoning or generation is needed; within a call the model cannot alter the execution path. A computer-use case study reports improved stability on long operation sequences.",
+    "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
   },
   {
     "published_date": "2026-06-12",

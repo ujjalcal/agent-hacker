@@ -39,6 +39,15 @@ filed, and a hand-off loses it. Stage 1 may search angles in parallel.
 Stage 5 runs even when stage 4 writes nothing: a correction found by a
 scheduled run that fails the strict test is still published.
 
+**Fuzzy steered idea — frame before researching.** When the maintainer
+brings an exploratory Deep-dive idea without the vocabulary yet, first
+help conceptualize it: hear it out, supply the words and concepts (name
+the layers, distinctions and candidate framings in plain language),
+restate the sharpened question(s), and navigate with him — then run
+stage 1. Keep it quick: vocabulary, 2–3 candidate questions, one
+recommended framing, not a questionnaire. A clear link, topic or order
+is not fuzzy: execute it whole, no quizzing.
+
 ## Publish
 1. `python3 scripts/build.py --dist dist && python3 scripts/check.py`
 2. Fix every error. Never push with errors.

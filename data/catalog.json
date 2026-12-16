@@ -1,5 +1,15 @@
 [
   {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-16T03:05",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "ReFlex Repo: Agent Playbook, Verified-Systems List, and a Checkable OpenRaft Proof",
+    "article_url": "https://github.com/reflex-prover/reflex",
+    "summary": "Open-source ReFlex (MIT): flexible-refinement framework on Verus with an agent playbook a coding agent follows phase by phase, a demo where Verus rejects a proof and exposes a real OpenRaft race, and a verified-systems list now naming ten components including quinn, delta-rs and Qdrant. README claims the original nine projects yielded 72 bugs (53 unknown) at 8-42 hours each on one Claude subscription with 2.2% of proof to review; those totals exceed the paper's six systems and 48 bugs and are author-reported. Date not shown on the page; first seen 2026-12-16.",
+    "filed_by": "lattu (specialization: reflex verification research), 2026-12-16"
+  },
+  {
     "published_date": "2026-12-15",
     "filed_date": "2026-12-16T01:51",
     "org": "Anthropic",
@@ -768,6 +778,16 @@
     "article_url": "https://arxiv.org/abs/2612.17637v1",
     "summary": "Submitted Dec 10, announced Dec 14. Deployed in Copilot Tuning across 713 tools and 26 tool servers (12.28M calls in one tenant in Nov 2026); versus mocks, pass rates rose 66.7% to 83.3% for model tuning and 38.2% to 48.0% for skill tuning, and tree-search pass@1 on 600 AutomationBench tasks rose 48.6% to 77.0%. Cost: a median 598 handler lines per tool server; exact reconstruction possible for 96.5% of tools, the rest mostly search tools hiding semantics behind the interface.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-14"
+  },
+  {
+    "published_date": "2026-12-10",
+    "filed_date": "2026-12-16T03:05",
+    "org": "Others/Stony Brook University",
+    "doc_type": "Research Paper",
+    "tab_title": "ReFlex: Flexible Refinement Proves Six Rust Systems Against Their Specs, 48 Bugs Found",
+    "article_url": "https://arxiv.org/abs/2612.17672",
+    "summary": "ReFlex proves optimized Rust implementations refine TLA-style specs without mirroring their structure: a ghost log records semantic effects, two global obligations (log faithfulness, regrouping into a legal spec execution) decompose into local per-step contracts checked in Verus. Authors report six systems verified (raft-rs, OpenRaft, TiKV, smoltcp, libp2p Kademlia, Timely), 48 bugs found with 34 new, human audit of 0.5-2.2% of proof code, and 8-42 hours each on one Claude Ultra subscription. Safety only, ported code, author-reported costs.",
+    "filed_by": "lattu (specialization: reflex verification research), 2026-12-16"
   },
   {
     "published_date": "2026-12-10",

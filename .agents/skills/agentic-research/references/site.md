@@ -74,3 +74,13 @@ rules; fix what it reports.
   `data/catalog.csv`, `feed.xml`, `sitemap.xml`,
   `syntheses-archive.json`. Edit `data/catalog.json` and
   `syntheses/*.md`; run the build.
+
+## Sequence diagrams (2026-12-16, maintainer-requested)
+Synthesis markdown may carry ```mermaid sequenceDiagram fences. build.py
+renders the subset (participants, ->> messages, -->> replies, Note lines)
+to inline SVG at build time — pure Python, no JS, no CDN (CSP forbids
+external scripts). Sanitizer admits only generated SVG tags/attrs with
+regex-validated values; author HTML never passes through. CSS:
+.seq-diagram (responsive, horizontal-scroll fallback, theme variables).
+check.py guards fence parse, rendered SVG presence, no external assets,
+index.html <= 900KB. Keep actor names short; references stay in text.

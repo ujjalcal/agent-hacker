@@ -289,6 +289,7 @@ def main():
                 return len(s.replace("==", "").split())
             body = re.sub(r"<!--.*?-->", "", synth_text[slug],
                           flags=re.S)
+            body = re.sub(r"```mermaid.*?```", "", body, flags=re.S)
             for block in re.split(r"\n\s*\n", body):
                 b = block.strip()
                 if not b or b.startswith("#") or \
@@ -394,6 +395,27 @@ def main():
                 err(f"synthesis {s.get('slug')} tracking link {href}")
         if re.search(r"<(script|iframe|img|form)\b", s["body"]):
             err(f"synthesis {s.get('slug')} body has disallowed tag")
+        if re.search(r'<svg[^>]+(?:href|src)=|url\(https?:', s["body"]):
+            err(f"synthesis {s.get('slug')} svg references external asset")
+    # mermaid fences must parse and render to inline SVG (build-time,
+    # no JS/CDN); page must stay sane with diagrams embedded
+    for slug, txt in synth_text.items():
+        fences = re.findall(r"```mermaid\n(.*?)```", txt, re.S)
+        for fence in fences:
+            try:
+                svg = _build.render_mermaid(fence.splitlines(), slug)
+            except Exception as e:
+                err(f"synthesis {slug}: mermaid fence invalid: {e}")
+                continue
+            if "<svg" not in svg or "seq-diagram" not in svg:
+                err(f"synthesis {slug}: mermaid fence did not render SVG")
+        if fences:
+            body = next((x["body"] for x in synths + archive
+                         if x.get("slug") == slug), "")
+            if body.count("<svg") < len(fences):
+                err(f"synthesis {slug}: rendered SVG missing from body")
+    if len(text) > 900_000:
+        err(f"index.html {len(text)} bytes > 900KB page-size guard")
 
     # privacy scan: no Drive ids/links, no UUID stamps in current tree text
     scan = [ROOT / "data/catalog.json", ROOT / "data/catalog.csv",

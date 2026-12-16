@@ -31,6 +31,26 @@
   },
   {
     "published_date": "2026-12-16",
+    "filed_date": "2026-12-16T13:49",
+    "org": "Others/OpenFisca",
+    "doc_type": "Engineering",
+    "tab_title": "OpenFisca Dates Every Parameter and Formula: Legislation as a Timeline",
+    "article_url": "https://openfisca.readthedocs.io/en/latest/coding-the-legislation/40_legislation_evolutions.html",
+    "summary": "OpenFisca treats legislation change as built-in: parameters carry dated values with legislative references, formulas carry start-date suffixes and end dates, and the engine selects what was active for the requested period. Applicability resolution is mechanism, not metadata. Date not shown on the page; first seen 2026-12-16.",
+    "filed_by": "lattu (specialization: catala-z3-lean-workflow), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-16T13:49",
+    "org": "Others/PolicyEngine",
+    "doc_type": "Engineering",
+    "tab_title": "PolicyEngine US: Over 1,000 Dated Parameters, Each Value Effective Until the Next",
+    "article_url": "https://policyengine.github.io/policyengine-us/usage/parameter-discovery.html",
+    "summary": "PolicyEngine US encodes over 1,000 tax and benefit parameters as dated values; each applies from its date until the next specified date, with state overrides and inflation uprating metadata. The calendar is part of the rulebook's data model. Date not shown on the page; first seen 2026-12-16.",
+    "filed_by": "lattu (specialization: catala-z3-lean-workflow), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-16",
     "filed_date": "2026-12-16T13:13",
     "org": "Others/Functori",
     "doc_type": "Engineering",
@@ -2238,6 +2258,16 @@
     "article_url": "https://www.openhands.dev/blog/automating-cve-remediation-with-openhands",
     "summary": "OpenHands generates its scan inventory from Helm charts and scans every image daily with both Trivy and Grype, which found 911 distinct vulnerabilities with only 462 in common. A weekday automation reads scan results, a markdown work log, and 15 days of human comments, then opens at most 3 PRs and merges low-risk fixes. Humans read one 11-line Slack message and up to 3 PRs a day; rejected PRs are recorded and never reopened. Fixable criticals fell from a peak of 87 to 5 and fixable highs from 1,997 to 188.",
     "filed_by": "lattu (specialization: harness seeding rows), 2026-12-10"
+  },
+  {
+    "published_date": "2026-11-18",
+    "filed_date": "2026-12-16T13:49",
+    "org": "Others/Hankuk University of Foreign Studies",
+    "doc_type": "Research Paper",
+    "tab_title": "Transitional Provisions Move Outcomes: LexTemporis Grades Legal Rules Against 10,901 Real Firm-Years",
+    "article_url": "https://arxiv.org/abs/2611.24055",
+    "summary": "LexTemporis grades executable legal rules against independent records, not the rule author's reading: 10,901 Korean firm-years with every governing rule version. Modelling one transitional provision raised agreement with company disclosures from 83-86% to 89-90%. Date and applicability, often outside the main statute, decide outcomes.",
+    "filed_by": "lattu (specialization: catala-z3-lean-workflow), 2026-12-16"
   },
   {
     "published_date": "2026-11-18",

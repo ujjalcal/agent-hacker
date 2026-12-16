@@ -151,3 +151,9 @@ kind and date-only names.
   not as "the pattern". A synthesis states only what its linked sources
   show. If the maintainer shares private results to steer a Deep dive,
   they decide what to search for, never what the synthesis concludes.
+
+Sequence diagrams: when a Deep dive's point is how parts fit in a
+workflow, a small ```mermaid sequenceDiagram fence (rendered to inline
+SVG at build time, see references/site.md) may carry the sequence.
+Diagram labels stay short; evidence tags and references stay in the
+step-by-step text. One diagram per loop/clock, not decoration.

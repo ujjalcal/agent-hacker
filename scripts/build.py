@@ -73,9 +73,20 @@ def write_csv(rows):
 
 
 # --- synthesis body sanitizer: allowlist tags/attrs, https links only ---
-ALLOWED_TAGS = {"p", "ul", "li", "a", "strong", "em", "mark", "br"}
+ALLOWED_TAGS = {"p", "ul", "li", "a", "strong", "em", "mark", "br",
+                "div", "svg", "line", "rect", "text", "path", "marker", "defs"}
 ALLOWED_CLASSES = {"synth-meta", "synth-list", "intro-list", "notes-list",
-                   "verdict-list", "synth-h", "synth-p"}
+                   "verdict-list", "synth-h", "synth-p", "seq-diagram",
+                   "seq-actor", "seq-life", "seq-msg", "seq-reply",
+                   "seq-label", "seq-actor-label", "seq-note",
+                   "seq-note-label", "seq-arrow"}
+# Attributes the build-time Mermaid renderer may emit. Values are
+# regex-validated; author HTML never passes through raw (synthesis
+# markdown has no raw-HTML path), so this only admits generated SVG.
+ALLOWED_SVG_ATTRS = {"viewbox", "role", "aria-label", "x", "y", "x1", "y1",
+                     "x2", "y2", "width", "height", "rx", "d", "id",
+                     "markerwidth", "markerheight", "refx", "refy",
+                     "orient", "marker-end", "text-anchor"}
 
 
 class Sanitizer(HTMLParser):
@@ -100,6 +111,19 @@ class Sanitizer(HTMLParser):
                 f'target="_blank" rel="noopener">')
         elif tag == "br":
             self.out.append("<br>")
+        elif tag in ("div", "svg", "line", "rect", "text", "path",
+                     "marker", "defs"):
+            cls = " ".join(c for c in a.get("class", "").split()
+                           if c in ALLOWED_CLASSES)
+            attrs = f' class="{cls}"' if cls else ""
+            for k, v in a.items():
+                if k.lower() in ALLOWED_SVG_ATTRS and re.fullmatch(
+                        r"[A-Za-z0-9 .,_#()/-]+", v or ""):
+                    name = {"viewbox": "viewBox", "markerwidth": "markerWidth",
+                            "markerheight": "markerHeight",
+                            "refx": "refX", "refy": "refY"}.get(k.lower(), k.lower())
+                    attrs += f' {name}="{html.escape(v, quote=True)}"'
+            self.out.append(f"<{tag}{attrs}>")
         else:
             cls = " ".join(c for c in a.get("class", "").split()
                            if c in ALLOWED_CLASSES)
@@ -199,6 +223,96 @@ def inline_md(text):
     return "".join(out)
 
 
+# --- Mermaid sequenceDiagram subset -> inline SVG at build time ---
+# Maintainer-requested 2026-12-16. No JS, no CDN (CSP script-src
+# 'unsafe-inline' only): synthesis markdown carries ```mermaid source,
+# build.py renders participants, ->> / -->> messages and Note lines
+# to generated SVG. Anything outside the subset is a build error.
+def render_mermaid(lines, source_name="synthesis"):
+    participants, order, events = {}, [], []
+    def actor(aid, label=None):
+        if aid not in participants:
+            participants[aid] = label or aid
+            order.append(aid)
+        elif label:
+            participants[aid] = label
+    body = [ln.strip() for ln in lines if ln.strip()
+            and not ln.strip().startswith("%%")]
+    if not body or body[0] != "sequenceDiagram":
+        raise ValueError(f"{source_name}: mermaid fence must start "
+                         "with sequenceDiagram")
+    for ln in body[1:]:
+        m = re.match(r"participant\s+([A-Za-z][\w-]*)(?:\s+as\s+(.+))?$", ln)
+        if m:
+            actor(m.group(1), m.group(2)); continue
+        m = re.match(r"Note\s+(?:over|left of|right of)\s+"
+                     r"([A-Za-z][\w-]*)(?:\s*,\s*([A-Za-z][\w-]*))?\s*:\s*(.+)$", ln)
+        if m:
+            actor(m.group(1))
+            if m.group(2): actor(m.group(2))
+            events.append(("note", m.group(1), m.group(2), m.group(3))); continue
+        m = re.match(r"([A-Za-z][\w-]*)\s*(-->>|->>)\s*"
+                     r"([A-Za-z][\w-]*)\s*:\s*(.+)$", ln)
+        if m:
+            actor(m.group(1)); actor(m.group(3))
+            events.append(("msg", m.group(1), m.group(3), m.group(4),
+                           m.group(2) == "-->>")); continue
+        raise ValueError(f"{source_name}: unsupported mermaid line {ln!r}")
+    if len(order) < 2 or not events:
+        raise ValueError(f"{source_name}: mermaid needs >=2 participants "
+                         "and >=1 message")
+    col_w, top, row_h = 132, 46, 34
+    width = col_w * len(order)
+    height = top + row_h * len(events) + 18
+    x = {aid: col_w * i + col_w // 2 for i, aid in enumerate(order)}
+    uid = "seq" + __import__("hashlib").md5("\n".join(body).encode()).hexdigest()[:8]
+    out = [f'<div class="seq-diagram"><svg viewBox="0 0 {width} {height}" '
+           f'role="img" aria-label="Sequence diagram">'
+           f'<defs><marker id="{uid}" markerWidth="8" markerHeight="8" '
+           f'refX="7" refY="3" orient="auto">'
+           f'<path class="seq-arrow" d="M0,0 L8,3 L0,6 z"></path>'
+           f'</marker></defs>']
+    for aid in order:
+        label = html.escape(participants[aid], quote=False)
+        out.append(f'<rect class="seq-actor" x="{x[aid]-58}" y="6" '
+                   f'width="116" height="26" rx="6"></rect>'
+                   f'<text class="seq-actor-label" x="{x[aid]}" y="23" '
+                   f'text-anchor="middle">{label}</text>'
+                   f'<line class="seq-life" x1="{x[aid]}" y1="32" '
+                   f'x2="{x[aid]}" y2="{height-8}"></line>')
+    for i, ev in enumerate(events):
+        y = top + row_h * i + 16
+        if ev[0] == "note":
+            _, a, b, text = ev
+            x1, x2 = x[a], x[b] if b else x[a]
+            lo, hi = min(x1, x2), max(x1, x2)
+            if lo == hi: lo, hi = lo - 58, hi + 58
+            out.append(f'<rect class="seq-note" x="{lo}" y="{y-13}" '
+                       f'width="{hi-lo}" height="24" rx="4"></rect>'
+                       f'<text class="seq-note-label" x="{(lo+hi)//2}" '
+                       f'y="{y+3}" text-anchor="middle">'
+                       f'{html.escape(text, quote=False)}</text>')
+        else:
+            _, a, b, text, reply = ev
+            cls = "seq-reply" if reply else "seq-msg"
+            if a == b:
+                out.append(f'<path class="{cls}" d="M{x[a]},{y-8} '
+                           f'h34 v14 h-30" marker-end="url(#{uid})"></path>'
+                           f'<text class="seq-label" x="{x[a]+40}" y="{y+3}">'
+                           f'{html.escape(text, quote=False)}</text>')
+            else:
+                out.append(f'<line class="{cls}" x1="{x[a]}" y1="{y}" '
+                           f'x2="{x[b]}" y2="{y}" '
+                           f'marker-end="url(#{uid})"></line>'
+                           f'<text class="seq-label" '
+                           f'x="{(x[a]+x[b])//2}" y="{y-5}" '
+                           f'text-anchor="middle">'
+                           f'{html.escape(text, quote=False)}</text>')
+    out.append("</svg></div>")
+    return "".join(out)
+
+
+
 def parse_synthesis(path):
     m = re.match(r"SYNTHESIS-(\d{4}-\d{2}-\d{2})(?:-(\d{4}))?(?:-(.+))?\.md$",
                  path.name)
@@ -212,9 +326,19 @@ def parse_synthesis(path):
     lines = path.read_text().splitlines()
     title = meta = None
     blocks, cur = [], None  # (heading|None, [bullets])
-    for line in lines:
+    i = 0
+    while i < len(lines):
+        line = lines[i]; i += 1
         line = line.rstrip()
-        if line.startswith("# "):
+        if line.startswith("```mermaid"):
+            fence = []
+            while i < len(lines) and not lines[i].startswith("```"):
+                fence.append(lines[i]); i += 1
+            i += 1  # closing fence
+            if cur is None:
+                cur = (None, []); blocks.append(cur)
+            cur[1].append(("svg", render_mermaid(fence, path.name)))
+        elif line.startswith("# "):
             title = line[2:].strip()
         elif line.startswith("<!-- agent-hacker "):
             meta = json.loads(line[len("<!-- agent-hacker "):-len(" -->")])
@@ -252,7 +376,10 @@ def parse_synthesis(path):
                 parts.append("</ul>")
                 run.clear()
         for kind, text_ in items:
-            if kind == "li":
+            if kind == "svg":
+                flush()
+                parts.append(text_)
+            elif kind == "li":
                 run.append(f"<li>{inline_md(text_)}</li>")
             else:
                 flush()

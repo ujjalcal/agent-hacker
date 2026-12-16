@@ -272,6 +272,46 @@ def main():
                 if not re.search(r"\]\((https://|#s/)", bullet):
                     err(f"{name}: Since published bullet needs a link: "
                         f"{bullet[:70]}")
+        # spec v22 #57: meta is reader-facing, never run notes
+        meta_text = meta.get("meta") or ""
+        if re.search(r"rotated|folded in|\bthin\b|\brun\b|angle|lane",
+                     meta_text, re.I):
+            err(f"{name}: meta carries run notes (spec #57): "
+                f"{meta_text[:80]!r}; meta is 'Based on N articles' "
+                "plus an optional plain topic phrase")
+        # spec v19 #55: bullet <=45 words, paragraph <=70, enforced on
+        # syntheses created after the change (filename timestamp, like
+        # builds_on; cutoff = maintainer instruction 2026-12-16 10:50
+        # ET). Earlier pieces are exempt and stay as published.
+        if (fdate, hhmm or "9999") > ("2026-12-16", "1050"):
+            def word_count(s):
+                s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", s)
+                return len(s.replace("==", "").split())
+            body = re.sub(r"<!--.*?-->", "", synth_text[slug],
+                          flags=re.S)
+            for block in re.split(r"\n\s*\n", body):
+                b = block.strip()
+                if not b or b.startswith("#") or \
+                        b.startswith("Filed by") or b == "---":
+                    continue
+                lines = b.splitlines()
+                if any(ln.startswith("- ") for ln in lines):
+                    units = []
+                    for ln in lines:
+                        if ln.startswith("- "):
+                            units.append(ln[2:])
+                        elif units:
+                            units[-1] += " " + ln.strip()
+                    for u in units:
+                        n = word_count(u)
+                        if n > 45:
+                            err(f"{name}: bullet {n} words > 45 "
+                                f"(spec #55): {u[:70]}")
+                else:
+                    n = word_count(b)
+                    if n > 70:
+                        err(f"{name}: paragraph {n} words > 70 "
+                            f"(spec #55): {b[:70]}")
     # embedded (recent, capped) + archive JSON must equal markdown-derived
     sys.path.insert(0, str(ROOT / "scripts"))
     import build as _build
@@ -315,6 +355,21 @@ def main():
             err("index.html synthNext listener duplicated/missing")
         if 'synthPos.textContent=(synthIdx+1)+" of "+synthTotal()' not in text:
             err("index.html synthPos must show count only (no duplicate kicker)")
+        # spec v21 #56 + v23 #58: compact masthead/card header, title
+        # full text width, desktop card fits text, phone frameless
+        for need, label in (
+                ('.masthead{width:min(810px,100%);margin:0 auto;display:flex',
+                 "masthead one row in the 810px synthesis column"),
+                ('.synth{width:min(810px,100%);margin:0 auto 8px',
+                 "desktop card fits text (~810px, centered)"),
+                ('max-width:72ch}', "synth title full text width"),
+                ('.synth{width:100%;margin:0 0 6px;padding:0;border:none;'
+                 'border-radius:0;box-shadow:none;background:transparent}',
+                 "phone synthesis frameless, 16px page margin"),
+                ('class="arr-compact"', "phone compact prev/next arrows"),
+                ('class="copy-icon"', "phone copy-link icon button")):
+            if need not in text:
+                err(f"index.html missing spec #56/#58 layout: {label}")
         if ".selectbars{width:100%;display:grid;grid-template-columns:1fr 1fr" not in text:
             err("index.html mobile dropdowns must use two-column grid (spec #32)")
         for need in ('id="themeToggle"', 'data-theme="dark"',

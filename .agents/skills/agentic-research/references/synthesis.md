@@ -119,6 +119,11 @@ Every new synthesis markdown starts with:
 Updates; a Deep dive or Weekly with an empty list needs a reason in
 the thread note). Legacy files are exempt.
 
+`meta` is reader-facing: only "Based on N articles" plus an optional
+plain topic phrase. Never run notes — no rotation, angle, lane, thin,
+folded in, or run wording; `check.py` errors on those. If an angle is
+worth showing, the body says it in a reader's words.
+
 Kicker labels on the site: `Update · <date>`, `Deep dive · <date>`,
 `Weekly review · Week ending <date>`. Legacy Daily files keep their
 kind and date-only names.
@@ -133,17 +138,11 @@ kind and date-only names.
 - Inline claim links on the key phrase, number, or org, in site and
   markdown. No Evidence section.
 - 14–18 `==highlights==` in a Deep dive (10–14 Update): scanning anchors, roughly one per paragraph/bullet cluster, every section; short phrases only; mixed format must not reduce the count.
-- Mixed format (taste skill is the home): bullets where applicable
-  (lists, numbers, comparisons, caveats, builds-on), paragraphs
-  where meaningful (story, explanation, verdict flow) — plain lines
-  in the markdown render as paragraphs, `- ` lines as bullets.
-  Bullet density: one idea per bullet, ≤ ~35–45 words, builds-on
-  opening one predecessor per bullet, thesis separate. A wall of
-  text, bullet or paragraph, is a defect.
-- Plain explanation first (taste skill is the home): concrete
-  who-did-what + key number before abstraction; thread terms defined
-  plainly at first use; packed bullets uncompressed; highlights
-  generous for scanning.
+- Format, length limits and voice: the agent-hacker-taste skill is
+  the one home (mixed bullets/paragraphs, bullet and paragraph word
+  limits, plain explanation first); `check.py` enforces the limits
+  on new syntheses. Plain lines in the markdown render as
+  paragraphs, `- ` lines as bullets.
 - Confirmed vs unconfirmed kept separate; verified numbers/dates.
 - English only. Neutral public tone.
 - Privacy: no maintainer's private work or strategy, in any industry.

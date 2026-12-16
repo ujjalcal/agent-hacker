@@ -18,13 +18,27 @@ rules; fix what it reports.
 - Page-size cap: only syntheses from the last 30 days, max 60, are
   embedded in `index.html`; older ones are generated into
   `syntheses-archive.json` and lazy-loaded when the reader pages back.
-- Plain `Synthesis · Articles` line under the tagline.
+- Compact masthead (spec #56): desktop brand + tagline on one line
+  with `Synthesis · Articles` and the theme toggle on the same row,
+  right-aligned, no divider; phone smaller brand, tagline small
+  under it, links + toggle on one row. Card header is one row:
+  kicker + Copy link left, position and arrows right (phone: compact
+  `‹ N of M ›` arrows, Copy link an icon button with the same
+  accessible label). First synthesis text line targets: ≤340 px at
+  1440×900, ≤300 px on iPhone 13.
+- Width (spec #58): desktop synthesis card fits the text — card
+  about 810 px (72ch text + padding), centered, masthead and chips
+  aligned to the same column, no empty right panel; articles below
+  keep the wider wrap. Phone (≤760 px): no card frame (no border,
+  shadow or inner padding), one 16 px page margin each side, chips,
+  title, kicker row and body on that same edge (~358 px text at
+  390 px). Title uses the full text width (`max-width:72ch`).
 - Calm typography (maintainer, 2026-12-16, vs Meta research page):
-  title/brand weight ≤800, generous padding and line-height, readable
-  measure (~72ch body), quiet borders/chips. Kicker shows kind + date
-  once; the position control shows count only (`1 of 73`) — never
-  repeat the kicker line. Synthesis bodies render mixed format:
-  markdown paragraphs as paragraphs, `- ` lines as bullets.
+  title/brand weight ≤800, readable measure (~72ch body), quiet
+  borders/chips. Kicker shows kind + date once; the position
+  control shows count only (`1 of 73`) — never repeat the kicker
+  line. Synthesis bodies render mixed format: markdown paragraphs
+  as paragraphs, `- ` lines as bullets.
 - Dark mode: CSS variables only (`:root` light, `:root[data-theme="dark"]`
   dark, `prefers-color-scheme` copy as no-JS fallback — keep the two dark
   blocks identical). Head inline script sets `data-theme` before paint from
@@ -44,8 +58,9 @@ rules; fix what it reports.
 - Company dropdown: orgs with 3+ rows listed by count; the rest grouped
   as one "Others (small)" entry. Display only; rows keep their real org.
 - Faceted counts from articles at load. Date-grouped cards.
-- Mobile: full width, compact header, chips one scroll row, dropdowns
-  compact.
+- Mobile: full width inside the 16 px margin, compact header,
+  chips wrap, dropdowns compact; no horizontal scroll at
+  320/390/412 px.
 - Publish allowlist only: Cloudflare Pages build command
   `python3 scripts/build.py --dist dist`, output directory `dist`. The
   site must never serve repo files; `_redirects` guards are the

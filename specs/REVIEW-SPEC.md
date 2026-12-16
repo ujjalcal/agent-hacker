@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v22** |
+| Spec version | **v23** |
 | Date | 2026-12-16 |
-| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v23 | 2026-12-16 | `ab61acb` | Maintainer: the width is wasted too, page margins plus the card's own padding on a phone, and an empty right side of the card on desktop. Measured on the 06:05 Update. New #58, a maintainer request, so the styling freeze (#53) doesn't apply. Do it with #56. |
 | v22 | 2026-12-16 | `5540653` | The maintainer's phone screenshot (06:05 Update, dark mode) confirms #56 on a real device (still open). It also shows run notes in the reader-facing meta line: "Based on 4 articles · Healthcare rotated". New #57. |
 | v21 | 2026-12-16 | `4694f94` | Maintainer: too much space at the top, desktop and mobile. Measured: the first line of a synthesis starts at 562 of 900 px on desktop (62% of the first screen) and 536 of 664 px on an iPhone 13 (81%). New #56, a maintainer request, so the styling freeze (#53) doesn't apply. |
 | v20 | 2026-12-16 | `5c511cd` | #54 Done (`5f586b0`): the Updates chip pages through all 10 (7 Updates, then 3 legacy Dailies) newest first, no page errors (Playwright at 1440 px); the maintainer's laptop shows it live. #55 still Open. |
@@ -118,9 +119,30 @@
 | 55 | Length limits for new syntheses: paragraphs ≤ 70 words, bullets ≤ 45; `check.py` enforces | Agent | v19 findings | Open |
 | 56 | Less space above the synthesis: first line within 340 px on desktop, 300 px on a phone | Agent | v21 findings | Open |
 | 57 | Meta line shows run notes to readers ("Healthcare rotated", "Run Industry Synthesis"); remove and guard | Agent | v22 findings | Open |
+| 58 | Use the width: phone text 320 → about 358 px; desktop card fits the text, no empty right side | Agent | v23 findings | Open |
 
 ---
 
+
+## v23 findings
+
+**#58. Use the width.** Measured on `#s/2026-12-16-0605` (Playwright):
+
+| | Screen | Card | Text column | Wasted |
+|---|---|---|---|---|
+| iPhone 13 | 390 px | 14–376 px, padding 20 px | 35–355 px, **320 px** (82% of the screen) | 34–35 px each side |
+| Desktop | 1440 px | 190–1250 px (1,060 px), padding 42 px | 233–960 px, **727 px** | right 290 px of the card empty |
+
+- **Phone (up to 760 px):** drop the card frame around the synthesis (no border, shadow or inner padding) and keep one page margin of 16 px each side, so the text is about 358 px wide (+12%, roughly one line saved in nine). Chips, title, kicker row and body all align to that same 16 px edge.
+- **Desktop:** don't widen the text. At 16 px, 727 px is already about 90 characters a line, the upper end for comfortable reading. Instead make the card fit the text: the synthesis card's width is the text column plus its padding (about 810 px), centered with the masthead and chips aligned to the same column, so no empty panel is left on the right. The articles table below may keep its current width if it needs it; check it has no horizontal scroll at 1440 px.
+- `#synthTitle` uses the full text width (as in #56).
+- **Acceptance (Playwright):**
+  - at 390 px the text column is at least 350 px wide;
+  - at 1440 px the card's right padding equals its left padding, within 8 px (no empty right side);
+  - no horizontal scroll at 320, 390, 412 or 1440 px;
+  - the #56 targets still hold.
+
+---
 
 ## v22 findings
 

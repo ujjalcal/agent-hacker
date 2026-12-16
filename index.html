@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" id="themeColor" content="#faf6ec">
-<script>(function(){var t=null;try{t=localStorage.getItem("agent-hacker-theme");}catch(e){}if(t!=="dark"&&t!=="light")t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";document.documentElement.dataset.theme=t;var m=document.getElementById("themeColor");if(m)m.content=t==="dark"?"#0d1622":"#faf6ec";})();</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("agent-hacker-theme");}catch(e){}if(t!=="dark"&&t!=="light")t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";document.documentElement.dataset.theme=t;var m=document.getElementById("themeColor");if(m)m.content=t==="dark"?"#0c1014":"#faf6ec";})();</script>
 <link rel="icon" href="data:,">
 <title>Agent Hacker — Agentic Research Feed + Daily Industry Synthesis</title>
 <meta name="description" content="What helped in AI and agents. Signal-filtered AI and agent engineering, research and papers, with daily industry synthesis.">
@@ -48,63 +48,63 @@
   --book-ink:#2f5d23;
   color-scheme:light;
 }
-/* Dark theme: same variables, navy-tinted. The media-query copy is the
+/* Dark theme: same variables, near-black blue-grey (maintainer, 2026-12-16, Meta-research tone). The media-query copy is the
    no-JS fallback (the head script normally sets data-theme before paint);
    keep the two blocks identical. */
 :root[data-theme="dark"]{
-  --cream:#0d1622;
-  --paper:#152335;
-  --navy:#a9c6e8;
-  --navy-deep:#e8f0fa;
-  --ink:#c9d6e6;
-  --muted:#9db0c4;
-  --line:#2c4258;
-  --line-soft:#22364a;
-  --green:#3ecf8e;
-  --green-dark:#5fd9a4;
-  --green-soft:#123528;
-  --mark:#1d6b45;
-  --res-bg:#1d3350;
-  --mkt-bg:#3a2c14;
-  --mkt-ink:#f0c078;
-  --pressed-bg:#2f669e;
+  --cream:#0c1014;
+  --paper:#141a20;
+  --navy:#b8c7d4;
+  --navy-deep:#f2f5f7;
+  --ink:#dbe2e8;
+  --muted:#9fadb8;
+  --line:#2a343d;
+  --line-soft:#20282f;
+  --green:#45b97f;
+  --green-dark:#6fd3a0;
+  --green-soft:#122b20;
+  --mark:#175c38;
+  --res-bg:#1a2733;
+  --mkt-bg:#2e2517;
+  --mkt-ink:#e8b96f;
+  --pressed-bg:#1f6b4a;
   --on-pressed:#fdfbf3;
-  --gh-bg:#dbe4ee;
-  --gh-ink:#1b2f4a;
-  --paper-tag-bg:#2e2450;
+  --gh-bg:#dbe2e8;
+  --gh-ink:#141a20;
+  --paper-tag-bg:#2a2438;
   --paper-tag-ink:#cdbcf5;
-  --opinion-bg:#3d2812;
-  --opinion-ink:#f5c48d;
-  --book-bg:#21381c;
+  --opinion-bg:#332416;
+  --opinion-ink:#f0bd84;
+  --book-bg:#1d2f1a;
   --book-ink:#a9d69a;
   color-scheme:dark;
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme]){
-    --cream:#0d1622;
-    --paper:#152335;
-    --navy:#a9c6e8;
-    --navy-deep:#e8f0fa;
-    --ink:#c9d6e6;
-    --muted:#9db0c4;
-    --line:#2c4258;
-    --line-soft:#22364a;
-    --green:#3ecf8e;
-    --green-dark:#5fd9a4;
-    --green-soft:#123528;
-    --mark:#1d6b45;
-    --res-bg:#1d3350;
-    --mkt-bg:#3a2c14;
-    --mkt-ink:#f0c078;
-    --pressed-bg:#2f669e;
+    --cream:#0c1014;
+    --paper:#141a20;
+    --navy:#b8c7d4;
+    --navy-deep:#f2f5f7;
+    --ink:#dbe2e8;
+    --muted:#9fadb8;
+    --line:#2a343d;
+    --line-soft:#20282f;
+    --green:#45b97f;
+    --green-dark:#6fd3a0;
+    --green-soft:#122b20;
+    --mark:#175c38;
+    --res-bg:#1a2733;
+    --mkt-bg:#2e2517;
+    --mkt-ink:#e8b96f;
+    --pressed-bg:#1f6b4a;
     --on-pressed:#fdfbf3;
-    --gh-bg:#dbe4ee;
-    --gh-ink:#1b2f4a;
-    --paper-tag-bg:#2e2450;
+    --gh-bg:#dbe2e8;
+    --gh-ink:#141a20;
+    --paper-tag-bg:#2a2438;
     --paper-tag-ink:#cdbcf5;
-    --opinion-bg:#3d2812;
-    --opinion-ink:#f5c48d;
-    --book-bg:#21381c;
+    --opinion-bg:#332416;
+    --opinion-ink:#f0bd84;
+    --book-bg:#1d2f1a;
     --book-ink:#a9d69a;
     color-scheme:dark;
   }
@@ -281,7 +281,7 @@ a{color:inherit}
   <h1 class="brand">Agent Hacker</h1>
   <p class="tagline">What helped in AI and agents.</p>
   <nav class="topnav" aria-label="Jump to"><span><a href="#synthesis">Synthesis</a> &middot; <a href="#articles">Articles</a></span><button class="themetoggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Toggle dark mode">&#9790; Dark</button></nav>
-<script>(function(){var b=document.getElementById("themeToggle");function sync(){var d=document.documentElement.dataset.theme==="dark";b.innerHTML=d?"&#9728; Light":"&#9790; Dark";b.setAttribute("aria-pressed",d?"true":"false");var m=document.getElementById("themeColor");if(m)m.content=d?"#0d1622":"#faf6ec";}b.addEventListener("click",function(){var d=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=d;try{localStorage.setItem("agent-hacker-theme",d);}catch(e){}sync();});if(window.matchMedia){var mq=matchMedia("(prefers-color-scheme: dark)");var follow=function(e){var s=null;try{s=localStorage.getItem("agent-hacker-theme");}catch(err){}if(s!=="dark"&&s!=="light"){document.documentElement.dataset.theme=e.matches?"dark":"light";sync();}};if(mq.addEventListener)mq.addEventListener("change",follow);}sync();})();</script>
+<script>(function(){var b=document.getElementById("themeToggle");function sync(){var d=document.documentElement.dataset.theme==="dark";b.innerHTML=d?"&#9728; Light":"&#9790; Dark";b.setAttribute("aria-pressed",d?"true":"false");var m=document.getElementById("themeColor");if(m)m.content=d?"#0c1014":"#faf6ec";}b.addEventListener("click",function(){var d=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=d;try{localStorage.setItem("agent-hacker-theme",d);}catch(e){}sync();});if(window.matchMedia){var mq=matchMedia("(prefers-color-scheme: dark)");var follow=function(e){var s=null;try{s=localStorage.getItem("agent-hacker-theme");}catch(err){}if(s!=="dark"&&s!=="light"){document.documentElement.dataset.theme=e.matches?"dark":"light";sync();}};if(mq.addEventListener)mq.addEventListener("change",follow);}sync();})();</script>
 </header>
 
 <!-- INDUSTRY SYNTHESIS — headline, at top. History navigated with Prev/Next arrows.

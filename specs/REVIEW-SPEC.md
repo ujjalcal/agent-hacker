@@ -132,7 +132,7 @@
 | 61 | Revisions after publication only at the maintainer's request, each with a dated "Revised" note | Agent | v27 findings | Done (`dc29b31`) |
 | 62 | Proposals may be published, labelled as proposals, public sources only; never private information | Agent | v28 findings | Done (`dc29b31`, `6a82e8f`) |
 | 63 | Three "Based on N articles" counts still higher than the filed sources linked | Agent | v29 findings | Done (`e3cae70`) |
-| 64 | New article types: Competitions and Conferences | Agent | v30 findings | Open |
+| 64 | New article types: Competitions and Conferences | Agent | v30 findings | Done (`5f9f125`) |
 
 ---
 
@@ -140,6 +140,8 @@
 ## v30 findings
 
 **#64 (maintainer request). Two new article types: Competitions and Conferences.**
+
+**Verified (`5f9f125`):** two test rows filed with `add_row.py` (one of each) pass `check.py` with 0 errors; each type's filter chip shows a count of 1 and filters to its row; tags render with their own colours on desktop, phone and dark mode. Rebuild reproduces committed files. No real rows filed yet.
 
 Add both to `doc_type`, next to Opinion and Books. Define them in `references/filing.md` under Types:
 

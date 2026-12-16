@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v30** |
+| Spec version | **v31** |
 | Date | 2026-12-16 |
-| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v31 | 2026-12-16 | `61d636a` | Reviewed the maintainer-approved changes `cd173a2`..`61d636a` (two pages, cited-exact counts, privacy-scan URL exemption, new-type wiring, 16:05 Update). All verified; no new findings. |
 | v30 | 2026-12-16 | `05ffbdd` | Maintainer request: two new article types, Competitions and Conferences (#64). |
 | v29 | 2026-12-16 | `6a82e8f` | Reviewed `663cf2f`, `dc29b31`, `6a82e8f`: #55–#62 Done. One small leftover, #63 (three Based-on counts). |
 | v28 | 2026-12-16 | `a88fe06` | Maintainer decision: proposals may be published on the site, labelled as proposals and built only from public sources. The hard line is private information, not the proposal format. #62 rewritten. |
@@ -136,6 +137,17 @@
 
 ---
 
+
+## v31 review (maintainer-approved changes, no new findings)
+
+Verified on `61d636a`: checker 608 rows, 79 syntheses, 0 warnings, 0 errors; rebuild reproduces committed files; `dist` holds both `index.html` and `news.html`.
+
+- **Two pages (Analysis `/`, News `/news`).** Desktop and phone: "Analysis · News" nav both ways; "Based on 5 items" on the 16:05 Update opens `/news?s=2026-12-16-1605` with exactly those 5 cards, an "Items cited in …" banner and Clear; each card shows "Cited in:". Permalinks `/#s/<id>` still open the right synthesis. No console errors. Top spacing unchanged (324 px desktop, 267 px phone). Date groups read Today / Yesterday / This week correctly.
+- **Counts.** Every synthesis's "Based on N" equals the filed rows linked in its body, excluding Since published: 0 mismatches across 79.
+- **Privacy scan.** UUIDs are ignored only inside URLs; Drive-id checks unchanged; `news.html` added to the scan.
+- **New types wiring.** Competitions and Conferences count toward the Update strict test. The AWS Amplify hackathon was filed as Marketing, as #64 says.
+
+---
 
 ## v30 findings
 

@@ -115,7 +115,10 @@ kind and date-only names.
   `## Since published` is added later by stage 5 and renders last.
 - Inline claim links on the key phrase, number, or org, in site and
   markdown. No Evidence section.
-- 10–14 `==highlights==`, roughly one per bullet; short phrases only.
+- 10–14 `==highlights==`, spread across sections; short phrases only.
+- Bullet density (taste skill is the home): one idea per bullet,
+  ≤ ~35–45 words, builds-on opening one predecessor per bullet with
+  the thesis in its own bullet. A wall-of-text bullet is a defect.
 - Confirmed vs unconfirmed kept separate; verified numbers/dates.
 - English only. Neutral public tone.
 - Privacy: no maintainer's private work or strategy, in any industry.

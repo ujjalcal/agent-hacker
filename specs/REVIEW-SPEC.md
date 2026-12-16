@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v16** |
+| Spec version | **v17** |
 | Date | 2026-12-16 |
-| Reviewed baseline | `main` at `339dd10`: 556 rows, 74 syntheses. Earlier: v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v17 | 2026-12-16 | `8e7a1b5` | Reviewed `8e7a1b5`. #47 Done (checker 0/0, build reproducible). #52 Done (repeat test in `synthesis.md`). #48 Done (Weekly searches the whole archive, plain-text links, no new machinery). #53 Done (`DECISIONS.md` row). #32 Done: at 320, 390 and 412 px the Sort and Date dropdowns share a row, Company takes its own, no text is cut and the page doesn't scroll sideways (Playwright); `check.py` guards the grid. No open agent items. |
 | v16 | 2026-12-16 | `2151e7a` | Drift check with the maintainer. The site was drifting from "an industry-wide news page, don't complicate it": 16 of 23 syntheses since Dec 15 on one topic (rules, proof, checkers, guardrails), 17 of 23 steered Deep dives with no repeat test, skill text up from 408 to 573 lines in a day, 7 of 71 commits on styling, and the reviewer proposing features. Decision: v15 cut to its bug fix plus one plain-text Weekly step (#49–#51 Dropped); Deep dives get a repeat test (#52); styling frozen (#53); the reviewer reviews and proposes features only when asked. |
 | v15 | 2026-12-16 | `339dd10` | Dreaming pass over all 74 syntheses at the maintainer's request. The thread's memory is 48 hours: all 40 `builds_on` links reach at most 2 days back; the 41 catch-up Weeklies (added Dec 14, covering articles from Jan 29 to Dec 10) and the Dec 11 Mortgage piece are unlinked. 15 verified connections plus 1 corroboration to add. `main` has a checker error: `catalog.csv` stale since `b88b9e6`. New #47–#51. |
 | v14 | 2026-12-15 | `3b27c57` | Reviewed `3b27c57`. #45 Done: the Dec 15 thread reads both ways (10:13 → 10:32, 10:48, 10:58; 10:37 → 10:48, 10:58; 10:48 → 10:58), and the 10:48 mislabelled link is fixed by a dated Corrected note, the first real use of stage 5. #46 Done: on an open page an unknown id now falls back to the latest synthesis and the URL follows (browser-tested). Checker 0/0; build reproducible; `.claude/skills` mode 120000. Open agent items: #32 (minor) only. |
@@ -86,7 +87,7 @@
 | 29 | CI workflow file | Owner | 7.3 | Parked |
 | 30 | `check.py` crashes on a null `published_date` | Agent | v2 findings | Done (`3ea1589`) |
 | 31 | Delete leftover branches `spec-v3-symlink-test` and `claude/review-spec` | Owner | v4 | Open (minor): GitHub → Branches → delete both. The reviewer's session can't delete branches (403) |
-| 32 | Mobile: Sort/Date/Company dropdowns squeezed into one row | Agent | v7 findings | Open (minor) |
+| 32 | Mobile: Sort/Date/Company dropdowns squeezed into one row | Agent | v7 findings | Done (`8e7a1b5`) |
 | 33 | Fix the two Meta code-proof rows: `published_date` 2026-12-15, drop the title flag | Agent | v8 findings | Done (`53188c3`) |
 | 34 | Rule: an unverifiable date is never guessed early; use the first-seen date | Agent | v8 findings | Done (`53188c3`) |
 | 35 | Remove "(date corroborated-only)" from all 27 titles; checker forbids date notes in titles | Agent | v8 findings | Done (`f397780`) |
@@ -101,13 +102,13 @@
 | 44 | Meta `builds_on`; correlation vs causation wording; Weekly "What held up" | Agent | v12 findings | Done (`d56a064`) |
 | 45 | Backfill the Dec 15 thread; correct the 10:48 mislabelled link via Since published | Agent | v13 findings | Done (`3b27c57`) |
 | 46 | Unknown `#s/` id on an open page keeps the current synthesis | Agent | v13 findings | Done (`3b27c57`) |
-| 47 | `catalog.csv` stale on `main` (checker error since `b88b9e6`) | Agent | v15 findings | Open |
-| 48 | Friday Weekly reads the whole archive and links what connects, in plain text (replaces the v15 machinery) | Agent | v16 findings | Open |
+| 47 | `catalog.csv` stale on `main` (checker error since `b88b9e6`) | Agent | v15 findings | Done (`8e7a1b5`) |
+| 48 | Friday Weekly reads the whole archive and links what connects, in plain text (replaces the v15 machinery) | Agent | v16 findings | Done (`8e7a1b5`) |
 | 49 | `scripts/related.py` dot finder; backfill `point` on 44 legacy syntheses | Agent | v15 findings | Dropped (v16) |
 | 50 | Checker: `Earlier:` / `Later:` verbs, paired | Agent | v15 findings | Dropped (v16) |
 | 51 | Read-back over the whole archive; Friday Weekly runs the dreaming pass | Agent | v15 findings | Dropped (v16) |
-| 52 | Deep dives get a repeat test: same topic within 24 hours joins the earlier piece | Agent | v16 findings | Open |
-| 53 | Styling frozen: no look changes unless something is broken | Agent | v16 findings | Open |
+| 52 | Deep dives get a repeat test: same topic within 24 hours joins the earlier piece | Agent | v16 findings | Done (`8e7a1b5`) |
+| 53 | Styling frozen: no look changes unless something is broken | Agent | v16 findings | Done (`8e7a1b5`) |
 
 ---
 

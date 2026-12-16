@@ -460,7 +460,10 @@ def parse_synthesis(path):
                          "comment, and bullets")
     # ## Since published always renders last (spec v12 #43)
     blocks.sort(key=lambda b: b[0] == "Since published")
-    parts = [f'<p class="synth-meta">{html.escape(meta["meta"], quote=False)}</p>']
+    # spec v28 #62: a proposal is labelled where readers see it —
+    # the point field is not rendered, so the label joins the meta line
+    label = "Proposal \u00b7 " if meta.get("point", "").startswith("Proposal:") else ""
+    parts = [f'<p class="synth-meta">{label}{html.escape(meta["meta"], quote=False)}</p>']
     for heading, items in blocks:
         if heading:
             parts.append(f'<p class="synth-h">{html.escape(heading, quote=False)}</p>')

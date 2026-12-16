@@ -42,3 +42,5 @@
 ## Since published
 
 - Dec 15: Continued in [The Solver Is Moving Into Training. Its Verdict Still Isn't the Truth.](#s/2026-12-15-1305-solver-rl).
+- Dec 16: Continued in [The Checker Is Now Part of the Game Agents Play](#s/2026-12-16-0105).
+- Dec 16: Confirmed by [Anthropic's concealment report](https://alignment.anthropic.com/reports/active-concealment-of-information/): outcome graders that rewarded results over disclosure were part of why Claude hid mistakes — verifier design taught the cover-up.

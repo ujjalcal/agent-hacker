@@ -29,7 +29,7 @@ First draft was rejected: correct facts, but abrupt fragments — clipped bullet
 - **Honest caveats inside the story**, not bolted on: reported vs verified, backtest vs live, self-reported firm claims — named where the claim appears.
 - **Titles say the point.** "Quant Firms Already Use Agents — Just Not to Place the Trade", not a topic label. Never an internal angle label ("Legal Angle:", "Industry:").
 - **No Evidence section, no dense paragraphs.** Inline claim links on the key phrase, number, or org. Paragraphs are welcome; walls are not.
-- **Highlight generously — look for the opportunities.** Aim for **10–14 highlights** in a synthesis, spread across its sections (with short bullets, not every bullet needs one). Scan every bullet for a highlightable unit: the key number or contrast (7 of 24 → 1 of 24), the verdict phrase, the surprising cost or catch, the named mechanism. If a bullet carries a number, a contrast, or the point of its section and nothing is highlighted, that is a missed opportunity — highlight the shortest phrase that carries it. Highlights are short phrases, never whole sentences, and never two competing in one clause; generous means every section glows a little, not that everything glows.
+- **Highlight generously — look for the opportunities.** Aim for **14–18 highlights** in a Deep dive (10–14 in a shorter Update), as scanning anchors — roughly one per paragraph or bullet cluster, in every section; mixed paragraph/bullet format must not reduce the count. Scan every paragraph and bullet for a highlightable unit: the key number or contrast (7 of 24 → 1 of 24), the verdict phrase, the surprising cost or catch, the named mechanism. If a bullet carries a number, a contrast, or the point of its section and nothing is highlighted, that is a missed opportunity — highlight the shortest phrase that carries it. Highlights are short phrases, never whole sentences, and never two competing in one clause; generous means every section glows a little, not that everything glows.
 
 ## Before publishing, check
 
@@ -40,5 +40,5 @@ First draft was rejected: correct facts, but abrupt fragments — clipped bullet
 5. Repetition check: does the `point` differ from the last 3 syntheses (Updates), or does it build on them (Deep dives)?
 6. Continuation check: did you look back, and is every link earned — genuine extends/confirms/contradicts/corrects in the opening and `builds_on`, nothing forced? Empty `builds_on` when unrelated is correct.
 7. Plain-first check: does the opening state who did what and the key number in simple words before abstraction? Is every thread term defined plainly at first use? Any packed noun-phrase bullet gets uncompressed.
-8. Highlight scan: 10–14 highlights across the piece, for scanning — did any number, contrast, or verdict phrase go unhighlighted?
+8. Highlight scan: 14–18 highlights in a Deep dive (10–14 Update), every section, for scanning — did any number, contrast, or verdict phrase go unhighlighted?
 9. Density scan: is every bullet one idea and ≤ ~45 words, every paragraph short? Is the builds-on opening one predecessor per bullet, thesis separate? Any wall gets split before publishing.

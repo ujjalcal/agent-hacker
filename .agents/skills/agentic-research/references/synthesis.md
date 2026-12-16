@@ -118,7 +118,7 @@ kind and date-only names.
   `## Since published` is added later by stage 5 and renders last.
 - Inline claim links on the key phrase, number, or org, in site and
   markdown. No Evidence section.
-- 10–14 `==highlights==`, spread across sections; short phrases only.
+- 14–18 `==highlights==` in a Deep dive (10–14 Update): scanning anchors, roughly one per paragraph/bullet cluster, every section; short phrases only; mixed format must not reduce the count.
 - Mixed format (taste skill is the home): bullets where applicable
   (lists, numbers, comparisons, caveats, builds-on), paragraphs
   where meaningful (story, explanation, verdict flow) — plain lines

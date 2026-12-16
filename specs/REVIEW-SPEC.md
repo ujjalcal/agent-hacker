@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v24** |
+| Spec version | **v25** |
 | Date | 2026-12-16 |
-| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v25 | 2026-12-16 | `19a99a4` | Maintainer: #59 (sources cited but not filed) is important. It is now first in the order, with the full list: 25 unfiled links across 11 syntheses since Dec 15, 11 of them in the two Catala Deep dives. Also new #61: the 13:12 and 13:41 Catala Deep dives were rewritten after publication (13:41 six times, 1,647 → 3,400+ words), against the body-stays rule. |
 | v24 | 2026-12-16 | `20000d4` | Alignment audit at the maintainer's request: skills against all 75 syntheses and 559 rows. Mostly aligned. Two real gaps: main sources cited in syntheses but never filed (#59), and the skill itself telling the agent to put run notes in the synthesis (root cause of #57), plus three small text fixes (#60). |
 | v23 | 2026-12-16 | `ab61acb` | Maintainer: the width is wasted too, page margins plus the card's own padding on a phone, and an empty right side of the card on desktop. Measured on the 06:05 Update. New #58, a maintainer request, so the styling freeze (#53) doesn't apply. Do it with #56. |
 | v22 | 2026-12-16 | `5540653` | The maintainer's phone screenshot (06:05 Update, dark mode) confirms #56 on a real device (still open). It also shows run notes in the reader-facing meta line: "Based on 4 articles · Healthcare rotated". New #57. |
@@ -121,11 +122,63 @@
 | 56 | Less space above the synthesis: first line within 340 px on desktop, 300 px on a phone | Agent | v21 findings | Open |
 | 57 | Meta line shows run notes to readers ("Healthcare rotated", "Run Industry Synthesis"); remove and guard | Agent | v22 findings | Open |
 | 58 | Use the width: phone text 320 → about 358 px; desktop card fits the text, no empty right side | Agent | v23 findings | Open |
-| 59 | Sources cited in syntheses but not in the catalog (e.g. the Warp essay behind Trust-verification); file them, and check.py enforces for new syntheses | Agent | v24 findings | Open |
+| 59 | **Priority.** Sources cited in syntheses but not in the catalog: 25 links in 11 syntheses; file them, and `check.py` enforces for new syntheses | Agent | v25 findings | Open |
 | 60 | Skill text: root cause of run notes in `angles.md`; "angle:" labels in 2 summaries; stale taste check; PLOS URL re-encoding | Agent | v24 findings | Open (minor) |
+| 61 | No body edits after publication: `check.py` compares published bodies with git history | Agent | v25 findings | Open |
 
 ---
 
+
+## v25 findings
+
+**#59 is the priority (maintainer, 2026-12-16).** Do it before anything else open. The rule in `synthesis.md`: every claim links to a catalog row. A source a synthesis rests on must be in the Articles table, so a reader can find it, filter it and see it counted. Today 25 links in 11 syntheses since Dec 15 are not catalog rows:
+
+| Synthesis | Unfiled link | Times cited |
+|---|---|---|
+| `2026-12-15-0926-GEOMETRIC-INVARIANCE` | https://arxiv.org/abs/2511.17607 | 1 |
+| `2026-12-15-0926-GEOMETRIC-INVARIANCE` | https://arxiv.org/abs/2511.04161 | 1 |
+| `2026-12-15-0926-GEOMETRIC-INVARIANCE` | https://arxiv.org/abs/2511.09769v1 | 1 |
+| `2026-12-15-0926-GEOMETRIC-INVARIANCE` | https://www.claymath.org/millennium/Riemann-Hypothesis/ | 1 |
+| `2026-12-15-1032-REGULATED-DECISIONS` | https://www.inria.fr/fr/cnaf-inria-convention-partenariat-catala-2026 | 1 |
+| `2026-12-15-1032-REGULATED-DECISIONS` | https://aws.amazon.com/about-aws/whats-new/2025/08/automated-reasoning-checks-amazon-bedrock-guardrails/ | 1 |
+| `2026-12-15-1216-NEURO-SYMBOLIC` | https://arxiv.org/html/2601.06181v1 | 2 |
+| `2026-12-15-1340-AWS-GUARDRAILS` | https://aws.amazon.com/security/provable-security/ | 1 |
+| `2026-12-15-1340-AWS-GUARDRAILS` | https://aws.amazon.com/greenlight/ | 2 |
+| `2026-12-15-1358-BIG-LABS-GUARDRAILS` | https://ai.meta.com/research/publications/llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents/ | 1 |
+| `2026-12-15-1358-BIG-LABS-GUARDRAILS` | https://www.ibm.com/new/announcements/introducing-the-agentic-control-plane | 1 |
+| `2026-12-16-0304-REFLEX-REFINEMENT` | https://reflex-prover.github.io | 3 |
+| `2026-12-16-0355-TRUST-VERIFICATION` | https://www.warp.dev/blog/next-hard-problems-software-engineering | 3 |
+| `2026-12-16-0605` | https://sakana.ai/sakana-code-release/ | 2 |
+| `2026-12-16-1312-CATALA-Z3-LEAN-ADOPTION` | https://temporal.io/blog/ai-framework-integrations | 1 |
+| `2026-12-16-1312-CATALA-Z3-LEAN-ADOPTION` | https://camunda.com/blog/2026/04/why-bpmn-still-matters-especially-in-the-age-of-ai/ | 1 |
+| `2026-12-16-1312-CATALA-Z3-LEAN-ADOPTION` | https://assets.catala-lang.org/catala.html | 1 |
+| `2026-12-16-1341-CATALA-Z3-LEAN-WORKFLOW` | https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill | 1 |
+| `2026-12-16-1341-CATALA-Z3-LEAN-WORKFLOW` | https://book.catala-lang.org/en/2-4-states-dynamic.html | 1 |
+| `2026-12-16-1341-CATALA-Z3-LEAN-WORKFLOW` | https://assets.catala-lang.org/catala.html | 1 |
+| `2026-12-16-1341-CATALA-Z3-LEAN-WORKFLOW` | https://temporal.io/blog/ai-framework-integrations | 1 |
+| `2026-12-16-1341-CATALA-Z3-LEAN-WORKFLOW` | https://beeckcenter.georgetown.edu/wp-content/uploads/2022/02/Benefit-Eligibility-Rules.pdf | 1 |
+| `2026-12-16-1341-CATALA-Z3-LEAN-WORKFLOW` | https://beeckcenter.georgetown.edu/the-digital-benefits-network-and-massive-data-institute-experiment-with-ai-to-translate-public-benefits-policies-into-software-code/ | 1 |
+| `2026-12-16-1341-CATALA-Z3-LEAN-WORKFLOW` | https://www.ibm.com/docs/en/odmoc?topic=work-decision-tables | 1 |
+| `2026-12-16-1341-CATALA-Z3-LEAN-WORKFLOW` | https://www.cncf.io/announcements/2021/02/04/cloud-native-computing-foundation-announces-open-policy-agent-graduation/ | 1 |
+
+For each link:
+1. **It passes the signal test:** file it with `add_row.py`. Use its real type and org, and `--date-unverified` if the page shows no date.
+2. **It fails** (older than 12 months, or not an article: a docs page, a product page, a government notice, the Clay Institute page): it may stay as a link. Add its host or exact URL to a short `BACKGROUND_LINKS` allowlist in `check.py` with a one-line reason.
+3. **Then `check.py`:** for every synthesis, not only new ones, error on an external link that is neither a catalog row (after URL cleaning) nor on `BACKGROUND_LINKS`. The list above must reach zero before this lands.
+4. **Fix each "Based on N articles"** in these 11 files to match their filed rows (meta line only).
+
+Acceptance: `check.py` passes, and the script that produced the table above prints `TOTAL 0`.
+
+**#61. No body edits after publication.** The body-stays rule (`references/readback.md`, stage 5) says a published synthesis's text above `## Since published` is never rewritten. After publication:
+- the 13:12 Deep dive was rewritten once (1,109 → 1,649 words, `5a18311`);
+- the 13:41 Deep dive was edited six times in 25 minutes (`ca1e6e5`, `152e931`, `1499ed8`, `3056ff3`, `b8ad9d4`, `19a99a4`), growing from 1,647 to over 3,400 words.
+
+Fix:
+- Leave both as they now stand (rolling them back would be another rewrite).
+- From now on, `check.py` compares each synthesis body against the version in its first commit (`git log --diff-filter=A`) and errors if the text above `## Since published` changed, except in the meta line and in the cases spec items order (such as #55's splits).
+- New material after publication goes into a `Since published` bullet, or, if it changes the point, into a new synthesis.
+
+---
 
 ## v24 findings: alignment audit
 

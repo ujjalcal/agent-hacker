@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v20** |
+| Spec version | **v21** |
 | Date | 2026-12-16 |
-| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v21 | 2026-12-16 | `4694f94` | Maintainer: too much space at the top, desktop and mobile. Measured: the first line of a synthesis starts at 562 of 900 px on desktop (62% of the first screen) and 536 of 664 px on an iPhone 13 (81%). New #56, a maintainer request, so the styling freeze (#53) doesn't apply. |
 | v20 | 2026-12-16 | `5c511cd` | #54 Done (`5f586b0`): the Updates chip pages through all 10 (7 Updates, then 3 legacy Dailies) newest first, no page errors (Playwright at 1440 px); the maintainer's laptop shows it live. #55 still Open. |
 | v19 | 2026-12-16 | `f1fc618` | Reviewed the Dec 16 formatting changes (`7af08d7`, `00e325a`, `f20f918`, highlight commits) at the maintainer's request. The new format works: plain opening, short builds-on bullets, paragraphs for story. But the walls moved into paragraphs (ReFlex: 7 paragraphs over 80 words, up to 105), the paragraph rule has no number, and nothing enforces either limit: the first piece after the rules (06:05 Update) has bullets of 62 and 64 words. New #55. |
 | v18 | 2026-12-16 | `c4b19e5` | Maintainer request: the synthesis chips show Latest, Deep dives and Weekly, but not the third mode, the scheduled Update. New #54: an Updates chip. The name "Update" stays (the maintainer considered "Brief" and kept "Update"). A maintainer request, so the styling freeze (#53) doesn't apply. |
@@ -114,9 +115,36 @@
 | 53 | Styling frozen: no look changes unless something is broken | Agent | v16 findings | Done (`8e7a1b5`) |
 | 54 | Synthesis chips: add Updates (the 5-hour scheduled runs) | Agent | v18 findings | Done (`5f586b0`) |
 | 55 | Length limits for new syntheses: paragraphs ≤ 70 words, bullets ≤ 45; `check.py` enforces | Agent | v19 findings | Open |
+| 56 | Less space above the synthesis: first line within 340 px on desktop, 300 px on a phone | Agent | v21 findings | Open |
 
 ---
 
+
+## v21 findings
+
+**#56. Less space above the synthesis.** Measured with Playwright, on `#s/2026-12-16-0355-trust-verification`:
+
+| | Screen | First line of text starts at | Share of first screen |
+|---|---|---|---|
+| Desktop | 1440×900 | 562 px | 62% |
+| iPhone 13 | 390×664 visible | 536 px | 81% |
+
+Where the space goes, top to bottom, and the fix for each:
+1. **Masthead, three rows plus a divider:** title, tagline, then "Synthesis · Articles" and the theme toggle, then a rule (desktop 0–207 px; phone about 0–160).
+   - Desktop: title and tagline on one line, with the links and toggle on the same row, right-aligned.
+   - Phone: a smaller title, tagline under it in small text, links and toggle on one row.
+   - Remove the divider and halve the masthead padding.
+2. **Card header, up to three rows before the title.** On a phone the kicker, "Copy link" and "2 of 75 ← Prev Next →" each take a row (272–349 px).
+   - Make it one row: kicker + Copy link on the left, position and arrows on the right.
+   - On a phone, use compact arrow buttons (`‹ 2 of 75 ›`) and let Copy link become a small icon button with the same label for screen readers.
+3. **Title wraps to three lines on desktop.** `#synthTitle` has `max-width:24ch`, leaving the right half of the card empty. Raise it to the body width (`72ch`), so most titles fit in two lines. On a phone, reduce the title size so a typical title takes two or three lines, not three or four.
+4. Card top padding and the gap above the chips: trim so the chips sit right under the masthead.
+
+Keep everything else as is: colours, fonts, highlights, chips, the meta line.
+
+**Acceptance (Playwright, same page):** first line of synthesis text at or above 340 px on 1440×900 and at or above 300 px on iPhone 13; no horizontal scroll at 320, 390 and 412 px; Prev, Next, Copy link and the theme toggle still work and keep their accessible names. `check.py` guards for the old layout (e.g. the `synthPos` string check) are updated to match.
+
+---
 
 ## v19 findings: the Dec 16 formatting
 

@@ -27,6 +27,11 @@ when it matters — never as a run note in the meta line (spec #57/#60).
   rows keep real type/org (`Others/Neurosymbolic` is the established
   cluster for untracked work). Vendor "hybrid AI" claims without a
   mechanism or measurement are Marketing or skipped.
+  UORF watch: UORF (Unified Open Rule Format) was pre-release at
+  2026-11-16, being prepared as an AWS open-source project. Each run,
+  check whether its repository/spec has shipped; if it has, file it
+  and update the Two Clocks Deep dive's Since-published (effective
+  dates/transitions, translator fidelity). Silent otherwise.
 - **Industry** — how a real sector is using agents, not how labs sell
   to it. Rotate one industry per run so coverage grows instead of
   repeating the home sectors: finance (quant, mortgage, insurance,

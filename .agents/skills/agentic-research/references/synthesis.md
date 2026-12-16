@@ -25,7 +25,7 @@ An Update is written only if all three hold:
 
 1. At least 3 new signal rows filed since the previous Update's
    timestamp. Signal = Engineering, Research, Research Paper, GitHub,
-   Opinion, Books (not Marketing).
+   Opinion, Books, Competitions, Conferences (not Marketing).
 2. A new main point. Every synthesis carries a one-sentence `point` in
    its meta line; the new point must not restate the `point` of any of
    the last 3 syntheses of any kind.

@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v19** |
+| Spec version | **v20** |
 | Date | 2026-12-16 |
-| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v20 | 2026-12-16 | `5c511cd` | #54 Done (`5f586b0`): the Updates chip pages through all 10 (7 Updates, then 3 legacy Dailies) newest first, no page errors (Playwright at 1440 px); the maintainer's laptop shows it live. #55 still Open. |
 | v19 | 2026-12-16 | `f1fc618` | Reviewed the Dec 16 formatting changes (`7af08d7`, `00e325a`, `f20f918`, highlight commits) at the maintainer's request. The new format works: plain opening, short builds-on bullets, paragraphs for story. But the walls moved into paragraphs (ReFlex: 7 paragraphs over 80 words, up to 105), the paragraph rule has no number, and nothing enforces either limit: the first piece after the rules (06:05 Update) has bullets of 62 and 64 words. New #55. |
 | v18 | 2026-12-16 | `c4b19e5` | Maintainer request: the synthesis chips show Latest, Deep dives and Weekly, but not the third mode, the scheduled Update. New #54: an Updates chip. The name "Update" stays (the maintainer considered "Brief" and kept "Update"). A maintainer request, so the styling freeze (#53) doesn't apply. |
 | v17 | 2026-12-16 | `8e7a1b5` | Reviewed `8e7a1b5`. #47 Done (checker 0/0, build reproducible). #52 Done (repeat test in `synthesis.md`). #48 Done (Weekly searches the whole archive, plain-text links, no new machinery). #53 Done (`DECISIONS.md` row). #32 Done: at 320, 390 and 412 px the Sort and Date dropdowns share a row, Company takes its own, no text is cut and the page doesn't scroll sideways (Playwright); `check.py` guards the grid. No open agent items. |
@@ -111,7 +112,7 @@
 | 51 | Read-back over the whole archive; Friday Weekly runs the dreaming pass | Agent | v15 findings | Dropped (v16) |
 | 52 | Deep dives get a repeat test: same topic within 24 hours joins the earlier piece | Agent | v16 findings | Done (`8e7a1b5`) |
 | 53 | Styling frozen: no look changes unless something is broken | Agent | v16 findings | Done (`8e7a1b5`) |
-| 54 | Synthesis chips: add Updates (the 5-hour scheduled runs) | Agent | v18 findings | Open |
+| 54 | Synthesis chips: add Updates (the 5-hour scheduled runs) | Agent | v18 findings | Done (`5f586b0`) |
 | 55 | Length limits for new syntheses: paragraphs ≤ 70 words, bullets ≤ 45; `check.py` enforces | Agent | v19 findings | Open |
 
 ---

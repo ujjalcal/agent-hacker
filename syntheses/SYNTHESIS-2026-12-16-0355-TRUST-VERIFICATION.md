@@ -68,3 +68,4 @@ Filed by lattu (specialization: trust-verification), 2026-12-16
 
 ## Since published
 - Dec 16: Continued in [Catala Is Committed, Z3 Is Infrastructure, Lean Is a Release Gate](#s/2026-12-16-1312-catala-z3-lean-adoption).
+- Dec 16: Continued in [One Case, Two Clocks: Where Catala, Z3, Lean and the Orchestrator Sit](#s/2026-12-16-1341-catala-z3-lean-workflow).

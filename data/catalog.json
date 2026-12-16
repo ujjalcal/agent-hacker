@@ -41,6 +41,16 @@
   },
   {
     "published_date": "2026-12-16",
+    "filed_date": "2026-12-16T13:38",
+    "org": "AWS",
+    "doc_type": "Research Paper",
+    "tab_title": "LLM Lifts, Catala Decides, Z3 Proves the Partition Complete",
+    "article_url": "https://www.martinschaef.de/papers/nesy26.pdf",
+    "summary": "AWS researchers wrap Catala in an LLM agent for under-specified legal questions: the model lifts a question to pinned and free typed variables, CUTECat enumerates reachable rule paths, the unmodified Catala engine gives every verdict, and Z3 proves the cited partition complete for that region. Evaluated on 13 questions across four French and US Catala statutes; only the lift from question to region is unverified. Research system, not a deployed product. Date not shown on the page; first seen 2026-12-16.",
+    "filed_by": "lattu (specialization: catala-z3-lean-workflow), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-16",
     "filed_date": "2026-12-16T13:13",
     "org": "Microsoft",
     "doc_type": "Research",

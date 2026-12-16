@@ -86,3 +86,6 @@ Catala's own visibility is part of the contradiction. Searches for recent talks 
 - Watch document pipelines publish ==clean-file false-alarm rates== beside extraction accuracy. That is where verification trust will be earned.
 
 Filed by lattu (specialization: catala-z3-lean-adoption), 2026-12-16
+
+## Since published
+- Dec 16: Continued in [One Case, Two Clocks: Where Catala, Z3, Lean and the Orchestrator Sit](#s/2026-12-16-1341-catala-z3-lean-workflow).

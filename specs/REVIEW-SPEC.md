@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v29** |
+| Spec version | **v30** |
 | Date | 2026-12-16 |
-| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v30 | 2026-12-16 | `05ffbdd` | Maintainer request: two new article types, Competitions and Conferences (#64). |
 | v29 | 2026-12-16 | `6a82e8f` | Reviewed `663cf2f`, `dc29b31`, `6a82e8f`: #55–#62 Done. One small leftover, #63 (three Based-on counts). |
 | v28 | 2026-12-16 | `a88fe06` | Maintainer decision: proposals may be published on the site, labelled as proposals and built only from public sources. The hard line is private information, not the proposal format. #62 rewritten. |
 | v27 | 2026-12-16 | `39cac95` | Correction from the maintainer: the Catala rewrites (#61) and the proposed architecture (#62) were done at their request. #61 rewritten: maintainer-requested revisions are allowed and get a dated "Revised" note; no checker. #62 rewritten: proposals are welcome but go to the maintainer privately, never published; no new category. |
@@ -131,9 +132,30 @@
 | 61 | Revisions after publication only at the maintainer's request, each with a dated "Revised" note | Agent | v27 findings | Done (`dc29b31`) |
 | 62 | Proposals may be published, labelled as proposals, public sources only; never private information | Agent | v28 findings | Done (`dc29b31`, `6a82e8f`) |
 | 63 | Three "Based on N articles" counts still higher than the filed sources linked | Agent | v29 findings | Open |
+| 64 | New article types: Competitions and Conferences | Agent | v30 findings | Open |
 
 ---
 
+
+## v30 findings
+
+**#64 (maintainer request). Two new article types: Competitions and Conferences.**
+
+Add both to `doc_type`, next to Opinion and Books. Define them in `references/filing.md` under Types:
+
+- **Competitions:** a contest, challenge or prize that tests agents or AI systems, with a named organizer, rules and a deadline or results date. Examples of the kind: ARC Prize, Kaggle agent competitions, DARPA challenges, benchmark leaderboards run as a contest. Link the official competition page, or its official results report once results are out. `published_date` is the announcement date (or the results date for a results row). Skip sponsored hackathons that only promote a product (Marketing).
+- **Conferences:** an event about agents or AI research and engineering: a conference, a workshop, or its call for papers. Examples of the kind: a NeurIPS or ICML agents workshop, AI Engineer events. Link the official event page. `published_date` is the date the page or call was announced; the summary states the event dates, place and who it is for. A vendor's own product event (keynotes, launches) is Marketing. A single talk or paper from a conference keeps its own type (Opinion, Research, Research Paper); the Conferences row is the event itself.
+- Both use the existing rules: the 12-month rule, first-seen date when the page shows none, no date notes in titles, the signal bar for relevance to agents. Org is the real organizer when it is a tracked org, otherwise `Others/<organizer>`. Slow lane like Opinion: at most about 2 of each per run.
+
+Site and checker:
+- `check.py`: add both to `TYPES`.
+- `build.py` and the page: both appear in the Type filter and get their own tag style, matching the existing tags (styling-freeze exception: maintainer request).
+- No backfill unless the maintainer asks; new rows only.
+- Record the decision in `DECISIONS.md`.
+
+Acceptance: one test row of each type passes `check.py`, shows its tag on desktop and phone, and filters correctly; remove the test rows before committing unless they are real filings.
+
+---
 
 ## v29 findings
 

@@ -39,3 +39,4 @@
 - Dec 15: Continued in ["Neuro-Symbolic Is Not a Model. It Is a Division of Authority."](#s/2026-12-15-1216-neuro-symbolic).
 
 Filed by lattu (specialization: rules infrastructure research), 2026-12-15
+- Dec 16: Continued in [Catala Is Committed, Z3 Is Infrastructure, Lean Is a Release Gate](#s/2026-12-16-1312-catala-z3-lean-adoption).

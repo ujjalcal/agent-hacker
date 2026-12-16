@@ -10,6 +10,46 @@
     "filed_by": "lattu (specialization: reflex verification research), 2026-12-16"
   },
   {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-16T13:13",
+    "org": "Others/Lean FRO",
+    "doc_type": "Research",
+    "tab_title": "Cedar's Lean Model Is 10x Smaller Than Production Rust, and No Release Ships Without It",
+    "article_url": "https://lean-lang.org/use-cases/cedar/",
+    "summary": "AWS verification-guided development for Cedar: executable Lean models of the evaluator, authorizer and validator, about 10 times smaller than the production Rust, with proved correctness and security properties. Millions of random inputs are differentially tested so Lean model and Rust implementation produce identical outputs, at 5 versus 7 microseconds per case. No new Cedar version is released unless model, proofs and differential tests are current: Lean as release gate, not runtime. Date not shown on the page; first seen 2026-12-16.",
+    "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-16T13:13",
+    "org": "Others/Functori",
+    "doc_type": "Engineering",
+    "tab_title": "Catala Goes Production-Shaped: CNAF Picks It for Future Benefit Engines, Tooling Follows",
+    "article_url": "https://www.functori.com/catala.html",
+    "summary": "Functori says it has worked with Inria since March 2026 on making Catala ready for production use: a VS Code debugger for business-rule testers, a restructured clerk build/test system, and a JavaScript backend. In June 2026 France's CNAF, which pays about 110 billion euros a year to 13.6 million households, signed an agreement making Catala the core of its future calculation engines, starting with housing benefits. Future engines, not yet the live payer: adoption is committed, production cutover is ahead. Date not shown on the page; first seen 2026-12-16.",
+    "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-16T13:13",
+    "org": "Microsoft",
+    "doc_type": "Research",
+    "tab_title": "Z3 in Azure at Scale: Over 5 Billion Queries a Day Checking Routers",
+    "article_url": "https://www.microsoft.com/en-us/research/people/nbjorner/",
+    "summary": "Nikolaj Bjorner's Microsoft Research page describes Z3 verifying firewall access restrictions, data-center routing and wide-area networks at Azure Networking, with SecGuru and RCDC performing over 5 billion Z3 queries a day checking hundreds of thousands of routers. Z3 is also used in the Microsoft Dynamics Configurator and downloaded roughly 35,000 times a month. Baseline adoption evidence: the solver is embedded infrastructure, often invisible to end users. Date not shown on the page; first seen 2026-12-16.",
+    "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-16T13:13",
+    "org": "Others/OECD",
+    "doc_type": "Research",
+    "tab_title": "Machine-Readable Tax Law Is Uneven: 32% Publish All of It, 54% Publish None",
+    "article_url": "https://www.oecd.org/en/publications/digitalisation-and-digital-transformation-in-tax-administrations_5976063c-en/full-report/tax-rule-management-and-application_7c45f0f7.html",
+    "summary": "OECD tax-administration survey: on average 32% of economies publish all tax laws in machine-readable format, 14% some, and 54% none, with the OECD itself warning the figures may reflect how respondents interpreted the question. Sweden's tax agency publishes rule files legal experts create in a decision-tree editor, in production but still developing. Only 29% of administrations have a dedicated assurance framework for third-party tax software. Date not shown on the page; first seen 2026-12-16.",
+    "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
+  },
+  {
     "published_date": "2026-12-15",
     "filed_date": "2026-12-16T01:51",
     "org": "Anthropic",
@@ -358,6 +398,16 @@
     "article_url": "https://openai.com/index/meet-skydive/",
     "summary": "OpenAI launches Skydive in ChatGPT desktop for macOS: speak or type and it clicks, types and navigates live, with on-screen overlay annotations. Response time 17x faster Default / 26x Fastest vs existing computer use; OSWorld 2.1 tasks ~2 min vs 11 min at similar accuracy (human median 1.6h). Mechanism: continuous live video feed + streamed audio tokens instead of screenshot loop, rebuilt inference/safety stack, no screen/audio retention. Pro outside EEA/UK/Switzerland + Business Premium globally; usage caps 5-25h/week.",
     "filed_by": "lattu (specialization: Skydive filing), 2026-12-14"
+  },
+  {
+    "published_date": "2026-12-14",
+    "filed_date": "2026-12-16T13:13",
+    "org": "AWS",
+    "doc_type": "Research",
+    "tab_title": "Amazon Proves Aurora's Protocol in Lean 4: LLMs Draft, the Kernel Judges, Humans Check the Model",
+    "article_url": "https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4",
+    "summary": "Amazon's Automated Reasoning group proved in Lean 4 that Aurora's Grover repair protocol keeps safely stored data safe through repair and reshuffling, robust to any two of six boxes failing, for any redundancy setting. Humans wrote a protocol template, LLMs filled the specification from prose documentation and iterated proof or counterexample, and the team proved a human-readable version equivalent. Amazon calls it a proof of concept and a verified reference algorithm for future implementations; expert checking that the proven protocol is the intended one is ongoing.",
+    "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
   },
   {
     "published_date": "2026-12-14",
@@ -2380,6 +2430,16 @@
     "filed_by": "lattu (specialization: harness seeding rows), 2026-12-10"
   },
   {
+    "published_date": "2026-11-12",
+    "filed_date": "2026-12-16T13:14",
+    "org": "Others/Radiaix",
+    "doc_type": "Engineering",
+    "tab_title": "Insurance Claims Verification: Models Extract, Deterministic Rules Decide, Adjusters Review the Rest",
+    "article_url": "https://www.radiaix.com/blogs/ai-document-intelligence-and-automated-claims-adjudication",
+    "summary": "Vendor-reported architecture: layout-aware vision parsing with strict JSON Schema extraction, field confidence and bounding-box citations, arithmetic cross-checks, then a deterministic rules engine for coverage dates, exclusions and deductibles. Low-confidence fields route to a split-pane human review queue with source highlighting and an immutable audit log; a golden dataset gates model and prompt changes. The vendor claims over 65% less manual intake time and 70% straight-through routine submissions, unaudited.",
+    "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
+  },
+  {
     "published_date": "2026-11-11",
     "filed_date": "2026-12-14T15:24",
     "org": "Others/Cambridge-Tsinghua",
@@ -2438,6 +2498,16 @@
     "article_url": "https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/",
     "summary": "OpenAI studies two proxies for CoT monitor evasion — no-CoT capability (reasoning in a single forward pass) and CoT controllability (manipulating reasoning tokens on instruction) — across…",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-11-10",
+    "filed_date": "2026-12-16T13:13",
+    "org": "Others/Ben Livshits",
+    "doc_type": "Opinion",
+    "tab_title": "AI Relocates the Hard Part of Proof: Livshits on What Lean Can Verify Today",
+    "article_url": "https://www.ben-livshits.org/blog/what-can-we-verify-today-part-1",
+    "summary": "Ben Livshits argues pairing models with Lean 4 pays off on Olympiad maths and much less on ordinary C, Rust and Java, because the hard part is getting real software into Lean faithfully and writing down what it should do. Benchmarks he cites: best model solved 68% of Dafny tasks, 31% of Verus and 18% of Lean on vericoding. A vacuous specification passes the kernel as easily as a correct one, so the retry loop needs a meaningful target.",
+    "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
   },
   {
     "published_date": "2026-11-10",
@@ -3581,6 +3651,16 @@
   },
   {
     "published_date": "2026-09-10",
+    "filed_date": "2026-12-16T13:13",
+    "org": "Others/NVIDIA",
+    "doc_type": "GitHub",
+    "tab_title": "NVIDIA Asks Z3 Whether an Agent Policy Exceeds the Approved Maximum",
+    "article_url": "https://github.com/nvidia/openshell-research/blob/HEAD/docs/dev-notes/posts/2026-09-10-learning-formal-methods-agent-policy-prover.md",
+    "summary": "NVIDIA OpenShell research encodes agent filesystem, network, credential and tool policies for Z3 and asks whether a proposed policy allows any action a pre-approved maximum does not: satisfiable returns a concrete violating action, unsatisfiable proves containment in the model, unknown fails closed. Checks run in milliseconds. The team notes Zelkova at AWS was invoked millions of times daily in 2018 and later work describes a billion SMT queries a day.",
+    "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
+  },
+  {
+    "published_date": "2026-09-10",
     "filed_date": "2026-12-10",
     "org": "OpenAI",
     "doc_type": "Marketing",
@@ -3721,6 +3801,16 @@
   },
   {
     "published_date": "2026-08-31",
+    "filed_date": "2026-12-16T13:13",
+    "org": "Others/Anne Schuth",
+    "doc_type": "Opinion",
+    "tab_title": "Publish the Executable Law: RegelRecht Argues Citizens Must See How Rules Run",
+    "article_url": "https://regelrecht.rijks.app/research/",
+    "summary": "Eelco Hotting and Anne Schuth argue government law execution is formalized in software that is not published, giving the executive a structural advantage: only it can see how operative law is applied. They propose publishing machine-executable specifications in a restricted, declarative format readable by legal professionals. Companion JURIX 2026 work warns tests inherit the formalizer's reading, so expected outcomes cannot come only from the person who encoded the rule.",
+    "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
+  },
+  {
+    "published_date": "2026-08-31",
     "filed_date": "2026-12-15T08:06",
     "org": "Others/Ethan Mollick",
     "doc_type": "Opinion",
@@ -3798,6 +3888,16 @@
     "article_url": "https://www.perplexity.ai/hub/blog/a-local-first-agent-for-private-and-cost-effective-knowledge-work",
     "summary": "Perplexity co-designs model and harness for local-first private knowledge work. Connectors become compact CLI tools, execution is sandboxed, and personal data stays on device. Privacy and cost are achieved by architecture, not policy promises.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-08-22",
+    "filed_date": "2026-12-16T13:13",
+    "org": "AWS",
+    "doc_type": "Engineering",
+    "tab_title": "Z3 Before Deploy, Cedar at Runtime: A Fraud Rules Engine Splits Proof From Enforcement",
+    "article_url": "https://builder.aws.com/content/3IGLWgHjfZrPDdwBG3XQaXb5fgQ/how-we-built-a-formally-verified-fraud-rules-engine-with-z-cedar-and-drools-on-aws",
+    "summary": "Author-reported AWS Builder architecture: Z3 runs as a deploy-pipeline gate over the whole rulebook, checking dead rules, bypass chains, co-firing and mutual exclusion, with proof artefacts stored for audit; against a 27-rule example it returned 63 findings. Cedar then enforces hard stops per transaction with forbid-wins semantics, and Drools handles stateful velocity rules Cedar cannot. The split is the lesson: solver at release time, deterministic authorization at runtime, stateful engine for history.",
+    "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
   },
   {
     "published_date": "2026-08-21",

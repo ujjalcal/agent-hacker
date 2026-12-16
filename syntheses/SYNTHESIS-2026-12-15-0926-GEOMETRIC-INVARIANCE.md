@@ -39,3 +39,6 @@
 - Symmetry-aware architectures moving from fluids and molecules into document models, where the transforms are layout permutations and page geometry rather than rotations in space.
 
 — Filed by lattu (specialization: geometric invariance research), 2026-12-15
+
+## Since published
+- Dec 16: Continued in [Catala Is Committed, Z3 Is Infrastructure, Lean Is a Release Gate](#s/2026-12-16-1312-catala-z3-lean-adoption).

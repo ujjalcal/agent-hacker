@@ -18,6 +18,12 @@ rules; fix what it reports.
   embedded in `index.html`; older ones are generated into
   `syntheses-archive.json` and lazy-loaded when the reader pages back.
 - Plain `Synthesis · Articles` line under the tagline.
+- Dark mode: CSS variables only (`:root` light, `:root[data-theme="dark"]`
+  dark, `prefers-color-scheme` copy as no-JS fallback — keep the two dark
+  blocks identical). Head inline script sets `data-theme` before paint from
+  `localStorage` `agent-hacker-theme`, else system preference; toggle at
+  the right end of the masthead nav line. New colors go in variables, never
+  hardcoded, so both themes stay readable.
 - Filters combine: type chips + Company dropdown + Date dropdown (All
   time/Today/This week/This month/Last 3 months, anchored to the feed
   update date) + Sort dropdown (Published date default, 20/page /

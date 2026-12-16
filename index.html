@@ -4,7 +4,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" id="themeColor" content="#faf6ec">
+<script>(function(){var t=null;try{t=localStorage.getItem("agent-hacker-theme");}catch(e){}if(t!=="dark"&&t!=="light")t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";document.documentElement.dataset.theme=t;var m=document.getElementById("themeColor");if(m)m.content=t==="dark"?"#0d1622":"#faf6ec";})();</script>
 <link rel="icon" href="data:,">
 <title>Agent Hacker — Agentic Research Feed + Daily Industry Synthesis</title>
 <meta name="description" content="What helped in AI and agents. Signal-filtered AI and agent engineering, research and papers, with daily industry synthesis.">
@@ -34,7 +36,81 @@
   --res-bg:#e6edf7;
   --mkt-bg:#f6ead9;
   --mkt-ink:#8a5a17;
+  --pressed-bg:#1b2f4a;
+  --on-pressed:#fdfbf3;
+  --gh-bg:#24292f;
+  --gh-ink:#ffffff;
+  --paper-tag-bg:#e7ddf7;
+  --paper-tag-ink:#4b2e83;
+  --opinion-bg:#fde8d7;
+  --opinion-ink:#8a4b12;
+  --book-bg:#e2efd9;
+  --book-ink:#2f5d23;
+  color-scheme:light;
 }
+/* Dark theme: same variables, navy-tinted. The media-query copy is the
+   no-JS fallback (the head script normally sets data-theme before paint);
+   keep the two blocks identical. */
+:root[data-theme="dark"]{
+  --cream:#0d1622;
+  --paper:#152335;
+  --navy:#a9c6e8;
+  --navy-deep:#e8f0fa;
+  --ink:#c9d6e6;
+  --muted:#9db0c4;
+  --line:#2c4258;
+  --line-soft:#22364a;
+  --green:#3ecf8e;
+  --green-dark:#5fd9a4;
+  --green-soft:#123528;
+  --mark:#1d6b45;
+  --res-bg:#1d3350;
+  --mkt-bg:#3a2c14;
+  --mkt-ink:#f0c078;
+  --pressed-bg:#2f669e;
+  --on-pressed:#fdfbf3;
+  --gh-bg:#dbe4ee;
+  --gh-ink:#1b2f4a;
+  --paper-tag-bg:#2e2450;
+  --paper-tag-ink:#cdbcf5;
+  --opinion-bg:#3d2812;
+  --opinion-ink:#f5c48d;
+  --book-bg:#21381c;
+  --book-ink:#a9d69a;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme]){
+    --cream:#0d1622;
+    --paper:#152335;
+    --navy:#a9c6e8;
+    --navy-deep:#e8f0fa;
+    --ink:#c9d6e6;
+    --muted:#9db0c4;
+    --line:#2c4258;
+    --line-soft:#22364a;
+    --green:#3ecf8e;
+    --green-dark:#5fd9a4;
+    --green-soft:#123528;
+    --mark:#1d6b45;
+    --res-bg:#1d3350;
+    --mkt-bg:#3a2c14;
+    --mkt-ink:#f0c078;
+    --pressed-bg:#2f669e;
+    --on-pressed:#fdfbf3;
+    --gh-bg:#dbe4ee;
+    --gh-ink:#1b2f4a;
+    --paper-tag-bg:#2e2450;
+    --paper-tag-ink:#cdbcf5;
+    --opinion-bg:#3d2812;
+    --opinion-ink:#f5c48d;
+    --book-bg:#21381c;
+    --book-ink:#a9d69a;
+    color-scheme:dark;
+  }
+}
+::selection{background:var(--mark);color:var(--navy-deep)}
+code{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.92em;background:var(--cream);border:1px solid var(--line-soft);border-radius:4px;padding:1px 5px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;overflow-x:clip}
 body{overflow-x:clip}
@@ -47,16 +123,18 @@ a{color:inherit}
 .masthead{padding:6px 2px 22px;border-bottom:2px solid var(--navy)}
 .brand{font-family:"Archivo",sans-serif;font-size:clamp(2rem,4.4vw,3rem);font-weight:900;letter-spacing:-.02em;line-height:1.02;color:var(--navy-deep);margin:0}
 .tagline{margin:10px 0 0;font-size:clamp(.95rem,1.5vw,1.13rem);line-height:1.5;color:var(--ink)}
-.topnav{margin:14px 0 0;font-size:13.5px;font-weight:700;color:var(--muted)}
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 0;font-size:13.5px;font-weight:700;color:var(--muted)}
+.themetoggle{display:inline-flex;align-items:center;gap:6px;background:var(--paper);border:1px solid var(--line);border-radius:999px;font:inherit;font-size:12.5px;font-weight:700;color:var(--navy);cursor:pointer;padding:6px 14px;min-height:34px;transition:border-color .15s ease,background .15s ease,color .15s ease}
+.themetoggle:hover{border-color:var(--navy)}
 .topnav a{color:var(--green-dark);text-decoration:none}
 .topnav a:hover{text-decoration:underline;text-underline-offset:3px}
-.topnav a:focus-visible{outline:2px solid var(--green);outline-offset:2px;border-radius:3px}
+.topnav a:focus-visible,.themetoggle:focus-visible{outline:2px solid var(--green);outline-offset:2px;border-radius:3px}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0}
 .chip{display:inline-flex;align-items:center;gap:7px;background:var(--paper);border:1px solid var(--line);border-radius:999px;font:inherit;font-size:13.5px;font-weight:600;color:var(--navy);cursor:pointer;padding:8px 16px;min-height:40px;transition:border-color .15s ease,background .15s ease,color .15s ease}
 .chip .n{font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;color:var(--muted);background:var(--cream);border-radius:999px;padding:1px 8px}
 .chip:hover{border-color:var(--navy)}
-.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fdfbf3}
-.chip[aria-pressed="true"] .n{background:rgba(255,255,255,.16);color:#fdfbf3}
+.chip[aria-pressed="true"]{background:var(--pressed-bg);border-color:var(--pressed-bg);color:var(--on-pressed)}
+.chip[aria-pressed="true"] .n{background:rgba(255,255,255,.16);color:var(--on-pressed)}
 .chip:focus-visible,.synthbtn:focus-visible,.pgbtn:focus-visible,.companybar select:focus-visible{outline:2px solid var(--green);outline-offset:2px}
 
 /* ---------- Synthesis ---------- */
@@ -69,7 +147,7 @@ a{color:inherit}
 .synthnav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-end;margin-left:auto;min-width:0}
 .synthpos{font-size:12px;color:var(--muted);white-space:nowrap;margin-right:2px}
 .synthbtn{min-height:38px;padding:6px 16px;border:1px solid var(--navy);background:transparent;border-radius:999px;font:inherit;font-size:13px;font-weight:700;color:var(--navy);cursor:pointer;transition:background .15s ease,color .15s ease}
-.synthbtn:hover:not(:disabled){background:var(--navy);color:#fdfbf3}
+.synthbtn:hover:not(:disabled){background:var(--pressed-bg);color:var(--on-pressed)}
 .synthbtn:disabled{opacity:.35;cursor:default}
 .synth h2{font-family:"Archivo",sans-serif;font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:900;letter-spacing:-.015em;line-height:1.12;color:var(--navy-deep);margin:14px 0 10px}
 #synthBody{font-size:15.5px;line-height:1.65;color:var(--ink)}
@@ -114,11 +192,11 @@ a{color:inherit}
 .cardmeta .date{font-family:"IBM Plex Mono",monospace;font-size:11.5px}
 .cardmeta .domain{font-family:"IBM Plex Mono",monospace;font-size:11.5px}
 .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:2px 9px}
-.tag.eng{background:var(--green-soft);color:var(--green-dark)} .tag.gh{background:#24292f;color:#fff}
+.tag.eng{background:var(--green-soft);color:var(--green-dark)} .tag.gh{background:var(--gh-bg);color:var(--gh-ink)}
 .tag.res{background:var(--res-bg);color:var(--navy)}
 .tag.mkt{background:var(--mkt-bg);color:var(--mkt-ink)}
-.tag.paper{background:#e7ddf7;color:#4b2e83}
-.tag.opinion{background:#fde8d7;color:#8a4b12} .tag.book{background:#e2efd9;color:#2f5d23}
+.tag.paper{background:var(--paper-tag-bg);color:var(--paper-tag-ink)}
+.tag.opinion{background:var(--opinion-bg);color:var(--opinion-ink)} .tag.book{background:var(--book-bg);color:var(--book-ink)}
 .cardtitle{font-family:"Archivo",sans-serif;font-size:1.16rem;font-weight:800;line-height:1.3;letter-spacing:-.005em;color:var(--navy-deep);margin:8px 0 0}
 .cardtitle a{text-decoration:none;color:inherit}
 .cardtitle a:hover{text-decoration:underline;text-decoration-color:var(--green);text-decoration-thickness:2px;text-underline-offset:3px}
@@ -129,7 +207,7 @@ a{color:inherit}
 .pagination{display:flex;flex-wrap:wrap;gap:7px;align-items:center;justify-content:center;margin:26px 0 2px}
 .pgbtn{min-width:40px;min-height:40px;padding:6px 14px;border:1px solid var(--line);background:var(--paper);border-radius:999px;font:inherit;font-size:13px;font-weight:700;color:var(--navy);cursor:pointer;transition:border-color .15s ease,background .15s ease,color .15s ease}
 .pgbtn:hover:not(:disabled){border-color:var(--navy)}
-.pgbtn[aria-current="page"]{background:var(--navy);border-color:var(--navy);color:#fdfbf3}
+.pgbtn[aria-current="page"]{background:var(--pressed-bg);border-color:var(--pressed-bg);color:var(--on-pressed)}
 .pgbtn:disabled{opacity:.35;cursor:default}
 .pgellipsis{padding:0 3px;color:var(--muted);font-weight:700}
 .pageinfo{text-align:center;font-size:12px;color:var(--muted);margin:12px 0 0}
@@ -190,7 +268,7 @@ a{color:inherit}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .chip,.synthbtn,.pgbtn{transition:none}
+  .chip,.synthbtn,.pgbtn,.themetoggle{transition:none}
 }
 
 </style>
@@ -202,7 +280,8 @@ a{color:inherit}
 <header class="masthead">
   <h1 class="brand">Agent Hacker</h1>
   <p class="tagline">What helped in AI and agents.</p>
-  <nav class="topnav" aria-label="Jump to"><a href="#synthesis">Synthesis</a> &middot; <a href="#articles">Articles</a></nav>
+  <nav class="topnav" aria-label="Jump to"><span><a href="#synthesis">Synthesis</a> &middot; <a href="#articles">Articles</a></span><button class="themetoggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Toggle dark mode">&#9790; Dark</button></nav>
+<script>(function(){var b=document.getElementById("themeToggle");function sync(){var d=document.documentElement.dataset.theme==="dark";b.innerHTML=d?"&#9728; Light":"&#9790; Dark";b.setAttribute("aria-pressed",d?"true":"false");var m=document.getElementById("themeColor");if(m)m.content=d?"#0d1622":"#faf6ec";}b.addEventListener("click",function(){var d=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=d;try{localStorage.setItem("agent-hacker-theme",d);}catch(e){}sync();});if(window.matchMedia){var mq=matchMedia("(prefers-color-scheme: dark)");var follow=function(e){var s=null;try{s=localStorage.getItem("agent-hacker-theme");}catch(err){}if(s!=="dark"&&s!=="light"){document.documentElement.dataset.theme=e.matches?"dark":"light";sync();}};if(mq.addEventListener)mq.addEventListener("change",follow);}sync();})();</script>
 </header>
 
 <!-- INDUSTRY SYNTHESIS — headline, at top. History navigated with Prev/Next arrows.

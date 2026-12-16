@@ -311,6 +311,11 @@ def main():
                 err(f"index.html missing synthesis permalink wiring {need}")
         if text.count('synthNext.addEventListener') != 1:
             err("index.html synthNext listener duplicated/missing")
+        for need in ('id="themeToggle"', 'data-theme="dark"',
+                     "prefers-color-scheme: dark", "agent-hacker-theme",
+                     'name="color-scheme" content="light dark"'):
+            if need not in text:
+                err(f"index.html missing dark-mode wiring {need}")
     except Exception as e:
         err(f"synthesis markdown parse failed: {e}")
     for s in synths + archive:

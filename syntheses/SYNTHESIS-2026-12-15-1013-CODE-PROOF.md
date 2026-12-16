@@ -38,3 +38,4 @@
 - Dec 16: Continued in [ReFlex Proves the System You Already Run, Not a Rewrite Shaped Like the Spec](#s/2026-12-16-0304-reflex-refinement).
 - Dec 16: Continued in ["Trust Is a Review Queue. Risk Grading Decides Who Waits in It."](#s/2026-12-16-0355-trust-verification).
 - Dec 16: Continued in [Same Model, Different Score: The Interface Is Doing the Deciding](#s/2026-12-16-0605).
+- Dec 16: Continued in ["The Model Stayed the Same. The Agent Learned in Place."](#s/2026-12-16-1105).

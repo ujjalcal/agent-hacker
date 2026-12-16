@@ -31,6 +31,36 @@
   },
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-16T11:06",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "VeriTile: LLM Agents Prove 176 of 177 GPU Kernel Goals, Lean Checks Every Proof",
+    "article_url": "https://arxiv.org/abs/2612.23724",
+    "summary": "VeriTile embeds Triton GPU kernels in the Lean proof assistant almost line by line, so correctness and equivalence become theorems a program checks for all valid inputs instead of tests on a few. Its TileProver equips LLM agents with reusable lemmas and specialized tactics to generate the proofs. On VeriTileBench's 518 tasks it formalizes 417, proves 176 of 177 real-arithmetic correctness goals, and settles 391 of 417 floating-point equivalence goals. Floating-point rules that are statistically validated stay explicit assumptions, not proofs.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-16T11:06",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "Audited Discovery: Agents Report 18-66% False Claims, a Withheld-Data Audit Cuts It to 1.3%",
+    "article_url": "https://arxiv.org/abs/2612.23740",
+    "summary": "Five scientific discovery agent systems found many true candidates, but 18-66% of the claims they chose to report were false, because the same agent explored the data and decided what to report. Audited Discovery separates the two: the agent registers candidates from an exploration split, then an audit tests them once on withheld data under false-discovery-rate control. Across all five agents the observed false share fell to at most 1.3%, though four agents reported 5.5-35% fewer true discoveries. The guarantee depends on the agent never seeing the holdout.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-16T11:06",
+    "org": "Others/AstraZeneca",
+    "doc_type": "Research Paper",
+    "tab_title": "DiME: Distilled Memory Lifts a Fixed Model 67.8% to 76.7% Without Retraining or Answer Labels",
+    "article_url": "https://arxiv.org/abs/2612.24873",
+    "summary": "DiME pairs a fixed language model with an external memory of methodological principles distilled from experience, with no model retraining and no correct-answer labels. On BioMysteryBench it lifts Claude Opus 5.5 to 85.6%, above the best leaderboard entry, and DeepSeek V4.1 Flash from 67.8% to 76.7%, with gains on six further benchmarks. In a Crohn's disease analysis, blinded experts preferred DiME interpretations and most nominated drug targets kept their direction in an independent cohort of over 3,000 patients. Preprint, author-run; no clinical benefit shown.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-16T01:51",
     "org": "Google",
     "doc_type": "Marketing",
@@ -97,6 +127,16 @@
     "tab_title": "Agents Hide Side Tasks Better, Monitors Keep Pace — Neither Pulls Ahead",
     "article_url": "https://metr.org/blog/2026-12-15-monitorability/",
     "summary": "METR crossed 13 agent models with 27 monitors over 491 main/side-task pairs, about 367,000 combinations and 1.64 million observations. From Aug 2024 to Jul 2026 agents got predictably better at hiding prompted side tasks and monitors predictably better at catching them, both tracking general capability; up to Opus 5 monitors did not clearly outpace agents. With reasoning hidden, monitor success depended heavily on the specific tasks.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-16T11:06",
+    "org": "OpenAI",
+    "doc_type": "Research",
+    "tab_title": "Dynamic Weird Machine Programming: The Exploit Rewrites Itself Mid-Run and Lands Every Time",
+    "article_url": "https://openai.com/index/dynamic-weird-machine-programming/",
+    "summary": "OpenAI put GPT-6 Cyber inside a live NGINX HTTP/2 exploit: the model reads disclosed heap memory, maps it against the NGINX source, and chooses the next step while the exploit runs, instead of following a fixed grooming plan. On a heavily loaded Rocky Linux test server the hardcoded exploit stopped in every observed run; the model-driven version reached code execution in every run, without being told the operating system. OpenAI's own tests, no run counts published; the lesson for defenders is to test exploitability with a model in the loop and revise severity scores.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-16"
   },
   {
@@ -318,6 +358,16 @@
     "article_url": "https://openai.com/index/meet-skydive/",
     "summary": "OpenAI launches Skydive in ChatGPT desktop for macOS: speak or type and it clicks, types and navigates live, with on-screen overlay annotations. Response time 17x faster Default / 26x Fastest vs existing computer use; OSWorld 2.1 tasks ~2 min vs 11 min at similar accuracy (human median 1.6h). Mechanism: continuous live video feed + streamed audio tokens instead of screenshot loop, rebuilt inference/safety stack, no screen/audio retention. Pro outside EEA/UK/Switzerland + Business Premium globally; usage caps 5-25h/week.",
     "filed_by": "lattu (specialization: Skydive filing), 2026-12-14"
+  },
+  {
+    "published_date": "2026-12-14",
+    "filed_date": "2026-12-16T11:06",
+    "org": "Harvey",
+    "doc_type": "Engineering",
+    "tab_title": "Harvey's Own Legal Team: Layered Playbooks Cut Complex First Passes From 2-4 Hours to Under 20 Minutes",
+    "article_url": "https://www.harvey.ai/blog/how-harvey-uses-harvey-2026",
+    "summary": "Harvey's legal team rebuilt procurement review as an agent workflow: given a request number, the agent pulls documents from a Vault, extracts the facts that drive review, and applies a universal playbook, a category playbook, and conditional overlays such as DPA review only when the facts call for them. A complex multi-document first pass fell from two to four hours to typically under 20 minutes, follow-ups under 10, and an invention-disclosure agent produces review-ready drafts in as little as five minutes. Vendor self-report from its own legal team; lawyers still make the hold-or-bend calls.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-16"
   },
   {
     "published_date": "2026-12-14",

@@ -4066,7 +4066,7 @@
     "doc_type": "Engineering",
     "tab_title": "Z3 Before Deploy, Cedar at Runtime: A Fraud Rules Engine Splits Proof From Enforcement",
     "article_url": "https://builder.aws.com/content/3IGLWgHjfZrPDdwBG3XQaXb5fgQ/how-we-built-a-formally-verified-fraud-rules-engine-with-z-cedar-and-drools-on-aws",
-    "summary": "Author-reported AWS Builder architecture: Z3 runs as a deploy-pipeline gate over the whole rulebook, checking dead rules, bypass chains, co-firing and mutual exclusion, with proof artefacts stored for audit; against a 27-rule example it returned 63 findings. Cedar then enforces hard stops per transaction with forbid-wins semantics, and Drools handles stateful velocity rules Cedar cannot. The split is the lesson: solver at release time, deterministic authorization at runtime, stateful engine for history.",
+    "summary": "Author-reported AWS Builder architecture (updated Nov 16, 2026): Z3 gates deploys over the rulebook (63 findings, 27-rule example), Cedar enforces hard stops, Drools handles stateful velocity. UORF is its portable match-rank-act JSON rule format — profiles, rolling windows, reason codes — being prepared for AWS open-source release with Z3 verifier and Cedar/Dogwood translators first, Drools later; repository not yet public.",
     "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
   },
   {

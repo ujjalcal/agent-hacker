@@ -166,9 +166,21 @@ What that costs in practice is unmeasured in public for rules-as-code. Cedar pub
 - The rest is custom code and dated-parameter models: PolicyEngine and OpenFisca for tax and benefits, hand-written eligibility logic inside agency and insurer systems, and LLM extraction feeding deterministic rules, as in the vendor-reported insurance pipeline above.
 - None of that makes Catala the US default; it makes the decision layer non-negotiable and its implementation contested. The orchestrator, resolver, gate and audit record stay identical whichever engine sits in the Catala seat — ==swap the engine, keep the architecture==.
 
+## UORF sits in a different seat
+
+A newer format invites a false choice. [UORF, the Unified Open Rule Format](https://builder.aws.com/content/3IGLWgHjfZrPDdwBG3XQaXb5fgQ/how-we-built-a-formally-verified-fraud-rules-engine-with-z-cedar-and-drools-on-aws), is not another statute language. It is a portable rule record meant to generate several engines' code. Catala and UORF answer different questions.
+
+- UORF's small core says how a rule matches, ranks and acts; domain profiles add vocabulary. Its JSON example carries priority tier, aggregate conditions, a rolling three-day window, outcome, route, reason code and obligations.
+- That shape targets portability pain: priorities, finality, time windows and reason codes that DMN, PMML and RIF record poorly, per the author. Translators generate engine code; uniform structure lets Z3 check any UORF set — author-reported.
+- Maturity is the catch. At the post's November 16, 2026 update, UORF was being prepared for AWS open-source release, repository not yet public. First release: specification, fraud and agent-governance profiles, validator, Z3 verifier, Cedar and Dogwood translators; Drools later.
+- Catala starts from meaning instead. Code sits beside the statute articles, general rules and exceptions are language structure, and scopes compute values. Compiler targets, schema, explanation graph and trace are documented; CNAF commitment is real, live payment unshown.
+- So the choice is by rule shape. Match-rank-act rules that must run on Cedar, Dogwood and later Drools fit UORF's seat. Statute calculations whose exceptions must be checked against legal text fit Catala's.
+- Applicability separates them further. UORF's example versions the format and profile, and windows look backward over events; no effective-date, transition or grandfathering field is shown. Catala hand-writes date guards. Neither replaces the resolver.
+- Both together is ==composed, not observed==: Catala as source of meaning, a registry exporting UORF records, translators generating Cedar or Dogwood. No Catala-to-UORF translator was found, and flattening default-logic calculations into match-rank-act could lose exactly the exception semantics Catala preserves.
+
 ## Runtime Z3: yes, no, and when
 
-- Yes looks like NVIDIA's pattern: an agent proposes a policy or action, and [Z3 checks containment](https://github.com/nvidia/openshell-research/blob/HEAD/docs/dev-notes/posts/2026-09-10-learning-formal-methods-agent-policy-prover.md) against an approved maximum. Satisfiable means a concrete violating example exists; unsatisfiable means contained; unknown means ==fail closed== and ask a human.
+- Yes looks like NVIDIA's pattern: an agent proposes a policy or action, and [Z3 checks containment](https://github.com/nvidia/openshell-research/blob/HEAD/docs/dev-notes/posts/2026-09-10-learning-formal-methods-agent-policy-prover.md) against an approved maximum. Satisfiable means a concrete violating example exists; unsatisfiable means contained; unknown means fail closed and ask a human.
 - NVIDIA reports those checks run in the order of milliseconds with no tokens required. That is the runtime case for Z3: cheap, deterministic, and aimed at proposed actions, where a counterexample is immediately actionable.
 - No looks like the fraud-rules split: Z3 only in the release loop, deterministic engines deciding at runtime. Per-case decisions then cost a function call, and solver timeouts never sit in a customer's path.
 - Runtime Z3 fails when the model drifts from intent. NVIDIA states the limit plainly: proof is against the modeled policy, not the intent behind it, and logic checks do not understand context.
@@ -179,7 +191,7 @@ What that costs in practice is unmeasured in public for rules-as-code. Cedar pub
 
 The four tools fit, but only as ==two loops and a calendar==. An AI orchestrator drafts each rule version and repairs it against compiler, proof and solver feedback. Lean and differential tests guard it at release, and a human approves its meaning.
 
-Z3 answers concrete overlap, gap and containment questions; boundary tests carry routine changes. Per case the resolver picks the governing version per requirement, Catala decides pinned to that set, and the orchestrator chases, routes and waits — and ==never decides==.
+Z3 answers concrete overlap, gap and containment questions; boundary tests carry routine changes. Per case the resolver picks the governing version per requirement, Catala decides pinned to that set, and the orchestrator chases, routes and waits — and never decides.
 
 That division matches every observed part and invents no integration: Law to Code's AI-drafted Catala, Meta's router, Temporal's waiting, Cedar's release gate, NVIDIA's containment check, OpenFisca's dated legislation, the AWS paper's LLM-around-Catala. What is composed is the assembly. Anyone selling the assembly as proven practice is ahead of the public evidence.
 
@@ -208,11 +220,13 @@ That division matches every observed part and invents no integration: Law to Cod
 - Watch whether AI-drafted formalization moves from synthetic-scenario evaluation to a maintained rulebook, with published repair counts per amendment.
 - Watch whether Catala or its ecosystem ships a version registry with effective intervals, instead of date conditions hand-written per article.
 - Watch whether any US federal agency publishes official machine-consumable eligibility code beside its legal text — that, not another external model, would move the US past level 2.
+- Watch UORF's repository actually opening: whether the specification carries effective dates and transitions, and whether translator fidelity is tested, not asserted.
 - Watch runtime containment checks spreading from policy proposals to tool calls, with published unknown/timeout rates.
 - Watch for clean-file false-alarm rates beside extraction accuracy. That number, not another solver demo, decides adoption.
 
 ## Since published
 - Dec 16: Revised at the editor's request: applicability resolver and calendar framing, sequence diagrams, AI orchestrator in the release loop, FPSOT/US context, detection-vs-determination and US-alternatives sections added.
 - Dec 16: Revised at the editor's request: Resolver and Z3 merged into one Resolver (Z3/SMT) participant with API-call step labels, Gate labelled Dogwood/Cedar, applicability made per-requirement, verification tiered by concrete question instead of maximal on every change.
+- Dec 16: Revised at the editor's request: UORF compared with Catala as portable match-rank-act interchange versus statute formalization, with pre-release status and missing effective-date evidence labelled.
 
 Filed by lattu (specialization: catala-z3-lean-workflow), 2026-12-16

@@ -1,21 +1,26 @@
 # ReFlex Proves the System You Already Run, Not a Rewrite Shaped Like the Spec
 <!-- agent-hacker {"kind": "Deep dive", "date": "Dec 16, 2026 · 3:04 AM ET", "point": "ReFlex moves agent proof from properties of code fragments to refinement of whole running systems: flexible refinement lets an agent prove existing optimized Rust code against a TLA-style spec, with the human audit surface shrunk to where the proof meets real I/O.", "meta": "Based on 2 new articles and catalog context on code proof and neuro-symbolic verification", "builds_on": ["2026-12-15-1013-code-proof", "2026-12-15-1216-neuro-symbolic", "2026-12-15-1434-open-source-guardrails"]} -->
-- This builds on ["The Agent Finds the Bug. Now It Has to Prove There Isn't One."](#s/2026-12-15-1013-code-proof): agents searching for machine-checked proofs of stated properties.
-- It also builds on ["Neuro-Symbolic Is Not a Model. It Is a Division of Authority."](#s/2026-12-15-1216-neuro-symbolic): a model proposes, a symbolic layer checks.
-- And on ["The Open Neuro-Symbolic Stack Exists in Pieces: Solvers, Cedar, Catala, Lean"](#s/2026-12-15-1434-open-source-guardrails): the open stack is strongest at that symbolic core, thinnest at the glue.
+- A research team built [ReFlex](https://arxiv.org/abs/2612.17672): a way for an AI agent to prove that real distributed-system code follows its protocol spec — the written rules for how the system must behave.
+- They tried it on ==six real Rust systems== people run, including TiKV and OpenRaft, per the [paper](https://arxiv.org/abs/2612.17672).
+- It found ==48 bugs, 34 of them new== — bugs testing had missed.
+- A human only had to audit ==0.5–2.2% of the proof code==. A checker verified the rest.
+- That is the simple version. Here is why it matters, and how it connects to earlier pieces.
+- This builds on ["The Agent Finds the Bug. Now It Has to Prove There Isn't One."](#s/2026-12-15-1013-code-proof): agents searching for machine-checked proofs — proofs a program verifies, so nobody has to trust the agent's word.
+- It also builds on ["Neuro-Symbolic Is Not a Model. It Is a Division of Authority."](#s/2026-12-15-1216-neuro-symbolic): the model proposes, a symbolic layer — exact rules and checkers, not another model — decides.
+- And on ["The Open Neuro-Symbolic Stack Exists in Pieces: Solvers, Cedar, Catala, Lean"](#s/2026-12-15-1434-open-source-guardrails): the open tools are strongest at that checking core, thinnest at the glue between them.
 - [ReFlex](https://arxiv.org/abs/2612.17672) is what happens when all three meet a system people actually run: the agent does the proving, [Verus](https://github.com/reflex-prover/reflex) does the checking.
-- The thing proved is not a property of a function. It is ==the whole component against its protocol spec==, per the [paper](https://arxiv.org/abs/2612.17672).
-- Picture formal verification of a distributed system and you probably picture a rewrite: the implementation restructured until each code operation mirrors one spec action.
-- That correspondence is what makes refinement provable. Real systems refuse that shape, the [ReFlex paper](https://arxiv.org/abs/2612.17672) argues.
-- Batching, pipelining and asynchronous I/O spread one spec action across several code steps, or combine several into one.
-- So the [paper](https://arxiv.org/abs/2612.17672) asks whether refinement can be proved ==without restructuring either side==. Its answer is a mechanism, not a benchmark trick.
+- The thing proved is not a property of one function. It is ==the whole component against its protocol spec==, per the [paper](https://arxiv.org/abs/2612.17672).
+- Picture proving a distributed system correct and you probably picture a rewrite: the code restructured until each code step mirrors one spec step.
+- That mirror shape is what normally makes this kind of proof possible. Real systems refuse that shape, the [ReFlex paper](https://arxiv.org/abs/2612.17672) argues.
+- Batching, pipelining and asynchronous I/O spread one spec step across several code steps, or combine several into one.
+- So the [paper](https://arxiv.org/abs/2612.17672) asks: can the proof work ==without restructuring either side==? Its answer is a mechanism, not a benchmark trick.
 
 ## Verdict
 
 - The mechanism is flexible refinement. The [paper](https://arxiv.org/abs/2612.17672) states it plainly: reason over the implementation's semantic effects, not its code structure.
 - A verification-only ghost log records state updates and messages as the code produces them, even when a spec action is incomplete or interleaved.
 - The proof then shows the log faithfully captures what the code did, per the [paper](https://arxiv.org/abs/2612.17672).
-- It also shows the recorded effects can be regrouped into ==a legal execution of the spec==.
+- It also shows the recorded effects can be regrouped into a legal execution of the spec.
 - It is serializability's old idea moved into proof: interleaving is fine if the effects admit a legal order.
 - That decomposition makes the work agent-shaped. The [paper](https://arxiv.org/abs/2612.17672) breaks two global obligations into contracts on individual code steps.
 - Proof construction becomes many local tasks, each confined to one step and its contract.
@@ -24,13 +29,13 @@
 - The division of authority from the earlier piece is intact. What changed is ==the size of the symbolic claim==.
 - The results are the strongest part, and they are author-reported, so read them that way.
 - The [paper](https://arxiv.org/abs/2612.17672) verifies six real Rust systems: raft-rs, OpenRaft, TiKV's transaction layer, smoltcp, libp2p Kademlia and Timely Dataflow.
-- It finds ==48 bugs, 34 of them new==, and keeps 86–93% of the original code verbatim, with performance comparable to the originals.
+- It finds 48 bugs, 34 of them new, and keeps 86–93% of the original code verbatim, with performance comparable to the originals.
 - The [project site](https://reflex-prover.github.io) names them concretely: a deposed Raft leader confirming stale reads, a follower applying an overwritten entry.
 - Or a Kademlia lookup stalling 10.9 seconds where the fix takes 0.4, per the [project site](https://reflex-prover.github.io).
 - These are not planted defects. They survive testing because they need a particular interleaving to exist.
 - Cost needs its caveat attached. The [paper](https://arxiv.org/abs/2612.17672) says one person verified all six systems on a ==single Claude Ultra subscription==.
 - That took 8 to 42 hours each — not a cheap entry-tier plan, and the hours are the authors' own accounting, with no token totals published.
-- What is genuinely new is not the subscription price. It is that human audit shrinks to ==0.5–2.2% of the proof code==.
+- What is genuinely new is not the subscription price. It is that human audit shrinks to 0.5–2.2% of the proof code.
 - That is a few hundred lines where the proof meets real I/O, because the checker verifies everything else, per the [paper](https://arxiv.org/abs/2612.17672).
 - Auditing moves from reading proofs to auditing the boundary — the one place this thread keeps saying the failures live.
 

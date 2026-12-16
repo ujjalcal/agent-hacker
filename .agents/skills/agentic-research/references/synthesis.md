@@ -51,8 +51,10 @@ back, `references/readback.md`) decides the thread; writing carries it:
   bullets (stage 5).
 - Do not restate the earlier piece; reference it and write what changed.
 - No related previous synthesis: `builds_on` is empty (Updates) or
-  the thread note says why (Deep dive / Weekly). The connection must
-  be real, not decorative.
+  the thread note says why (Deep dive / Weekly). Looking back is
+  mandatory; linking is earned — only a genuine extends / confirms /
+  contradicts / corrects relation is linked, never a forced one.
+  Empty `builds_on` is correct when unrelated.
 
 ## Correlation is not causation
 
@@ -119,6 +121,10 @@ kind and date-only names.
 - Bullet density (taste skill is the home): one idea per bullet,
   ≤ ~35–45 words, builds-on opening one predecessor per bullet with
   the thesis in its own bullet. A wall-of-text bullet is a defect.
+- Plain explanation first (taste skill is the home): concrete
+  who-did-what + key number before abstraction; thread terms defined
+  plainly at first use; packed bullets uncompressed; highlights
+  generous for scanning.
 - Confirmed vs unconfirmed kept separate; verified numbers/dates.
 - English only. Neutral public tone.
 - Privacy: no maintainer's private work or strategy, in any industry.

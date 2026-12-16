@@ -9,9 +9,12 @@ against what was just filed.
 Read earlier syntheses against the new rows (Weekly: against the whole
 week's rows and syntheses):
 
-- Which to read: every synthesis from the last 14 days, plus any older
-  one that shares the topic — search `syntheses/` and the catalog by
-  keyword before deciding none applies.
+- Looking back is mandatory, linking is earned. Which to read: every
+  synthesis from the last 14 days, plus any older one that shares the
+  topic — search `syntheses/` and the catalog by keyword before
+  deciding none applies. Most pieces here are related somehow; check.
+  But if it is not related, it is not related: never force a
+  connection to fill `builds_on`.
 - For each related earlier synthesis, name the outcome:
   - **confirms** — new evidence supports a stated claim;
   - **extends** — new evidence continues the thread;
@@ -34,10 +37,12 @@ week's rows and syntheses):
   A synthesis id is its file name without `SYNTHESIS-` and `.md`,
   lowercased (e.g. `2026-12-15-1048-rules-infrastructure`); its
   permalink is `https://news.ujjalb.com/#s/<id>`.
-- `builds_on` lists the earlier syntheses the new piece builds on. It
-  is required in the new synthesis's meta line (an empty list is
-  allowed for Updates); a Deep dive or Weekly with an empty list needs
-  a reason in the thread note.
+- `builds_on` lists only earlier syntheses with a genuine extends /
+  confirms / contradicts / corrects relation. It is required in the
+  new synthesis's meta line; an empty list is correct when nothing is
+  genuinely related (a Deep dive or Weekly with an empty list notes
+  why in the thread note — "looked back, nothing related" is a valid
+  reason, a forced link is not).
 
 ## Stage 5: correct
 

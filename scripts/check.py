@@ -298,9 +298,11 @@ def main():
         mtotal = re.search(r"var SYNTH_TOTAL=(\d+)", text)
         if not mtotal or int(mtotal.group(1)) != len(derived):
             err("SYNTH_TOTAL != synthesis count; run build.py")
-        if 'id="synthTabs"' not in text or 'data-kind="deepdive"' not in text \
-                or 'data-kind="weekly"' not in text:
-            err("index.html missing Latest/Deep dives/Weekly synthesis chips")
+        if 'id="synthTabs"' not in text or 'data-kind="updates"' not in text \
+                or 'data-kind="deepdive"' not in text \
+                or 'data-kind="weekly"' not in text \
+                or 's.kind==="Update"||s.kind==="Daily"' not in text:
+            err("index.html missing Latest/Updates/Deep dives/Weekly synthesis chips (spec #54)")
         if "__small" not in text or "Others (small)" not in text:
             err("index.html missing Others (small) company grouping")
         if 'fetch(SYNTH_ARCHIVE,{cache:"no-cache"})' not in text:

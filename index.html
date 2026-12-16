@@ -301,6 +301,7 @@ a{color:inherit}
      Daily refresh adds a new Daily synthesis at the FRONT; weekly Thursdays add a Weekly synthesis. Weekly history (41) kept behind daily entries. -->
 <div id="synthTabs" class="synthtabs" role="tablist" aria-label="Synthesis view">
     <button class="chip" type="button" role="tab" data-kind="latest" aria-selected="true" aria-pressed="true">Latest</button>
+    <button class="chip" type="button" role="tab" data-kind="updates" aria-selected="false" aria-pressed="false">Updates</button>
     <button class="chip" type="button" role="tab" data-kind="deepdive" aria-selected="false" aria-pressed="false">Deep dives</button>
     <button class="chip" type="button" role="tab" data-kind="weekly" aria-selected="false" aria-pressed="false">Weekly</button>
   </div>
@@ -421,6 +422,7 @@ function synthLabel(s){
   return (s.kind||"Weekly")+" \u00b7 "+s.date;
 }
 function synthView(){
+  if(synthFilter==="updates")return SYNTHeses.filter(function(s){return s.kind==="Update"||s.kind==="Daily";});
   if(synthFilter==="deepdive")return SYNTHeses.filter(function(s){return s.kind==="Deep dive";});
   if(synthFilter==="weekly")return SYNTHeses.filter(function(s){return s.kind==="Weekly";});
   return SYNTHeses;

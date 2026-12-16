@@ -14,7 +14,7 @@ agent-hacker-taste skill. Model example:
 | Test | Strict test below; may skip | Repeat test below; otherwise always publishes |
 | File | `syntheses/SYNTHESIS-YYYY-MM-DD-HHMM.md` | `syntheses/SYNTHESIS-YYYY-MM-DD-HHMM-<TOPIC>.md` |
 | Meta `kind` | `Update` | `Deep dive` |
-| Chips | Latest | Latest + Deep dives |
+| Chips | Latest + Updates | Latest + Deep dives |
 
 `HHMM` is the America/New_York start time of the run or request,
 24-hour. `<TOPIC>` is uppercase, hyphenated, at most 4 words.

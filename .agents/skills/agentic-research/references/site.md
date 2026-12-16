@@ -5,10 +5,11 @@ rules; fix what it reports.
 
 - One page only. No permalink/archive/category/company duplicate pages;
   those URLs redirect home (`_redirects`).
-- Synthesis chips above the card: Latest (default, all kinds) · Deep
-  dives · Weekly. Prev/next and "N of M" count within the selected
-  chip. Selecting Deep dives or Weekly loads `syntheses-archive.json`
-  so older items are included.
+- Synthesis chips above the card: Latest (default, all kinds) ·
+  Updates (`Update` + legacy `Daily`) · Deep dives · Weekly.
+  Prev/next and "N of M" count within the selected chip. Selecting
+  Updates, Deep dives or Weekly loads `syntheses-archive.json` so
+  older items are included.
 - Synthesis permalinks: `/#s/<id>` (id = file name without
   `SYNTHESIS-`/`.md`, lowercased) opens the carousel at that synthesis
   on the Latest chip, loading the archive first if it is older. The

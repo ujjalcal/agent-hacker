@@ -1,6 +1,6 @@
 # One Case, Two Clocks: Where Catala, Z3, Lean and the Orchestrator Sit
 
-<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 16, 2026 · 1:41 PM ET", "point": "Catala, Z3, Lean and an LLM orchestrator fit one workflow across two clocks plus a calendar: in the release loop an AI orchestrator drafts the Catala formalization and repairs it against compiler, proof and solver feedback while humans approve; per case, an applicability resolver picks the governing version before Catala decides. The full workflow is composed from observed parts; no public example found runs all of it together.", "meta": "Based on 26 articles", "builds_on": ["2026-12-16-1312-catala-z3-lean-adoption", "2026-12-16-0355-trust-verification", "2026-12-15-1058-rules-vs-ai", "2026-12-15-1434-open-source-guardrails"]} -->
+<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 16, 2026 · 1:41 PM ET", "point": "Catala, Z3, Lean and an LLM orchestrator fit one workflow across two clocks plus a calendar: in the release loop an AI orchestrator drafts the Catala formalization and repairs it against compiler, proof and solver feedback while humans approve; per case, an applicability resolver picks the governing version before Catala decides. The full workflow is composed from observed parts; no public example found runs all of it together.", "meta": "Based on 27 articles", "builds_on": ["2026-12-16-1312-catala-z3-lean-adoption", "2026-12-16-0355-trust-verification", "2026-12-15-1058-rules-vs-ai", "2026-12-15-1434-open-source-guardrails"]} -->
 
 A regulated case runs on ==two clocks, plus a calendar==. The case arrives incomplete and needs chasing today. The rulebook changes often — and several versions of it are alive at once, each governing different cases. Confusing those clocks is how teams put a proof assistant in the request path, or let a language model improvise the decision.
 
@@ -124,7 +124,7 @@ That is why the resolver sits before the Catala call, and why its output — gov
 
 Frequent change also reprices verification. Lean proof, Z3 lint and differential tests per amendment are only viable incrementally: re-check what the diff touches, reuse proofs for untouched articles, and let parameter-only changes skip formula proof entirely, as OpenFisca's dated parameters allow.
 
-What that costs in practice is ==unmeasured in public== for rules-as-code. Cedar publishes its gate, not its per-change bill. Nobody found publishes proof-repair time per legislative amendment, so the release loop's maintenance cost stays an open number.
+What that costs in practice is unmeasured in public for rules-as-code. Cedar publishes its gate, not its per-change bill. Nobody found publishes proof-repair time per legislative amendment, so the release loop's maintenance cost stays an open number.
 
 ## Finding the problem is not deciding the case
 
@@ -171,6 +171,8 @@ That division matches every observed part and invents no integration: Law to Cod
 
 - The strongest Catala-plus-LLM evidence is a research paper with 13 questions, while the strongest production evidence — CNAF — has no LLM in it. The seam this workflow depends on is the least production-proven part.
 - [Ben Livshits argues](https://www.ben-livshits.org/blog/what-can-we-verify-today-part-1) that AI relocates formal-methods difficulty into faithful translation and meaningful specification: a vacuous spec passes the kernel as easily as a correct one. Proof gates do not remove the faithfulness problem; they move it to R1 and R3.
+- The sharpest counter-argument targets the orchestrator itself. [Qi et al.](https://arxiv.org/abs/2606.15874) argue model-owned looping and branching cause token explosion and ==control-flow hallucination== by construction; their program governs control flow, LLM flexible inside each call, context a call-tree DAG.
+- That is program-owned invariants, not BPM pre-modeled process, and the distinction matters. This architecture answers by bounding blast radius and authority — resolver, decision call, gate, audit — while leaving decomposition free. Where completion itself must be guaranteed, Qi's program-owned path is stronger.
 - AI-drafted Catala inherits the faithfulness problem at generation time: 84 of 86 synthetic scenarios passing still leaves the two deterministic mismatches, and synthetic scenarios cannot certify readings nobody tested. The human approval step is load-bearing, not ceremonial.
 - Extraction confidence and decision correctness pull opposite ways. A perfectly traced Catala decision on wrongly extracted facts is still wrong, and the vendor pipeline's queue rates are unaudited.
 - Versioning pulls against simplicity. Keeping every governing version live forever is what audit requires, and it multiplies the artifacts — law text, Catala program, Lean model, Z3 encoding — that each amendment must keep in sync.

@@ -28,7 +28,9 @@ That is already measurable. [Microsoft's CORPGEN](https://arxiv.org/abs/2602.142
 
 The incumbent counter-argument is real, and it should be weighed, not obeyed. [Meta](https://engineering.fb.com/2026/10/19/ml-applications/thin-orchestrator-ai-agent-architecture/) replaced one all-knowing agent with a ==1,300-line deterministic router== over 14 specialist agents, Meta-reported. [Temporal](https://temporal.io/blog/ai-framework-integrations) sells durability: the model chooses, the engine records, a crashed run resumes. [Camunda](https://camunda.com/blog/2026/04/why-bpmn-still-matters-especially-in-the-age-of-ai/), a BPM vendor arguing its own case, reports only ==11% of agentic use cases reached production== — vendor survey, directional at best.
 
-[Qi et al.](https://arxiv.org/abs/2606.15874) make the sharpest version: model-owned control flow means looping and branching run on a probabilistic system, so token explosion and ==control-flow hallucination== follow by construction. Their fix — program owns control flow — is BPM's answer. The goal-driven answer is different: bound the blast radius, not the path. Deterministic decision, authorization gate, audit record; free decomposition inside.
+[Qi et al.](https://arxiv.org/abs/2606.15874) make the sharpest version: model-owned control flow means looping and branching run on a probabilistic system, so token explosion and ==control-flow hallucination== follow by construction. Their Agentic Programming lets the program govern control flow, invoking the LLM as an adaptive component with full flexibility inside each call, unable to alter the execution path; context becomes a call-tree DAG.
+
+That is program-owned invariants, not BPM's pre-modeled process. The goal-driven answer bounds blast radius and authority, not necessarily path: deterministic decision, authorization gate, audit record; free decomposition inside.
 
 So the frontier is not LLM judgment inside a workflow that can prove where it has been. It is ==an agent free to find the path, inside guardrails that make the outcome provable==. The workflow stops being the product. The goal, the constraints and the record are.
 

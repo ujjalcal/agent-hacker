@@ -1,5 +1,5 @@
 # The Rules Engine Is Not Dying. It Is Becoming the Agent's Conscience.
-<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 15, 2026 · 10:48 AM ET", "point": "Agentic infrastructure is splitting into evidence collection by agents, decision by versioned rules, and proof or planted-defect tests that the rules and checks actually work.", "meta": "Based on 6 articles"} -->
+<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 15, 2026 · 10:48 AM ET", "point": "Agentic infrastructure is splitting into evidence collection by agents, decision by versioned rules, and proof or planted-defect tests that the rules and checks actually work.", "meta": "Based on 4 articles"} -->
 
 - This builds on [Agents Now Find the Planted Defects](https://arxiv.org/html/2605.29586) and the code-proof work: picture an agent reading a document set, collecting evidence, and announcing a decision. That single-agent picture is already splitting into ==three separate jobs==, and the split is the infrastructure story.
 - First, the agent collects evidence. It extracts facts, but each fact needs provenance: source document, page, region, hash, and version, so a reviewer can replay ==where the value came from== instead of trusting a summary.

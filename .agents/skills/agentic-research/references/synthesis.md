@@ -11,7 +11,7 @@ agent-hacker-taste skill. Model example:
 | Trigger | 5-hour scheduled run | Maintainer sends a link, topic or domain |
 | Search | Broad: what is new across all angles | Narrow: what is new around that link or topic (web + existing catalog rows) |
 | Rows | Filed every time | Filed every time |
-| Test | Strict test below; may skip | No skip: always publishes |
+| Test | Strict test below; may skip | Repeat test below; otherwise always publishes |
 | File | `syntheses/SYNTHESIS-YYYY-MM-DD-HHMM.md` | `syntheses/SYNTHESIS-YYYY-MM-DD-HHMM-<TOPIC>.md` |
 | Meta `kind` | `Update` | `Deep dive` |
 | Chips | Latest | Latest + Deep dives |
@@ -74,8 +74,15 @@ the claim is reworded or labelled as a pattern, not a cause.
 3. Build on overlap, don't restate. Open with "This builds on
    [title](#s/<id>)" for every id in `builds_on` (see Builds on
    above) and spend the story on what is different.
-4. Never skipped. If the search finds little new, the deep dive says so
-   plainly and synthesizes from the catalog.
+4. Repeat test. If a synthesis on the same topic was published in the
+   last 24 hours, the new material joins it as dated
+   `## Since published` bullets (`Confirmed by`, `Contradicted by`,
+   `Corrected:`) and no new synthesis is written, unless its `point`
+   differs from that piece's (the same test as Updates, rule 2). A
+   steered request still files its rows and still gets a reply naming
+   what was added.
+5. Otherwise never skipped. If the search finds little new, the deep
+   dive says so plainly and synthesizes from the catalog.
 
 ## Weekly review
 
@@ -86,9 +93,16 @@ the claim is reworded or labelled as a pattern, not a cause.
 - Content: what changed this week (3–5 bullets), what contradicted
   what, what is still unknown, what to watch next week. Each claim links
   to the synthesis or article it came from.
-- `## What held up`: last week's claims that new evidence confirmed,
-  contradicted or corrected, each linked to the `Since published`
-  bullet on that synthesis (`[title](#s/<id>)`).
+- Before writing, search the whole `syntheses/` folder, not only the
+  week, for earlier pieces on the week's themes (shared article
+  links, same subject). Where one connects, link it in the Weekly's
+  text with `#s/<id>`; re-read both pieces and use only connections
+  that hold, worded as a connection, not a cause. Plain text only:
+  no new note types, no script, no backfill.
+- `## What held up`: claims that new evidence confirmed, contradicted
+  or corrected, each linked to the `Since published` bullet on that
+  synthesis (`[title](#s/<id>)`); say what the week confirmed or
+  contradicted in earlier pieces it connects to.
 - File: `syntheses/SYNTHESIS-YYYY-MM-DD-WEEKLY.md` (Friday's date), meta
   `kind` `Weekly`.
 - Thin week: if the week has no synthesis and fewer than 5 signal rows,

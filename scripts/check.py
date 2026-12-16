@@ -313,6 +313,8 @@ def main():
             err("index.html synthNext listener duplicated/missing")
         if 'synthPos.textContent=(synthIdx+1)+" of "+synthTotal()' not in text:
             err("index.html synthPos must show count only (no duplicate kicker)")
+        if ".selectbars{width:100%;display:grid;grid-template-columns:1fr 1fr" not in text:
+            err("index.html mobile dropdowns must use two-column grid (spec #32)")
         for need in ('id="themeToggle"', 'data-theme="dark"',
                      "prefers-color-scheme: dark", "agent-hacker-theme",
                      'name="color-scheme" content="light dark"'):

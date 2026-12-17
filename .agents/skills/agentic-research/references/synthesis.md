@@ -4,17 +4,35 @@ Read when writing any synthesis. Before writing, read the
 agent-hacker-taste skill. Model example:
 `syntheses/SYNTHESIS-2026-12-14-QUANT-AGENTS.md`.
 
-## One process, two search scopes
+## Three modes (maintainer taxonomy, 2026-12-16)
 
-| | Update | Deep dive |
-|---|---|---|
-| Trigger | 5-hour scheduled run | Maintainer sends a link, topic or domain |
-| Search | Broad: what is new across all angles | Narrow: what is new around that link or topic (web + existing catalog rows) |
-| Rows | Filed every time | Filed every time |
-| Test | Strict test below; may skip | Repeat test below; otherwise always publishes |
-| File | `syntheses/SYNTHESIS-YYYY-MM-DD-HHMM.md` | `syntheses/SYNTHESIS-YYYY-MM-DD-HHMM-<TOPIC>.md` |
-| Meta `kind` | `Update` | `Deep dive` |
-| Chips | Latest + Updates | Latest + Deep dives |
+This section is the one home for the mode taxonomy. Other files point
+here; they do not restate it.
+
+- **Deep dive is topic-specific.** Steered only: the maintainer sends a
+  link, topic or domain, and the piece goes deep on that one topic. It
+  is never a general latest sweep, and a scheduled run never invents
+  one.
+- **General search is broader, every cycle, latest.** The 5-hour cycle
+  sweeps the latest in agentic overall (`references/angles.md` is the
+  calibration home), files rows, and writes an Update only if the
+  strict test passes. No topic capture: a prior Deep dive's thread
+  does not set the cycle's agenda — it is read back like any earlier
+  piece, nothing more.
+- **Weekly is overall general plus deep dive.** Friday's Weekly covers
+  the whole week generally and treats the week's strongest topic(s)
+  in depth, linking that week's Deep dives. `## What held up` is
+  retained (see Weekly review below).
+
+| | Update (general search) | Deep dive (topic-specific) | Weekly (general + deep dive) |
+|---|---|---|---|
+| Trigger | 5-hour scheduled cycle | Maintainer sends a link, topic or domain | Friday 15:13 ET |
+| Search | Broad: latest across all angles, every cycle | Narrow: depth on that one topic (web + existing catalog rows) | None new: the week's rows, Updates and Deep dives |
+| Rows | Filed every time | Filed every time | No new rows |
+| Test | Strict test below; may skip | Repeat test below; otherwise always publishes | Thin-week test below |
+| File | `syntheses/SYNTHESIS-YYYY-MM-DD-HHMM.md` | `syntheses/SYNTHESIS-YYYY-MM-DD-HHMM-<TOPIC>.md` | `syntheses/SYNTHESIS-YYYY-MM-DD-WEEKLY.md` |
+| Meta `kind` | `Update` | `Deep dive` | `Weekly` |
+| Chips | Latest + Updates | Latest + Deep dives | Latest + Weekly |
 
 `HHMM` is the America/New_York start time of the run or request,
 24-hour. `<TOPIC>` is uppercase, hyphenated, at most 4 words.
@@ -105,9 +123,15 @@ the claim is reworded or labelled as a pattern, not a cause.
 - Publishes automatically, no approval prompt.
 - No new research and no new rows. Input is that week's Updates, Deep
   dives and signal rows.
-- Content: what changed this week (3–5 bullets), what contradicted
-  what, what is still unknown, what to watch next week. Each claim links
-  to the synthesis or article it came from.
+- Two components, both required: (1) overall general — what changed
+  this week across agentic overall (3–5 bullets), what contradicted
+  what, what is still unknown, what to watch next week; (2) deep
+  dive — the week's strongest topic(s) treated in depth, linking
+  that week's Deep dives (`#s/<id>`) and going beyond their summaries:
+  what the topic now means, what remains contested. If the week had
+  no Deep dive, the strongest topic in the week's rows gets the
+  in-depth treatment instead; say so plainly. Each claim links to the
+  synthesis or article it came from.
 - Before writing, search the whole `syntheses/` folder, not only the
   week, for earlier pieces on the week's themes (shared article
   links, same subject). Where one connects, link it in the Weekly's

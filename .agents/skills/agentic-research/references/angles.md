@@ -2,7 +2,11 @@
 
 Read during a scheduled run's research. This file is the one home for
 search calibration: what to sweep, in what order, and how balance is
-kept. Other files point here; they do not restate it.
+kept. Other files point here; they do not restate it. Scope: this
+calibration governs the general search (broader, latest, every cycle).
+Deep dives are topic-specific and Weekly is overall general plus deep
+dive — taxonomy in `references/synthesis.md` § Three modes; a prior
+Deep dive's thread never captures the general cycle's agenda.
 
 Calibration target (maintainer, 2026-12-16): **the latest in agentic
 overall** — breadth across the whole frontier, newest first. No single

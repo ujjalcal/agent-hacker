@@ -30,11 +30,15 @@ filed, and a hand-off loses it. Stage 1 may search angles in parallel.
 | 5 | Correct | For each correction or confirmation in the thread note, add a dated bullet to that earlier synthesis's `## Since published` section; add "Continued in" for every id in the new synthesis's `builds_on` | Edited earlier syntheses | `references/readback.md` |
 | 6 | Publish | Build, check, commit, push, verify | One commit | Publish below |
 
+Mode taxonomy (Deep dive topic-specific; general search broader/latest
+every cycle; Weekly overall general plus deep dive): one home in
+`references/synthesis.md` § Three modes.
+
 | Trigger | Stages |
 |---|---|
-| Scheduled, every 5 hours | 1 broad → 2 → 3 → 4 Update if the strict test passes → 5 → 6. Report only if rows were filed or a synthesis was written |
-| Steered (link, topic or domain) | 1 narrow → 2 → 3 → 4 Deep dive, always → 5 → 6. Report the rows filed and the deep dive's title |
-| Weekly, Friday 15:13 ET | 3 across the whole week and anything it builds on → 4 Weekly → 5 → 6. No 1 or 2 |
+| Scheduled, every 5 hours (general search) | 1 broad latest → 2 → 3 → 4 Update if the strict test passes → 5 → 6. Report only if rows were filed or a synthesis was written |
+| Steered (link, topic or domain) | 1 narrow, topic-specific → 2 → 3 → 4 Deep dive, always → 5 → 6. Report the rows filed and the deep dive's title |
+| Weekly, Friday 15:13 ET | 3 across the whole week and anything it builds on → 4 Weekly (overall general + deep-dive component) → 5 → 6. No 1 or 2 |
 
 Stage 5 runs even when stage 4 writes nothing: a correction found by a
 scheduled run that fails the strict test is still published.

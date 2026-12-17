@@ -6,6 +6,7 @@ pass every rule, including the 12-month rule (Books exempt) and
 published_date required.
 """
 import csv
+import hashlib
 import json
 import re
 import sys
@@ -236,6 +237,23 @@ def main():
         err("index.html must not carry the full feed (News page owns it)")
     if text.count('class="rmeta"') != 5 or 'id="recentList"' not in text:
         err("index.html Recently filed strip must list 5 items")
+    # Recently filed titles deep-link to the exact News card
+    # (/news?sort=added#card-<sha256(url)[:12]>), never the generic
+    # sort view; only "All news" stays generic (maintainer 2026-12-17).
+    strip = re.search(r'<ul id="recentList">(.*?)</ul>', text, re.S)
+    hrefs = re.findall(r'href="([^"]+)"', strip.group(1)) if strip else []
+    recent = sorted(rows, key=lambda r: (r["filed_date"],
+                                         r["published_date"],
+                                         r["tab_title"]),
+                    reverse=True)[:5]
+    want = ["/news?sort=added#card-" + hashlib.sha256(
+        r["article_url"].encode()).hexdigest()[:12] for r in recent]
+    if hrefs != want:
+        err(f"Recently filed hrefs {hrefs} != exact-card {want}")
+    if len(set(hrefs)) != len(hrefs):
+        err("Recently filed hrefs must be unique")
+    if '<a class="allnews" href="/news?sort=added">' not in text:
+        err("Recently filed All news link must stay /news?sort=added")
     if "var SYNTHeses=" in news or 'id="synthesis"' in news:
         err("news.html must not carry the synthesis reader")
     if 'rel="canonical" href="https://news.ujjalb.com/"' not in text:
@@ -256,6 +274,11 @@ def main():
         by_url = {r["article_url"]: r for r in rows}
         for a in arts:
             r = by_url.get(a["u"])
+            want_id = "card-" + hashlib.sha256(
+                a["u"].encode()).hexdigest()[:12]
+            if a.get("id") != want_id:
+                err(f"news card id mismatch: {a.get('title', '?')[:60]}")
+                break
             if not r or a["title"] != r["tab_title"] or a["s"] != r["summary"] \
                     or a["t"] != r["doc_type"] or a["o"] != r["org"] \
                     or a["d"] != r["published_date"] \
@@ -278,7 +301,8 @@ def main():
         if "filed_by" in page or "doc_id" in page:
             err(f"{name} leaks filed_by/doc_id")
     for need in ("URLSearchParams", "syncURL", "matchesCited",
-                 'params.get("s")', "Cited in:"):
+                 'params.get("s")', "Cited in:", "targetCard",
+                 "card-target", "window.scrollTo"):
         if need not in news:
             err(f"news.html missing URL-param/cited wiring {need}")
 

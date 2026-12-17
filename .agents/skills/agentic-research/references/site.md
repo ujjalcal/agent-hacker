@@ -5,7 +5,9 @@ rules; fix what it reports.
 
 - Two pages (maintainer, 2026-12-16, superseding the Dec 14 one-page
   rule): `/` Analysis — synthesis reader + Recently filed strip (5
-  titles linking `/news?sort=added`), no full feed; `/news` News —
+  titles each deep-linking `/news?sort=added#card-<hash>` to that
+  exact News card, highlighted; only All news links the generic
+  `/news?sort=added`), no full feed; `/news` News —
   the full filed library with type/company/date/sort filters. Nav
   `Analysis · News` on both, current page marked. No
   archive/category/company duplicate pages; repo-path URLs redirect

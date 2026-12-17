@@ -23,6 +23,7 @@ Usage: python3 scripts/build.py [--dist dist]
 """
 import argparse
 import csv
+import hashlib
 import html
 import json
 import re
@@ -58,6 +59,14 @@ def sort_key(r):
             r["article_url"])
 
 
+def card_id(r):
+    """Stable News card anchor, derived from the article URL (the
+    catalog's unique key) so Recently filed titles can deep-link to
+    the exact card: /news?sort=added#card-<hash>."""
+    return "card-" + hashlib.sha256(
+        r["article_url"].encode()).hexdigest()[:12]
+
+
 def articles(rows, cited_by_url=None):
     rows = sorted(rows, key=sort_key)
     n = len(rows)
@@ -65,7 +74,8 @@ def articles(rows, cited_by_url=None):
     for i, r in enumerate(rows):
         a = {"d": r["published_date"], "o": r["org"], "t": r["doc_type"],
              "title": r["tab_title"], "u": r["article_url"],
-             "s": r["summary"], "f": r["filed_date"], "q": n - 1 - i}
+             "s": r["summary"], "f": r["filed_date"], "q": n - 1 - i,
+             "id": card_id(r)}
         cited = (cited_by_url or {}).get(r["article_url"])
         if cited:
             a["c"] = cited[:3]  # newest first, capped for card display
@@ -625,7 +635,8 @@ def build_index(rows):
                                          r["tab_title"]),
                     reverse=True)[:5]
     items = "".join(
-        f'<li><a href="/news?sort=added">{html.escape(r["tab_title"])}</a>'
+        f'<li><a href="/news?sort=added#{card_id(r)}">'
+        f'{html.escape(r["tab_title"])}</a>'
         f'<span class="rmeta">{html.escape(r["org"])} · '
         f'{html.escape(r["doc_type"])} · {fmt_date(r["published_date"])}'
         f'</span></li>' for r in recent)

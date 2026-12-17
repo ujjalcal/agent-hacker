@@ -68,3 +68,7 @@ So each candidate fails somewhere named. LLM planner: completion and control flo
 - Watch the coordinator split get named in products: planner proposes, protocol carries, program enforces, human owns the exception.
 
 Filed by lattu (specialization: workflow-choreography-llm), 2026-12-17
+
+## Since published
+
+- Dec 17: Continued in [More Agents Help Only When the Work Can Be Split, Practiced, or Bounded](#s/2026-12-17-1705).

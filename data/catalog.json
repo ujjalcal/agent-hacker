@@ -3051,6 +3051,16 @@
   },
   {
     "published_date": "2026-11-03",
+    "filed_date": "2026-12-17T12:17",
+    "org": "Others/Independent",
+    "doc_type": "Research",
+    "tab_title": "Coordination Without Orchestration: Typed Events Replace the Central Conductor",
+    "article_url": "https://version2beta.com/papers/coordination-without-orchestration.pdf",
+    "summary": "Draft model: agents declare event types they consume and may emit; routing is implicit in the subscription graph, no agent has authority over another. Reachability, orphan emitters and structural deadlock are statically decidable before any agent fires; failures and human requests are first-class causal events. Working EventedAI implementation on NATS JetStream; draft, no measured task benchmark.",
+    "filed_by": "lattu (specialization: workflow-choreography-llm), 2026-12-17"
+  },
+  {
+    "published_date": "2026-11-03",
     "filed_date": "2026-12-10",
     "org": "Others/OpenHands",
     "doc_type": "Engineering",
@@ -3178,6 +3188,16 @@
     "article_url": "https://arxiv.org/abs/2610.41432",
     "summary": "Hybrid Computer Use gives general agents three channels: programmatic code and CLI, semantic accessibility-tree interaction, and visual GUI, letting the model choose and combine them. Screenshot-and-mouse interfaces impose a human-interaction prior and hide the computer's semantic and programmatic capabilities. Exposing those capabilities improves OSWorld-style performance at lower cost.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-10-29",
+    "filed_date": "2026-12-17T12:17",
+    "org": "Others/SAP",
+    "doc_type": "Research Paper",
+    "tab_title": "Event Streams Break Request-Response Orchestration: Task Manager Cuts Queue Latency 14-75%",
+    "article_url": "https://aclanthology.org/2026.realm-1.27.pdf",
+    "summary": "SAP controlled simulation: 208 scenarios, 393 events, 1,051 expected agent calls across registries up to 200 agents. DAG Plan & Execute kept higher call precision; ReAct had stronger recall/completeness in several enterprise conditions. A Task Manager for priority, merging and preemption cut high-priority queue latency 14-75% and lifted related-event completeness over 20 points; simulation, not production readiness.",
+    "filed_by": "lattu (specialization: workflow-choreography-llm), 2026-12-17"
   },
   {
     "published_date": "2026-10-29",
@@ -4301,6 +4321,16 @@
   },
   {
     "published_date": "2026-08-20",
+    "filed_date": "2026-12-17T12:17",
+    "org": "Others/Temporal",
+    "doc_type": "Engineering",
+    "tab_title": "Temporal Agent Harness: Durable Turns, Policy Seam, Event Stream Around the Loop",
+    "article_url": "https://temporal.io/blog/temporal-agent-harness-durable-agent-infrastructure",
+    "summary": "Vendor architecture: every agent is a durable workflow surviving crashes and days-long human waits without rerunning completed work. A policy seam sits between model choosing a tool and tool executing; typed operations let agents compose; structured AgentEvents feed audit and downstream consumers. Early, actively evolving product; vendor-reported.",
+    "filed_by": "lattu (specialization: workflow-choreography-llm), 2026-12-17"
+  },
+  {
+    "published_date": "2026-08-20",
     "filed_date": "2026-12-11",
     "org": "Harvey",
     "doc_type": "Research",
@@ -4578,6 +4608,16 @@
     "article_url": "https://www.perplexity.ai/hub/blog/securing-agents-across-perplexity-s-client-endpoints-with-numbat",
     "summary": "Numbat is an open-source, cross-harness agent-security suite aimed at accidental meltdowns, where a trusted agent crosses boundaries while trying to complete an ordinary goal. A lightweight Go binary integrates through pre-action hooks, session artifacts, and OTLP telemetry to monitor, block, and forensically reconstruct agent activity. Its 52 built-in rules include multi-step sequence detections such as secret access followed by data egress.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-07-28",
+    "filed_date": "2026-12-17T12:17",
+    "org": "Others/Model Context Protocol",
+    "doc_type": "Engineering",
+    "tab_title": "MCP Goes Stateless: Sessions Leave the Protocol, Handles Enter the Application",
+    "article_url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/",
+    "summary": "2026-07-28 spec retires initialize handshake and session header; every request is self-describing and can land on any instance. Server input requests become multi round-trip retries; state moves to explicit handles the model passes as arguments. Twelve-month deprecation window; protocol coordinates tools, not agents.",
+    "filed_by": "lattu (specialization: workflow-choreography-llm), 2026-12-17"
   },
   {
     "published_date": "2026-07-27",
@@ -5181,6 +5221,16 @@
   },
   {
     "published_date": "2026-05-28",
+    "filed_date": "2026-12-17T12:17",
+    "org": "Others/A2A Project",
+    "doc_type": "GitHub",
+    "tab_title": "A2A v1.0.1: Agent-to-Agent Task Protocol Reaches Stable Patch Line",
+    "article_url": "https://github.com/a2aproject/A2A/releases/tag/v1.0.1",
+    "summary": "Latest A2A release after v1.0.0 in March 2026: HTTP binding media type, transcoding errors and TaskStatus fixes. A2A standardizes discovery and task lifecycle between independent agents; it carries handoffs, it does not decide who coordinates or who is accountable.",
+    "filed_by": "lattu (specialization: workflow-choreography-llm), 2026-12-17"
+  },
+  {
+    "published_date": "2026-05-28",
     "filed_date": "2026-12-10",
     "org": "Shopify",
     "doc_type": "Marketing",
@@ -5418,6 +5468,26 @@
     "article_url": "https://arxiv.org:443/abs/2605.08261",
     "summary": "A 1MB replay script that blindly executes recorded actions without observing the screen outperforms frontier models on static computer-use benchmarks, with expected success exactly equal to the source agent's pass@k in deterministic environments. The paper traces this to non-principled environment design and evaluation methodology. It proposes PRISM design principles and DigiWorld, 15 sandboxed mobile apps with over 3.2 million verified configurations.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-05-05",
+    "filed_date": "2026-12-17T12:17",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "Saga Compensation for Agents: Log-Based Recovery Is 1.5-8x Cheaper Than LLM Recovery",
+    "article_url": "https://arxiv.org/abs/2605.03409",
+    "summary": "Robust Agent Compensation adds log-based, deterministic compensation for unintended side effects through existing framework extension points, without changing agent code. On tau-bench and REALM-Bench complex problems it reports 1.5-8x or more better latency and token economy than LLM-based recovery. Recovery is program-owned, not another model improvising rollback.",
+    "filed_by": "lattu (specialization: workflow-choreography-llm), 2026-12-17"
+  },
+  {
+    "published_date": "2026-05-04",
+    "filed_date": "2026-12-17T12:17",
+    "org": "Others/Basis Research Institute",
+    "doc_type": "Research Paper",
+    "tab_title": "Pact: Choreography Must Explain Why a Self-Interested Agent Follows the Protocol",
+    "article_url": "https://arxiv.org/abs/2605.03143",
+    "summary": "Choreographic programming gives correct-by-construction, deadlock-free protocols but assumes cooperative participants. Pact adds agent choice, declared values and nature variables so every protocol maps to a formal game, with a preliminary bounded-rational solver. Preliminary talk paper; incentive compatibility and projection correctness proofs remain future work.",
+    "filed_by": "lattu (specialization: workflow-choreography-llm), 2026-12-17"
   },
   {
     "published_date": "2026-05-02",
@@ -6040,6 +6110,16 @@
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
   },
   {
+    "published_date": "2026-02-03",
+    "filed_date": "2026-12-17T12:17",
+    "org": "Others/DeepWisdom",
+    "doc_type": "Research Paper",
+    "tab_title": "AOrchestra: The Coordinator Invents the Worker, 16.28% Over Strongest Baseline",
+    "article_url": "https://arxiv.org/abs/2602.03786",
+    "summary": "Central orchestrator creates sub-agents on the fly as an instruction/context/tools/model tuple, curating context and selecting tools and model per subtask. Across GAIA, SWE-Bench and Terminal-Bench it reports 16.28% relative improvement over the strongest baseline with Gemini-3-Flash. Orchestrator executes nothing itself; coordination overhead is the stated cost.",
+    "filed_by": "lattu (specialization: workflow-choreography-llm), 2026-12-17"
+  },
+  {
     "published_date": "2026-02-01",
     "filed_date": "2026-12-10",
     "org": "Shopify",
@@ -6088,6 +6168,16 @@
     "article_url": "https://www.databricks.com/resources/ebook/state-of-ai-agents",
     "summary": "Gated report: 20,000+ organizations, multi-agent +327%, evaluation ~6x and governance 12x production multipliers. Marketing report with useful telemetry.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-01-23",
+    "filed_date": "2026-12-17T12:17",
+    "org": "Others/Camunda",
+    "doc_type": "Engineering",
+    "tab_title": "Camunda Ad-Hoc Sub-Process: LLM Chooses Task Order Inside a BPMN Frame",
+    "article_url": "https://camunda.com/blog/2026/01/use-local-llms-with-c8-run/",
+    "summary": "BPMN ad-hoc sub-process removes predefined sequence: tasks are tools with names and descriptions, the LLM decides which run, repeat or skip, inside a modeled process frame. Shown with a local GPT-OSS 20B model. Vendor tutorial, no production measurement; dynamic path, bounded task set.",
+    "filed_by": "lattu (specialization: workflow-choreography-llm), 2026-12-17"
   },
   {
     "published_date": "2026-01-23",

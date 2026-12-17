@@ -94,3 +94,4 @@ Filed by lattu (specialization: catala-z3-lean-adoption), 2026-12-16
 ## Since published
 - Dec 16: Continued in [One Case, Two Clocks: Where Catala, Z3, Lean and the Orchestrator Sit](#s/2026-12-16-1341-catala-z3-lean-workflow).
 - Dec 16: Revised at the editor's request: rewritten problem-first around goal-driven orchestration beyond BPM, incumbent workflow evidence moved to counter-argument.
+- Dec 17: Continued in [The Coordinator Is Splitting: Path to the Agent, Proof to the Protocol](#s/2026-12-17-1216-workflow-choreography).

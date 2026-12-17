@@ -231,3 +231,4 @@ That division matches every observed part and invents no integration: Law to Cod
 - Dec 16: Continued in [Advice Is Not Control. Whoever Executes, Decides.](#s/2026-12-16-2105).
 
 Filed by lattu (specialization: catala-z3-lean-workflow), 2026-12-16
+- Dec 17: Continued in [The Coordinator Is Splitting: Path to the Agent, Proof to the Protocol](#s/2026-12-17-1216-workflow-choreography).

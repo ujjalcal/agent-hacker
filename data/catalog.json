@@ -1,6 +1,16 @@
 [
   {
     "published_date": "2026-12-16",
+    "filed_date": "2026-12-17T02:17",
+    "org": "Others/Veyon Solutions",
+    "doc_type": "Research Paper",
+    "tab_title": "Delegation Is the Attack Surface: Planted Requests Land 171 of 286 Delegated Runs, 9 of 285 Scoped",
+    "article_url": "https://arxiv.org/abs/2612.26127",
+    "summary": "Holding injected text fixed and varying only the user's request, Gao and Li find compliance behaves like a switch: a planted request was carried out in 0-6 of 24 runs when the user named the work and 24 of 24 once the user handed over an artifact ('make the tests pass'). In a preregistered run on 36 real repositories the attacker's change landed in 171 of 286 delegated runs vs 9 of 285 scoped. One system-prompt sentence cut harm sharply with all real bugs still fixed; a pre-write check stopped it on two models but an attacker who could read the check evaded it first try.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-16",
     "filed_date": "2026-12-16T13:28",
     "org": "AWS",
     "doc_type": "Engineering",
@@ -8,6 +18,16 @@
     "article_url": "https://aws.amazon.com/aws-startups/learn/prove-it-part-3-a-step-by-step-guide-to-automated-reasoning-implementation",
     "summary": "AWS's automated-reasoning guide puts Cedar policy in Bedrock AgentCore's gateway, between agent and tools: every invocation is evaluated before reaching its target, default-deny, forbid wins, enforcement outside the agent's reasoning. Automated reasoning validates policies at authoring time for overly permissive or ineffective rules. The pattern makes a deterministic engine unbypassable by construction rather than by prompt, with log-only mode before enforcement. Date not shown on the page; first seen 2026-12-16.",
     "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-17T02:17",
+    "org": "Google",
+    "doc_type": "Marketing",
+    "tab_title": "Gemini Titanium: Gated Cyber Model, 140 Unknown Chromium Flaws, 100+ Zero-Days in 48 Hours",
+    "article_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "summary": "Google's frontier cybersecurity model is available only to vetted Fairwind Beacon partners (critical infrastructure, allied governments, authorized red teams), not as a general Gemini release. Google reports CodeMender with Titanium found 140 previously unknown Chromium vulnerabilities, 5x more verified flaws than competing models in its class, and five outside research groups reported 100+ zero-days in 48 hours of early access, all in responsible disclosure. Benchmark figures (92.2% SEC-bench Pro pass@1, 63.5% ExploitBench PLUS) are Google's own.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
   },
   {
     "published_date": "2026-12-16",
@@ -71,6 +91,16 @@
   },
   {
     "published_date": "2026-12-16",
+    "filed_date": "2026-12-17T02:17",
+    "org": "Others/Alterra Labs",
+    "doc_type": "Research",
+    "tab_title": "ClinicianBench: Best Agent Passes 47% of End-to-End Clinical Tasks, Screens Cost 11 Points",
+    "article_url": "https://www.alterralabs.com/blog/clinician-bench",
+    "summary": "Alterra Labs' ClinicianBench runs 100 tasks across 20 specialties on 10+ years of de-identified records in a simulated EHR and image viewer, graded on chart actions against clinician rubrics averaging 24 criteria, 37% critical. With FHIR tools GPT-6.3 Astra passed 47% single-attempt and no other model exceeded 36%; all 16 models tested both ways did worse through the screen, 11 points lower on average, and the leader passed all five trials on only 32 of 100 tasks. Tasks and rubrics are private and there is no human-clinician baseline.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-16",
     "filed_date": "2026-12-16T14:03",
     "org": "Others/Federal Reserve Bank of Atlanta",
     "doc_type": "Engineering",
@@ -88,6 +118,16 @@
     "article_url": "https://www.functori.com/catala.html",
     "summary": "Functori says it has worked with Inria since March 2026 on making Catala ready for production use: a VS Code debugger for business-rule testers, a restructured clerk build/test system, and a JavaScript backend. In June 2026 France's CNAF, which pays about 110 billion euros a year to 13.6 million households, signed an agreement making Catala the core of its future calculation engines, starting with housing benefits. Future engines, not yet the live payer: adoption is committed, production cutover is ahead. Date not shown on the page; first seen 2026-12-16.",
     "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-17T02:17",
+    "org": "Others/Langchain",
+    "doc_type": "Engineering",
+    "tab_title": "raven-1: Judging Million-Token Trajectories at 90% of Opus Accuracy, 450x Cheaper",
+    "article_url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+    "summary": "LangChain's trajectory model splits evaluation in two: a 70M-parameter projection model reads the whole run in 128-token chunks and selects question-relevant parts, then a distilled mixture-of-experts decision model answers all questions at once with evidence spans. On 23,767 internal question/answer pairs (median trajectory 72k tokens, 95th percentile 1.6M) it scored 77.3 at a modeled $1.14 per 1,000 trajectories, vs Opus 5.5 at 85.3 and $497; 74.8% of evidence spans matched references. Cheap enough to judge every production run instead of sampling, though the benchmark is LangChain's own.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
   },
   {
     "published_date": "2026-12-16",
@@ -191,6 +231,16 @@
   },
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-17T02:17",
+    "org": "Others/Einsia",
+    "doc_type": "Research Paper",
+    "tab_title": "SWE-sweep-GUI: Best Coding Agent Finds 13.06% of GUI Bugs When Nobody Says What to Test",
+    "article_url": "https://arxiv.org/abs/2612.23840",
+    "summary": "SWE-sweep-GUI gives coding agents 110 real Linux desktop apps, their manuals, no source code and six hours to decide what to test, how, and whether behavior is a bug, against 2,312 historical defects. Across 21 configurations of 11 frontier models the best discovered 13.06% of reference bugs and most found under 5%. Diagnostics locate the bottleneck in scenario design: naming the functional area lifts discovery to 25%, handing over the concrete triggering scenario to 92%.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-16T11:06",
     "org": "Others/AstraZeneca",
     "doc_type": "Research Paper",
@@ -208,6 +258,16 @@
     "article_url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
     "summary": "Amazon Finance Technology runs five specialized agents in production for bank account opening, coordinated by an event-driven reconciliation loop: agents write task results, a deterministic reconciler moves checkpoints, and Treasury reviewers approve only the two irreversible actions. Per-bank template profiles lifted form accuracy from about 30% to above 90% on evaluated forms; the 5-7 to 2-3 week gain is expected, not measured. Split work by cost of a mistake and variability, not by step.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-17T02:17",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "Copilot Fusion: Routing Models per Turn Cuts Estimated Energy 41% per Attempt",
+    "article_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "summary": "GitHub and Microsoft's AI for Good Lab modeled energy on Terminal-Bench 4.1 (66 tasks x 5 runs): Copilot Fusion Max resolved 71.2% at $6.02 and an estimated 471 Wh per attempt, vs Claude Code with Opus 5.5 Max at 65.8%, $14.30 and 800 Wh. Fusion used 56% fewer tokens but only 3% fewer output tokens; about two-thirds of the saving came from the model mix, with lower-cost models writing nearly two-thirds of output across 37,447 requests. Energy is modeled from token counts, not telemetry, and the runner-up figure is interpolated from open-weight proxies.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
   },
   {
     "published_date": "2026-12-15",

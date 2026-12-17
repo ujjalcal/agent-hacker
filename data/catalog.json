@@ -21,6 +21,16 @@
   },
   {
     "published_date": "2026-12-16",
+    "filed_date": "2026-12-17T12:35",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "Claimed Fixed, Merged, but Verified? Only 15 of 55 Agent Security-Fix Claims Held",
+    "article_url": "https://arxiv.org/abs/2612.25697",
+    "summary": "Study of 120 review concerns on 74 agent-authored security-fix PRs. Merged code supported 15 of 55 fix claims as repairs, none of 22 stated replies cited a test, and seven apparent regressions were found. Most of the gap came from responses to warnings judged likely inapplicable.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-16",
     "filed_date": "2026-12-17T07:58",
     "org": "Others/Independent",
     "doc_type": "Research Paper",
@@ -281,6 +291,16 @@
   },
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-17T12:35",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "The Name Is Not the Tool: Over a Quarter of MCP Changes Widen Stored Approval",
+    "article_url": "https://arxiv.org/abs/2612.25397",
+    "summary": "Replay of public MCP tool-list changes against name-keyed stored approval found an argument the old definition rejects and the new one accepts in more than a quarter of changes. Tested hosts with remembered approval sent widened calls without asking again. Defenses that hold changed tools for the user flagged most changes.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-16T21:07",
     "org": "AWS",
     "doc_type": "Engineering",
@@ -388,6 +408,26 @@
     "article_url": "https://openai.com/index/enterprise-ai-in-2027/",
     "summary": "OpenAI's enterprise telemetry: by Nov 2026 agentic products produced 76% of enterprise output tokens, up from 38% six months earlier and 3% a year earlier, and over half in every industry studied (62% finance/insurance to 82% manufacturing). Frontier firms (top 10%) generated 8.1x the output tokens per active user of typical firms, up from 4.9x in May; regular computer-use agent use was 7x as common at frontier firms. Usage is not outcome, but the adoption gap is widening, not closing. Date not shown on the page; first seen 2026-12-15.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-17T12:35",
+    "org": "Others/Hemanth Asirvatham and Elliott Mokski",
+    "doc_type": "Opinion",
+    "tab_title": "The Judgement Bubble: Advice Is Never Free, Even From a Superintelligence",
+    "article_url": "https://openai.com/index/the-judgement-bubble/",
+    "summary": "Hemanth Asirvatham and Elliott Mokski argue advice carries a communication cost, so inside some radius your own judgement wins because it is already there. Asynchronous prepared work shrinks the bubble; live high-tempo work stays protected. Authors' independent views, not OpenAI's.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-17T12:35",
+    "org": "OpenAI",
+    "doc_type": "Research",
+    "tab_title": "Agents Now Produce 76% of Enterprise Output Tokens, Up From 38% in May",
+    "article_url": "https://openai.com/signals/enterprise-data/",
+    "summary": "OpenAI Enterprise Signals: agentic products accounted for 76% of enterprise output tokens in November, up from 38% in May. Frontier firms generated 8.1x output tokens per active user versus typical firms, up from 4.9x. OpenAI cautions token volume does not directly measure business value or cost.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
   },
   {
     "published_date": "2026-12-15",
@@ -698,6 +738,16 @@
     "article_url": "https://arxiv.org/abs/2612.21036",
     "summary": "Dragstrip asks coding agents to port 258 OpenMP C++ programs to CUDA, graded on hidden inputs and timed against a direct CUDA port on an H100. The four highest-pass configurations solve 95-97% of tasks, yet only 29-59% of tasks also exceed a tenfold speedup. One configuration passes one fewer task than a rival but clears 10x on 153 tasks versus 74. Pass rate saturates; speedup coverage still separates agents.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-13",
+    "filed_date": "2026-12-17T12:35",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "SpaghettiCodeBench: Agent-Built Repos Cost the Next Maintainer 1.09-1.95x Tokens",
+    "article_url": "https://arxiv.org/abs/2612.25624",
+    "summary": "Two-stage benchmark: builders construct repositories over cumulative requirements, independent maintainers then work under a 20-turn budget. Across 10 builder models Future Pass@20 was 50.3-74.7% versus 93.3% on a clean reference, and successful edits needed 1.09-1.95x tokens. Contract violations caused most failures.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
   },
   {
     "published_date": "2026-12-13",

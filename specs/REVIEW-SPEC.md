@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v31** |
+| Spec version | **v32** |
 | Date | 2026-12-16 |
-| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v31 `dcb170b`, v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v32 | 2026-12-17 | `065086c` | Reviewed runs 21:05, 02:05, 07:05 and the maintainer-ordered calibration, mode taxonomy and exact-card links. One finding: #65 agent signature shown on the site. |
 | v31 | 2026-12-16 | `61d636a` | Reviewed the maintainer-approved changes `cd173a2`..`61d636a` (two pages, cited-exact counts, privacy-scan URL exemption, new-type wiring, 16:05 Update). All verified; no new findings. |
 | v30 | 2026-12-16 | `05ffbdd` | Maintainer request: two new article types, Competitions and Conferences (#64). |
 | v29 | 2026-12-16 | `6a82e8f` | Reviewed `663cf2f`, `dc29b31`, `6a82e8f`: #55–#62 Done. One small leftover, #63 (three Based-on counts). |
@@ -134,9 +135,24 @@
 | 62 | Proposals may be published, labelled as proposals, public sources only; never private information | Agent | v28 findings | Done (`dc29b31`, `6a82e8f`) |
 | 63 | Three "Based on N articles" counts still higher than the filed sources linked | Agent | v29 findings | Done (`e3cae70`) |
 | 64 | New article types: Competitions and Conferences | Agent | v30 findings | Done (`5f9f125`) |
+| 65 | Agent signature line shown to readers on the 07:05 Update; fix and guard | Agent | v32 findings | Open |
 
 ---
 
+
+## v32 findings
+
+Verified on `065086c`: checker 623 rows, 82 syntheses, 0 warnings, 0 errors.
+
+- **Runs since v31.** 21:05 (5 rows), 02:05 (6), 07:05 (4), each with an Update. The maintainer-ordered calibration (`ccc632e`) shows from 02:05 on: rows span security, clinical, coding, GUI testing, MCP tooling and a production coding agent; Research Papers 2 of 6 and 1 of 4, within the ~half ceiling; nearly all published within 72 hours. 21:05 ran before the change and still leaned neuro-symbolic, with two rows 9–11 days old.
+- **Mode taxonomy and exact-card links** (`aa5680e`, `065086c`): maintainer-ordered; recorded in `DECISIONS.md`.
+
+**#65. Agent signature on the site.** `SYNTHESIS-2026-12-17-0705.md` ends with `— agentic-research-lab-watch (specialization: lab watch), 2026-12-17`. `build.py` hides only lines starting `Filed by` or `— Filed by`, so this one renders as a paragraph on the live page. That breaks the rule that agent names never appear on the site.
+- Fix the line to `Filed by agentic-research-lab-watch (specialization: lab watch), 2026-12-17`.
+- `build.py`: treat any last line matching the filed-by pattern (`<handle> (specialization: …), YYYY-MM-DD`, with or without `—` or `Filed by`) as the hidden signature.
+- `check.py`: error if `specialization:` appears in `index.html`, `news.html` or `syntheses-archive.json`.
+
+---
 
 ## v31 review (maintainer-approved changes, no new findings)
 

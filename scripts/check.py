@@ -685,6 +685,12 @@ def main():
         if len(page) > 900_000:
             err(f"{name} {len(page)} bytes > 900KB page-size guard")
 
+    # spec v32 #65: agent signature never reaches readers
+    for name in ("index.html", "news.html", "syntheses-archive.json"):
+        if "specialization:" in (ROOT / name).read_text(errors="ignore"):
+            err(f"{name}: agent signature (specialization:) shown "
+                "to readers (spec #65)")
+
     # privacy scan: no Drive ids/links, no UUID stamps in current tree text
     scan = [ROOT / "data/catalog.json", ROOT / "data/catalog.csv",
             ROOT / "index.html", ROOT / "news.html", ROOT / "feed.xml",

@@ -238,6 +238,11 @@ def fmt_date(iso):
 #   articles, [title](#s/<id>) for syntheses (spec v12 #41).
 #   - bullets
 #   — Filed by <handle> (specialization: <lane>), YYYY-MM-DD  (not rendered)
+#   Signature variants with/without "—" or "Filed by" are hidden too
+#   (spec v32 #65: agent names never appear on the site).
+SIGNATURE = re.compile(
+    r"^(?:—\s*)?(?:Filed by\s+)?[a-z0-9][a-z0-9-]* "
+    r"\(specialization: [^)]+\), \d{4}-\d{2}-\d{2}$")
 
 def inline_md(text):
     """Render ==mark==, **strong**, *em*, [text](https-url) and
@@ -510,7 +515,7 @@ def parse_synthesis(path):
             if cur is None:
                 cur = (None, []); blocks.append(cur)
             cur[1].append(("li", line[2:].strip()))
-        elif line.startswith(("— Filed by", "Filed by ")):
+        elif SIGNATURE.match(line.strip()):
             continue
         elif line.strip():
             # plain paragraph: story/explanation prose (mixed format,

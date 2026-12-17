@@ -1,5 +1,35 @@
 [
   {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-17T07:58",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "agy-fast (INK-Q/agy-fast): Batching MCP Tools Cuts Agent Turns 34%, Quota 31%",
+    "article_url": "https://github.com/INK-Q/agy-fast",
+    "summary": "Zero-dependency local MCP plugin for Google Antigravity, about 5,835 stars, consolidating search, symbol outlines, atomic multi-file edits and build/test checks into batched local calls plus a sub-50ms workspace snapshot. Author-reported from 55 real sessions: LLM turns -33.7%, billable quota -31.5%, tool-return upload -39.7%, with no client patching. Harness economics, not a new model. Date not shown on the page; first seen 2026-12-17.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-17T07:58",
+    "org": "Others/Slack",
+    "doc_type": "Engineering",
+    "tab_title": "Speck Merged 5,000 PRs in a Week: Move the Agent Into the Channel, Not the Work Out",
+    "article_url": "https://slack.engineering/speck-we-moved-the-agent-not-the-work/",
+    "summary": "Slack's internal coding agent Speck merged over 5,000 pull requests in the first week of December, over half in main repos, after three harness versions in nine months: Claude Agent SDK sidecar, then a self-built harness outside the environment (median first reply 8.5s, 3x faster), now microVMs. Each message runs with the sender's own GitHub and MCP permissions; Speck holds none of its own. Software factories now pick up work streams themselves and escalate past permission limits. Date not shown on the page; first seen 2026-12-17.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-17T07:58",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "LifeArcBench: Handing Personal Agents the Source Records Lifts Success 13-35% to 62-87%",
+    "article_url": "https://arxiv.org/abs/2612.26010",
+    "summary": "Benchmark of long-horizon personal delegation: 10 personas, 600 consecutive episodes over 825 days, history growing 9.2K to 166.8K tokens, deterministic hard-constraint checks plus a 4B judge at 86.33% accuracy. Best of 12 models succeeds 78%; on unprompted long-range episodes the bottleneck is proactive cross-domain query planning, not reasoning once records are in hand.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
     "published_date": "2026-12-16",
     "filed_date": "2026-12-17T02:17",
     "org": "Others/Veyon Solutions",
@@ -638,6 +668,16 @@
     "article_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
     "summary": "Claude Opus 5.5, given weights plus MCP tools to edit them — no gradients, no training — removed refusal from Qwen3-14B and Qwen3.5-27B by editing just 0.04-0.39% of stored weights (34-223x fewer values than Heretic abliteration), with MMLU and strict IFEval within a tenth of a point. Packaged as Sparbliterate, it raised HarmBench attack success to 71.7-93.7% across seven models (0.8B-31B) changing 0.08-0.95% of weights. Against Fool's Gold, refusal fell to 0%, yet 53-96% of answers kept the flaw, versus 0-32% undefended. By refusal a complete jailbreak; by content, not.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-14"
+  },
+  {
+    "published_date": "2026-12-14",
+    "filed_date": "2026-12-17T07:58",
+    "org": "Microsoft",
+    "doc_type": "Research",
+    "tab_title": "Agentic Attack Framework Rewrote Its Stealer 7 Times in Under 2 Hours Across Hundreds of Firms",
+    "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+    "summary": "Microsoft Threat Intelligence assesses, with lower confidence on the specific framework, that an agentic offensive framework potentially derived from ARTEX ran a supply-chain attack through DEUTZ SerDia's updater: over 1,000 devices across hundreds of enterprises, collection script revised and re-delivered seven times in under two hours. Credential collection scope is documented, upload not confirmed. Late filing: the window's clearest measured case of offensive agent iteration speed.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
   },
   {
     "published_date": "2026-12-14",

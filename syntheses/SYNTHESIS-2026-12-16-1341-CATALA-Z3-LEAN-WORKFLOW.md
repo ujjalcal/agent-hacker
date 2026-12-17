@@ -228,5 +228,6 @@ That division matches every observed part and invents no integration: Law to Cod
 - Dec 16: Revised at the editor's request: applicability resolver and calendar framing, sequence diagrams, AI orchestrator in the release loop, FPSOT/US context, detection-vs-determination and US-alternatives sections added.
 - Dec 16: Revised at the editor's request: Resolver and Z3 merged into one Resolver (Z3/SMT) participant with API-call step labels, Gate labelled Dogwood/Cedar, applicability made per-requirement, verification tiered by concrete question instead of maximal on every change.
 - Dec 16: Revised at the editor's request: UORF compared with Catala as portable match-rank-act interchange versus statute formalization, with pre-release status and missing effective-date evidence labelled.
+- Dec 16: Continued in [Advice Is Not Control. Whoever Executes, Decides.](#s/2026-12-16-2105).
 
 Filed by lattu (specialization: catala-z3-lean-workflow), 2026-12-16

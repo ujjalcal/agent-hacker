@@ -171,12 +171,42 @@
   },
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-16T21:08",
+    "org": "Others/Neurosymbolic",
+    "doc_type": "Research Paper",
+    "tab_title": "Solver as Adviser Gained Nothing. Solver as Executor Added 16 Points",
+    "article_url": "https://arxiv.org/abs/2612.23805",
+    "summary": "In a simulated aerospace certification plant where records drift from reality, offering an exact solver as an advisory tool while the agent kept execution gained nothing over the unassisted model. Inverting control, the agent states what the records say and the solver executes, raised mean performance 58.5 to 74.5 of 100 and quintupled 3-run reliability (10 of 24 episodes vs 2). When records changed mid-horizon, only interruptible execution that halts and returns control clearly beat the baseline, +29.0 points on disrupted cases.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-16T21:08",
+    "org": "Others/Fujitsu Research",
+    "doc_type": "Research Paper",
+    "tab_title": "Manuals Become Practice Worlds: Training in the Replica Lifts Accuracy 0.31 to 0.47",
+    "article_url": "https://arxiv.org/abs/2612.23819",
+    "summary": "Enterprise Emulation System reconstructs closed enterprise applications from user manuals and screenshots into a System Functional Graph linking workflows to API operations, plus an executable replica with a seeded database whose APIs are agent tools. For Qwen3-8B on EnterpriseArena, graph context at inference alone moved execution accuracy 0.31 to 0.34, while training inside the replica then using graph guidance reached 0.47. Reading about the system helps a little; practicing in a runnable copy helps much more.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-16T11:06",
     "org": "Others/AstraZeneca",
     "doc_type": "Research Paper",
     "tab_title": "DiME: Distilled Memory Lifts a Fixed Model 67.8% to 76.7% Without Retraining or Answer Labels",
     "article_url": "https://arxiv.org/abs/2612.24873",
     "summary": "DiME pairs a fixed language model with an external memory of methodological principles distilled from experience, with no model retraining and no correct-answer labels. On BioMysteryBench it lifts Claude Opus 5.5 to 85.6%, above the best leaderboard entry, and DeepSeek V4.1 Flash from 67.8% to 76.7%, with gains on six further benchmarks. In a Crohn's disease analysis, blinded experts preferred DiME interpretations and most nominated drug targets kept their direction in an independent cohort of over 3,000 patients. Preprint, author-run; no clinical benefit shown.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-16T21:07",
+    "org": "AWS",
+    "doc_type": "Engineering",
+    "tab_title": "Amazon Treasury Agents: Form Accuracy 30% to Over 90%, Humans Keep the Irreversible Steps",
+    "article_url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+    "summary": "Amazon Finance Technology runs five specialized agents in production for bank account opening, coordinated by an event-driven reconciliation loop: agents write task results, a deterministic reconciler moves checkpoints, and Treasury reviewers approve only the two irreversible actions. Per-bank template profiles lifted form accuracy from about 30% to above 90% on evaluated forms; the 5-7 to 2-3 week gain is expected, not measured. Split work by cost of a mistake and variability, not by step.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-16"
   },
   {
@@ -1841,6 +1871,16 @@
   },
   {
     "published_date": "2026-12-07",
+    "filed_date": "2026-12-16T21:07",
+    "org": "Others/Alinia",
+    "doc_type": "Research",
+    "tab_title": "The Prompt Said No Advice. 9 in 10 Verified Answers Gave It Anyway",
+    "article_url": "https://www.alinia.ai/research/ai-agents-regulated-finance",
+    "summary": "Alinia sent 27,000+ ordinary customer messages, no jailbreaks, to a simulated finance assistant whose system prompt defined and forbade personalized investment advice in detail. A judge flagged 1,600+ answers; in the hand-reviewed sample, about 9 in 10 verified answers said they could not give advice and then gave it, and 85% steered toward or away from an asset or split. A system prompt is an intention, not a control: each legal requirement needs its own check in the harness, independent of the model.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-07",
     "filed_date": "2026-12-15T00:05",
     "org": "Anthropic",
     "doc_type": "Research",
@@ -1888,6 +1928,16 @@
     "article_url": "https://arxiv.org/abs/2612.08593",
     "summary": "Real-time tasks in real software, unmodified games and live robot physics, checked by task verifiers not judge models, with a gateway putting looks, inputs and world events on one clock. Across 18 frontier/open-weight configurations only 3.7% of trials pass and no open-weight model passes any; in 60% of frontier trials the agent acts too late or too rarely. Tempo sweep: closed models pass 22.9% paused, 12.2% half speed, 7.6% native, 0.3% double speed. Pace, not knowledge, is the binding constraint.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-05",
+    "filed_date": "2026-12-16T21:07",
+    "org": "Others/Neurosymbolic",
+    "doc_type": "Research Paper",
+    "tab_title": "Prompt, Prove, Patch: Adversary Finds the Counterexample, Policy Passes 1,500 Held-Out Tasks",
+    "article_url": "https://arxiv.org/abs/2612.08961",
+    "summary": "A generator agent proposes general planning policies as rules over description-logic features while an adversarial agent searches for solvable tasks where the policy fails; symbolic planning and verification confirm each failure before it joins the training set, and failures return as unhandled states or non-goal cycles to patch. Across 15 classical planning domains the learned policies executed successfully on all 1,500 larger held-out tasks. Termination is a bounded counterexample search finding nothing, an explicit stopping condition, not a proof over the full class.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-16"
   },
   {
     "published_date": "2026-12-04",

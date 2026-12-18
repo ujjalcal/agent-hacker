@@ -171,6 +171,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T10:54",
+    "org": "Meta",
+    "doc_type": "Marketing",
+    "tab_title": "Muse: Persistent Secure VM, Connectors, Background Work",
+    "article_url": "https://muse.ai/",
+    "summary": "Meta's official Muse page describes a persistent, isolated Secure VM with browser, storage, CPU and memory for real work. Muse connects to user-chosen apps and can build missing tools. That supports running a file-based agent system; it does not state a lifecycle-hook or skill-enforcement guarantee. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T09:41",
     "org": "Anthropic",
     "doc_type": "Engineering",

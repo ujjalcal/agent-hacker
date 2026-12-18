@@ -10,6 +10,16 @@
     "filed_by": "lattu (specialization: bare-link filing), 2026-12-18"
   },
   {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T00:26",
+    "org": "Others/UK AI Security Institute",
+    "doc_type": "Engineering",
+    "tab_title": "Inspect Sandbox: Tool Work Runs in Container, Eval Code Stays Outside",
+    "article_url": "https://inspect.aisi.org.uk/sandboxing.html",
+    "summary": "Inspect provisions containers where tools, agents and scorers execute commands and code, with Docker built in and Kubernetes, Modal, Proxmox, Vagrant and others through an extension API. Provisioning a sandbox does not move the evaluation code into the container; only work requested through the sandbox interface runs there. That separation lets one Python eval compose dataset, solver and scorer while untrusted execution stays isolated. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: inspect-harbor-comparison), 2026-12-18"
+  },
+  {
     "published_date": "2026-12-17",
     "filed_date": "2026-12-17T17:21",
     "org": "AWS",
@@ -568,6 +578,16 @@
     "article_url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
     "summary": "LangChain ran its Deep Agents harness with open-weight Kimi K3 and GLM-5.3 on five disease protein targets Anthropic had evaluated: 30 runs, 24 hours each, 30 binders per run, controller on CPU EC2 with an H100 sandbox and LangSmith tracing. On the two small single-subunit targets open models often matched frontier Claude models (only Opus 5 consistently higher, often narrowly); on complex multimeric targets they lagged but kept improving through hour 24. No wet-lab test: ipSAE is a computational proxy.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-18T00:26",
+    "org": "Manifest",
+    "doc_type": "Marketing",
+    "tab_title": "Manifest Launches Around Harbor: $60M Seed, Harbor Hub GA",
+    "article_url": "https://www.manifest.sh/",
+    "summary": "Manifest, from the Terminal-Bench and Harbor team, announced a $60M seed led by a16z and Laude Ventures and made Harbor Hub generally available as a rollout server, task and dataset registry, and system of record. The company claims Harbor processes over 600 trillion tokens and $400M of token spend per week across frontier labs, data labs and enterprises; that scale figure is company-reported, not independently verified. Launch and funding, so Marketing under the strict test.",
+    "filed_by": "lattu (specialization: inspect-harbor-comparison), 2026-12-18"
   },
   {
     "published_date": "2026-12-15",
@@ -3840,6 +3860,16 @@
     "filed_by": "lattu (specialization: harness seeding rows), 2026-12-10"
   },
   {
+    "published_date": "2026-10-03",
+    "filed_date": "2026-12-18T00:26",
+    "org": "Others/Harbor",
+    "doc_type": "Engineering",
+    "tab_title": "Harbor: Task Is Instruction, Sandbox and Verifier, Trial Is One Attempt",
+    "article_url": "https://docs.harborframework.com/core-concepts",
+    "summary": "Harbor defines a task as instructions plus a sandbox environment and a verifier, implemented as a directory in the Harbor task format. A dataset collects tasks, usually a benchmark such as Terminal-Bench; a trial is one agent attempt and a job runs many trials in parallel. Pre-integrated agents and sandboxes such as Daytona and Modal, with custom agents and runtimes through interfaces, make the container task the portable unit.",
+    "filed_by": "lattu (specialization: inspect-harbor-comparison), 2026-12-18"
+  },
+  {
     "published_date": "2026-10-02",
     "filed_date": "2026-12-10",
     "org": "Meta",
@@ -5528,6 +5558,16 @@
     "article_url": "https://arxiv.org/abs/2605.16116",
     "summary": "ShopGym is an integrated framework for realistic simulation and scalable benchmarking of e-commerce web agents (NeurIPS 2026 Evaluations and Datasets Track). It preserves meaningful shopping task structure while enabling controllable, reproducible comparison across agents. E-commerce agents finally get an environment built for scientific evaluation rather than live-store anecdotes.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-05-15",
+    "filed_date": "2026-12-18T00:26",
+    "org": "Others/Harbor",
+    "doc_type": "Engineering",
+    "tab_title": "Harbor Verifier Gets Its Own Sandbox, Artifacts Cross Explicitly",
+    "article_url": "https://docs.harborframework.com/news/separate-verifier-sandboxes",
+    "summary": "Harbor can verify a task in a sandbox separate from the agent, copying only declared artifacts across. That adds a security boundary, lets the verifier use different resources and pre-baked dependencies, and prevents agent filesystem changes from being inherited. The constraint is real: verification sees copied artifacts, not full container state such as running processes, so tasks must write what the grader needs to an artifact path.",
+    "filed_by": "lattu (specialization: inspect-harbor-comparison), 2026-12-18"
   },
   {
     "published_date": "2026-05-15",

@@ -109,8 +109,11 @@ Derive the source list from the catalog; do not hardcode domains.
   runs none. Skip awesome-lists, generic inference/UI/CRM,
   marketing-only, tracked-org repos unless major. Summary: stars/week +
   total if verified, what it does, why it matters.
-- Bare link = file it: open, verify the date on the page, dedup by
-  cleaned URL, classify, summarize.
+- Bare link from the maintainer is steered: file it (open, verify the
+  date on the page, dedup by cleaned URL, classify, summarize), then
+  continue the steered pipeline — narrow research, read back, Deep dive
+  always (repeat test in `references/synthesis.md`), correct, publish.
+  Filing the row alone does not finish a steered link.
 - **Unverifiable date:** never guess early. If the page shows no date,
   `published_date` is the first-seen date (the day we found/filed it),
   so a link sent today surfaces under Published → Today. File with

@@ -36,6 +36,11 @@ def err(m):
 # counter-evidence. Every other external link in every
 # synthesis must be a catalog row (after URL cleaning).
 BACKGROUND_LINKS = {
+    "https://singlefamily.fanniemae.com/applications-technology/du-validation-service": "product page, Others marketing-only",
+    "https://confersolutions.ai/": "vendor product page, Others marketing-only, cited as vendor claim",
+    "https://www.consumerfinance.gov/compliance/circulars/circular-2022-03-adverse-action-notification-requirements-in-connection-with-credit-decisions-based-on-complex-algorithms/": "government guidance, 2022, older than 12 months",
+    "https://www.fhfa.gov/advisory-bulletin/ab-2022-02": "government guidance, revised May 2025, older than 12 months",
+    "https://www.ftc.gov/business-guidance/blog/2024/05/safeguards-rule-notification-requirement-now-effect": "government guidance, 2024, older than 12 months",
     "https://cursor.com/docs/rules#project-rules": "product docs (rule application modes)",
     "https://developers.openai.com/plugins/concepts/skills": "product docs (skill loading)",
     "https://ai.meta.com/research/publications/llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents/": "paper Apr 2025, older than 12 months",

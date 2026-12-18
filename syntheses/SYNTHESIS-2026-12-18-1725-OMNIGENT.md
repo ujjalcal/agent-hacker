@@ -94,3 +94,7 @@ Also test the exits. Export sessions, policies, memory and agent YAML. Remove Om
 - Whether memory improves results outside Databricks' internal benchmark.
 
 — Filed by lattu (specialization: steered-deep-dives), 2026-12-18
+
+## Since published
+
+- Dec 18: Continued in [Mortgage Agent Factory](#s/2026-12-18-1736-mortgage-factory).

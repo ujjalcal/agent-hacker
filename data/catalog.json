@@ -121,6 +121,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T17:36",
+    "org": "Others/Freddie Mac",
+    "doc_type": "Engineering",
+    "tab_title": "Freddie QC Sampling: Random, Targeted, Discretionary",
+    "article_url": "https://guide.freddiemac.com/app/guide/section/3402.2",
+    "summary": "Freddie Mac Guide 3402.2 requires post-closing QC samples of three types: random, targeted and discretionary. Random is at least 10% of a chosen production population, or a statistically valid sample at 95% confidence and 2% margin for larger sellers, scheduled so loans can be selected within 90 days of note date. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T02:28",
     "org": "Others/ICML",
     "doc_type": "Conferences",
@@ -247,6 +257,26 @@
     "tab_title": "Workflow Event Cap: Snapshot Exemption Rules",
     "article_url": "https://workflow-sdk.dev/docs/errors/max-events-exceeded",
     "summary": "Workflow SDK documentation: the per-run event ceiling is a backstop against runaway loops, with warnings at 50%, 80% and 95%. QuickJS runs with snapshotting restore VM memory and replay only events since the snapshot, so they are exempt from the default limit; disabling snapshots keeps the limit. Only runs started after the change qualify, failed runs are not revived, and some globals must move into steps. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T17:36",
+    "org": "Others/CFPB",
+    "doc_type": "Research",
+    "tab_title": "CFPB Streamlines Loss Mitigation, Records Still Required",
+    "article_url": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-finalization-of-rule-to-streamline-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/",
+    "summary": "CFPB finalized Regulation X changes expanding when servicers may evaluate incomplete loss-mitigation applications, with added procedural safeguards. Servicers must retain records evidencing compliance. CFPB estimates $2.3B annual savings, mostly avoided foreclosure costs; estimate is the Bureau's. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T17:36",
+    "org": "Others/Freddie Mac",
+    "doc_type": "Research",
+    "tab_title": "Freddie Digital Tools: Defect Rate 2.5x Lower With AIM and ACE",
+    "article_url": "https://www.freddiemac.com/perspectives/kevin-kauffman/turning-industry-feedback-into-better-outcomes",
+    "summary": "Freddie Mac reports lenders maximizing its digital capabilities can save up to $1,700 per loan and shorten cycle time by 8 days. Loans using AIM asset/income assessment and ACE collateral evaluation had a defect rate 2.5 times lower than loans without them; asset, income and liability account for 88% of defects. Freddie-reported analysis, not an independent trial. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
   },
   {

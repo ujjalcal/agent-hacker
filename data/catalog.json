@@ -1,5 +1,15 @@
 [
   {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T00:23",
+    "org": "Others/UK AI Security Institute",
+    "doc_type": "Engineering",
+    "tab_title": "Inspect: 200+ Evals From Composable Datasets, Solvers and Scorers, Agents Sandboxed",
+    "article_url": "https://inspect.aisi.org.uk/",
+    "summary": "Inspect, from the UK AI Security Institute and Meridian Labs, composes frontier evals from datasets, solvers/agents, tools and scorers, with over 200 pre-built evaluations and over 20 model providers. It runs multi-agent and external agents like Claude Code and Codex CLI, with MCP tools, and sandboxes untrusted code in Docker, Kubernetes, Modal, Proxmox or Vagrant. Task, agent behavior and grading stay independent, so one eval can swap model, agent or scorer without rewriting the test. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: bare-link filing), 2026-12-18"
+  },
+  {
     "published_date": "2026-12-17",
     "filed_date": "2026-12-17T17:21",
     "org": "AWS",

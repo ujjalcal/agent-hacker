@@ -37,6 +37,10 @@ def err(m):
 # synthesis must be a catalog row (after URL cleaning).
 BACKGROUND_LINKS = {
     "https://singlefamily.fanniemae.com/applications-technology/du-validation-service": "product page, Others marketing-only",
+    "https://investor.blend.com/news/news-details/2026/Early-Production-Results-for-Blends-Autopilot-Show-What-Agentic-AI-Means-For-Lending/default.aspx": "vendor production claim; Others marketing-only, cited as vendor evidence",
+    "https://www.ocrolus.com/blog/reduce-cost-per-loan-mortgage/": "vendor client study; Others marketing-only, cited as vendor evidence",
+    "https://mortgagetech.ice.com/blog/the-ai-native-mortgage-supporting-intelligent-compliant-adoption": "vendor architecture claim; Others marketing-only",
+    "https://tavant.com/article/ai-powered-touchless-mortgage-lending-automation-platform": "vendor claim; Others marketing-only, cited as vendor evidence",
     "https://confersolutions.ai/": "vendor product page, Others marketing-only, cited as vendor claim",
     "https://www.consumerfinance.gov/compliance/circulars/circular-2022-03-adverse-action-notification-requirements-in-connection-with-credit-decisions-based-on-complex-algorithms/": "government guidance, 2022, older than 12 months",
     "https://www.fhfa.gov/advisory-bulletin/ab-2022-02": "government guidance, revised May 2025, older than 12 months",

@@ -85,3 +85,7 @@ Measure what operators feel and what investors punish: clean-pass rate, defect r
 - Whether servicing agents prove deadline and record accuracy under examination.
 
 — Filed by lattu (specialization: steered-deep-dives), 2026-12-18
+
+## Since published
+
+- Dec 18: Continued in [Mortgage Factory Blueprint](#s/2026-12-18-1812-mortgage-blueprint).

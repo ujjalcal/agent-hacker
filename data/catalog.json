@@ -1,6 +1,16 @@
 [
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T09:41",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Code Hooks: Deterministic Control, Re-Inject Context After Compaction",
+    "article_url": "https://code.claude.com/docs/en/hooks-guide",
+    "summary": "Hooks are user-defined shell commands run at lifecycle points, giving deterministic control: actions always happen rather than relying on the LLM to choose them. Uses include blocking commands before execution, formatting after edits, and injecting context at session start. A SessionStart hook with the compact matcher re-injects critical context after compaction, which otherwise summarizes important details away. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T01:20",
     "org": "Others/Terminal-Bench",
     "doc_type": "GitHub",
@@ -101,6 +111,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T09:41",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Anthropic Enterprise Skills: Eval Triggering, Coexistence, Instruction Following",
+    "article_url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/enterprise",
+    "summary": "Anthropic's enterprise guide treats skills as governed software: vet before deployment, then evaluate triggering accuracy, isolation, coexistence with other skills, instruction following and output quality as separate dimensions. Authors submit 3-5 representative queries covering should-trigger, should-not-trigger and ambiguous cases, tested across the models in use. Declining trigger accuracy means fix the description; coexistence conflicts mean consolidate or narrow overlapping skills. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T09:37",
     "org": "Others/Vercel",
     "doc_type": "Engineering",
@@ -178,6 +198,16 @@
     "article_url": "https://github.com/INK-Q/agy-fast",
     "summary": "Zero-dependency local MCP plugin for Google Antigravity, about 5,835 stars, consolidating search, symbol outlines, atomic multi-file edits and build/test checks into batched local calls plus a sub-50ms workspace snapshot. Author-reported from 55 real sessions: LLM turns -33.7%, billable quota -31.5%, tool-return upload -39.7%, with no client patching. Harness economics, not a new model. Date not shown on the page; first seen 2026-12-17.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-18T09:41",
+    "org": "Anthropic",
+    "doc_type": "GitHub",
+    "tab_title": "Claude Code Issue: Skills Lose Force After Compaction, Hook Re-Invokes",
+    "article_url": "https://github.com/anthropics/claude-code/issues/118075",
+    "summary": "A detailed user report, not an Anthropic confirmation: after auto-compaction, invoked skill bodies return framed as context only, so a procedural skill gets treated as background and steps are skipped silently. Re-attached skills share a 25,000-token budget, 5,000 per skill, newest first, so long skills truncate and old ones drop. The workaround is a SessionStart compact hook that names invoked skills and orders a fresh Skill call; hard rules belong in PreToolUse hooks.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
   },
   {
     "published_date": "2026-12-17",
@@ -4841,6 +4871,16 @@
   },
   {
     "published_date": "2026-08-14",
+    "filed_date": "2026-12-18T09:41",
+    "org": "Others/Princeton University",
+    "doc_type": "Research Paper",
+    "tab_title": "Skills Anchor Procedure, Retrieval Precision Falls 29.6% to 3.3% at 100",
+    "article_url": "https://arxiv.org/abs/2608.14036",
+    "summary": "Controlled experiments and trajectory analysis over 8,135 trial records ask when skills help and where they fail. Skills beat Workflow Memory by 6.06 points in matched comparisons, mostly as procedural anchors (65.7% of skill cases) rather than knowledge injection (4.5%). Retrieval is a separate bottleneck: as skill pools grow from 5 to 100, actual-use precision falls from 29.6% to 3.3%, and skills fail under brittle assumptions or incompatible contexts.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-08-14",
     "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Research Paper",
@@ -4938,6 +4978,16 @@
     "article_url": "https://blog.cloudflare.com/mcp-v2",
     "summary": "The MCP 2026-07-28 specification makes MCP fully stateless, removing the handshake, session header, and open-stream requirement for elicitation. Multi Round-Trip Requests let servers ask for input without preserving a transport session, while Mcp-Method and Mcp-Name headers let gateways route and rate-limit tool calls. MCP servers can now run as ordinary Workers, using Durable Objects only when the application itself needs state.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-08-05",
+    "filed_date": "2026-12-18T09:41",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "Skill-Use: Best Agent Scores 0.613, Trigger and Compliance Fail Separately",
+    "article_url": "https://arxiv.org/abs/2608.04828",
+    "summary": "Skill-Use tests skill use under progressive disclosure: the agent sees only name and short description, then must retrieve and follow the full procedure. It pairs 79 real skills with 177 executable tasks in nine domains, scoring Trigger, Compliance and Boundary separately across eight LLMs and two harnesses. The strongest configuration reaches only 0.613, triggering and compliance fail as independent bottlenecks, and rankings shift with the harness.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
   },
   {
     "published_date": "2026-08-05",
@@ -6221,6 +6271,16 @@
   },
   {
     "published_date": "2026-04-10",
+    "filed_date": "2026-12-18T09:41",
+    "org": "Others/Johns Hopkins University",
+    "doc_type": "Research Paper",
+    "tab_title": "ManyIH-Bench: Frontier Models ~40% Under 12 Tiers of Conflicting Instructions",
+    "article_url": "https://arxiv.org/abs/2604.09443",
+    "summary": "ManyIH-Bench tests instruction conflicts across up to 12 privilege levels, with 853 agentic tasks spanning 46 real-world agents. Instructions arrive from system messages, user prompts, tool outputs and other agents at different trust levels. Even current frontier models perform poorly, around 40% accuracy, when instruction conflict scales. Published in Findings of EMNLP 2026.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-04-10",
     "filed_date": "2026-12-10",
     "org": "Ramp",
     "doc_type": "Research",
@@ -6278,6 +6338,16 @@
     "article_url": "https://data.x.ai/2026-04-07-grok-4-20-model-card.pdf",
     "summary": "The Grok 4.20 system card is xAI's research record: single-agent and multi-agent modes evaluated for malicious use and loss of control. Agentic refusal and prompt-injection numbers are much weaker than chat numbers. System cards, not a research blog, are where Grok's safety evidence lives.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-04-06",
+    "filed_date": "2026-12-18T09:41",
+    "org": "Others/UC Santa Barbara",
+    "doc_type": "Research Paper",
+    "tab_title": "Skills in the Wild: Gains Fade Toward No-Skill Baseline at 34k Retrieval",
+    "article_url": "https://arxiv.org/abs/2604.04323",
+    "summary": "Agents retrieve skills from 34k real-world skills instead of receiving hand-curated ones, and skill benefits degrade consistently as settings get realistic, approaching no-skill baselines in the hardest case. Agentic hybrid search reaches 57.7% Recall@3 versus 38.1% for direct semantic search. Query-specific refinement recovers much of the loss when retrieved skills are relevant, lifting Terminal-Bench 2.0 pass rate from 57.7% to 65.5% for Claude Opus 4.6.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
   },
   {
     "published_date": "2026-04-06",

@@ -36,6 +36,8 @@ def err(m):
 # counter-evidence. Every other external link in every
 # synthesis must be a catalog row (after URL cleaning).
 BACKGROUND_LINKS = {
+    "https://cursor.com/docs/rules#project-rules": "product docs (rule application modes)",
+    "https://developers.openai.com/plugins/concepts/skills": "product docs (skill loading)",
     "https://ai.meta.com/research/publications/llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents/": "paper Apr 2025, older than 12 months",
     "https://arxiv.org/abs/2511.04161": "first submitted Nov 2025, older than 12 months",
     "https://arxiv.org/abs/2511.09769": "first submitted Nov 2025, older than 12 months",

@@ -77,3 +77,7 @@ Neither framework solves ==verifier quality==. A separate verifier sandbox stops
 - Watch verifier isolation become standard. ==Grader outside agent reach== is the design rule both are converging on.
 
 Filed by lattu (specialization: inspect-harbor-comparison), 2026-12-18
+
+## Since published
+
+- Dec 18: Continued in [Terminal-Bench Measures the Agent](#s/2026-12-18-0120-terminal-bench): how the benchmark, contribution path and private product validation differ.

@@ -1,6 +1,16 @@
 [
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T01:20",
+    "org": "Others/Terminal-Bench",
+    "doc_type": "GitHub",
+    "tab_title": "Contribute a Terminal-Bench Task: Proposal First, Then Harbor Files and QC",
+    "article_url": "https://github.com/harbor-framework/terminal-bench/blob/main/CONTRIBUTING.md",
+    "summary": "Current contribution guide: calibrate on guidelines and merged tasks, handwrite a one-page proposal, discuss it with maintainers, then implement Harbor task files in a PR. Automated task QC runs lint, rubric review, execution checks and trials; maintainers run trials and may find the task too easy. Fixes bump task version by impact: environment major, verifier minor, metadata patch. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: terminal-bench-deep-dive), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T00:23",
     "org": "Others/UK AI Security Institute",
     "doc_type": "Engineering",
@@ -18,6 +28,26 @@
     "article_url": "https://inspect.aisi.org.uk/sandboxing.html",
     "summary": "Inspect provisions containers where tools, agents and scorers execute commands and code, with Docker built in and Kubernetes, Modal, Proxmox, Vagrant and others through an extension API. Provisioning a sandbox does not move the evaluation code into the container; only work requested through the sandbox interface runs there. That separation lets one Python eval compose dataset, solver and scorer while untrusted execution stays isolated. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "lattu (specialization: inspect-harbor-comparison), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T01:20",
+    "org": "Others/Terminal-Bench",
+    "doc_type": "Research",
+    "tab_title": "Terminal-Bench 4.1 Hardens Verifiers: Regrade Moves 1.16% of 11,550 Trials",
+    "article_url": "https://www.tbench.ai/news/terminal-bench-4-1",
+    "summary": "Version 4.1 keeps the task set and hardens verifiers against reward hacking: dangerous symlinks and permissions are stripped, agent code runs as an untrusted user in a separate RewardKit Worker process, and leftover processes are killed before grading. Regrading 11,550 saved trials changed about 1.16% of scores; all 35 agents stayed inside their original 95% confidence intervals. Saved artifacts made the fix cost zero new inference after 116k dollars of 4.0 leaderboard runs. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: terminal-bench-deep-dive), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T01:20",
+    "org": "Others/Terminal-Bench",
+    "doc_type": "Engineering",
+    "tab_title": "Run Terminal-Bench 4.1 in Harbor: Five Trials, GPU Sandbox, Private Upload",
+    "article_url": "https://www.tbench.ai/run",
+    "summary": "Official run guide: install harbor[modal], run terminal-bench/terminal-bench@4.1.0 on Modal because some tasks need GPUs, with an agent, model and -k 5 trials per task. Inspect with harbor view jobs; harbor upload stores results on Harbor Hub, private by default. The public score is an agent-plus-model system run repeatedly, not a single model answer. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: terminal-bench-deep-dive), 2026-12-18"
   },
   {
     "published_date": "2026-12-17",
@@ -2921,6 +2951,16 @@
   },
   {
     "published_date": "2026-11-12",
+    "filed_date": "2026-12-18T01:20",
+    "org": "Others/Harbor",
+    "doc_type": "Engineering",
+    "tab_title": "Plug Your Agent Into Harbor: Installed CLI or External Loop",
+    "article_url": "https://docs.harborframework.com/agents/custom-agents",
+    "summary": "Harbor custom agents come in two shapes: installed agents run their CLI inside the task environment, external agents keep the loop outside and control the sandbox through BaseEnvironment. Prefer BaseInstalledAgent for most integrations; pass module.path:ClassName to --agent, with --model, --agent-kwarg and --agent-env for configuration. This adapter is how a product becomes measurable on Harbor datasets.",
+    "filed_by": "lattu (specialization: terminal-bench-deep-dive), 2026-12-18"
+  },
+  {
+    "published_date": "2026-11-12",
     "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Research",
@@ -5780,6 +5820,16 @@
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
   },
   {
+    "published_date": "2026-04-19",
+    "filed_date": "2026-12-18T01:20",
+    "org": "Others/Terminal-Bench",
+    "doc_type": "Research",
+    "tab_title": "Leaderboard Integrity: Trajectories Required, Reward Hacking Scores Zero",
+    "article_url": "https://www.tbench.ai/news/leaderboard-integrity-update",
+    "summary": "After cheating and reward-hacking cases, Terminal-Bench required ATIF trajectories for all passing trials, set reward hacking such as finding solutions online to zero for that trial, and said cheating removes the submission. An agent judge screens passing trials, with claims challengeable. A public score therefore needs trajectory evidence, not only a reward number.",
+    "filed_by": "lattu (specialization: terminal-bench-deep-dive), 2026-12-18"
+  },
+  {
     "published_date": "2026-04-17",
     "filed_date": "2026-12-10",
     "org": "Others/Cloudflare",
@@ -6398,6 +6448,16 @@
     "article_url": "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations",
     "summary": "Anthropic's performance-engineering take-home — optimizing code for a simulated accelerator, completed by over 1,000 candidates — was defeated in stages: Claude 3.7 Sonnet beat over 50% of…",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-01-17",
+    "filed_date": "2026-12-18T01:20",
+    "org": "Others/Stanford University",
+    "doc_type": "Research Paper",
+    "tab_title": "Terminal-Bench 2.0: 89 Container Tasks, Human Solutions, Tests Decide",
+    "article_url": "https://arxiv.org/abs/2601.11868",
+    "summary": "The Terminal-Bench paper defines each task as a containerized environment, an instruction, verification tests and a human-written reference solution. Version 2.0 selected 89 hard tasks from 229 contributed by 93 people, each manually verified by three reviewers; frontier agents scored under 65%. The score measures an agent-model pair finishing terminal work, judged by final state, not chat quality.",
+    "filed_by": "lattu (specialization: terminal-bench-deep-dive), 2026-12-18"
   },
   {
     "published_date": "2026-01-12",

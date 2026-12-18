@@ -82,3 +82,4 @@ Filed by lattu (specialization: inspect-harbor-comparison), 2026-12-18
 
 - Dec 18: Continued in [Terminal-Bench Measures the Agent](#s/2026-12-18-0120-terminal-bench): how the benchmark, contribution path and private product validation differ.
 - Dec 18: Continued in [Benchmark Scores Need Auditing](#s/2026-12-18-0805).
+- Dec 18: Continued in [Gemini Adopts Harbor](#s/2026-12-18-1222-gemini-harbor).

@@ -1,6 +1,16 @@
 [
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T12:22",
+    "org": "Others/Harbor",
+    "doc_type": "Engineering",
+    "tab_title": "ATIF: One Trajectory Format Across Agent Harnesses",
+    "article_url": "https://atif.harborframework.com/",
+    "summary": "ATIF is an open trajectory format for debugging, scoring and training without a parser per harness. Append-only events consolidate into steps with tool calls, results, timing, approvals, retries, rewinds and subagents; 28 canonical action kinds normalize names such as Bash and exec_command. JSON Schema, Protobuf and warehouse SQL stay in lockstep, making the trajectory portable beside the Harbor task. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: gemini-harbor-deep-dive), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T10:40",
     "org": "Anthropic",
     "doc_type": "Engineering",
@@ -38,6 +48,16 @@
     "article_url": "https://developers.cloudflare.com/notifications/notification-available",
     "summary": "Cloudflare's notifications reference lists Pages Project updates with filters for project, environment and event, including Deployment started, Deployment failed and Deployment success, included with all Cloudflare plans. That makes a failed Pages build alertable rather than silent, if the notification is configured. The page does not state what visitors see after a failed build or how deep the build clone is. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T12:22",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "Harbor on Gemini: Preview Limits, Metadata Tokens, Direct Billing",
+    "article_url": "https://docs.cloud.google.com/gemini/platform/optimize/evaluation/evaluate-harbor",
+    "summary": "Google docs pin Harbor 0.23.0 on ephemeral Batch Compute Engine VMs in the customer project, with deterministic verifier scripts and trajectory autoraters. Preview limits matter: per-task network modes are unenforced, task containers can mint run-as service-account tokens from the metadata server, CMEK/VPC-SC/HIPAA and full regionality are unsupported, and one 16-vCPU VM runs 10 tasks. The project pays directly for VM, disk, agent tokens, judge tokens, storage and retries. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: gemini-harbor-deep-dive), 2026-12-18"
   },
   {
     "published_date": "2026-12-18",
@@ -478,6 +498,16 @@
     "article_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "summary": "Google's frontier cybersecurity model is available only to vetted Fairwind Beacon partners (critical infrastructure, allied governments, authorized red teams), not as a general Gemini release. Google reports CodeMender with Titanium found 140 previously unknown Chromium vulnerabilities, 5x more verified flaws than competing models in its class, and five outside research groups reported 100+ zero-days in 48 hours of early access, all in responsible disclosure. Benchmark figures (92.2% SEC-bench Pro pass@1, 63.5% ExploitBench PLUS) are Google's own.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-18T12:22",
+    "org": "Google",
+    "doc_type": "Marketing",
+    "tab_title": "Gemini Runs Harbor Tasks: Skill Ablation Goes 0/6 to 6/6",
+    "article_url": "https://developers.googleblog.com/en/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+    "summary": "Google put managed Harbor evaluation in Public Preview inside the customer Google Cloud project: gVisor sandboxes, immutable dataset revisions, deterministic test.sh outcome checks plus trajectory metrics. In a six-task expense-policy ablation, two Gemini models at HIGH thinking scored 0/6 without the private-rules skill and 6/6 with it across three runs each; without the skill, 30 of 36 trials timed out at 600 seconds and input tokens were at least 30x higher. Vendor-run, tiny synthetic dataset; launch, so Marketing.",
+    "filed_by": "lattu (specialization: gemini-harbor-deep-dive), 2026-12-18"
   },
   {
     "published_date": "2026-12-16",
@@ -2268,6 +2298,16 @@
     "article_url": "https://www.harvey.ai/blog/vault-metadata-search-versioning",
     "summary": "Harvey announced three Vault updates: custom fields to label files by a team's own categories in bulk and filter by them, Vault Search to find documents by plain-language description across every accessible vault including DMS-synced files with the matched passage shown, and file versioning that keeps every draft round on one file with side-by-side compare. Custom fields are in early access, Vault Search enters closed beta December 15, and versioning reaches all customers in January. Product update, not engineering mechanism, so filed as Marketing; page last updated December 11, 2026.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-11"
+  },
+  {
+    "published_date": "2026-12-09",
+    "filed_date": "2026-12-18T12:22",
+    "org": "Google",
+    "doc_type": "Marketing",
+    "tab_title": "Kaggle Hosts Harbor Benchmarks, Holdouts Stay Private",
+    "article_url": "https://www.kaggle.com/blog/why-your-startup-should-build-a-benchmark/",
+    "summary": "Kaggle says companies can publish benchmarks in Harbor format while it handles infrastructure, with inspectable public tasks, graders and trajectories and most data kept private. The pitch is adoption: neutral hosting, reproducibility and trust, while the holdout suite protects IP. It is a second platform adopting Harbor as the benchmark package, but also a Kaggle product pitch, so Marketing.",
+    "filed_by": "lattu (specialization: gemini-harbor-deep-dive), 2026-12-18"
   },
   {
     "published_date": "2026-12-09",

@@ -1,12 +1,62 @@
 [
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T10:40",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Code Hooks Reference: Timeout Renders No Decision by Default",
+    "article_url": "https://code.claude.com/docs/en/hooks",
+    "summary": "The hooks reference lists lifecycle events including SessionStart with a compact matcher, PreToolUse that can block a tool call, and Stop that can block ending. A timed-out command hook is cancelled and its output discarded; on most events it renders no decision, and a timed-out PreToolUse hook does not block unless onFailure is set to block. Project hooks in .claude/settings.json can be committed to the repo. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T09:41",
     "org": "Anthropic",
     "doc_type": "Engineering",
     "tab_title": "Claude Code Hooks: Deterministic Control, Re-Inject Context After Compaction",
     "article_url": "https://code.claude.com/docs/en/hooks-guide",
     "summary": "Hooks are user-defined shell commands run at lifecycle points, giving deterministic control: actions always happen rather than relying on the LLM to choose them. Uses include blocking commands before execution, formatting after edits, and injecting context at session start. A SessionStart hook with the compact matcher re-injects critical context after compaction, which otherwise summarizes important details away. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T10:40",
+    "org": "Meta",
+    "doc_type": "Engineering",
+    "tab_title": "Muse Code: Project Skills, Lifecycle Hooks, Headless Exec",
+    "article_url": "https://dev.meta.ai/docs/muse-code/extending.md",
+    "summary": "Meta's Muse Code docs describe project skills committed under .agents/skills/<skill-id>/SKILL.md, lifecycle hooks from .muse/hooks.json that can enforce a check or block an action, and muse exec for non-interactive runs. Project hooks run only after the project folder is trusted, and hooks run outside the sandbox. The exec exit code reflects how the run ended, not whether the work is correct, so CI should gate on its own test command. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T10:40",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Cloudflare Pages Alerts: Deployment Failed Is a Notification Event",
+    "article_url": "https://developers.cloudflare.com/notifications/notification-available",
+    "summary": "Cloudflare's notifications reference lists Pages Project updates with filters for project, environment and event, including Deployment started, Deployment failed and Deployment success, included with all Cloudflare plans. That makes a failed Pages build alertable rather than silent, if the notification is configured. The page does not state what visitors see after a failed build or how deep the build clone is. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T10:40",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "GitHub Actions Billing: Standard Runners Free on Public Repos",
+    "article_url": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+    "summary": "Standard GitHub-hosted runners in public repositories are free and do not reduce included compute usage; self-hosted runners are also free. Larger runners are billed even for public repositories, and artifact/cache storage has separate allowances. A checker workflow on a standard runner in a public repo therefore costs no compute, which removes cost as the blocker for a required-check gate. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T10:40",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "GitHub Rulesets: Require a Pull Request and Required Checks",
+    "article_url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets",
+    "summary": "Rulesets are available in public repositories with GitHub Free. Require a pull request before merging means all changes to the target branch must be associated with a pull request, and required status checks can block merging when checks fail or are missing, optionally pinned to an expected GitHub App source. Together they form a pre-main gate; required checks alone are a merge rule, not a loose promise about every direct push. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
   },
   {
@@ -108,6 +158,16 @@
     "article_url": "https://inspect.aisi.org.uk/sandboxing.html",
     "summary": "Inspect provisions containers where tools, agents and scorers execute commands and code, with Docker built in and Kubernetes, Modal, Proxmox, Vagrant and others through an extension API. Provisioning a sandbox does not move the evaluation code into the container; only work requested through the sandbox interface runs there. That separation lets one Python eval compose dataset, solver and scorer while untrusted execution stays isolated. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "lattu (specialization: inspect-harbor-comparison), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T10:40",
+    "org": "OpenAI",
+    "doc_type": "Engineering",
+    "tab_title": "Codex Hooks: Lifecycle Checks, but Trust Comes First",
+    "article_url": "https://learn.chatgpt.com/docs/hooks",
+    "summary": "Codex hooks run scripts or MCP tools during the agentic loop, with SessionStart, PreToolUse, Stop and compaction events; SessionStart hooks matching source compact run after compaction before the next model request. Non-managed hooks must be reviewed and trusted before they run, trust is recorded against the current hash, and changed hooks are skipped until trusted again. MCP hook errors, missing servers and unavailable tools do not block the operation. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
   },
   {
     "published_date": "2026-12-18",

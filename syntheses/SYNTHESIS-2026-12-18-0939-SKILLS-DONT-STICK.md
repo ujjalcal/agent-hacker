@@ -59,3 +59,7 @@ Here is the catch. The strongest fixes pull against each other, and the evidence
 - Whether retrieval improves enough that large libraries stop taxing every task, or pruning stays the honest answer.
 
 Filed by lattu (specialization: steered-deep-dives), 2026-12-18
+
+## Since published
+
+- Dec 18: Continued in [Deterministic Skill Gates](#s/2026-12-18-1037-deterministic-skill-gates).

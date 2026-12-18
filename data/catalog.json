@@ -11,6 +11,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T02:28",
+    "org": "Others/ICML",
+    "doc_type": "Conferences",
+    "tab_title": "ICML 2027: Rio Jul 31–Aug 6, Abstracts Jan 14, Papers Jan 22",
+    "article_url": "https://icml.cc/",
+    "summary": "ICML 2027 runs Jul 31–Aug 6, 2027 at Riocentro, Rio de Janeiro: Expo Day, tutorials, Aug 2–4 main conference, Aug 5–6 workshops. For academic and industrial ML researchers, entrepreneurs, engineers, graduate students and postdocs; agent research sits inside the broader ML program. Submissions open Jan 8, 2027; abstracts due Jan 14, full papers Jan 22, decisions May 3 (Anywhere on Earth for deadlines). Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: icml-conference-filing), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T00:23",
     "org": "Others/UK AI Security Institute",
     "doc_type": "Engineering",

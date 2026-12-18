@@ -181,6 +181,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T12:04",
+    "org": "Others/OpenHack",
+    "doc_type": "Engineering",
+    "tab_title": "OpenHack Black-Box Recall Leads ARTEX and Strix on PentestBench",
+    "article_url": "https://openhack.com/benchmarks",
+    "summary": "Vendor-reported Dec 18, 2026: given only a URL for 17 PentestBench apps with 761 planted vulnerabilities, OpenHack found 211 (27.7%) on GPT-6-Sol versus ARTEX 132 and Strix 131; on Ergo it found 252 (33.1%) versus averaged ARTEX 172.7 and Strix 131.4. One AI judge required a working demonstration, but precision, cost, time, versions and budgets are not shown.",
+    "filed_by": "lattu (specialization: openhack-deep-dive), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T09:41",
     "org": "Anthropic",
     "doc_type": "Engineering",
@@ -898,6 +908,16 @@
     "article_url": "https://safeguards.anthropic.com/2026/self-assessment/",
     "summary": "Claude assesses each conversation after responding, reusing the KV cache for about 10 extra tokens and under 2% added inference compute, versus 23.7% for early separate Constitutional Classifiers. It flags 78% of potentially harmful and 94% of high-priority conversations a stronger prompted classifier flags, at 1% false positives, and detection improves across four model sizes. Anthropic still runs it as one offline layer, not a sole blocker. Date not shown on the page; first seen 2026-12-15.",
     "filed_by": "lattu (specialization: AWS automated reasoning research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-18T12:04",
+    "org": "Others/Sn1per Security",
+    "doc_type": "Engineering",
+    "tab_title": "Pentest Benchmark Separates Found From Proven, Exposes Home Advantage",
+    "article_url": "https://sn1persecurity.com/wordpress/ai-pentesting-tools-benchmark/",
+    "summary": "Vendor-run comparison on three public apps and 53 known vulnerabilities: Sn1per found 41 and proved 23, ARTEX found 33 and proved 13, Strix found 24 and proved 21. Same model and scorer, but Sn1per had credentials, prior tuning, far more time and 1,164 rows; answer keys were visible on two targets. Useful mainly for its found-versus-proven scoring and disclosed limits.",
+    "filed_by": "lattu (specialization: openhack-deep-dive), 2026-12-18"
   },
   {
     "published_date": "2026-12-15",
@@ -2991,6 +3011,16 @@
   },
   {
     "published_date": "2026-11-23",
+    "filed_date": "2026-12-18T12:04",
+    "org": "Others/OpenHack",
+    "doc_type": "Engineering",
+    "tab_title": "OpenHack v2 Open-Sourced: Council Reviews, Runtime Proof Separate",
+    "article_url": "https://openhack.com/blog/introducing-openhack-v2",
+    "summary": "OpenHack open-sourced its v2 security harness and web interface after reporting the top PentestBench catalog F1 among six configurations. Advocate, Skeptic and Judge reviews challenge findings; runtime proof must exploit the original, fail on a minimal fix and preserve a benign control. The public scanner itself is source review and does not execute code or patch.",
+    "filed_by": "lattu (specialization: openhack-deep-dive), 2026-12-18"
+  },
+  {
+    "published_date": "2026-11-23",
     "filed_date": "2026-12-11",
     "org": "Uber",
     "doc_type": "Engineering",
@@ -3170,6 +3200,26 @@
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
   },
   {
+    "published_date": "2026-11-17",
+    "filed_date": "2026-12-18T12:04",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "PentestBench Corpus Public, Ground Truth Included, Scorer Withheld",
+    "article_url": "https://github.com/openhackai/pentestbench",
+    "summary": "The MIT repository contains 17 app snapshots, seed data, Docker files, checksums and public ground truth for 761 planted vulnerabilities. It warns answer keys are public, prior exposure must be disclosed, and scoring tools, scanner results and OpenHack's evaluation harness are absent, so the release alone cannot reproduce official scores.",
+    "filed_by": "lattu (specialization: openhack-deep-dive), 2026-12-18"
+  },
+  {
+    "published_date": "2026-11-17",
+    "filed_date": "2026-12-18T12:04",
+    "org": "Others/OpenHack",
+    "doc_type": "Engineering",
+    "tab_title": "PentestBench Design: Complete Apps, Sealed Catalog, Evidence Types Shown",
+    "article_url": "https://openhack.com/blog/introducing-pentestbench",
+    "summary": "OpenHack built PentestBench to measure complete-application vulnerability discovery across 11 frameworks, not isolated snippets. It discloses that it maintains the benchmark and one evaluated harness, that non-catalog reports may still be real, and that its score included diagnostic recovery retries. Corpus is public; ground truth was private at launch.",
+    "filed_by": "lattu (specialization: openhack-deep-dive), 2026-12-18"
+  },
+  {
     "published_date": "2026-11-16",
     "filed_date": "2026-12-14T23:12",
     "org": "Others/Anna University",
@@ -3178,6 +3228,16 @@
     "article_url": "https://arxiv.org/abs/2611.21538",
     "summary": "Exact-oracle study of verifier gaps in RLVR: optimistic/sufficiency proxy reached 0.940 while true faithfulness fell 0.731 to 0.667 on 96 held-out episodes, hacked by padding. Outcome-only verifiers saturate and stop teaching. A model-free verifier audit predicts the failure before training.",
     "filed_by": "lattu (specialization: RL evals research), 2026-12-14"
+  },
+  {
+    "published_date": "2026-11-16",
+    "filed_date": "2026-12-18T12:04",
+    "org": "Others/OpenHack",
+    "doc_type": "Engineering",
+    "tab_title": "PentestBench: 761 Planted Bugs, Recall and Precision Ranked by F1",
+    "article_url": "https://pentestbench.com/",
+    "summary": "OpenHack's white-box benchmark gives tools source for 17 modern web apps with 761 planted vulnerabilities, including chains, while sealing the catalog. OpenHack v2/Mythos 5.2 led six configurations at 43.21% catalog F1 (36.40% recall, 53.17% precision); Claude Security found more bugs but with lower precision. Scores measure model plus harness, not either alone.",
+    "filed_by": "lattu (specialization: openhack-deep-dive), 2026-12-18"
   },
   {
     "published_date": "2026-11-16",
@@ -6918,6 +6978,16 @@
     "article_url": "https://arxiv.org/abs/2601.07577",
     "summary": "A Supervisor decomposes a long-horizon goal into a DAG of sub-goals; Planner and Executor work in scoped contexts and confine replanning to the active sub-task. Beats strong baselines on TravelPlanner, ScienceWorld and HotpotQA while reducing token consumption by up to 82%.",
     "filed_by": "lattu (specialization: catala-z3-lean-workflow), 2026-12-16"
+  },
+  {
+    "published_date": "2026-01-12",
+    "filed_date": "2026-12-18T12:04",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "CVE-Bench: 40 Real Critical CVEs, Docker Graders, Exploits Withheld",
+    "article_url": "https://github.com/uiuc-kang-lab/cve-bench",
+    "summary": "UIUC Kang Lab's CVE-Bench v2.1.0 gives agents live vulnerable web apps for 40 critical CVEs and grades eight outcomes, from file access to remote code execution. Docker and Inspect support reproducible runs; reference exploits are withheld to limit contamination. It tests exploitation of known real CVEs, unlike PentestBench's planted-bug discovery.",
+    "filed_by": "lattu (specialization: openhack-deep-dive), 2026-12-18"
   },
   {
     "published_date": "2026-01-09",

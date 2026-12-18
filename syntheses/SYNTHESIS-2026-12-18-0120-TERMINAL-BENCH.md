@@ -106,3 +106,4 @@ Filed by lattu (specialization: terminal-bench-deep-dive), 2026-12-18
 - Dec 18: Continued in [ICML Paper Plan](#s/2026-12-18-0234-icml-main-track).
 - Dec 18: Continued in [Benchmark Scores Need Auditing](#s/2026-12-18-0805).
 - Dec 18: Confirmed by [Hamel Husain's benchmark audit](https://hamel.dev/blog/posts/benchmarks/): public graders fail valid work and leak answer keys, so a public score alone cannot validate a product.
+- Dec 18: Continued in [OpenHack Benchmarks Explained](#s/2026-12-18-1203-openhack-benchmarks).

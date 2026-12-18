@@ -69,3 +69,4 @@ Here is the catch, and it is a serious one. Every layer that can block can also 
 - Dec 18: Revised at the editor's request: citation honesty — “can run” is Observed from Meta's official Muse page plus working custom-skill discovery; “cannot guarantee” is labeled Inferred, not Meta-stated.
 
 Filed by lattu (specialization: steered-deep-dives), 2026-12-18
+- Dec 18: Continued in [Omnigent Reality Check](#s/2026-12-18-1725-omnigent).

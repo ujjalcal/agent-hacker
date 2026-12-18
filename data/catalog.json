@@ -201,6 +201,26 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T17:26",
+    "org": "Databricks",
+    "doc_type": "Marketing",
+    "tab_title": "Omnigent: Meta-Harness Over Claude Code, Codex, Pi",
+    "article_url": "https://omnigent.ai/",
+    "summary": "Databricks' Omnigent is a common layer over Claude Code, Codex, Pi and custom agents: swap or combine harnesses, enforce contextual policies and sandboxing, and share live sessions across terminal, web, desktop and mobile. Architecture is a runner wrapping each agent plus a server adding policies and shared history. Product page; alpha status is in the repo, not the pitch. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T17:26",
+    "org": "Databricks",
+    "doc_type": "Engineering",
+    "tab_title": "Omnibox: Kernel Sandbox, Fake Tokens, Default-Deny Egress",
+    "article_url": "https://omnigent.ai/docs/omnibox",
+    "summary": "Omnibox is Omnigent's OS sandbox: bubblewrap and seccomp on Linux, Seatbelt on macOS, filesystem grants, default-deny HTTP(S) egress allow-list, and credential injection where the agent holds a fake placeholder token. Kernel enforces the boundary for spawned processes. Local sandbox is Linux/macOS; Windows runs degraded. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T12:04",
     "org": "Others/OpenHack",
     "doc_type": "Engineering",
@@ -5790,6 +5810,16 @@
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
   },
   {
+    "published_date": "2026-06-23",
+    "filed_date": "2026-12-18T17:26",
+    "org": "Others/Adrian Waldron",
+    "doc_type": "Opinion",
+    "tab_title": "Omnigent Fits Attended Sessions, Not Cron Fleets",
+    "article_url": "https://adrianwaldron.com/p/why-i-almost-rehomed-my-entire-agent-fleet-on-omnigent-and-why-i-didn-t",
+    "summary": "Independent evaluation: author nearly moved a personal agent fleet to Omnigent, then mapped existing controls and declined. Approval gates and spend caps were largely already owned; remote fleet control was the real gap. Omnigent optimizes attended multi-agent sessions, while unattended cron daemons with local paths and secrets are the wrong shape.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
     "published_date": "2026-06-22",
     "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
@@ -5890,6 +5920,16 @@
     "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
   },
   {
+    "published_date": "2026-06-13",
+    "filed_date": "2026-12-18T17:26",
+    "org": "Databricks",
+    "doc_type": "Marketing",
+    "tab_title": "Introducing Omnigent: Combine, Control, Share Agents",
+    "article_url": "https://www.databricks.com/blog/introducing-omnigent-meta-harness-combine-control-and-share-your-agents",
+    "summary": "Databricks open-sourced Omnigent under Apache 2.0 in alpha on Jun 13, 2026: a common interface above CLI agents and SDKs for composition, stateful policies and live session sharing. Runner wraps an agent in a sandboxed session; server adds policies, sharing and web APIs. Launch post, so capability claims are vendor-reported.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
     "published_date": "2026-06-12",
     "filed_date": "2026-12-15T10:10",
     "org": "Others/GitHub",
@@ -5908,6 +5948,16 @@
     "article_url": "https://cursor.com/blog/agent-autonomy-auto-review",
     "summary": "Autonomy as dial, not switch: small classifier agent reviews each action in context before it runs, lenient low-stakes, cautious high-stakes, agentic enough to inspect workspace files.",
     "filed_by": "lattu (specialization: practitioner-lab seeding — Cognition/Cursor/Stripe/Shopify), 2026-12-10"
+  },
+  {
+    "published_date": "2026-06-11",
+    "filed_date": "2026-12-18T17:26",
+    "org": "Databricks",
+    "doc_type": "GitHub",
+    "tab_title": "Omnigent Repo: Apache 2.0, Alpha, 11.8K Stars",
+    "article_url": "https://github.com/omnigent-ai/omnigent",
+    "summary": "Open-source meta-harness repo created Jun 11, 2026, Apache 2.0, Python 3.12+, status alpha, v0.26.0 on Dec 15, 2026. At check Dec 18: about 11,850 stars, 2,026 forks, 1,068 open issues including 713 labeled bug, and 1,796 open PRs, with pushes the same day. Real and very active; backlog size is the maturity warning.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
   },
   {
     "published_date": "2026-06-08",

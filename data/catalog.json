@@ -31,6 +31,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T09:19",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "AgentRinse: Preview Cleanup, Quarantine, Undo",
+    "article_url": "https://github.com/vincentkoc/agentrinse",
+    "summary": "Local-first cleanup for coding-agent junk: measures disk use across worktrees and 25 agent clients, then saves a preview plan that protects the current checkout, active work, branches, stashes and chat history. Other worktrees must be clean, pushed and idle 14 days by default; plans expire in 30 minutes and targets are rechecked before apply. Quarantined worktrees, logs and caches can be undone; purge is the destructive step. 43 stars, 18 releases. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: bare-link), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T02:28",
     "org": "Others/ICML",
     "doc_type": "Conferences",
@@ -198,6 +208,16 @@
     "article_url": "https://slack.engineering/speck-we-moved-the-agent-not-the-work/",
     "summary": "Slack's internal coding agent Speck merged over 5,000 pull requests in the first week of December, over half in main repos, after three harness versions in nine months: Claude Agent SDK sidecar, then a self-built harness outside the environment (median first reply 8.5s, 3x faster), now microVMs. Each message runs with the sender's own GitHub and MCP permissions; Speck holds none of its own. Software factories now pick up work streams themselves and escalate past permission limits. Date not shown on the page; first seen 2026-12-17.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-18T09:19",
+    "org": "Others/Vercel",
+    "doc_type": "Engineering",
+    "tab_title": "Workflow Snapshots Remove Event Cap",
+    "article_url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+    "summary": "Vercel Workflow SDK runs can opt into a QuickJS runtime that snapshots and restores run state instead of replaying the full event log on every resume. Replay cost grows quadratically for runs resuming after each event; snapshots start at 1,000 events by default, so only events since the snapshot replay and resume time stays roughly constant. That removes the default 25,000-event cap for long agent, chat and polling runs. Opt-in: short runs can be slower and some globals are unavailable.",
+    "filed_by": "lattu (specialization: bare-link), 2026-12-18"
   },
   {
     "published_date": "2026-12-17",

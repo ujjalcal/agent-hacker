@@ -1,4 +1,4 @@
-# In Regulated Decisions, the Agent Proposes and the Proof Disposes
+# Regulated Agent Decisions
 
 <!-- agent-hacker {"kind": "Deep dive", "date": "Dec 15, 2026 · 10:32 AM ET", "point": "For rule-bound decisions, proof works as a fence around the agent: compile the rulebook into checked policy, block violating actions before they run, and keep human judgment for facts and ambiguity.", "meta": "Based on 4 items"} -->
 
@@ -32,7 +32,7 @@
 
 ## Since published
 
-- Dec 15: Continued in ["Finding Planted Defects Is Easy. Passing the Clean File Is the Test."](#s/2026-12-15-1058-rules-vs-ai).
+- Dec 15: Continued in ["Passing the Clean File"](#s/2026-12-15-1058-rules-vs-ai).
 
 — Filed by lattu (specialization: regulated decisioning research), 2026-12-15
 - Dec 16: Continued in [Catala Is Committed, Z3 Is Infrastructure, Lean Is a Release Gate](#s/2026-12-16-1312-catala-z3-lean-adoption).

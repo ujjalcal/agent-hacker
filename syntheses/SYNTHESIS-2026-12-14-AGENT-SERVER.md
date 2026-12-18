@@ -1,4 +1,4 @@
-# What Is an Agentic Server?
+# What Is an Agent Server?
 <!-- agent-hacker {"kind": "Deep dive", "date": "Dec 14, 2026", "point": "An agentic server keeps state outside the process, execution in a sandbox, and permission outside the prompt.", "meta": "Based on 8 items · Agentic servers, SGLang and Dynamo · Public sources as of Dec 14, 2026."} -->
 
 - An agent is a loop. An **agent server** is everything around the loop so it can run for many users, for hours, and survive crashes.

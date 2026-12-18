@@ -1,4 +1,4 @@
-# Simpler Setups Work Better; Agents Are 89% of Spend
+# Simpler Setups Work Better
 <!-- agent-hacker {"kind": "Weekly", "date": "Dec 10, 2026", "meta": "Based on 13 cited items · 37 filed that week · December 4–December 10, 2026, across 17 organizations (3 Research Papers)."} -->
 
 - This week, three papers asked a simple question: what actually makes an agent good?

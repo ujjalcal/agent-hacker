@@ -1,4 +1,4 @@
-# Check the Agent. Do Not Just Prompt It
+# Check, Don't Just Prompt
 <!-- agent-hacker {"kind": "Weekly", "date": "Mar 26, 2026", "meta": "Based on 5 cited items · 6 filed that week · March 20–March 26, 2026, across 5 organizations (0 Research Papers)."} -->
 
 - Who checks the agent when the agent is doing the work?

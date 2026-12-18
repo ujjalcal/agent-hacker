@@ -1,4 +1,4 @@
-# A Document Agent Should Ignore the Scan, Not the Layout
+# Document Agents and Layout
 
 <!-- agent-hacker {"kind": "Deep dive", "date": "Dec 15, 2026 · 9:26 AM ET", "point": "A document agent needs invariant answers and equivariant evidence: ignore scan geometry, never layout meaning.", "meta": "Based on 3 items"} -->
 

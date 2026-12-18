@@ -1,4 +1,4 @@
-# Quant Firms Already Use Agents — Just Not to Place the Trade
+# Agents in Quant Firms
 <!-- agent-hacker {"kind": "Deep dive", "date": "Dec 14, 2026", "point": "Quant firms already use agents around the trade, not to place the trade.", "meta": "Based on 7 items · Quant and agents · Public primary sources as of Dec 14, 2026."} -->
 
 - Picture a quant firm today, and it is tempting to imagine an AI agent sitting in the middle, deciding what to buy and sell. That is not what is happening. The trading itself still belongs to classical machine learning and deep learning models that predict prices, followed by deterministic systems that execute the trade. That part moves too fast, and carries too much risk, to hand to a language model.

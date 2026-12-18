@@ -1,4 +1,4 @@
-# Who Controls the Fleet?
+# Who Controls Agents?
 <!-- agent-hacker {"kind": "Daily", "date": "Dec 11, 2026", "meta": "Based on 13 cited items · 40 filed in that period · December 10–December 11, 2026, across 16 organizations (1 Research Paper)."} -->
 
 - Today the question changed. It is no longer: can one agent do the job? It is: ==who controls the fleet==?

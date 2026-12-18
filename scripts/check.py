@@ -325,6 +325,20 @@ def main():
         if slug in md_slugs:
             err(f"duplicate synthesis slug {slug}")
         md_slugs.add(slug)
+        # Maintainer headline taste (2026-12-18): 2-6 simple words,
+        # prefer 3-5; no clever two-sentence punchlines.
+        h1 = re.search(r"^# (.+)$", p.read_text(), re.M)
+        if not h1:
+            err(f"{p.name}: missing H1 headline")
+        else:
+            title = h1.group(1).strip()
+            words = title.rstrip("?").split()
+            if not 2 <= len(words) <= 6:
+                err(f"{p.name}: headline {title!r} is {len(words)} words; "
+                    "want 2-6 simple words")
+            if re.search(r"[.;:]", title):
+                err(f"{p.name}: headline {title!r} has sentence "
+                    "punctuation; use simple words only")
         # kind/timestamp agreement: Run syntheses are timestamped, and a
         # timestamped file is a Run (or a timestamped Special).
         meta_m = re.search(r'<!-- agent-hacker (\{.*\}) -->', p.read_text())

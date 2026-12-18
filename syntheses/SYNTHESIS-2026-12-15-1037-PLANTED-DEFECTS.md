@@ -1,4 +1,4 @@
-# Agents Now Find the Planted Defects. The Test Is the Clean Document.
+# Clean Documents Test Agents
 <!-- agent-hacker {"kind": "Deep dive", "date": "Dec 15, 2026 · 10:37 AM ET", "point": "Frontier agents reliably find planted defects in document sets when asked to check; the remaining test is false alarms on clean documents and realistic rendering.", "meta": "Based on 3 items"} -->
 
 - Picture a reviewer handed a stack of documents with errors hidden inside on purpose. A year ago the question was whether a model would find any of them. That question is mostly settled: [GPT-6.3 Astra](https://community.openai.com/t/introducing-gpt-6-3-astra-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732) leads OpenAI's professional-work table at ==71.7% on the Vals Index==, and the interesting argument has moved from finding to trusting what was found.
@@ -31,7 +31,7 @@
 
 ## Since published
 
-- Dec 15: Continued in ["The Rules Engine Is Not Dying. It Is Becoming the Agent's Conscience."](#s/2026-12-15-1048-rules-infrastructure).
-- Dec 15: Continued in ["Finding Planted Defects Is Easy. Passing the Clean File Is the Test."](#s/2026-12-15-1058-rules-vs-ai).
+- Dec 15: Continued in ["Rules Engines and Agents"](#s/2026-12-15-1048-rules-infrastructure).
+- Dec 15: Continued in ["Passing the Clean File"](#s/2026-12-15-1058-rules-vs-ai).
 
 — Filed by lattu (specialization: planted defects research), 2026-12-15

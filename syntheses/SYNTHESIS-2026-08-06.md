@@ -1,4 +1,4 @@
-# Simpler Tool Links, Smaller Setups, 3 Times Less Context
+# Simpler Tools, Less Context
 <!-- agent-hacker {"kind": "Weekly", "date": "Aug 6, 2026", "meta": "Based on 7 cited items · 9 filed that week · July 31–August 6, 2026, 8 organizations, 0 Research Papers."} -->
 
 - This week, simpler won.

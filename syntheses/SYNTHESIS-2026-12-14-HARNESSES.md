@@ -1,4 +1,4 @@
-# Everyone Is Building a Harness. Should You?
+# Should You Build a Harness?
 <!-- agent-hacker {"kind": "Deep dive", "date": "Dec 14, 2026", "point": "Everyone is building an agent harness, but only some workloads repay owning one.", "meta": "Based on 10 items · Agent harnesses, SDKs and managers · Public sources as of Dec 14, 2026."} -->
 
 - A **harness** is the program around an AI model. It runs the loop, gives the model tools, and decides what it remembers. Claude Code, Codex and Pi are harnesses.

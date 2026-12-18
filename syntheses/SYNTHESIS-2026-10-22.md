@@ -1,4 +1,4 @@
-# Eight Papers: Tests Fixed, Fake Approvals Slip In, Costs Cut 68%
+# Agent Tests and Costs
 <!-- agent-hacker {"kind": "Weekly", "date": "Oct 22, 2026", "meta": "Based on 11 cited items · 15 filed that week · October 16–October 22, 2026, across 11 organizations (8 Research Papers)."} -->
 
 - This week had eight papers. First, they fixed the tests themselves.

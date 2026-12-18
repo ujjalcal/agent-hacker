@@ -1,4 +1,4 @@
-# AI Researchers Beat 28 Human Safety Researchers
+# AI Beats Safety Researchers
 <!-- agent-hacker {"kind": "Weekly", "date": "Sep 3, 2026", "meta": "Based on 6 cited items · 6 filed that week · August 28–September 3, 2026, 4 organizations, 2 Research Papers."} -->
 
 - This week, AI researchers did safety research. They beat the humans.

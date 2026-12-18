@@ -1,4 +1,4 @@
-# Good Context Matters as Much as the Model
+# Context Matters
 <!-- agent-hacker {"kind": "Weekly", "date": "Jan 29, 2026", "meta": "Based on 5 cited items · 5 filed that week · January 23–January 29, 2026, across 4 organizations (0 Research Papers)."} -->
 
 - What if the right context matters as much as the model?

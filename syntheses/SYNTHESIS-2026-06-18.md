@@ -1,4 +1,4 @@
-# Teach Agents to Say No, and Treat Them as Insider Risks
+# Teach Agents to Refuse
 <!-- agent-hacker {"kind": "Weekly", "date": "Jun 18, 2026", "meta": "Based on 5 cited items · 5 filed that week · June 12–June 18, 2026, 4 organizations (0 papers)."} -->
 
 - This week, one agent had to learn a simple word: no.

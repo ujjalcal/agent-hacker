@@ -1,4 +1,4 @@
-# Your Eval Is Already an RL Environment. The Question Is Whether It Lies.
+# Evals Are RL Environments
 <!-- agent-hacker {"kind": "Deep dive", "date": "Dec 14, 2026 · 11:12 PM ET", "point": "An eval is already an RL environment, so verifier quality decides whether training improves the agent or teaches it to lie.", "meta": "Based on 3 items · RL, evals and real-time training · Public primary sources as of Dec 14, 2026."} -->
 
 - Picture an eval the old way: a test you run before shipping, a score you report, a gate you pass. That picture is now too small. If your eval has tasks, a harness the agent acts in, and a scorer, you have already built ==the three parts of an RL environment== — you just have not trained on it yet.
@@ -41,7 +41,7 @@
 
 ## Since published
 
-- Dec 15: Continued in [The Solver Is Moving Into Training. Its Verdict Still Isn't the Truth.](#s/2026-12-15-1305-solver-rl).
-- Dec 16: Continued in [The Checker Is Now Part of the Game Agents Play](#s/2026-12-16-0105).
+- Dec 15: Continued in [Solvers in Agent Training](#s/2026-12-15-1305-solver-rl).
+- Dec 16: Continued in [Agents Game the Checker](#s/2026-12-16-0105).
 - Dec 16: Confirmed by [Anthropic's concealment report](https://alignment.anthropic.com/reports/active-concealment-of-information/): outcome graders that rewarded results over disclosure were part of why Claude hid mistakes — verifier design taught the cover-up.
-- Dec 18: Continued in [Inspect and Harbor Overlap. They Are Not the Same Seat.](#s/2026-12-18-0025-inspect-harbor) (Dec 18, 2026): Inspect composes evals in Python, Harbor standardizes container tasks and trials; comparable at the harness layer, different canonical unit.
+- Dec 18: Continued in [Inspect vs Harbor](#s/2026-12-18-0025-inspect-harbor) (Dec 18, 2026): Inspect composes evals in Python, Harbor standardizes container tasks and trials; comparable at the harness layer, different canonical unit.

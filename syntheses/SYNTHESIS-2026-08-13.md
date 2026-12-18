@@ -1,4 +1,4 @@
-# English Tests Make Agents Look Better Than They Are
+# English Tests Mislead
 <!-- agent-hacker {"kind": "Weekly", "date": "Aug 13, 2026", "meta": "Based on 6 cited items · 6 filed that week · August 7–August 13, 2026, 6 organizations, 2 Research Papers."} -->
 
 - This week, English tests flattered agents.

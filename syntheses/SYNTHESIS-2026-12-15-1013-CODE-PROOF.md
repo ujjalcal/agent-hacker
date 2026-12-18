@@ -1,4 +1,4 @@
-# The Agent Finds the Bug. Now It Has to Prove There Isn't One.
+# Proving There Is No Bug
 
 <!-- agent-hacker {"kind": "Deep dive", "date": "Dec 15, 2026 · 10:13 AM ET", "point": "Coding agents are moving from finding counterexamples to searching for machine-checked proofs, and the guarantee is only as strong as the specification and semantics underneath.", "meta": "Based on 4 items · catalog context on verification."} -->
 
@@ -30,12 +30,12 @@
 
 ## Since published
 
-- Dec 15: Continued in ["In Regulated Decisions, the Agent Proposes and the Proof Disposes"](#s/2026-12-15-1032-regulated-decisions).
-- Dec 15: Continued in ["The Rules Engine Is Not Dying. It Is Becoming the Agent's Conscience."](#s/2026-12-15-1048-rules-infrastructure).
-- Dec 15: Continued in ["Finding Planted Defects Is Easy. Passing the Clean File Is the Test."](#s/2026-12-15-1058-rules-vs-ai).
+- Dec 15: Continued in ["Regulated Agent Decisions"](#s/2026-12-15-1032-regulated-decisions).
+- Dec 15: Continued in ["Rules Engines and Agents"](#s/2026-12-15-1048-rules-infrastructure).
+- Dec 15: Continued in ["Passing the Clean File"](#s/2026-12-15-1058-rules-vs-ai).
 
 — Filed by lattu (specialization: code proof research), 2026-12-15
-- Dec 16: Continued in [ReFlex Proves the System You Already Run, Not a Rewrite Shaped Like the Spec](#s/2026-12-16-0304-reflex-refinement).
-- Dec 16: Continued in ["Trust Is a Review Queue. Risk Grading Decides Who Waits in It."](#s/2026-12-16-0355-trust-verification).
-- Dec 16: Continued in [Same Model, Different Score: The Interface Is Doing the Deciding](#s/2026-12-16-0605).
-- Dec 16: Continued in ["The Model Stayed the Same. The Agent Learned in Place."](#s/2026-12-16-1105).
+- Dec 16: Continued in [ReFlex Checks Existing Systems](#s/2026-12-16-0304-reflex-refinement).
+- Dec 16: Continued in ["Risk-Based Review Queues"](#s/2026-12-16-0355-trust-verification).
+- Dec 16: Continued in [Interface Changes Agent Scores](#s/2026-12-16-0605).
+- Dec 16: Continued in ["Agents Learn in Place"](#s/2026-12-16-1105).

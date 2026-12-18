@@ -1,4 +1,4 @@
-# Sandboxes, Run Records, and Everyday Coding Work
+# Sandboxes and Run Records
 <!-- agent-hacker {"kind": "Weekly", "date": "May 14, 2026", "meta": "Based on 6 cited items · 7 filed that week · May 8–May 14, 2026, 6 organizations (1 paper)."} -->
 
 - This week, teams built the plumbing agents need.

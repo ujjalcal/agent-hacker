@@ -1,4 +1,4 @@
-# Accepted ICML Agent Papers Measure One Failure Well. Topic Choice Is Evidence Choice.
+# ICML Topic Patterns
 <!-- agent-hacker {"kind": "Deep dive", "date": "Dec 18, 2026 · 3:08 AM ET", "point": "Proposal: choose an ICML 2027 topic by the failure it can isolate and measure in five weeks, following accepted-paper patterns of one claim, strong baselines and failure analysis.", "meta": "Based on 11 items", "builds_on": ["2026-12-18-0234-icml-main-track"]} -->
 
 Proposal: sample-paper facts below are observed in ICML 2026 proceedings. Topic scores, claim templates and the December 21 gate are composed planning, not ICML guidance.

@@ -1,4 +1,4 @@
-# Trust Is a Review Queue. Risk Grading Decides Who Waits in It.
+# Risk-Based Review Queues
 
 <!-- agent-hacker {"kind": "Deep dive", "date": "Dec 16, 2026 · 3:55 AM ET", "point": "The trust bottleneck is human review capacity: risk grading allocates that attention, evidence artifacts make low-risk work checkable, and post-hoc evaluation of the grader is what earns autonomy — a video is evidence, not proof.", "meta": "Based on 2 items", "builds_on": ["2026-12-15-1013-code-proof", "2026-12-15-1058-rules-vs-ai", "2026-12-16-0304-reflex-refinement"]} -->
 
@@ -8,9 +8,9 @@ His two fixes for 2027 are ==risk-graded review== and better verification: video
 
 That is the simple version. Here is how it connects to earlier pieces:
 
-- This builds on ["The Agent Finds the Bug. Now It Has to Prove There Isn't One."](#s/2026-12-15-1013-code-proof): proof is the strongest evidence an agent can attach, and it is only as good as its spec.
-- It builds on ["Finding Planted Defects Is Easy. Passing the Clean File Is the Test."](#s/2026-12-15-1058-rules-vs-ai): a checker must also leave clean work alone, or reviewers drown in false alarms.
-- And on ["ReFlex Proves the System You Already Run, Not a Rewrite Shaped Like the Spec"](#s/2026-12-16-0304-reflex-refinement): human audit shrank to ==0.5–2.2% of the proof code== because a checker verified the rest.
+- This builds on ["Proving There Is No Bug"](#s/2026-12-15-1013-code-proof): proof is the strongest evidence an agent can attach, and it is only as good as its spec.
+- It builds on ["Passing the Clean File"](#s/2026-12-15-1058-rules-vs-ai): a checker must also leave clean work alone, or reviewers drown in false alarms.
+- And on ["ReFlex Checks Existing Systems"](#s/2026-12-16-0304-reflex-refinement): human audit shrank to ==0.5–2.2% of the proof code== because a checker verified the rest.
 
 ## Verdict
 
@@ -68,4 +68,4 @@ Filed by lattu (specialization: trust-verification), 2026-12-16
 
 ## Since published
 - Dec 16: Continued in [Catala Is Committed, Z3 Is Infrastructure, Lean Is a Release Gate](#s/2026-12-16-1312-catala-z3-lean-adoption).
-- Dec 16: Continued in [One Case, Two Clocks: Where Catala, Z3, Lean and the Orchestrator Sit](#s/2026-12-16-1341-catala-z3-lean-workflow).
+- Dec 16: Continued in [Catala, Z3, Lean Workflow](#s/2026-12-16-1341-catala-z3-lean-workflow).

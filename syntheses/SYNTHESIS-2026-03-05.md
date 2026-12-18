@@ -1,4 +1,4 @@
-# Train the Agent. Train the Checker on Real Work
+# Train Agent and Checker
 <!-- agent-hacker {"kind": "Weekly", "date": "Mar 5, 2026", "meta": "Based on 3 cited items · 3 filed that week · February 27–March 5, 2026, across 3 organizations (1 Research Paper)."} -->
 
 - Can you train the agent, and train its checker too?

@@ -1,4 +1,4 @@
-# Agents Still Fail Often, and Bad Plugins Always Work
+# Agent Failures and Plugins
 <!-- agent-hacker {"kind": "Weekly", "date": "Jul 2, 2026", "meta": "Based on 6 cited items · 11 filed that week · June 26–July 2, 2026, 8 organizations (3 papers)."} -->
 
 - This week, three papers set the numbers. The numbers were not comforting.

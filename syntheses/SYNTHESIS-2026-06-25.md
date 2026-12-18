@@ -1,4 +1,4 @@
-# Agents Often Copy the Fix, and People Now Supervise Them
+# Agents Copy Fixes
 <!-- agent-hacker {"kind": "Weekly", "date": "Jun 25, 2026", "meta": "Based on 4 cited items · 5 filed that week · June 19–June 25, 2026, 4 organizations (1 paper)."} -->
 
 - This week, agents looked good on a test. Then Cursor checked how they passed.

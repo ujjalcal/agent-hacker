@@ -1,4 +1,4 @@
-# Agents Improve Other Agents; Checking Is the Slow Part
+# Checking Slows Agents
 <!-- agent-hacker {"kind": "Weekly", "date": "Nov 26, 2026", "meta": "Based on 5 cited items · 5 filed that week · November 20–November 26, 2026, across 5 organizations (1 Research Paper)."} -->
 
 - This week, an agent fixed another agent. No human guided it.

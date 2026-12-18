@@ -1,4 +1,4 @@
-# Reflecting Beats Trying Again and Again
+# Reflection Beats Retrying
 <!-- agent-hacker {"kind": "Weekly", "date": "Feb 19, 2026", "meta": "Based on 3 cited items · 3 filed that week · February 13–February 19, 2026, across 3 organizations (1 Research Paper)."} -->
 
 - What if reflecting on a try beats trying again and again?

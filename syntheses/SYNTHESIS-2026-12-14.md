@@ -1,4 +1,4 @@
-# The Agent Now Has to Show Its Work
+# Agents Must Show Work
 <!-- agent-hacker {"kind": "Daily", "date": "Dec 14, 2026", "meta": "Based on 8 cited items · 9 signal items filed that day"} -->
 
 - Picture an agent that remembers everything, carries a folder of skills, and works beside other agents. It sounds stronger. Today's research asks a harder question: which part actually helped, and which part quietly made things worse?
@@ -39,4 +39,4 @@
 
 ## Since published
 
-- Dec 15: Continued in [Don't Route the Whole Task. Let the Strong Model Delegate.](#s/2026-12-15-1242-collaboration-routing).
+- Dec 15: Continued in [Delegate Parts, Not Everything](#s/2026-12-15-1242-collaboration-routing).

@@ -1,6 +1,6 @@
-# Don't Route the Whole Task. Let the Strong Model Delegate.
+# Delegate Parts, Not Everything
 <!-- agent-hacker {"kind": "Deep dive", "date": "Dec 15, 2026 · 12:42 PM ET", "point": "Routing decides before the work starts and its measured gains shrink under honest grading; delegation decides inside the task, with the strong model keeping authority and a cheap partner doing scoped legwork.", "meta": "Based on 4 items", "builds_on": ["2026-12-15-1216-neuro-symbolic", "2026-12-14"]} -->
-- This builds on ["Neuro-Symbolic Is Not a Model. It Is a Division of Authority."](#s/2026-12-15-1216-neuro-symbolic) and ["The Agent Now Has to Show Its Work"](#s/2026-12-14). The first split authority between a neural model and a symbolic checker. The second noted, in passing, that [Perplexity](https://www.perplexity.ai/hub/blog/collaboration-beats-routing) had shown collaboration beating routing once the scoreboard stopped flattering routing. This piece gives that result its own reading, because it is the same division of authority, this time between two models.
+- This builds on ["Neuro-Symbolic Authority"](#s/2026-12-15-1216-neuro-symbolic) and ["Agents Must Show Work"](#s/2026-12-14). The first split authority between a neural model and a symbolic checker. The second noted, in passing, that [Perplexity](https://www.perplexity.ai/hub/blog/collaboration-beats-routing) had shown collaboration beating routing once the scoreboard stopped flattering routing. This piece gives that result its own reading, because it is the same division of authority, this time between two models.
 - Picture the obvious way to save money: send easy tasks to a cheap model, hard tasks to a frontier one. That is routing, and it decides ==before the work starts==, from the prompt alone. The alternative decides inside the task: a strong lead model runs the job and hands scoped pieces to a cheaper partner as they appear. The difference sounds small. The measurements say it is not.
 
 ## Verdict
@@ -33,4 +33,4 @@
 ## Since published
 
 - Dec 15: Confirmed by [AS1Bench](https://arxiv.org/abs/2612.22634): the small in-run decisions under a lead model score only 44.3% to 76.2% across 18 decision models, so where authority sits inside the task remains the measured question.
-- Dec 15: Continued in [The Model Is Not the Bottleneck. The Seams Around It Are.](#s/2026-12-15-1505).
+- Dec 15: Continued in [Seams, Not Models](#s/2026-12-15-1505).

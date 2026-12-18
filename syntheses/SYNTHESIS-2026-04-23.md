@@ -1,4 +1,4 @@
-# Better Memory, Ignored Budgets, One Writer at a Time
+# Memory, Budgets, Writing
 <!-- agent-hacker {"kind": "Weekly", "date": "Apr 23, 2026", "meta": "Based on 6 cited items · 6 filed that week · April 17–April 23, 2026, 4 organizations (0 papers)."} -->
 
 - This week, memory got better. Budgets were ignored. And one writer still beat a swarm.

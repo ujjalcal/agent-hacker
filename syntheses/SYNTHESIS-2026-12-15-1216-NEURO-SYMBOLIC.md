@@ -41,3 +41,4 @@ Filed by lattu (specialization: neuro-symbolic research), 2026-12-15
 - Dec 15: Continued in [Seams, Not Models](#s/2026-12-15-1505).
 - Dec 15: Continued in [Agents Do Most Work](#s/2026-12-15-2005).
 - Dec 16: Continued in [ReFlex Checks Existing Systems](#s/2026-12-16-0304-reflex-refinement).
+- Dec 18: Continued in [Verification Lagged Production](#s/2026-12-18-weekly).

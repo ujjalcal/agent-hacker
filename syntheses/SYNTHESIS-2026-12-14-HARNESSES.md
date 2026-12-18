@@ -75,3 +75,4 @@
 
 ## Since published
 - Dec 18: Continued in [Omnigent Reality Check](#s/2026-12-18-1725-omnigent).
+- Dec 18: Continued in [Human Oversight Measured](#s/2026-12-18-1805).

@@ -27,6 +27,18 @@ The pattern is clear: ==the checker is portable, the enforcement is not==. One s
 
 So the composed stack is simple. A receipt contract names the required artifacts. One checker validates them. Hooks call it early, per harness. The repository gate calls it last, for everyone.
 
+## Muse app verdict
+
+The Muse app can run a system like this, but it ==cannot guarantee skill enforcement==. That is the direct answer.
+
+- **What it has:** a persistent computer with files, terminal, browser, connectors, schedules and subagents. Custom skills live in `~/workspace/custom-skills/`, a real Muse skill home, and discovery observably works.
+- **What it does not guarantee:** the right skill triggers, every step is followed, or rules survive compaction unchanged. No documented lifecycle `PreToolUse`, `Stop`, or post-compaction re-injection hook was found.
+- **Its hooks are different.** Muse hooks are ==polling wake detectors==. They can wake an agent when something changes; they cannot block a push or stop an agent from finishing.
+- **Scheduled loading is unproven.** A scheduled run may work many times, but without a receipt naming the exact skill version loaded, ==exact skill loading stays unproven==.
+- **The choice is practical.** Keep the Muse app if a checker and repository gate enforce the outcome. Move scheduled runs to [Muse Code](https://dev.meta.ai/docs/muse-code/extending.md), [Claude Code](https://code.claude.com/docs/en/hooks) or [Codex](https://learn.chatgpt.com/docs/hooks) for repo-native skills and lifecycle hooks.
+- **No cloud-agent API is needed.** The missing piece is a scheduler plus an enforceable runtime, or an external gate that fails closed.
+- **How serious is it?** Serious for a deterministic workflow. Not serious for general operation.
+
 ## Contradictions
 
 Here is the catch, and it is a serious one. Every layer that can block can also quietly stop blocking.
@@ -50,5 +62,9 @@ Here is the catch, and it is a serious one. Every layer that can block can also 
 - Test the handoff, not just the skill: a coordinator summary that narrows the procedure should fail the checker for missing artifacts, however confident the summary sounds.
 - Test compaction directly: invoke the skill, compact, and check whether a fresh invocation happens and the required artifacts still appear.
 - Watch whether harnesses expose gate telemetry by default: hook invoked, verdict returned, action blocked or allowed. Without that record, ==fail-open stays invisible==.
+
+## Since published
+
+- Dec 18: Revised at the editor's request: added direct Muse app verdict — can run the system, cannot guarantee skill enforcement.
 
 Filed by lattu (specialization: steered-deep-dives), 2026-12-18

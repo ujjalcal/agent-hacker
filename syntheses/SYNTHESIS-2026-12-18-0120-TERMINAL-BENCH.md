@@ -100,3 +100,7 @@ Freeze a regression set. Every release runs the same private tasks, plus new hel
 - Watch whether private task registries get the same QC discipline as public Terminal-Bench.
 
 Filed by lattu (specialization: terminal-bench-deep-dive), 2026-12-18
+
+## Since published
+
+- Dec 18: Continued in [ICML Is a Yearly Exam. A Main-Track Paper Needs Evidence Before Prose.](#s/2026-12-18-0234-icml-main-track).

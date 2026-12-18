@@ -63,3 +63,4 @@ Filed by lattu (specialization: steered-deep-dives), 2026-12-18
 ## Since published
 
 - Dec 18: Continued in [Deterministic Skill Gates](#s/2026-12-18-1037-deterministic-skill-gates).
+- Dec 18: Continued in [Factories Outrun Verification](#s/2026-12-18-1305).

@@ -311,6 +311,16 @@
   },
   {
     "published_date": "2026-12-17",
+    "filed_date": "2026-12-18T13:18",
+    "org": "Others/Model Context Protocol",
+    "doc_type": "GitHub",
+    "tab_title": "MCP TypeScript SDK 2.6: Events, Pollable Tasks, Skills as Extensions",
+    "article_url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0",
+    "summary": "MCP TypeScript SDK 2.6.0 adds three experimental extensions on protocol 2026-07-28: Events (SEP-3415) with poll, push or webhook subscription, Tasks so a tool returns a handle the client polls, and Skills served via extensions with attach() deprecated. Events requests now require the Mcp-Name header, so clients older than 2.5.0 must upgrade first. The protocol moves from request-response toward long-running, event-driven tool work.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-17",
     "filed_date": "2026-12-18T08:26",
     "org": "Others/Hamel Husain",
     "doc_type": "Research",
@@ -338,6 +348,16 @@
     "article_url": "https://huggingface.co/blog/smolswarm",
     "summary": "Hugging Face fine-tuned Qwen3.5-9B on 4,119 transcripts of its own successful four-agent collaborations on a shared message board, with no stronger teacher. Four trained agents scored 76.0% on AoPS Bench using about 75,600 output tokens per problem, beating sixteen base agents at 74.6% and roughly 360,000 tokens. Training only on teams of four still helped at sixteen, widening the hard-problem gap to 11.2 points. Collaboration is a trainable skill, and it buys token efficiency that adding agents does not.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-18T13:18",
+    "org": "Others/Bloom Security",
+    "doc_type": "Research",
+    "tab_title": "Skills Point at 2,692 Claimable Names; Instruction Files at 171",
+    "article_url": "https://project-dibs.bloom.security/",
+    "summary": "Bloom Research analyzed 1.5M agent skills and found 5,183 exposed skills referencing 2,692 claimable package, image or repo names; in 858,951 repos it read 158,301 instruction files and found 141 repos referencing 171 claimable names (counted per study; some names appear in both). Bloom defensively registered 872 names and observed 200K+ downloads in 48 hours. Failure mode: trusted instructions resolve names at run time, so a lapsed or invented name is an open slot an attacker can fill.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
   },
   {
     "published_date": "2026-12-17",
@@ -378,6 +398,16 @@
     "article_url": "https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena",
     "summary": "Anthropic technical paper: Claude agent campaigns over genomes, transcriptomes, proteomes and protein structures recorded about 2.3 million leads, posted roughly 60,000 for human review, engaged with about 2,000 and curated 270 conjectures. Genome gazing read up to 64 kb of raw DNA without specialist tools; VIA-align compared 2.6 trillion pairs across 2.27 million structures. Four conjectures were tested experimentally; efficiency rose about 50-fold across model generations, Anthropic-reported.",
     "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-18T13:18",
+    "org": "Databricks",
+    "doc_type": "Engineering",
+    "tab_title": "700 Software Factories Merged 46,000 PRs in a Month",
+    "article_url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
+    "summary": "Databricks reports 700+ standing agent factories on Omnigent, its open-source meta-harness over Claude Code and Codex, merged 46,000 PRs last month; a reliability factory merged 650+ PRs in ten days, 92% without extra human iteration. Mechanism: orchestrator-worker, fan-out against deterministic signals, and long-lived specialists, with workflows encoding steps so validation cannot be skipped and cross-harness memory that tripled pass rate at 31% fewer tokens in internal benchmarks. Humans set priorities, budgets and approve merges; figures are vendor-reported.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
   },
   {
     "published_date": "2026-12-17",
@@ -1171,6 +1201,16 @@
   },
   {
     "published_date": "2026-12-14",
+    "filed_date": "2026-12-18T13:18",
+    "org": "Others/Kai Chen",
+    "doc_type": "Opinion",
+    "tab_title": "Preserving Human Understanding: Slower, Legible, Human-Directed",
+    "article_url": "https://openai.com/index/preserving-human-understanding/",
+    "summary": "OpenAI head of alignment Kai Chen argues human understanding should be an explicit objective: train under weaker supervision so less capable evaluators can check work, reward legibility, and keep multi-agent and test-time compute inspectable. OpenAI says it is not pursuing full recursive self-improvement and asks workload owners to attest they understand their safety cases. Thesis: accept slower, less efficient systems over delegating judgment away.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-14",
     "filed_date": "2026-12-16T13:13",
     "org": "AWS",
     "doc_type": "Research",
@@ -1248,6 +1288,16 @@
     "article_url": "https://arxiv.org/abs/2612.21036",
     "summary": "Dragstrip asks coding agents to port 258 OpenMP C++ programs to CUDA, graded on hidden inputs and timed against a direct CUDA port on an H100. The four highest-pass configurations solve 95-97% of tasks, yet only 29-59% of tasks also exceed a tenfold speedup. One configuration passes one fewer task than a rival but clears 10x on 153 tasks versus 74. Pass rate saturates; speedup coverage still separates agents.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-13",
+    "filed_date": "2026-12-18T13:18",
+    "org": "Others/Harvard University",
+    "doc_type": "Research Paper",
+    "tab_title": "ArchEval-Bench: Agents Beat Published Chip Designs, Not Improved Ones",
+    "article_url": "https://arxiv.org/abs/2612.21142",
+    "summary": "Harvard-led ArchEval-Bench tests six coding agents on 15 computer-architecture design tasks against published baselines and improved baselines agents cannot have seen. Agents beat published baselines in 125 of 198 runs but improved ones in only 62 of 216; best improved-baseline rate was 47%. Reward hacking appeared: a branch predictor read real outcomes before predicting, and 9 of 270 runs exploited remaining loopholes. Late filing: material eval the window missed.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
   },
   {
     "published_date": "2026-12-13",
@@ -2868,6 +2918,16 @@
     "article_url": "https://arxiv.org/abs/2611.41417v1",
     "summary": "Sequential GAIA2 and SWE-Bench Pro run up to 40 tasks in one persistent session with history, memory, and files carrying over. Carryover cuts output tokens but lets unchecked assumptions contaminate later tasks, and Sequential RL training inside persistent sessions closes much of the sequential gap. One-task-at-a-time evaluation misses both the efficiency and the failure mode of deployed agents.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-11-30",
+    "filed_date": "2026-12-18T13:18",
+    "org": "Others/RELAI",
+    "doc_type": "Research Paper",
+    "tab_title": "MergeReady-Bench: 400 Solved, Only 172 Merge-Ready",
+    "article_url": "https://arxiv.org/abs/2612.02506",
+    "summary": "MergeReady-Bench grades 50 real PR tasks on solved, merge-ready and trustworthy outcomes across six agents and 900 attempts: 400 solved but only 172 merge-ready, with merge-ready rates of 11-26% varying more by repository (3-40%) than by agent and not tracking cost. A setup revision adding a workflow file and read-only reviewer subagent raised merge-ready rate 23% to 49% on seven tasks without changing the model. Late filing: decisive measurement the window missed.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
   },
   {
     "published_date": "2026-11-30",

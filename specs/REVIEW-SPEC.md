@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v32** |
+| Spec version | **v33** |
 | Date | 2026-12-16 |
-| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v31 `dcb170b`, v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v32 `444c38c`, v31 `dcb170b`, v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v33 | 2026-12-18 | `a57c3b9` | #65 verified Done. Reviewed 15 commits: runs 12:05–08:05, steered Deep dives, simple headlines (maintainer-ordered). One finding: #66 pushes with a failing checker. |
 | v32 | 2026-12-17 | `065086c` | Reviewed runs 21:05, 02:05, 07:05 and the maintainer-ordered calibration, mode taxonomy and exact-card links. One finding: #65 agent signature shown on the site. |
 | v31 | 2026-12-16 | `61d636a` | Reviewed the maintainer-approved changes `cd173a2`..`61d636a` (two pages, cited-exact counts, privacy-scan URL exemption, new-type wiring, 16:05 Update). All verified; no new findings. |
 | v30 | 2026-12-16 | `05ffbdd` | Maintainer request: two new article types, Competitions and Conferences (#64). |
@@ -135,10 +136,22 @@
 | 62 | Proposals may be published, labelled as proposals, public sources only; never private information | Agent | v28 findings | Done (`dc29b31`, `6a82e8f`) |
 | 63 | Three "Based on N articles" counts still higher than the filed sources linked | Agent | v29 findings | Done (`e3cae70`) |
 | 64 | New article types: Competitions and Conferences | Agent | v30 findings | Done (`5f9f125`) |
-| 65 | Agent signature line shown to readers on the 07:05 Update; fix and guard | Agent | v32 findings | Open |
+| 65 | Agent signature line shown to readers on the 07:05 Update; fix and guard | Agent | v32 findings | Done (`2b8dfd5`) |
+| 66 | Commits pushed with a failing checker: built pages not regenerated | Agent | v33 findings | Open |
 
 ---
 
+
+## v33 findings
+
+- **#65 Done (`2b8dfd5`).** The 07:05 signature line is in the Filed-by form; `build.py` hides either form; `check.py` errors if `specialization:` appears in the built pages. None appear.
+- **Maintainer-ordered changes since v32** (recorded in `DECISIONS.md`): headlines shortened to 2–6 plain words across 90 syntheses (permalinks unchanged: ids come from file names); a bare maintainer link is a steered Deep dive; Manifest tracked as an org. Renamed headlines checked for private content: titles only.
+
+**#66. Pushes with a failing checker.** On `a57c3b9`, `check.py` reports 7 errors, all "run build.py": `index.html` and `news.html` were not regenerated after the last commits (`62dd58e`, `085bf33`, `a57c3b9`). A fresh `build.py` clears all 7 (695 rows, 96 syntheses, 0 errors). Cloudflare builds on deploy, so readers are probably unaffected, but the committed pages are stale and the publish step was skipped.
+- Regenerate and commit the built files now.
+- In the Publish stage of the skill, the last step before every push is `python3 scripts/build.py && python3 scripts/check.py`; on any error, fix it and do not push. This applies to steered Deep dives and quick filings too, not only scheduled runs.
+
+---
 
 ## v32 findings
 

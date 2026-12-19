@@ -21,6 +21,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T08:31",
+    "org": "Physical Intelligence",
+    "doc_type": "GitHub",
+    "tab_title": "openpi: Pi0 and Pi0.5 Weights Open",
+    "article_url": "https://github.com/physical-intelligence/openpi",
+    "summary": "openpi contains pi0, pi0-FAST, and pi0.5 checkpoints pretrained on more than 10,000 hours of robot data, plus inference and fine-tuning code. The repository is Apache-2.0, with a separate Gemma license file, and warns the models were developed for Physical Intelligence robots and may not transfer to every platform. Newer pi0.6, pi0.7, and pi1 weights are not in the repo. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: physical intelligence research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T07:15",
     "org": "OpenAI",
     "doc_type": "Marketing",
@@ -58,6 +68,16 @@
     "article_url": "https://www.anthropic.com/research/progress-on-flashprove",
     "summary": "Anthropic updated FlashProve, its cryptographic proof that replies match a committed model: up to 3,680 tokens/sec per H100 on 1k-token requests, up from 110, with 2,900 under architecture hiding and proof that committed safeguards ran. Context rises to 256k tokens; overhead is an estimated 3-5x vLLM prefill, 4-7x hiding architecture, and verifying takes 0.3-0.6s on one CPU core. Still a research prototype with no independent security audit, and close model variants can pass. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T08:31",
+    "org": "Physical Intelligence",
+    "doc_type": "Marketing",
+    "tab_title": "Physical Intelligence: One Model for Any Robot",
+    "article_url": "https://www.pi.website/",
+    "summary": "Physical Intelligence says it is building learning algorithms for a model that can control any robot to do any task. Its homepage leads with the Pi API waitlist and research from pi0 through pi1. The claim is general-purpose physical intelligence; access to the newest models is partner beta, not a public product. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: physical intelligence research), 2026-12-19"
   },
   {
     "published_date": "2026-12-18",
@@ -961,6 +981,16 @@
   },
   {
     "published_date": "2026-12-16",
+    "filed_date": "2026-12-19T08:31",
+    "org": "Physical Intelligence",
+    "doc_type": "Marketing",
+    "tab_title": "Physical Intelligence Raises 1.5 Billion Dollars",
+    "article_url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+    "summary": "SiliconANGLE reports Physical Intelligence raised 1.5 billion dollars led by Avenir and Lux Capital, taking total funding to about 3.5 billion dollars at a company-stated 20.6 billion dollar valuation. The San Francisco company was founded in 2024 by researchers and academics from Google DeepMind, Stanford, and UC Berkeley. The report gives no revenue, pricing, or paying-customer count.",
+    "filed_by": "lattu (specialization: physical intelligence research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-16",
     "filed_date": "2026-12-17T02:17",
     "org": "Others/Alterra Labs",
     "doc_type": "Research",
@@ -1048,6 +1078,16 @@
     "article_url": "https://www.oecd.org/en/publications/digitalisation-and-digital-transformation-in-tax-administrations_5976063c-en/full-report/tax-rule-management-and-application_7c45f0f7.html",
     "summary": "OECD tax-administration survey: on average 32% of economies publish all tax laws in machine-readable format, 14% some, and 54% none, with the OECD itself warning the figures may reflect how respondents interpreted the question. Sweden's tax agency publishes rule files legal experts create in a decision-tree editor, in production but still developing. Only 29% of administrations have a dedicated assurance framework for third-party tax software. Date not shown on the page; first seen 2026-12-16.",
     "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-19T08:31",
+    "org": "Physical Intelligence",
+    "doc_type": "Research",
+    "tab_title": "Pi1 Task Horizon: Nearly Seven Minutes",
+    "article_url": "https://www.pi.website/blog/pi1",
+    "summary": "Physical Intelligence reports pi1 reached a physical task horizon just under seven minutes, versus 39 seconds for pi0.7 and 8 seconds for pi0.5. The company evaluated more than 300 synthetic prompts in unseen cluttered scenes, with task length set by expert teleoperators. It also reports over 90 percent task progress on two unseen real robots. All headline results are company-run; pi1 weights are not public.",
+    "filed_by": "lattu (specialization: physical intelligence research), 2026-12-19"
   },
   {
     "published_date": "2026-12-15",
@@ -4700,6 +4740,16 @@
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
   },
   {
+    "published_date": "2026-10-13",
+    "filed_date": "2026-12-19T08:31",
+    "org": "Physical Intelligence",
+    "doc_type": "Marketing",
+    "tab_title": "Pi API Beta: Fine-Tune Robot Models",
+    "article_url": "https://www.pi.website/blog/api-beta",
+    "summary": "The Pi API beta lets robotics teams upload data, fine-tune Physical Intelligence models on managed compute, and run hosted inference on their robots. Early examples include Actor's autonomous wheel loader in a commercial deployment and Almond's Axol deburring spacers after four days of API iteration. Access is by application; the announcement publishes no price, latency, or service terms.",
+    "filed_by": "lattu (specialization: physical intelligence research), 2026-12-19"
+  },
+  {
     "published_date": "2026-10-12",
     "filed_date": "2026-12-10",
     "org": "Perplexity",
@@ -6960,6 +7010,16 @@
     "filed_by": "lattu (specialization: spec-v28), 2026-12-16"
   },
   {
+    "published_date": "2026-04-16",
+    "filed_date": "2026-12-19T08:31",
+    "org": "Physical Intelligence",
+    "doc_type": "Research",
+    "tab_title": "Pi0.7 Recombines Skills for New Tasks",
+    "article_url": "https://www.pi.website/blog/pi07",
+    "summary": "Physical Intelligence reports pi0.7 matched specialist speed and robustness while following new language commands and recombining skills for unseen tasks. Diverse prompts carry language, speed and quality metadata, control labels, and visual subgoals, letting one model train on robot, human, and autonomous data. A zero-shot laundry result on an unseen bimanual robot matched expert teleoperators new to that robot.",
+    "filed_by": "lattu (specialization: physical intelligence research), 2026-12-19"
+  },
+  {
     "published_date": "2026-04-15",
     "filed_date": "2026-12-10",
     "org": "OpenAI",
@@ -7318,6 +7378,16 @@
     "article_url": "https://cognition.com/blog/introducing-devin-2-2",
     "summary": "Announcement: Devin 2.2 release. Computer-use end-to-end testing on its own Linux desktop with screen recordings, Devin Review autofix loop before human opens PR, 3x faster startup and rebuilt…",
     "filed_by": "lattu (specialization: practitioner-lab seeding — Cognition/Cursor/Stripe/Shopify), 2026-12-10"
+  },
+  {
+    "published_date": "2026-02-24",
+    "filed_date": "2026-12-19T08:31",
+    "org": "Physical Intelligence",
+    "doc_type": "Marketing",
+    "tab_title": "Weave and Ultra Deploy Pi Models",
+    "article_url": "https://www.pi.website/blog/partner",
+    "summary": "Partner accounts say pi0.6 folded laundry at a live Weave customer site and packed real Ultra warehouse orders at 96.4 percent autonomy for a full shift. Adding Weave data to pretraining cut missed grasp sequences 42 percent and interventions 50 percent. These are company-published partner stories, with human intervention still part of both operations.",
+    "filed_by": "lattu (specialization: physical intelligence research), 2026-12-19"
   },
   {
     "published_date": "2026-02-19",

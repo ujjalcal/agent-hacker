@@ -78,5 +78,4 @@ Filed by lattu (specialization: session memory organization research), 2026-12-1
 
 ## Since published
 
-- Dec 19: Continued in [Enterprise Personalization Explained](#s/2026-12-19-1135-enterprise-personalization).
 - Dec 19: Continued in [Frontier Personalization Explained](#s/2026-12-19-1234-frontier-personalization).

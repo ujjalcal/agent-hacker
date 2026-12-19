@@ -5,6 +5,7 @@ Agent Hacker works — not for routine filings.
 
 | Date | Decision | Why |
 |---|---|---|
+| 2026-12-19 | Enterprise Personalization Explained deleted | Maintainer: wrong scope — the wanted thread was frontier-lab personalization built on session memory, then hyper-personalized enterprise experience from customer memory. Synthesis and its Continued-in links removed; catalog rows filed for it kept |
 | 2026-12-19 | Salesforce and Adobe tracked as orgs | Maintainer steered enterprise personalization research; both are repeated central sources across CDP, decisioning, journey agents and surveys, so their engineering files as signal and announcements as Marketing under their own orgs instead of Others marketing-only |
 | 2026-12-19 | Physical Intelligence tracked as an org | Maintainer steered pi.website; its robot foundation-model research, partner deployments and API evidence file under its own org, distinct from Earendil Pi coding harness |
 | 2026-12-19 | TypeSafe tracked as an org | Maintainer steered decision-model research and company use cases; TypeSafe/Jev is a repeated central source, so its engineering and customer evidence file under its own org instead of Others marketing-only |

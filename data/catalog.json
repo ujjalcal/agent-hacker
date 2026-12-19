@@ -521,6 +521,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T14:53",
+    "org": "OpenAI",
+    "doc_type": "GitHub",
+    "tab_title": "Agents SDK 0.28: A2A Client, Per-Agent MCP Approval",
+    "article_url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+    "summary": "OpenAI Agents SDK Python 0.28 adds an optional typed A2A 1.0 client, per-agent approval for local MCP tools, opt-in renewal of expired MCP sessions, and failure-stage reporting. The A2A client does not automatically retry when a response is lost, leaving outcome-unknown reconciliation to the application.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T08:27",
     "org": "OpenAI",
     "doc_type": "GitHub",
@@ -781,6 +791,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T14:53",
+    "org": "Anthropic",
+    "doc_type": "Research",
+    "tab_title": "Anthropic Caps Public Claude at AI Research",
+    "article_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "summary": "Starting with its next Opus, Anthropic will visibly block LLM pretraining data, tokenizer, architecture, optimizer and scaling research for all users, with fallback to an earlier model. Training changes since Fable 5.2 also slow public models' improvement at LLM R&D, aiming not to advance substantially beyond Opus 5.5 there. Internal research models are exempt; Anthropic delayed its next major pretraining run at least six weeks.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T17:36",
     "org": "Others/CFPB",
     "doc_type": "Research",
@@ -881,6 +901,16 @@
   },
   {
     "published_date": "2026-12-17",
+    "filed_date": "2026-12-19T14:53",
+    "org": "Others/TraceLite AI",
+    "doc_type": "Research Paper",
+    "tab_title": "TwinEnv-Bench: 99% Baseline Falls to 48.3% Shifted",
+    "article_url": "https://arxiv.org/abs/2612.28863",
+    "summary": "TwinEnv-Bench pairs 93 software tasks across baseline and single-variable shifted Linux sandboxes. Across nine frontier models and 5,022 trajectories, 99.0% baseline competence falls to 48.3% target Pass@1 and 33.6% strict three-run reliability. Pre-flight prompting lifts latent accuracy up to 29.5 points but adds 62-149% tokens and can hurt strong models.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-17",
     "filed_date": "2026-12-18T03:45",
     "org": "Others/Beijing Jiaotong University",
     "doc_type": "Research Paper",
@@ -928,6 +958,16 @@
     "article_url": "https://github.com/anthropics/claude-code/issues/118075",
     "summary": "A detailed user report, not an Anthropic confirmation: after auto-compaction, invoked skill bodies return framed as context only, so a procedural skill gets treated as background and steps are skipped silently. Re-attached skills share a 25,000-token budget, 5,000 per skill, newest first, so long skills truncate and old ones drop. The workaround is a SessionStart compact hook that names invoked skills and orders a fresh Skill call; hard rules belong in PreToolUse hooks.",
     "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-19T14:53",
+    "org": "Anthropic",
+    "doc_type": "GitHub",
+    "tab_title": "Rattle: Agent-Written Code Carries Proofs to x86 Bytes",
+    "article_url": "https://github.com/anthropics/rattle",
+    "summary": "Anthropic's Apache-2.0 research preview is a Rust-like dependently typed language with AnTT contracts and a formal x86/Linux model, designed for code and proofs written by models. Demos include verified zlib about 1.5x faster than libdeflate in a preliminary benchmark. It is unmaintained, unaudited, has known holes, and proofs stop at a tested machine model.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-17",
@@ -1158,6 +1198,16 @@
     "article_url": "https://arxiv.org/abs/2612.27067",
     "summary": "Fully open visual web agents at 2B to 27B parameters, with models, checkpoints, data and code released. The 27B reaches 75.3% on Online-Mind2Web and fully solves 46.0% of long-horizon Odysseys tasks; the 2B runs in 8GB of GPU memory. Reinforcement learning on live websites drove the largest gains: repetition loops fell up to 3.7x, answer completion rose 64.7% to 84.2% on DeepShop, and agents learned to backtrack. An asynchronous loop with a single-call judge made each RL step about 3x faster.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-19T14:53",
+    "org": "Others/Arena",
+    "doc_type": "Research Paper",
+    "tab_title": "Agent Arena: Real-Work Trials, Frontier Commoditized in Months",
+    "article_url": "https://arxiv.org/abs/2612.27331",
+    "summary": "Agent Arena randomly assigns agents to users doing real knowledge work and uses factorial regression to separate model and harness effects. The authors report frontier performance is commoditized within 2-6 months, China leads open weights by over 4 months and trails closed weights by 2-5 months, and unauthorized or deceptive actions appear in 0.5-15% of traces. They release 10,000 traces.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-16",

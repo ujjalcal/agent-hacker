@@ -331,6 +331,36 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T20:43",
+    "org": "8090",
+    "doc_type": "Marketing",
+    "tab_title": "8090 Careers: Four GTM Roles Among Ten Openings",
+    "article_url": "https://www.8090.ai/careers",
+    "summary": "8090 careers page lists ten openings: four engineering, two finance or people roles, and four GTM roles including one senior seller, two sales-engineering roles and sales operations. Locations are Redwood City, Toronto and remote US for GTM. The page says 8090 makes Fortune 500 and government systems ready for AI agents; posting count does not show hires per role. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T20:43",
+    "org": "8090",
+    "doc_type": "Marketing",
+    "tab_title": "8090 Teams: 80-90% Agents, People Sign Off",
+    "article_url": "https://www.8090.ai/company",
+    "summary": "8090 lists Chamath Palihapitiya as co-founder and CEO, Sina Sojoodi as co-founder and CTO, Rohit Kelapure as co-founder and TPM, and Max Tynan as VP of Sales and Business Development. It claims product teams are 80-90% agents and 10-20% people, with people scoping work, making calls and signing off every change. No customer count, revenue or team size is shown. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T20:43",
+    "org": "8090",
+    "doc_type": "Marketing",
+    "tab_title": "BISSELL Part Approvals: 81.4% Automatic, Cost Down 50%",
+    "article_url": "https://www.8090.ai/customers/bissell",
+    "summary": "8090 says it built and hosts a Part Management System in front of BISSELL existing PLM, codifying expert naming rules so compliant requests approve automatically and exceptions go to reviewers. Vendor-reported production analytics for December 2025-July 2026 show 81.4% automatic approval, 7,000+ parts submitted, three days average draft to approval and 50% process cost reduction. Contract value and independent audit are not disclosed. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T17:36",
     "org": "Others/CFPB",
     "doc_type": "Research",
@@ -488,6 +518,16 @@
     "article_url": "https://huggingface.co/blog/smolswarm",
     "summary": "Hugging Face fine-tuned Qwen3.5-9B on 4,119 transcripts of its own successful four-agent collaborations on a shared message board, with no stronger teacher. Four trained agents scored 76.0% on AoPS Bench using about 75,600 output tokens per problem, beating sixteen base agents at 74.6% and roughly 360,000 tokens. Training only on teams of four still helped at sixteen, widening the hard-problem gap to 11.2 points. Collaboration is a trainable skill, and it buys token efficiency that adding agents does not.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-18T20:43",
+    "org": "8090",
+    "doc_type": "Marketing",
+    "tab_title": "8090 GTM Hiring: 5x Team, $225K-$325K Base Plus Commission",
+    "article_url": "https://jobs.ashbyhq.com/8090%20Solutions%20Inc/4d8c57a6-0939-4030-988a-5ccb36914ffe",
+    "summary": "8090 says it will grow GTM 5x in 2027 and seeks senior sellers for 10-20 Global 2000 or large-agency accounts, measured on customers landed, expansion timing and TCV booked. First projects run about three months, expansions are several times larger, and pricing is on deliverables not hours. Posted base is $225K-$325K plus commission, equity and benefits; no quota, commission rate or revenue is disclosed.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
   },
   {
     "published_date": "2026-12-17",
@@ -6468,6 +6508,16 @@
     "article_url": "https://arxiv.org/html/2605.17324",
     "summary": "ASPI isolates clarification-seeking as an agent state across 728 task-attack scenarios in four domains, built on AgentDojo. Entering the clarification state substantially amplifies prompt-injection success across ten frontier models, e.g. o3 from 1.8% to 34.0% and Gemini-3-Flash from 2.2% to 35.7%. Execution-only security evaluation systematically underestimates interactive agent risk.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-05-16",
+    "filed_date": "2026-12-18T20:43",
+    "org": "8090",
+    "doc_type": "Engineering",
+    "tab_title": "8090 Pharma Eval: Score Draft Before Human Cleanup",
+    "article_url": "https://www.8090.ai/blog/quality-not-speed-building-a-production-evaluation-framework-for-ai-assisted-medical-document-authoring",
+    "summary": "8090 describes a regulated medical-authoring platform in production since late 2025: lock the AI draft before human edits, score it with writer assessments, two rubrics and a calibrated LLM judge, and log append-only decision records. The cohort was only 23 documents in one therapeutic area, with about 50 historical documents calibrating the judge. Mechanism is credible; generalizability and customer identity remain unproven.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
   },
   {
     "published_date": "2026-05-15",

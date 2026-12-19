@@ -100,6 +100,7 @@ BACKGROUND_LINKS = {
     "https://www.warp.dev/blog/next-hard-problems-software-engineering": "founder essay funnelling to product; fails Opinion gate, Others marketing-only",
     "https://www.citadelsecurities.com/careers/details/quantitative-ai-technical-staff/": "job posting, not an article",
     "https://www.deshaw.com/careers/applied-ai-engineer-5375": "job posting, not an article",
+    "https://www.instagram.com/p/DaLcSADkT5T/": "secondary funding summary; no primary announcement found, cited as unverified report",
 }
 
 def clean_link(u):

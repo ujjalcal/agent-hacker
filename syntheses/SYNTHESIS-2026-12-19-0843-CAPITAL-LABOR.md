@@ -63,3 +63,4 @@ What does not break: accountability. A token cannot be fired, sued, licensed or 
 ## Since published
 
 - Dec 19: Continued in [Fewer Agents, Clearer Work](#s/2026-12-19-0905).
+- Dec 19: Continued in [Capability Outruns Deployment](#s/2026-12-19-1109-capability-gaps).

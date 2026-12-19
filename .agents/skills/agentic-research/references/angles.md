@@ -36,10 +36,9 @@ Every run sweeps across the agentic frontier, not one neighborhood:
   with task-level results.
 - **Multi-agent & orchestration** — delegation, coordination,
   goal-driven / beyond-workflow architectures: planning, dynamic
-  decomposition, replanning, agent-initiated work. Editorial lens in
-  the taste skill; LLM-inside-BPM/workflow files only on genuinely
-  new mechanism or measurement, incumbent workflow defenses are
-  counter-evidence, never the story.
+  decomposition, replanning, agent-initiated work. LLM-inside-BPM
+  or workflow files only on genuinely new mechanism or measurement;
+  incumbent workflow defenses are counter-evidence, never the story.
 - **Memory & context** — memory systems, context engineering,
   retrieval for agents, state across sessions.
 - **Evals** — benchmarks, failure taxonomies, reliability and

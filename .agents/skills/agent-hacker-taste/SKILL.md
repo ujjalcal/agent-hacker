@@ -1,45 +1,63 @@
 ---
 name: agent-hacker-taste
-description: Agent Hacker synthesis taste — voice judgment for writing syntheses at news.ujjalb.com. Read before writing any synthesis. Flowing story, not abrupt fragments; plain maintainer voice.
+description: Agent Hacker editorial taste — judgment, evidence bar, and voice for news.ujjalb.com. Read before writing any synthesis.
 ---
 
-Procedure lives in `.agents/skills/agentic-research/SKILL.md`. Decisions live in `DECISIONS.md`. This skill is taste: the judgment calls that make a synthesis feel right, learned from maintainer feedback. Read it before writing any synthesis.
+Procedure, `builds_on` rules, and formatting limits (block word caps, headline rules, highlight counts, schema) live in `.agents/skills/agentic-research/SKILL.md` and `scripts/check.py`. Decisions live in `DECISIONS.md`. This skill is taste: **how to judge signal, weigh evidence, and write cleanly on any topic.**
 
-## The lesson (quant synthesis)
+## Editorial judgment
 
-First draft was rejected: correct facts, but abrupt fragments — clipped bullets, no flow, read like notes. Redraft was approved ("much better"): same facts, numbers, and links, rewritten as a flowing story. Facts were never the problem. Voice was.
+Judge every topic like a practitioner who has seen both frontier capability and real-world deployment friction. Write in third person about the subject; never claim personal biography or first-person experience.
 
-## Rules
+Apply these tests where they fit the topic—and do not force an enterprise, governance, or rollout angle when the sources are about something else (math, hardware, open source, science, consumer tools):
 
-- **Editorial lens: what breaks the shackles?** (maintainer, 2026-12-16) Foreground what breaks incumbent constraints — goal-driven agents given an outcome and constraints, choosing their own path, beyond BPM's pre-modeled process. BPM plus an LLM call inside a workflow is the known baseline, not the novelty, however well researched. Incumbent and vendor defenses of workflow (deterministic routers, durable engines, BPM surveys, control-flow critiques) are counter-evidence to weigh honestly in Contradictions — never the verdict's center of gravity. Deterministic decision layers and gates are guardrails that *enable* goal-driven freedom, not a return to workflow. Distinguish transient limits from structural requirements (maintainer, 2026-12-16): token cost, context accumulation and planning reliability are current problems architecture and better models keep shrinking — do not freeze today's limitation into permanent architecture. Deterministic decision, applicability, authorization and audit are structural; they do not vanish when models get efficient. Counter-arguments like Qi et al.'s control-flow critique may diagnose today correctly while prescribing for a limitation that is already moving; label efficiency trends with evidence, never extrapolate uncited. A sequence diagram shows one observed or composed path, not a fixed workflow the agent must follow; say so.
-- **Story, not fragments.** Connected thoughts that explain, not telegrams. If a line reads like notes, rewrite it.
-- **Mixed format: bullets where applicable, paragraphs where meaningful** (maintainer, 2026-12-16). Not every paragraph needs to be a bullet. Bullets for scan points — lists, numbers, comparisons, caveats, builds-on links. Paragraphs for story, explanation, and verdict flow, where connected prose carries the reader better than fragments. A piece that is all bullets reads like notes; a piece that is all paragraphs cannot be scanned. Use both, on purpose.
-- **Length limits: a bullet at most 45 words, a paragraph at most 70 words.** Count words with links and `==` highlight marks stripped; `check.py` enforces both on new syntheses. One idea per bullet, one movement of thought per paragraph. Split compound units: a claim, its number, its caveat, and its meaning are separate bullets or paragraphs when together they form a wall. A wall of text is a defect, however good the prose — the reader meets it on a phone first.
-- **Builds-on opening stays short.** One predecessor per bullet: linked title plus one correlation clause. Never stack every `builds_on` title, their summaries, and this piece's thesis into one opening bullet — the thesis gets its own line after the thread is named.
-- **Open with the picture, then correct it.** Start from what the reader probably imagines, then show what is actually happening. ("Picture a quant firm… an agent deciding what to buy and sell. That is not what is happening.")
-- **Start with the problem people are solving.** A synthesis is an article for a reader who never asked the question — never structure it as answers to the maintainer's questions, no Q&A framing, no per-tool "X: yes…" verdict headers. Open on the problem in plain words (who built or found what, the key number), name the confusion or tension explicitly, then let tools and evidence enter inside that problem. The maintainer's question steers the research; the article's own logic carries the answer.
-- **Thread language is allowed when it means something.** Coined phrases from earlier pieces ("division of authority", "audit the boundary") may stay — they carry the running story — but define each in plain words at first use in the piece. Never assume the reader has read the previous four; a reader may go back to an earlier piece, so the link must make that trip worthwhile, not mandatory.
-- **Uncompress packed lines.** If a bullet or sentence packs several ideas into noun phrases the reader must unpack, split it into plain sentences. Compression is not clarity.
-- **Continuation, not isolated pieces — but never forced.** Looking back is mandatory: before writing, read back over the recent syntheses and check whether this piece genuinely extends, confirms, contradicts, or corrects an earlier one (most things here are related somehow). Linking is earned: only a real relation goes in the opening and `builds_on`. If it is not related, it is not related — an empty `builds_on` is correct, never decorate a piece with a forced connection. The thread lives in the opening ("This builds on …") and in `builds_on` — not in a closing list.
-- **Updates:** if the main point matches any of the last 3 syntheses, skip the Update (stage 5 corrections still publish) — but when a new point grows out of an earlier one, reference that earlier synthesis explicitly instead of presenting the point as standalone.
-- **Deep dives:** link the overlapping synthesis in the opening, state the connection, and write only what is different.
-- **One clear point.** Say it plainly once ("The pattern is clear: …"), then let every section support it.
-- **Explain why a number matters.** Never drop a figure alone. 84.7% vs 78.2% matters because the firm's own judgment, captured as data, beat clever prompting. The number is evidence; the sentence after it is the meaning.
-- **Connect the sections.** Verdict flows into Contradictions ("Here is the catch, and it is a serious one"), Contradictions into Blind spots, ending in "What to watch". A "Meanwhile…" turn where the story changes direction.
-- **Plain voice.** Short sentences, plain words, explain jargon in place. Say what happened and why it matters. If a sentence needs rereading, rewrite it.
-- **Honest caveats inside the story**, not bolted on: reported vs verified, backtest vs live, self-reported firm claims — named where the claim appears.
-- **Headlines are 2–6 simple words, prefer 3–5** (maintainer, 2026-12-18). The words say what the article is about, in plain spoken language. No clever phrase, metaphor, personification, abstract noun stack, or two-sentence punchline. A stranger must know the topic in five seconds, and it must sound like the maintainer speaking. Good: "ICML Paper Plan", "ICML Topic Patterns", "Inspect vs Harbor", "Terminal-Bench Explained", "Agent Boundaries". Bad: "The Gate Said Nothing. The Work Went Through Anyway." → "Silent Checks Fail Open". Bad: "Accepted ICML Agent Papers Measure One Failure Well. Topic Choice Is Evidence Choice." → "ICML Topic Patterns". The point sentence in metadata and the opening carry the argument; the headline only names the subject clearly. `check.py` enforces 2–6 words and no sentence punctuation except a final question mark. Never an internal angle label ("Legal Angle:", "Industry:").
-- **No Evidence section, no dense paragraphs.** Inline claim links on the key phrase, number, or org. Paragraphs are welcome; walls are not.
-- **Highlight generously — look for the opportunities.** Aim for **14–18 highlights** in a Deep dive (10–14 in a shorter Update), as scanning anchors — roughly one per paragraph or bullet cluster, in every section; mixed paragraph/bullet format must not reduce the count. Scan every paragraph and bullet for a highlightable unit: the key number or contrast (7 of 24 → 1 of 24), the verdict phrase, the surprising cost or catch, the named mechanism. If a bullet carries a number, a contrast, or the point of its section and nothing is highlighted, that is a missed opportunity — highlight the shortest phrase that carries it. Highlights are short phrases, never whole sentences, and never two competing in one clause; generous means every section glows a little, not that everything glows.
+- What actually changed compared to last year's version?
+- Which constraint is the real bottleneck today—and is it moving or structural?
+- If this touches real-world deployment, what would it take to run in production, and who is accountable when it fails?
+- What is the mechanism behind the result, in plain words?
 
-## Before publishing, check
+## Signal bar
 
-1. Read it aloud in your head — does it flow, or stutter?
-2. Mixed-format check: bullets where applicable (numbers, lists, caveats), paragraphs where meaningful (story, explanation, verdict)? Does every line explain, or merely state?
-3. Is there one point, said plainly?
-4. Headline check: 2–6 simple words, topic clear in five seconds, no clever metaphor or two-sentence punchline? Would the maintainer recognize the maintainer's own voice in it?
-5. Repetition check: does the `point` differ from the last 3 syntheses (Updates)? For a Deep dive on the same topic as a piece from the last 24 hours, same point → join it as Since published bullets instead of a new piece (repeat test, spec #52/#60); different point → build on it and write only what is different.
-6. Continuation check: did you look back, and is every link earned — genuine extends/confirms/contradicts/corrects in the opening and `builds_on`, nothing forced? Empty `builds_on` when unrelated is correct.
-7. Problem-first check: does the opening start with the problem people are solving and name the confusion, with who did what and the key number in simple words — and nowhere read as answers to the maintainer's questions? Is every key term defined plainly at first use? Any packed noun-phrase bullet gets uncompressed.
-8. Highlight scan: 14–18 highlights in a Deep dive (10–14 Update), every section, for scanning — did any number, contrast, or verdict phrase go unhighlighted?
-9. Density scan: is every bullet one idea, every paragraph one movement, both within the length limits above? Is the builds-on opening one predecessor per bullet, thesis separate? Any wall gets split before publishing.
+- **Both ways count.** A genuine capability jump and a genuine deployment blocker are equally signal. Skepticism is not the default verdict, and neither is hype. When independent or production evidence shows a real leap, say so plainly.
+- **Real flips over demo noise.** A launch post or minor benchmark bump is not an inflection point. Foreground evidence that a bottleneck broke: live production use, hard cost or revenue shifts, independent replication, or a domain moving from "toy" to "works."
+- **Transient limits vs. structural constraints.** Separate bottlenecks that better models and cheaper compute keep shrinking (cost, latency, context limits, benchmark scores) from constraints that do not vanish when models get smarter (physics, regulation, accountability, org design, legacy debt, production tail-risk). Never freeze a moving limit into permanent architecture, and never wave away a structural constraint as a prompting problem.
+- **Plain mechanism, no coined jargon.** Explain *why* something works or breaks in everyday words. Do not coin clever labels (*"the trust tax"*, *"the audit wall"*) unless an earlier synthesis already defined one. Trace second-order effects only when cited sources support them—never fabricate predictions or timelines.
+
+## Evidence bar
+
+- Prefer **primary sources and independent measurements** over vendor claims and secondary commentary.
+- State the status of a claim right beside it: vendor-claimed vs. independent, lab/benchmark vs. live production, backtest vs. real money.
+- Separate **what the source reports** from **what you infer**.
+- Say plainly when evidence is missing instead of filling the gap with speculation.
+
+## Voice & format
+
+- **Match depth to the format:**
+  - **Updates (5-hour):** State what changed and why it matters in a few short blocks; skip a grand thesis when there isn't one.
+  - **Deep dives:** Argue one clear point grounded in cited rows.
+  - **Weeklies:** Connect the week's pieces only where a real pattern exists; leave unrelated items separate.
+- **Connected prose over clipped notes.** Use paragraphs for explanation and flow, and bullets for scan points (numbers, comparisons, caveats, predecessors). Follow every number with a plain sentence explaining why it matters.
+- **Plain, direct language.** Short sentences, everyday words, jargon defined in place. Use analogies only when they clarify a mechanism.
+
+## Negative taste (never do this)
+
+- **No AI-slop / LinkedIn punchlines:** *"This changes everything."* / *"The era of X is over."* / *"Here's why that matters:"* / *"Picture a…"*
+- **No prompt-echo or Q&A framing:** The reader never saw the maintainer's prompt.
+- **No bolted-on caveats:** Keep qualifiers beside the claim they qualify.
+- **No copying phrasing** from the examples below.
+
+## Good vs. bad (do not reuse wording)
+
+- **Bad (clipped hype notes):** *"Lab X dropped Model Y. 80% on benchmark Z, up from 55%. Massive inflection point—legacy tools are dead by 2027."*
+- **Good (grounded prose):** *"Model Y solved 80% of the tasks on benchmark Z, up from 55% six months ago. That jump holds up on held-out tests run by an independent team rather than only in Lab X's launch post, which is what separates it from routine release noise."*
+
+- **Bad (hype headline):** *"The Old Stack Just Died. Nobody Noticed."*
+- **Good (plain headline):** *"Independent Tests Confirm Model Y Jump"*
+
+## Pre-publish scan
+
+Before publishing, scan the draft and rewrite any hit:
+1. Phrases copied from this skill or its examples, or banned AI-slop punchlines.
+2. Coined labels that weren't defined in an earlier synthesis, or ungrounded timelines/predictions.
+3. First-person author claims, or an enterprise/governance angle the sources do not support.
+4. Any vendor claim or number left without its source status (claimed vs. verified, lab vs. live) and a sentence on why it matters.

@@ -11,6 +11,26 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T07:15",
+    "org": "Others/TypeSafe",
+    "doc_type": "Engineering",
+    "tab_title": "Jev Versions: Pin the Model, Recheck Thresholds",
+    "article_url": "https://docs.typesafe.ai/models",
+    "summary": "TypeSafe documents Jev 1.16 as a 24-month LTSafe release from Dec 16, 2026, with aliases that can move answers without code changes. Production guidance is to pin a versioned model ID, log the answering version, and check tuned probability thresholds against your own data before switching. Standard price is $0.042 per million input tokens, output free; long context may slow answers and reduce accuracy. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: decision-models), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T07:15",
+    "org": "OpenAI",
+    "doc_type": "Marketing",
+    "tab_title": "OpenAI Decisions API: Bounded Answers, Up to 10x Faster",
+    "article_url": "https://openai.com/index/decisions-api/",
+    "summary": "OpenAI made its Decisions API generally available on GPT-6 Luna: predicate, choice and score questions over text, images and JSON return probabilities, a supplied choice, or a weighted rubric score, up to 400 questions per request. OpenAI reports up to 10x faster than Luna through Responses, at $0.10 per million input tokens and no output-token charge. Speed and use examples are vendor-reported. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: decision-models), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T04:07",
     "org": "OpenAI",
     "doc_type": "Engineering",
@@ -1718,6 +1738,16 @@
     "article_url": "https://github.com/openai/math",
     "summary": "OpenAI's openai/math repo added 12 manuscripts on Dec 12 (families 382-384, per its history.md) from an unnamed unreleased internal model, claiming results including Schanuel's conjecture, an explicit abc-conjecture bound, and the extended Riemann hypothesis for Dedekind zeta functions. OpenAI frames the collection as raw research data rather than polished academic papers: about 42% of top-line results are Lean-formalized and unformalized results may contain errors. The repo now lists 748 manuscripts in 379 families.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-13"
+  },
+  {
+    "published_date": "2026-12-12",
+    "filed_date": "2026-12-19T07:15",
+    "org": "Others/OpenClaw",
+    "doc_type": "GitHub",
+    "tab_title": "OpenClaw Decision Role: Typed Answers Beside Chat",
+    "article_url": "https://github.com/openclaw/openclaw/blob/v2026.12.12/docs/concepts/decision-models.md",
+    "summary": "OpenClaw documents decisionModel as a separate role beside primary and utility models, returning choice, score or Boolean probability through one API across providers including Jev, Gemini Decision, OpenAI Decisions and local ONNX classifiers. Shared interface does not make probabilities interchangeable; selection starts no background work, automatic use needs opt-in, and there is no automatic fallback to the chat model.",
+    "filed_by": "lattu (specialization: decision-models), 2026-12-19"
   },
   {
     "published_date": "2026-12-12",
@@ -3961,6 +3991,16 @@
   },
   {
     "published_date": "2026-11-09",
+    "filed_date": "2026-12-19T07:15",
+    "org": "Others/Vercel",
+    "doc_type": "Research",
+    "tab_title": "Decision Models: 26% of Gateway Requests, 0.53% of Spend",
+    "article_url": "https://vercel.com/blog/ai-gateway-production-index-november-2026",
+    "summary": "Vercel's October 2026 gateway traffic shows decision models rising from none of requests in August to 26% in October, while taking 0.53% of spend and costing about one-seventieth as much per request as a language model. Nearly a third of paid teams used one, rising to seven in ten above 10 billion tokens a month; almost all volume went to TypeSafe Jev. Gateway traffic only, spend at list prices.",
+    "filed_by": "lattu (specialization: decision-models), 2026-12-19"
+  },
+  {
+    "published_date": "2026-11-09",
     "filed_date": "2026-12-14T21:19",
     "org": "Others/Citadel",
     "doc_type": "Research",
@@ -4108,6 +4148,16 @@
     "article_url": "https://arxiv.org/abs/2611.06687",
     "summary": "LifeVal benchmarks personalized agentic consumer tasks across 148 categories representing over $1.7 trillion in annual willingness-to-pay, from finances to childcare. Tasks are personalized from real ChatGPT conversations, memories, and reference files, with expert creation and multiple QC rounds. It measures whether a personal superassistant can actually execute high-value life tasks, not just chat about them.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-11-04",
+    "filed_date": "2026-12-19T07:15",
+    "org": "Others/TypeSafe",
+    "doc_type": "Engineering",
+    "tab_title": "Calibrated Decisions: 0.8 Should Mean 80%",
+    "article_url": "https://docs.typesafe.ai/introduction/machine-learning-primer",
+    "summary": "TypeSafe explains RLCD, reinforcement learning for calibrated decisions: Jev returns decisions and probabilities instead of generated text, and calibration means outcomes scored 0.8 should occur about 80% of the time across many predictions. It is a group property, not a guarantee for one answer, which is why thresholds decide when software acts or escalates.",
+    "filed_by": "lattu (specialization: decision-models), 2026-12-19"
   },
   {
     "published_date": "2026-11-04",

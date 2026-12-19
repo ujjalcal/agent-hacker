@@ -34,7 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
-| v36 | 2026-12-19 | `82de927` | Maintainer request: a new article kind, "What if", for imagining the future from today's evidence (#70). |
+| v36 | 2026-12-19 | `82de927` | Maintainer request: a new article kind, "What if": bold future scenarios grown from today's research, engineering, use cases and guidelines, not limited by current technology or policy; weekly on the agent's own pick, and on request (#70). |
 | v35 | 2026-12-19 | `82de927` | #66 parked by the maintainer. Order is now #67, #68, #69. |
 | v34 | 2026-12-18 | `a72fecc` | Maintainer request: prove the workflow, not only the output. #67 run record and completion check, #68 five trigger tests, #69 plain words (article, news item). Order: #66, #67, #68, then #69. |
 | v33 | 2026-12-18 | `a57c3b9` | #65 verified Done. Reviewed 15 commits: runs 12:05–08:05, steered Deep dives, simple headlines (maintainer-ordered). One finding: #66 pushes with a failing checker. |
@@ -151,22 +151,23 @@
 
 ## v36 findings (maintainer request: dream of the future)
 
-**#70. New kind: What if.** The maintainer wants a place to imagine where agentic AI could go. Updates and Deep dives report what is true; a What if starts from what is true and asks what follows.
+**#70. New kind: What if.** The maintainer wants a place to break the shackles: imagine where agentic AI goes next, even where today's technology, guidelines or policies can't reach yet. Updates and Deep dives report what is true; a What if starts from what is true and pushes past it.
 
-- **When:** only when the maintainer asks (a "what if…" question, or "dream about X"). Never on the schedule. One maintainer question gives one What if; the research steps are the same as a steered Deep dive (search, file, read back), then write.
+- **When:** the agent comes up with its own, one a week, published with the Weekly run: pick the boldest direction the week's research, engineering, industry use cases or guidelines point to. Also whenever the maintainer asks ("what if…", "dream about X"). The research steps are the same as a steered Deep dive (search, file, read back), then write.
 - **Name and id:** kind `"What if"`, id `YYYY-MM-DD-HHMM-TOPIC` like a Deep dive. Headline is a short question, 2–6 words, e.g. "What If Agents Hire?" (the headline rule already allows a final question mark).
+- **Ambition:** go beyond what is feasible today. A scenario that only extends current products is too small. Not bound by current models, cost, regulation or policy; say plainly which of those it breaks.
 - **Shape, four sections in this order:**
-  1. `## Today`: what is true now, every claim linked to a filed news item. This is what "Based on N items" counts.
-  2. `## The future`: the scenario, told plainly, as one picture of a plausible day or year. Written as possibility ("could", "would"), never as fact.
-  3. `## What has to be true`: the conditions the scenario needs, and what would stop it.
-  4. `## Signs to watch`: concrete, checkable signals that it is starting, or not.
+  1. `## The seeds`: what is real now that points this way, drawn from research, engineering, industry use cases and guidelines. Every claim linked to a filed news item; this is what "Based on N items" counts.
+  2. `## The leap`: the future scenario, told vividly as one picture of a day or a year, years out if needed. Written as imagination ("could", "would"), never as fact.
+  3. `## What it would take`: the breakthroughs, rule changes or new institutions needed, and which current limits it breaks. These are things to overcome, not reasons to stop.
+  4. `## First signs`: concrete, checkable signals that would show it starting.
   Then `## Since published` as usual.
-- **Honesty:** no invented numbers, quotes, products or dates presented as real. Any figure comes from a filed item and is labelled as today's figure. Same privacy rules as every article.
+- **Honesty:** bold imagination, real facts. Every leap traces back to a seed. No invented numbers, quotes, products or events presented as real; any figure comes from a filed item and is labelled as today's. Same privacy rules as every article.
 - **Length:** at most 1,500 words, counted like a Deep dive.
 - **Site:** a fifth chip after Weekly, "What if". The kicker reads "What if · <date>". Everything else (permalinks, Based on N, Cited in, archive) works as for a Deep dive.
 - **Checker:** accept the kind; require the `-TOPIC` suffix, the four headings in order, at least 3 linked news items, and the 1,500-word cap; check the new chip exists.
-- **Skill:** add a short What if section to `synthesis.md` and the trigger table; one DECISIONS row.
-- **Acceptance:** one real What if on a question the maintainer asks, passing the checker, visible under the new chip on desktop and phone.
+- **Skill:** add a short What if section to `synthesis.md` and the trigger table (weekly plus on request), with the ambition rule; one DECISIONS row.
+- **Acceptance:** one real What if the agent picks itself, passing the checker, visible under the new chip on desktop and phone.
 
 Order: #70 can go before #67–#69; it is small and independent.
 

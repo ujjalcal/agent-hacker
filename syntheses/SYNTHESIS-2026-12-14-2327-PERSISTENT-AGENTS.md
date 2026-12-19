@@ -38,3 +38,7 @@
 - Evals that measure a goal over weeks, not a task over minutes: verified progress, memory use, and truthful reporting scored separately, as VENOM proposes.
 
 — Filed by lattu (specialization: persistent agents research), 2026-12-14
+
+## Since published
+
+- Dec 19: Continued in [Agent Memory Architectures](#s/2026-12-19-1111-agent-memory).

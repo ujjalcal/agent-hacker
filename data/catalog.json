@@ -11,6 +11,36 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Code Memory Files",
+    "article_url": "https://code.claude.com/docs/en/memory",
+    "summary": "Claude Code splits human-written CLAUDE.md instructions from Claude-written auto memory in ~/.claude/projects/<project>/memory/. MEMORY.md is an index; only its first 200 lines or 25KB load at session start, topic files load on demand. Plain Markdown the user can read, edit or delete; auto memory toggles in /memory. Memory is context, not enforced configuration. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "Google Agent Memory Bank",
+    "article_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/memory-bank",
+    "summary": "Google Memory Bank is managed long-term memory: each scope isolates a collection of self-contained facts, an LLM extracts meaningful information then consolidates against existing memories asynchronously, and similarity search retrieves by identity into the prompt. TTL expiration, revision history and IAM scope conditions included. Google warns stored false information can poison future sessions. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Others/OpenClaw",
+    "doc_type": "Engineering",
+    "tab_title": "OpenClaw Memory Files",
+    "article_url": "https://docs.openclaw.ai/concepts/memory",
+    "summary": "OpenClaw memory is plain Markdown in the agent workspace: MEMORY.md for durable facts, daily memory/YYYY-MM-DD.md notes, optional DREAMS.md review diary. No hidden state; memory_search does hybrid vector plus keyword search, memory_get reads exact lines, a silent flush runs before compaction, and optional dreaming consolidates short-term candidates into MEMORY.md by score, recall frequency and query diversity. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T07:15",
     "org": "TypeSafe",
     "doc_type": "Engineering",
@@ -31,6 +61,36 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Microsoft",
+    "doc_type": "Engineering",
+    "tab_title": "Microsoft 365 Copilot Memory",
+    "article_url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory",
+    "summary": "Microsoft 365 Copilot memories live in a hidden CopilotMemory folder in the user Exchange mailbox, inheriting Customer Lockbox, encryption and Purview retention. Saved memories persist until the user deletes them; deleting a chat does not delete them. Chat-history details update or discard dynamically, clear within seven days after source chats are deleted, and 30 days after controls are turned off. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Microsoft",
+    "doc_type": "Engineering",
+    "tab_title": "Copilot Memory Privacy Rules",
+    "article_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-manage-privacy",
+    "summary": "Copilot Studio memory sits in Microsoft-managed storage separated by tenant, environment, agent and user; makers toggle it, users view, search and delete in a memory portal, and turning it off stops use without deleting. Memories are deleted after 28 days of inactivity, cannot move between agents, and carry no save-or-recall guarantee. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Microsoft",
+    "doc_type": "Engineering",
+    "tab_title": "Copilot Studio Agent Memory",
+    "article_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-overview",
+    "summary": "Copilot Studio agents keep selected facts, preferences, corrections and ongoing-work notes as short plain-text memories, separate per user account, checked at conversation start and favored below current conversation on conflict. Memory is background information, not instructions or authority. Exact store, extraction trigger, ranking and consolidation undisclosed on the overview. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T07:15",
     "org": "OpenAI",
     "doc_type": "Marketing",
@@ -48,6 +108,26 @@
     "article_url": "https://openai.com/index/faster-inference-with-etched/",
     "summary": "OpenAI models, given only documentation for Etched hardware absent from their training data, built a Kimi-K3 Gated MLA kernel at 97% of roofline in 28 hours, cosine similarity above 0.999. Starting from an engineer-and-agent-optimized baseline, they raised prefill throughput 14.2% in 30 hours and DeepSeek-V3.1 decode 27% to 116% by concurrency. Kernel skill transfers to unseen silicon, but model, compute budget and absolute throughput are undisclosed. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Context Editing",
+    "article_url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+    "summary": "Claude API context editing clears old tool results and thinking blocks server-side before the prompt reaches the model, default trigger 100,000 input tokens keeping 3 recent tool uses. Paired with the memory tool, Claude writes details to memory files before clearing, and is warned near the threshold to save what matters. The application keeps the full unmodified history. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Google",
+    "doc_type": "Marketing",
+    "tab_title": "Gemini Memory Summary Controls",
+    "article_url": "https://support.google.com/gemini/answer/18617127",
+    "summary": "Gemini Apps memory summary lets users view, edit and delete what Gemini understands about them, add details, fix inaccuracies, and see a chronological memory history of updates. Turning Memory off stops learning. Background consolidation trigger, store format, retrieval ranking and decay rules undisclosed in the help page. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
   },
   {
     "published_date": "2026-12-19",
@@ -5961,6 +6041,16 @@
   },
   {
     "published_date": "2026-07-29",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "MemSecBench Memory Poisoning",
+    "article_url": "https://arxiv.org/abs/2607.27080",
+    "summary": "MemSecBench tests whether malicious agent memory can be written, later executed, and selectively forgotten across 310 cases and 24 configurations. Malicious memory persisted in 84.2% of cases and the full write-execute chain succeeded 50.3%; selective repair after successful poisoning reached 56.1%. Forgetting is measured as a security property, not assumed.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-07-29",
     "filed_date": "2026-12-10",
     "org": "Shopify",
     "doc_type": "Engineering",
@@ -6618,6 +6708,16 @@
     "article_url": "https://arxiv.org/abs/2606.07489?context=cs",
     "summary": "Using Perplexity Search and Computer production data with near-identical query pairs as natural experiments, Computer does 26 minutes of autonomous work per session versus 33 seconds for Search. Matched-task completion falls from 269 to 36 minutes with 55% lower dissatisfaction, and users attempt broader, higher-order, cross-occupational work. Autonomy changes the scope of work attempted, not just its speed.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-06-04",
+    "filed_date": "2026-12-19T11:13",
+    "org": "OpenAI",
+    "doc_type": "Research",
+    "tab_title": "ChatGPT Memory Dreaming",
+    "article_url": "https://openai.com/index/chatgpt-memory-dreaming/",
+    "summary": "OpenAI rebuilt ChatGPT memory around background dreaming: a process synthesizes memory state across many conversations, captures context without explicit remember requests, and revises stale facts over time. Internal evals track carrying context forward, following preferences, and staying current; serving compute fell about 5x, enabling Free rollout. Store format, triggers, cadence and forgetting rules undisclosed.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
   },
   {
     "published_date": "2026-06-03",

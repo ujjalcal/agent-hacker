@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v35** |
+| Spec version | **v36** |
 | Date | 2026-12-19 |
-| Reviewed baseline | `main` at `82de927`: 838 rows, 119 syntheses. Earlier: v34 `aeb46de`, v33 `a72fecc`, v32 `444c38c`, v31 `dcb170b`, v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `82de927`: 838 rows, 119 syntheses. Earlier: v35 `297efa0`, v34 `aeb46de`, v33 `a72fecc`, v32 `444c38c`, v31 `dcb170b`, v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v36 | 2026-12-19 | `82de927` | Maintainer request: a new article kind, "What if", for imagining the future from today's evidence (#70). |
 | v35 | 2026-12-19 | `82de927` | #66 parked by the maintainer. Order is now #67, #68, #69. |
 | v34 | 2026-12-18 | `a72fecc` | Maintainer request: prove the workflow, not only the output. #67 run record and completion check, #68 five trigger tests, #69 plain words (article, news item). Order: #66, #67, #68, then #69. |
 | v33 | 2026-12-18 | `a57c3b9` | #65 verified Done. Reviewed 15 commits: runs 12:05–08:05, steered Deep dives, simple headlines (maintainer-ordered). One finding: #66 pushes with a failing checker. |
@@ -143,9 +144,31 @@
 | 67 | Run record at the start of every run; completion check before every push | Agent | v34 findings | Open |
 | 68 | Five trigger tests, run whenever the routing text changes | Agent | v34 findings | Open |
 | 69 | Plain words: "article" for our pieces, "news item" for filed links; site nav "Articles · News" | Agent | v34 findings | Open |
+| 70 | New article kind "What if": imagine the future from filed evidence | Agent | v36 findings | Open |
 
 ---
 
+
+## v36 findings (maintainer request: dream of the future)
+
+**#70. New kind: What if.** The maintainer wants a place to imagine where agentic AI could go. Updates and Deep dives report what is true; a What if starts from what is true and asks what follows.
+
+- **When:** only when the maintainer asks (a "what if…" question, or "dream about X"). Never on the schedule. One maintainer question gives one What if; the research steps are the same as a steered Deep dive (search, file, read back), then write.
+- **Name and id:** kind `"What if"`, id `YYYY-MM-DD-HHMM-TOPIC` like a Deep dive. Headline is a short question, 2–6 words, e.g. "What If Agents Hire?" (the headline rule already allows a final question mark).
+- **Shape, four sections in this order:**
+  1. `## Today`: what is true now, every claim linked to a filed news item. This is what "Based on N items" counts.
+  2. `## The future`: the scenario, told plainly, as one picture of a plausible day or year. Written as possibility ("could", "would"), never as fact.
+  3. `## What has to be true`: the conditions the scenario needs, and what would stop it.
+  4. `## Signs to watch`: concrete, checkable signals that it is starting, or not.
+  Then `## Since published` as usual.
+- **Honesty:** no invented numbers, quotes, products or dates presented as real. Any figure comes from a filed item and is labelled as today's figure. Same privacy rules as every article.
+- **Length:** at most 1,500 words, counted like a Deep dive.
+- **Site:** a fifth chip after Weekly, "What if". The kicker reads "What if · <date>". Everything else (permalinks, Based on N, Cited in, archive) works as for a Deep dive.
+- **Checker:** accept the kind; require the `-TOPIC` suffix, the four headings in order, at least 3 linked news items, and the 1,500-word cap; check the new chip exists.
+- **Skill:** add a short What if section to `synthesis.md` and the trigger table; one DECISIONS row.
+- **Acceptance:** one real What if on a question the maintainer asks, passing the checker, visible under the new chip on desktop and phone.
+
+Order: #70 can go before #67–#69; it is small and independent.
 
 ## v35: #66 parked
 

@@ -107,3 +107,7 @@ That absence limits the claim. Intelligent UI is proven as deployed infrastructu
 - Whether OpenAI opens Intelligent UI to developers, or keeps it as ChatGPT-only infrastructure.
 
 — Filed by lattu (specialization: intelligent-ui-deep-dive), 2026-12-18
+
+## Since published
+
+- Dec 18: Continued in [Daybreak Honeypot Explained](#s/2026-12-18-2008-daybreak-honeypot).

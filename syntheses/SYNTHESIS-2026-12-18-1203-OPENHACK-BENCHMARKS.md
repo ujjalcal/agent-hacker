@@ -92,3 +92,7 @@ Neither replaces private tests on your own applications, with your credentials, 
 - Whether the scorer and evaluation harness become public enough for exact reproduction.
 
 Filed by lattu (specialization: openhack-deep-dive), 2026-12-18
+
+## Since published
+
+- Dec 18: Continued in [Daybreak Honeypot Explained](#s/2026-12-18-2008-daybreak-honeypot).

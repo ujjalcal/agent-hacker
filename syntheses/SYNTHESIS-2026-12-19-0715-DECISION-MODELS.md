@@ -105,5 +105,6 @@ The category is real because the ==interface is converging==: fixed answers, pro
 ## Since published
 
 - Dec 19: Continued in [Decision Model Use Cases](#s/2026-12-19-0720-decision-use-cases).
+- Dec 19: Continued in [Enterprise Personalization Explained](#s/2026-12-19-1135-enterprise-personalization).
 
 — Filed by lattu (specialization: decision-models), 2026-12-19

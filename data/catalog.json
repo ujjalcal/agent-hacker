@@ -1,6 +1,16 @@
 [
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Salesforce",
+    "doc_type": "Engineering",
+    "tab_title": "Salesforce Data 360: Identity, Consent and Real-Time Customer Context",
+    "article_url": "https://architect.salesforce.com/docs/architect/fundamentals/guide/data-360-architecture.html",
+    "summary": "Salesforce's architecture guide describes identity resolution as a key ring over source records, not a golden record, with engagement, profile and catalog objects feeding real-time segments. Consent filters and unified preferences gate activation, while memory, NVMe and Iceberg/Parquet tiers separate in-session personalization from lakehouse history. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T04:07",
     "org": "Ramp",
     "doc_type": "Engineering",
@@ -8,6 +18,106 @@
     "article_url": "https://builders.ramp.com/post/decision-models-for-reporting",
     "summary": "Ramp replaced LLM query-writing in reporting with a decision model that picks dataset, fields, filters and period from fixed options, with code assembling the query: median build time fell from about 18 seconds to about 3 seconds. Across six configurations on 52 requests, every decision model cost less than every LLM and the slowest was 3-4x faster than the fastest LLM, but Report Configuration accuracy averaged 83.1% vs 92.8% for LLMs. Confidence thresholds, clarification on ties and LLM fallback carry the gap. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Adobe",
+    "doc_type": "Engineering",
+    "tab_title": "Adobe Edge CDP: 100,000 Requests a Second, Decisions at the Edge",
+    "article_url": "https://business.adobe.com/au/blog/inside-the-architecture-of-adobe-real-time-cdp",
+    "summary": "Adobe describes edge segmentation combining the live event, incremental query state and a synchronized profile snapshot, so decisions happen near the customer without a hub roundtrip. Its load test ran 40 million profiles at 100,000 requests/second for 35 minutes, p50 under 50ms and p99 under 300ms; Coca-Cola, Home Depot and TSB results in the same post are vendor customer stories. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Adobe",
+    "doc_type": "Marketing",
+    "tab_title": "Adobe Journey Agent: Agents Draft, Simulate and Optimize Journeys",
+    "article_url": "https://business.adobe.com/blog/innovations-adobe-journey-optimizer-adobe-summit",
+    "summary": "Adobe's Journey Agent targets marketer work: ideating, generating, simulating, monitoring and optimizing journeys, with AI channel and path optimization and agentic experiment setup mostly marked coming soon. Content generation and quality checks are available now; the announcement reports no measured customer outcome. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "ADK Memory: Developer Chooses Injection Timing",
+    "article_url": "https://cloud.google.com/gemini-enterprise-agent-platform/scale/memory-bank/use-with-adk",
+    "summary": "In ADK, session service and Memory Bank are separate components. A callback sends recent events after each response or the full session at the end for extraction and consolidation. Retrieval timing is the developer's choice: PreloadMemoryTool injects memories at the start of every turn before the user turn, LoadMemoryTool lets the model decide, or a custom tool calls search_memory. Scope is user ID plus app name. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "Google AI Commerce Search: Catalog Plus Events, Retrained Daily",
+    "article_url": "https://cloud.google.com/retail/docs/features",
+    "summary": "Google's retail system trains sequence-based transformer models on a retailer's product catalog and user events, personalizing search, browse and recommendations from views, clicks and online or in-store purchases. Models retrain daily, predictions use recent activity in real time, and objectives can target conversion, click-through or revenue across web, app, email, kiosk and call center. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Code Memory Files",
+    "article_url": "https://code.claude.com/docs/en/memory",
+    "summary": "Claude Code splits human-written CLAUDE.md instructions from Claude-written auto memory in ~/.claude/projects/<project>/memory/. MEMORY.md is an index; only its first 200 lines or 25KB load at session start, topic files load on demand. Plain Markdown the user can read, edit or delete; auto memory toggles in /memory. Memory is context, not enforced configuration. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Code Sessions: Local Transcripts, Resume Restores",
+    "article_url": "https://code.claude.com/docs/en/sessions",
+    "summary": "A Claude Code session is a saved conversation tied to a project directory, written continuously to local transcript files. Resume by name, session ID, picker, or .jsonl path restores messages, tool calls and results. After compaction, resume continues from the last compaction summary plus unsummarized and later messages; summarized messages are not loaded again. New sessions start with fresh context unless resumed. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "Google Agent Memory Bank",
+    "article_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/memory-bank",
+    "summary": "Google Memory Bank is managed long-term memory: each scope isolates a collection of self-contained facts, an LLM extracts meaningful information then consolidates against existing memories asynchronously, and similarity search retrieves by identity into the prompt. TTL expiration, revision history and IAM scope conditions included. Google warns stored false information can poison future sessions. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "Memory Bank Retrieval: Scope First, Then Similarity",
+    "article_url": "https://docs.cloud.google.com/gemini/platform/scale/memory-bank/fetch-memories",
+    "summary": "Memory Bank retrieval is scope-exact: only memories with the identical scope are considered. Similarity search compares embedding vectors of facts against the query and returns most similar first by Euclidean distance, top_k defaulting to 3; without search parameters it returns all memories in scope. Console shows scope, fact, created and updated times, with edit, view revisions, and delete per memory. Metadata and system-field filters narrow retrieval. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "Gemini Sessions: Events and State, Memory Separate",
+    "article_url": "https://docs.cloud.google.com/gemini/platform/scale/sessions",
+    "summary": "A Gemini platform session is the chronological sequence of messages and actions for one interaction, stored as events with flexible schema, plus temporary state relevant only to the current conversation. Memory is personalized information accessed across sessions, a separate concern. Sessions support create, resume, append events, list, and delete, with dedicated IAM roles, VPC Service Controls, and customer-managed encryption keys. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Others/OpenClaw",
+    "doc_type": "Engineering",
+    "tab_title": "OpenClaw Memory Files",
+    "article_url": "https://docs.openclaw.ai/concepts/memory",
+    "summary": "OpenClaw memory is plain Markdown in the agent workspace: MEMORY.md for durable facts, daily memory/YYYY-MM-DD.md notes, optional DREAMS.md review diary. No hidden state; memory_search does hybrid vector plus keyword search, memory_get reads exact lines, a silent flush runs before compaction, and optional dreaming consolidates short-term candidates into MEMORY.md by score, recall frequency and query diversity. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
   },
   {
     "published_date": "2026-12-19",
@@ -31,6 +141,76 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "OpenAI",
+    "doc_type": "Engineering",
+    "tab_title": "ChatGPT Memory Controls: Summary Is Not the Store",
+    "article_url": "https://help.openai.com/en/articles/8590148-memory-faq",
+    "summary": "OpenAI's memory summary is a high-level view that does not include every detail or source Memory can reference. Users can correct summary text, choose Don't mention this again (reduces references, deletes nothing), and see Sources below some responses, though Sources may not show every factor. Saved memories live separately from chat history, so full removal can require deleting summary items, saved memories, source chats, files, and disconnecting apps. Deleted saved-memory logs may be kept up to 30 days. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Microsoft",
+    "doc_type": "Engineering",
+    "tab_title": "Microsoft 365 Copilot Memory",
+    "article_url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory",
+    "summary": "Microsoft 365 Copilot memories live in a hidden CopilotMemory folder in the user Exchange mailbox, inheriting Customer Lockbox, encryption and Purview retention. Saved memories persist until the user deletes them; deleting a chat does not delete them. Chat-history details update or discard dynamically, clear within seven days after source chats are deleted, and 30 days after controls are turned off. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Microsoft",
+    "doc_type": "Engineering",
+    "tab_title": "Microsoft Consent: Per Contact Point, Purpose and Topic",
+    "article_url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/real-time-marketing-compliance-settings",
+    "summary": "Dynamics 365 Customer Insights stores consent per email address or phone number, not per contact record, under compliance profiles with commercial, transactional and tracking purposes and optional topics. Preference centers let customers change choices by brand and channel, and journeys enforce the configured model before sending. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Microsoft",
+    "doc_type": "Engineering",
+    "tab_title": "Copilot Memory Privacy Rules",
+    "article_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-manage-privacy",
+    "summary": "Copilot Studio memory sits in Microsoft-managed storage separated by tenant, environment, agent and user; makers toggle it, users view, search and delete in a memory portal, and turning it off stops use without deleting. Memories are deleted after 28 days of inactivity, cannot move between agents, and carry no save-or-recall guarantee. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Microsoft",
+    "doc_type": "Engineering",
+    "tab_title": "Copilot Studio Agent Memory",
+    "article_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-overview",
+    "summary": "Copilot Studio agents keep selected facts, preferences, corrections and ongoing-work notes as short plain-text memories, separate per user account, checked at conversation start and favored below current conversation on conflict. Memory is background information, not instructions or authority. Exact store, extraction trigger, ranking and consolidation undisclosed on the overview. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Microsoft",
+    "doc_type": "Engineering",
+    "tab_title": "Copilot Studio Memory Criteria: Relevance, Durability, Novelty",
+    "article_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-what-agents-remember",
+    "summary": "Copilot Studio agents save memories on request or automatically, judging relevance, durability beyond the current conversation, eligibility, and novelty: update an existing memory instead of duplicating, delete memories proven incorrect. An explicit remember request is evaluated, not guaranteed. Relative dates become specific dates, but dates do not set automatic deletion. Exclusions for secrets, other people's details, and confidential content guide model judgment; they are not a hard filter. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Others/Netflix",
+    "doc_type": "Engineering",
+    "tab_title": "Netflix Semantic IDs: Offline Gains, Online Test Still Ahead",
+    "article_url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
+    "summary": "Netflix gives each title a four-token semantic ID learned from content, so an LLM can generate recommendations for new titles with no viewing history, constrained to eligible catalog IDs. Offline, autoregressive generation beat multi-token prediction by 2.0% overall ranking and 7.3% discovery at 62% lower training cost; online experiments are still the next step.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T07:15",
     "org": "OpenAI",
     "doc_type": "Marketing",
@@ -48,6 +228,56 @@
     "article_url": "https://openai.com/index/faster-inference-with-etched/",
     "summary": "OpenAI models, given only documentation for Etched hardware absent from their training data, built a Kimi-K3 Gated MLA kernel at 97% of roofline in 28 hours, cosine similarity above 0.999. Starting from an engineer-and-agent-optimized baseline, they raised prefill throughput 14.2% in 30 hours and DeepSeek-V3.1 decode 27% to 116% by concurrency. Kernel skill transfers to unseen silicon, but model, compute budget and absolute throughput are undisclosed. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Context Editing",
+    "article_url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+    "summary": "Claude API context editing clears old tool results and thinking blocks server-side before the prompt reaches the model, default trigger 100,000 input tokens keeping 3 recent tool uses. Paired with the memory tool, Claude writes details to memory files before clearing, and is warned near the threshold to save what matters. The application keeps the full unmodified history. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Dreams Write a New Store, Never Edit the Old",
+    "article_url": "https://platform.claude.com/docs/en/managed-agents/dreams",
+    "summary": "A dream is an asynchronous job taking one memory store plus 1 to 100 past sessions. It merges duplicates, replaces stale or contradicted entries with the latest value, and surfaces new insights into a separate output store. The input store is never modified: review the output, attach it to future sessions, edit it via the Memory Stores API, or discard it. Instructions steer synthesis, not line edits. Research preview. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Memory Stores: Mounted Files, Immutable Versions",
+    "article_url": "https://platform.claude.com/docs/en/managed-agents/memory",
+    "summary": "Each Managed Agents session starts fresh; memory stores carry state across sessions. A store mounts as a directory under /mnt/memory/ in the sandbox, read and written with file tools, while only a short mount note enters the system prompt. Max 8 stores per session, 100 kB per memory, 10,000 memories per store. Every change creates an immutable version kept about 30 days, with rollback by writing old content back and redaction for secrets or PII. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Others/OpenClaw",
+    "doc_type": "GitHub",
+    "tab_title": "OpenClaw Memory Index: SQLite FTS5 Plus Vectors",
+    "article_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/docs/concepts/memory-builtin.md",
+    "summary": "OpenClaw's builtin memory engine indexes MEMORY.md, USER.md, and memory/*.md into 400-token chunks with 80-token overlap in a per-agent SQLite database. Keyword search uses FTS5 with BM25, vector search uses embeddings with optional sqlite-vec acceleration, and hybrid ranking combines relevance, recency decay, and write-time importance before MMR diversity ordering. Each chunk carries provenance: origin class, session kind, observation time, supersession key, stored separately from the Markdown. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Google",
+    "doc_type": "Marketing",
+    "tab_title": "Gemini Memory Summary Controls",
+    "article_url": "https://support.google.com/gemini/answer/18617127",
+    "summary": "Gemini Apps memory summary lets users view, edit and delete what Gemini understands about them, add details, fix inaccuracies, and see a chronological memory history of updates. Turning Memory off stops learning. Background consolidation trigger, store format, retrieval ranking and decay rules undisclosed in the help page. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
   },
   {
     "published_date": "2026-12-19",
@@ -1161,6 +1391,16 @@
   },
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Others/Airbnb",
+    "doc_type": "Engineering",
+    "tab_title": "Airbnb SIFT: Guest Journey Embedding, Sub-10ms Serving",
+    "article_url": "https://airbnb.tech/ai-ml/beyond-the-mlp-sequence-modeling-for-search-filter-ranking/",
+    "summary": "Airbnb replaced hand-built guest features with SIFT, a transformer over search and booking history producing a 32-dimension embedding, precomputed daily so search only runs small scoring heads inside a sub-10ms budget. Ranking filters by engagement times booking probability lifted uncancelled bookings 0.28% and 2.4% on two surfaces; hotel targeting added 0.76% marketplace-wide.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-16T01:51",
     "org": "Anthropic",
     "doc_type": "Research",
@@ -1308,6 +1548,16 @@
     "article_url": "https://code.claude.com/docs/en/eval-builder",
     "summary": "Claude Code's /eval-builder mines Git history or incident records for PRs that introduced bugs later fixed, pairs them with healthy PRs, and replays /code-review on each as merged (3x at high effort by default), scoring recall (bug caught if >half of reviews rate it important) and noise on healthy PRs. At 20 bug PRs about a third is held out as a final check; docs advise >=20 buggy plus as many healthy, pinned model, run twice before changing REVIEW.md. Also tests Approvals classifiers. Date not shown on the page; first seen 2026-12-15.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Microsoft",
+    "doc_type": "Engineering",
+    "tab_title": "Copilot Memory Votes: Upvote, Downvote, 28-Day Expiry",
+    "article_url": "https://code.visualstudio.com/docs/agents/run/memory",
+    "summary": "VS Code Copilot harness uses cloud Copilot Memory shared with Copilot CLI, cloud agent, and code review: repository facts with code citations and user preferences across repositories. The agent recalls at session start, upvotes verified memories instead of duplicating, and downvotes outdated ones while storing a corrected replacement. Asking to forget downvotes rather than deletes; permanent deletion is in GitHub settings. Unused facts auto-delete after 28 days; validation resets the timer.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
   },
   {
     "published_date": "2026-12-15",
@@ -1708,6 +1958,16 @@
     "article_url": "https://openai.com/index/preserving-human-understanding/",
     "summary": "OpenAI head of alignment Kai Chen argues human understanding should be an explicit objective: train under weaker supervision so less capable evaluators can check work, reward legibility, and keep multi-agent and test-time compute inspectable. OpenAI says it is not pursuing full recursive self-improvement and asks workload owners to attest they understand their safety cases. Thesis: accept slower, less efficient systems over delegating judgment away.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-14",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Others/Amazon",
+    "doc_type": "Engineering",
+    "tab_title": "Amazon Seller Forums: Trees Rank, Rules Cap, LLM Filters",
+    "article_url": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
+    "summary": "Amazon scores 600 million seller-discussion pairs daily for over a million sellers: XGBoost ranks from business, behavior and 64-dimension content features, deterministic rules cap overexposure, and Claude only judges discussion quality. A four-week A/B test against a popularity feed lifted click-through 36% and voting engagement 57%.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-12-14",
@@ -3641,6 +3901,16 @@
   },
   {
     "published_date": "2026-11-23",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Adobe",
+    "doc_type": "Engineering",
+    "tab_title": "Adobe Decisioning: Eligibility and Caps Before Ranking",
+    "article_url": "https://experienceleague.adobe.com/en/docs/journey-optimizer/using/decisioning/experience-decisioning/decisioning-troubleshooting",
+    "summary": "Adobe Journey Optimizer selects items in order: eligibility by audience or decision-time rule, capping by events, impressions or clicks, then ranking by priority, formula or AI model. Fallback items show when nothing qualifies and ignore item dates and eligibility, making fallback rate a decision-quality KPI; policy changes can take 15 minutes to propagate.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-11-23",
     "filed_date": "2026-12-18T12:04",
     "org": "Others/OpenHack",
     "doc_type": "Engineering",
@@ -4828,6 +5098,16 @@
     "article_url": "https://arxiv.org/abs/2610.24206",
     "summary": "SWE-Bench Pro V2 repairs or retires 480 of 731 original tasks through agentic audits, expert adjudication, blind re-implementation, and verifier hardening, leaving a 642-task public split. Frontier agents resolve up to 99.4% of V2 tasks while a 51-task Hard split spreads systems from 52.9% to 98.0%. Benchmark validity work is now as important as benchmark creation.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-10-16",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Others/Spotify",
+    "doc_type": "Engineering",
+    "tab_title": "Spotify Generative Recommendations: Soft Tokens Carry the User",
+    "article_url": "https://engineering.atspotify.com/2026/10/advancing-generative-recommendation-inference-our-collaboration-with-nvidia-on-tensorrt-llm",
+    "summary": "Spotify launched LLM podcast recommendations in January 2026 using semantic IDs and beam search, personalizing through a soft token projected from its existing user embedding rather than pasting listening history into the prompt. TensorRT-LLM work cut beam-search cost up to 54% and scoring cost up to 7% on a 1.7B Qwen3 variant.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-10-15",
@@ -6021,6 +6301,16 @@
   },
   {
     "published_date": "2026-07-29",
+    "filed_date": "2026-12-19T11:13",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "MemSecBench Memory Poisoning",
+    "article_url": "https://arxiv.org/abs/2607.27080",
+    "summary": "MemSecBench tests whether malicious agent memory can be written, later executed, and selectively forgotten across 310 cases and 24 configurations. Malicious memory persisted in 84.2% of cases and the full write-execute chain succeeded 50.3%; selective repair after successful poisoning reached 56.1%. Forgetting is measured as a security property, not assumed.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-07-29",
     "filed_date": "2026-12-10",
     "org": "Shopify",
     "doc_type": "Engineering",
@@ -6500,6 +6790,16 @@
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
   },
   {
+    "published_date": "2026-06-24",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Others/Capital One",
+    "doc_type": "Research Paper",
+    "tab_title": "Capital One: Anonymous Web Intent Meets Logged-In Banking",
+    "article_url": "https://arxiv.org/abs/2606.26277",
+    "summary": "Capital One researchers encode pre-login web clickstreams into a session embedding and LLM-distilled intent labels, tackling the identity gap between anonymous browsing and authenticated app servicing. On mobile homepage tile ranking the embedding improved macro Recall@1 by 1.88% and cut log loss 13.38% over production baselines; interpretable labels cost about 7% performance.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
     "published_date": "2026-06-23",
     "filed_date": "2026-12-18T17:26",
     "org": "Others/Adrian Waldron",
@@ -6678,6 +6978,16 @@
     "article_url": "https://arxiv.org/abs/2606.07489?context=cs",
     "summary": "Using Perplexity Search and Computer production data with near-identical query pairs as natural experiments, Computer does 26 minutes of autonomous work per session versus 33 seconds for Search. Matched-task completion falls from 269 to 36 minutes with 55% lower dissatisfaction, and users attempt broader, higher-order, cross-occupational work. Autonomy changes the scope of work attempted, not just its speed.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-06-04",
+    "filed_date": "2026-12-19T11:13",
+    "org": "OpenAI",
+    "doc_type": "Research",
+    "tab_title": "ChatGPT Memory Dreaming",
+    "article_url": "https://openai.com/index/chatgpt-memory-dreaming/",
+    "summary": "OpenAI rebuilt ChatGPT memory around background dreaming: a process synthesizes memory state across many conversations, captures context without explicit remember requests, and revises stale facts over time. Internal evals track carrying context forward, following preferences, and staying current; serving compute fell about 5x, enabling Free rollout. Store format, triggers, cadence and forgetting rules undisclosed.",
+    "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
   },
   {
     "published_date": "2026-06-03",
@@ -6991,6 +7301,16 @@
   },
   {
     "published_date": "2026-05-12",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Others/Fei Huang",
+    "doc_type": "Research Paper",
+    "tab_title": "Fairness Audits: Standard Test Flags Zero of 34 Insurers",
+    "article_url": "https://arxiv.org/abs/2605.11614",
+    "summary": "Huang and Hooker show standard fairness regressions use invalid standard errors for deterministic pricing algorithms, because residuals are approximation error, not sampling noise. On 34 Illinois auto insurers, minority zip codes paid $34-$158 more per year than comparable-risk white zip codes; the standard proxy test flagged zero insurers, the corrected formula all 34.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-05-12",
     "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Engineering",
@@ -7048,6 +7368,16 @@
     "article_url": "https://arxiv.org:443/abs/2605.08261",
     "summary": "A 1MB replay script that blindly executes recorded actions without observing the screen outperforms frontier models on static computer-use benchmarks, with expected success exactly equal to the source agent's pass@k in deterministic environments. The paper traces this to non-principled environment design and evaluation methodology. It proposes PRISM design principles and DigiWorld, 15 sandboxed mobile apps with over 3.2 million verified configurations.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-05-06",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Others/Target",
+    "doc_type": "Engineering",
+    "tab_title": "TargetRun: Predicting Trips Lifted Rare Redeemers 78%",
+    "article_url": "https://tech.target.com/blog/targetrun-shopping-offers",
+    "summary": "TargetRun forecasts how many trips a guest will make in two to three weeks from 52 weeks of shopping sequences plus static profile features, feeding offer structure in its contextual recommendation engine. In a three-week live A/B test it was 15% more accurate, cut over-prediction 44%, and lifted redemption 78% among guests who rarely redeem.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-05-05",
@@ -7590,6 +7920,16 @@
     "filed_by": "lattu (specialization: practitioner-lab seeding — Cognition/Cursor/Stripe/Shopify), 2026-12-10"
   },
   {
+    "published_date": "2026-02-19",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Salesforce",
+    "doc_type": "Marketing",
+    "tab_title": "Salesforce Survey: 84% Still Run Generic Campaigns",
+    "article_url": "https://www.salesforce.com/news/stories/state-of-marketing-2026/",
+    "summary": "Salesforce's survey of 4,450 marketers found 84% running generic campaigns and 98% hitting personalization barriers, with data the most common culprit: only 58% had complete service-data access, 56% sales and 51% commerce. Vendor survey of self-reported practice, not measured customer outcomes.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
     "published_date": "2026-02-18",
     "filed_date": "2026-12-10",
     "org": "Anthropic",
@@ -7898,6 +8238,16 @@
     "article_url": "https://arxiv.org/abs/2601.06181",
     "summary": "LLM generates SMT constraints from Taiwan financial statutes and cases; the solver enforces consistency and computes the minimal factual change that restores legality. On 87 Taiwan FSC enforcement cases, SMT code generation was 86.2% correct with over 100x reasoning-efficiency improvement claimed. Neural proposes, symbolic decides, disagreement is measured.",
     "filed_by": "lattu (specialization: spec-v28), 2026-12-16"
+  },
+  {
+    "published_date": "2026-01-07",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Others/Spotify",
+    "doc_type": "Engineering",
+    "tab_title": "Spotify: Personalization Serves, Experimentation Judges",
+    "article_url": "https://engineering.atspotify.com/2026/1/why-we-use-separate-tech-stacks-for-personalization-and-experimentation",
+    "summary": "Spotify keeps personalization in its ML stack and evaluation in its experimentation platform, because contextual bandits are a product feature that still needs A/B tests to prove value over the best average treatment. The post warns single-metric bandits can buy immediate listening with worse discovery, so guardrail metrics and delayed retention outcomes matter.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-01-07",

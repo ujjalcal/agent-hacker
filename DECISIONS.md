@@ -5,6 +5,7 @@ Agent Hacker works — not for routine filings.
 
 | Date | Decision | Why |
 |---|---|---|
+| 2026-12-19 | Salesforce and Adobe tracked as orgs | Maintainer steered enterprise personalization research; both are repeated central sources across CDP, decisioning, journey agents and surveys, so their engineering files as signal and announcements as Marketing under their own orgs instead of Others marketing-only |
 | 2026-12-19 | Taste skill upgraded to v3: domain-agnostic judgment, not topic lint | Maintainer approved v3. Taste no longer carries BPM/quant/ICML topic lens or mechanical lint (block word caps, headline word count, highlight targets, builds_on opening shape). Those formatting rules now live in `references/synthesis.md`; `check.py` still enforces the ones it already checked. Taste is judgment tests, a both-ways signal bar, evidence hierarchy, format-matched depth, and negative taste, usable on any topic |
 | 2026-12-19 | Physical Intelligence tracked as an org | Maintainer steered pi.website; its robot foundation-model research, partner deployments and API evidence file under its own org, distinct from Earendil Pi coding harness |
 | 2026-12-19 | TypeSafe tracked as an org | Maintainer steered decision-model research and company use cases; TypeSafe/Jev is a repeated central source, so its engineering and customer evidence file under its own org instead of Others marketing-only |

@@ -1,5 +1,35 @@
 [
   {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T04:07",
+    "org": "Ramp",
+    "doc_type": "Engineering",
+    "tab_title": "Ramp Decision Models: Queries 18s to 3s, Accuracy 83.1% vs 92.8%",
+    "article_url": "https://builders.ramp.com/post/decision-models-for-reporting",
+    "summary": "Ramp replaced LLM query-writing in reporting with a decision model that picks dataset, fields, filters and period from fixed options, with code assembling the query: median build time fell from about 18 seconds to about 3 seconds. Across six configurations on 52 requests, every decision model cost less than every LLM and the slowest was 3-4x faster than the fastest LLM, but Report Configuration accuracy averaged 83.1% vs 92.8% for LLMs. Confidence thresholds, clarification on ties and LLM fallback carry the gap. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T04:07",
+    "org": "OpenAI",
+    "doc_type": "Engineering",
+    "tab_title": "Etched Kernels: 97% of Roofline in 28 Hours From Docs Alone",
+    "article_url": "https://openai.com/index/faster-inference-with-etched/",
+    "summary": "OpenAI models, given only documentation for Etched hardware absent from their training data, built a Kimi-K3 Gated MLA kernel at 97% of roofline in 28 hours, cosine similarity above 0.999. Starting from an engineer-and-agent-optimized baseline, they raised prefill throughput 14.2% in 30 hours and DeepSeek-V3.1 decode 27% to 116% by concurrency. Kernel skill transfers to unseen silicon, but model, compute budget and absolute throughput are undisclosed. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T04:07",
+    "org": "Anthropic",
+    "doc_type": "Research",
+    "tab_title": "FlashProve: 3,680 Tokens/s Proving, Safeguards and Architecture Hidden",
+    "article_url": "https://www.anthropic.com/research/progress-on-flashprove",
+    "summary": "Anthropic updated FlashProve, its cryptographic proof that replies match a committed model: up to 3,680 tokens/sec per H100 on 1k-token requests, up from 110, with 2,900 under architecture hiding and proof that committed safeguards ran. Context rises to 256k tokens; overhead is an estimated 3-5x vLLM prefill, 4-7x hiding architecture, and verifying takes 0.3-0.6s on one CPU core. Still a research prototype with no independent security audit, and close model variants can pass. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
     "published_date": "2026-12-18",
     "filed_date": "2026-12-18T19:57",
     "org": "Others/Model Context Protocol",
@@ -418,6 +448,16 @@
     "article_url": "https://www.freddiemac.com/perspectives/kevin-kauffman/turning-industry-feedback-into-better-outcomes",
     "summary": "Freddie Mac reports lenders maximizing its digital capabilities can save up to $1,700 per loan and shorten cycle time by 8 days. Loans using AIM asset/income assessment and ACE collateral evaluation had a defect rate 2.5 times lower than loans without them; asset, income and liability account for 88% of defects. Freddie-reported analysis, not an independent trial. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T04:07",
+    "org": "Others/Langchain",
+    "doc_type": "Engineering",
+    "tab_title": "LangSmith CLI for Agents: Named Commands Cut Debugging Tokens 30-78%",
+    "article_url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+    "summary": "Coding agents send most LangSmith CLI traffic, up almost 4x in five weeks, so LangChain rebuilt it over three months: errors name the fix, exit codes map to failure type, retries are idempotent, and investigate/replay/verify do multi-step debugging in one call. On a 15-task release benchmark, named commands used 30-78% fewer tokens than the raw API on debugging tasks, though some setup tasks cost up to 9x more. Input tokens grew roughly with the square of call count.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-18",

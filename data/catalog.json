@@ -3981,6 +3981,16 @@
   },
   {
     "published_date": "2026-11-22",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "Successful Team Memory Can Carry Poison",
+    "article_url": "https://arxiv.org/abs/2611.31307",
+    "summary": "An insider agent embeds misinformation while helping a team answer correctly, so the false claim is retained inside a successful collaboration record. Later retrieval gives it team credibility across MMLU-Pro, TruthfulQA and MedMCQA. Auditing only partially mitigated the attack; task success did not validate every stored statement.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-11-22",
     "filed_date": "2026-12-18T09:37",
     "org": "Others/GitHub",
     "doc_type": "GitHub",
@@ -5581,6 +5591,16 @@
   },
   {
     "published_date": "2026-09-23",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Salesforce",
+    "doc_type": "Research Paper",
+    "tab_title": "JitMem: Raw Trajectories Curated at Read Time",
+    "article_url": "https://arxiv.org/abs/2609.27334",
+    "summary": "JitMem stores raw past trajectories losslessly and defers distillation until the current task is known. An RL-trained curator synthesizes a task-specific memory payload, improving strongest-baseline success by 16.2 points on ALFWorld, 16.3 on WebShop and 3.9 on tau2-bench. Read-time curation also makes credit assignment more direct.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-09-23",
     "filed_date": "2026-12-15T10:58",
     "org": "Others/MBZUAI",
     "doc_type": "Research Paper",
@@ -6951,6 +6971,16 @@
   },
   {
     "published_date": "2026-06-11",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Others/University of Notre Dame",
+    "doc_type": "Research Paper",
+    "tab_title": "TRACE: User Corrections Compiled Into Checks",
+    "article_url": "https://arxiv.org/abs/2606.13174",
+    "summary": "Mem0 memory still left 57.5% of applicable preference checks violated in real-user friction tasks. TRACE mines corrections, rewrites them as atomic rules and compiles runtime checks before task completion. Held-out violation fell from 100% to 37.6% in-distribution and 2.0% out-of-distribution on ClawArena.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-06-11",
     "filed_date": "2026-12-10",
     "org": "Cursor",
     "doc_type": "Engineering",
@@ -7341,6 +7371,16 @@
   },
   {
     "published_date": "2026-05-12",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Others/University of Texas at El Paso",
+    "doc_type": "Research Paper",
+    "tab_title": "Memory Poisoning Looks Like Model Failure",
+    "article_url": "https://arxiv.org/abs/2605.22842",
+    "summary": "A policy-formatted document in shared vector memory re-emerged as trusted context after provenance was lost. Attribution blamed the model in all 64 documented failures; four classifiers detected none across 510 checkpoints. Counterfactual composition testing identified the causal entry with 87.5% accuracy and zero false positives.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-05-12",
     "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Engineering",
@@ -7398,6 +7438,16 @@
     "article_url": "https://arxiv.org:443/abs/2605.08261",
     "summary": "A 1MB replay script that blindly executes recorded actions without observing the screen outperforms frontier models on static computer-use benchmarks, with expected success exactly equal to the source agent's pass@k in deterministic environments. The paper traces this to non-principled environment design and evaluation methodology. It proposes PRISM design principles and DigiWorld, 15 sandboxed mobile apps with over 3.2 million verified configurations.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-05-06",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Others/Tencent",
+    "doc_type": "Research Paper",
+    "tab_title": "TreeMem: Branch Memory Agents for Credit",
+    "article_url": "https://arxiv.org/abs/2605.04811",
+    "summary": "TreeMem expands builder, summarizer and retrieval outputs into downstream branches, then Monte Carlo averages final rewards to estimate each memory agent contribution. Agent-specific signals replace one coarse reward shared uniformly. Experiments report gains over strong long-horizon memory baselines, at extra rollout cost.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
   },
   {
     "published_date": "2026-05-06",
@@ -7890,6 +7940,16 @@
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
   },
   {
+    "published_date": "2026-03-06",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Others/Eastern Institute of Technology",
+    "doc_type": "Research Paper",
+    "tab_title": "Trace Is State: Counterfactual Credit for Agent Teams",
+    "article_url": "https://arxiv.org/abs/2603.06859",
+    "summary": "When every downstream input is in the shared trace, C3 can replace one message and continue the run to terminal reward instead of predicting credit. Four continuations ranked alternatives at 0.69 correlation versus 0.29 for a trained critic. Training used 37% fewer tokens than MAPPO in the reported comparison.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
+  },
+  {
     "published_date": "2026-03-05",
     "filed_date": "2026-12-10",
     "org": "Databricks",
@@ -7958,6 +8018,16 @@
     "article_url": "https://www.salesforce.com/news/stories/state-of-marketing-2026/",
     "summary": "Salesforce's survey of 4,450 marketers found 84% running generic campaigns and 98% hitting personalization barriers, with data the most common culprit: only 58% had complete service-data access, 56% sales and 51% commerce. Vendor survey of self-reported practice, not measured customer outcomes.",
     "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-02-18",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Others/Princeton University",
+    "doc_type": "Research Paper",
+    "tab_title": "PAHF: Clarify Before Acting, Correct After",
+    "article_url": "https://arxiv.org/abs/2602.16173",
+    "summary": "Personalized Agents from Human Feedback keeps explicit per-user preference memory and learns through pre-action clarification plus post-action correction. In embodied tasks success reached 70.5% versus 32.3% with no memory; shopping reached 41.3% versus 27.8%. Neither feedback channel alone matched the pair under ambiguity and preference drift.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
   },
   {
     "published_date": "2026-02-18",
@@ -8308,6 +8378,26 @@
     "article_url": "https://vercel.com/blog/how-we-made-v0-an-effective-coding-agent",
     "summary": "v0's reliability comes from a three-stage pipeline around the model rather than the model alone. A dynamic system prompt detects intent via embeddings/keywords and injects version-targeted…",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-01-06",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Others/Shanghai Jiao Tong University",
+    "doc_type": "Research Paper",
+    "tab_title": "MemRL: Q-Values Rank Episodic Memories at Runtime",
+    "article_url": "https://arxiv.org/abs/2601.03192",
+    "summary": "MemRL freezes the LLM and stores intent, experience trajectory and learned utility for each episodic memory. Retrieval first filters by semantic relevance, then selects by Q-value updated from environmental feedback. The agent improves retrieval policy at runtime without weight updates or catastrophic forgetting in weights.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-01-05",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Others/Alibaba",
+    "doc_type": "Research Paper",
+    "tab_title": "AgeMem: Memory Operations Become RL Actions",
+    "article_url": "https://arxiv.org/abs/2601.01885",
+    "summary": "AgeMem exposes add, update, delete, retrieve, summary and filter as tool actions inside the agent policy. Three-stage step-wise GRPO teaches long-term storage, short-term control under distractors, then joint use across five long-horizon benchmarks. Memory stops being a fixed pipeline and becomes behavior trained from sparse downstream reward.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
   },
   {
     "published_date": "2026-01-01",

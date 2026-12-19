@@ -100,4 +100,8 @@ So the goal is not maximum memory. It is ====minimum sufficient memory====, with
 
 The winning enterprise will not simply know the customer. It will know ==what it knows, how it knows it, when it expires, and when not to act==.
 
+## Since published
+
+- Dec 19: Continued in [RL Changes Memory Architecture](#s/2026-12-19-1344-rl-memory).
+
 Filed by lattu (specialization: hyper-personalization research), 2026-12-19

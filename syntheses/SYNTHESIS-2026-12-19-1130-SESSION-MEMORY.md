@@ -80,3 +80,4 @@ Filed by lattu (specialization: session memory organization research), 2026-12-1
 
 - Dec 19: Continued in [Frontier Personalization Explained](#s/2026-12-19-1234-frontier-personalization).
 - Dec 19: Continued in [Hyper-Personalized Customer Experience](#s/2026-12-19-1236-hyper-personalized-experience).
+- Dec 19: Continued in [RL Changes Memory Architecture](#s/2026-12-19-1344-rl-memory).

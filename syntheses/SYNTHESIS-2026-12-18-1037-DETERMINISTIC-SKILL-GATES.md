@@ -73,3 +73,5 @@ Filed by lattu (specialization: steered-deep-dives), 2026-12-18
 
 - Dec 18: Continued in [Mortgage Agent Factory](#s/2026-12-18-1736-mortgage-factory).
 - Dec 18: Continued in [Human Oversight Measured](#s/2026-12-18-1805).
+
+- Dec 18: Continued in [Cheaper Agents, Harder Boundaries](#s/2026-12-18-2305).

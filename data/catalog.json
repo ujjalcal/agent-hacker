@@ -21,6 +21,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T00:28",
+    "org": "Google",
+    "doc_type": "Marketing",
+    "tab_title": "Gemini Helium: AutomationBench 52%, Fewer Tokens",
+    "article_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "summary": "Google launched Gemini Helium Dec 18, 2026 for high-volume workloads and parallel subagents at $1.50/$7.50 per million input/output tokens with 1M context. Google reports Artificial Analysis Index 55 at xhigh versus Hydrogen 50, Zapier AutomationBench v1.5 52.0% versus 44.0%, 20-30% lower estimated live-coding cost at medium thinking, and 40% fewer developer cancellations or reverts in internal tests; launch figures are vendor-reported.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T10:40",
     "org": "Anthropic",
     "doc_type": "Engineering",
@@ -101,6 +111,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T00:28",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "Copilot CLI: Sandbox Blocks SSH Agent",
+    "article_url": "https://github.com/github/copilot-cli/releases/tag/v1.0.129",
+    "summary": "GitHub Copilot CLI v1.0.129 disables built-in Computer Use by default when MCP sandboxing is enabled, with explicit opt-in to run it unsandboxed, and prevents sandboxed processes on Linux and macOS from accessing the host SSH agent while giving them a private temporary directory. It also loads project skills and MCP config only in trusted workspaces.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T01:20",
     "org": "Others/Terminal-Bench",
     "doc_type": "GitHub",
@@ -108,6 +128,16 @@
     "article_url": "https://github.com/harbor-framework/terminal-bench/blob/main/CONTRIBUTING.md",
     "summary": "Current contribution guide: calibrate on guidelines and merged tasks, handwrite a one-page proposal, discuss it with maintainers, then implement Harbor task files in a PR. Automated task QC runs lint, rubric review, execution checks and trials; maintainers run trials and may find the task too easy. Fixes bump task version by impact: environment major, verifier minor, metadata patch. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "lattu (specialization: terminal-bench-deep-dive), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T00:28",
+    "org": "Others/Model Context Protocol",
+    "doc_type": "GitHub",
+    "tab_title": "MCP Servers v2.9.0: Token Leak Fixed",
+    "article_url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
+    "summary": "MCP reference servers v2.9.0 fixes filesystem read_text_file quadratic CPU use (about 35 seconds at 100% CPU for head:3 on an 8 MiB single-line file) and mcp-server-git returning ext:: remote command lines with tokens to the model. Upgrade filesystem to 2.5.0 explicitly if on date versions, and mcp-server-git to 2026.12.18.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-18",
@@ -311,6 +341,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T00:28",
+    "org": "Google",
+    "doc_type": "Research",
+    "tab_title": "Cogentic: Multi-Agent Proof Discovery, Eight Results",
+    "article_url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+    "summary": "Google Research reports Cogentic, a multi-agent prove-verify harness, produced eight selected results across number theory, game theory, learning theory, combinatorics and complexity, including Cohen-Lenstra average 5-torsion exactly 2, factoring exponent LN[1/2] to LN[1/3], and approximate Nash equilibrium 1/3 to 1/5. Google says domain experts verified results or Lean 4 machine-checked them; per-result verification status is not fully disclosed in the post.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T19:57",
     "org": "Others/The New Stack",
     "doc_type": "Engineering",
@@ -408,6 +448,16 @@
     "article_url": "https://www.tbench.ai/run",
     "summary": "Official run guide: install harbor[modal], run terminal-bench/terminal-bench@4.1.0 on Modal because some tasks need GPUs, with an agent, model and -k 5 trials per task. Inspect with harbor view jobs; harbor upload stores results on Harbor Hub, private by default. The public score is an agent-plus-model system run repeatedly, not a single model answer. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "lattu (specialization: terminal-bench-deep-dive), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T00:28",
+    "org": "Thinking Machines",
+    "doc_type": "Research",
+    "tab_title": "TinkerBench: Agents Fine-Tune Small Models",
+    "article_url": "https://www.thinkingmachines.ai/news/tinkerbench/",
+    "summary": "Thinking Machines released TinkerBench Dec 18, 2026: 20 tasks, $250 Tinker budget per run, hidden tests scoring quality and inference cost by Pareto lift. GPT-6.3 Astra leads its board at 31.4, Claude Fable 5.2 at 28.7; best agents improve task performance about 30% on average and resulting models run at about 1% of frontier inference cost, company-reported. Ten tasks are public, ten held out with Artificial Analysis.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-17",
@@ -728,6 +778,16 @@
     "article_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "summary": "Google's frontier cybersecurity model is available only to vetted Fairwind Beacon partners (critical infrastructure, allied governments, authorized red teams), not as a general Gemini release. Google reports CodeMender with Titanium found 140 previously unknown Chromium vulnerabilities, 5x more verified flaws than competing models in its class, and five outside research groups reported 100+ zero-days in 48 hours of early access, all in responsible disclosure. Benchmark figures (92.2% SEC-bench Pro pass@1, 63.5% ExploitBench PLUS) are Google's own.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-19T00:28",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Code: Setup Over Prompting",
+    "article_url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+    "summary": "Anthropic says Claude Code best practices moved from prompt craft to setup: remove stale CLAUDE.md instructions, use deny rules for irreversible actions, sandbox file and network access, check work with Stop hooks, and orchestrate fresh-context review. The mechanism is placing steering, approval, checking and orchestration in model, harness or environment wherever the human steps out.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-16",

@@ -39,3 +39,5 @@
 - Dec 16: Continued in ["Risk-Based Review Queues"](#s/2026-12-16-0355-trust-verification).
 - Dec 16: Continued in [Interface Changes Agent Scores](#s/2026-12-16-0605).
 - Dec 16: Continued in ["Agents Learn in Place"](#s/2026-12-16-1105).
+
+- Dec 19: Continued in [OpenAI Math Repo Explained](#s/2026-12-19-0833-openai-math).

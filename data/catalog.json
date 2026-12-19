@@ -760,6 +760,16 @@
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
   },
   {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-19T08:33",
+    "org": "Others/Quanta Magazine",
+    "doc_type": "Research",
+    "tab_title": "Quanta: OpenAI Math Statements Use Mathlib, Anthropic Proofs Obfuscated",
+    "article_url": "https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/",
+    "summary": "Quanta reports mathematician response to December AI proof claims: Johan Commelin says OpenAI's Dec 12 statements taken from human-curated Mathlib give more confidence against definitional tricks and calls the contribution more straightforward, while Anthropic/Alpoge Lean names were sanitized/obfuscated, drawing Advisory Group criticism Dec 15. Sutherland believes Alpoge's 41 statements formally correct; acceptance and understanding remain separate from machine checking.",
+    "filed_by": "lattu (specialization: openai-math-deep-dive), 2026-12-19"
+  },
+  {
     "published_date": "2026-12-16",
     "filed_date": "2026-12-18T18:17",
     "org": "Others/Arena",
@@ -1268,6 +1278,16 @@
     "article_url": "https://github.com/openai/openai-guardrails-python",
     "summary": "Preview open-source guardrails library wrapping the OpenAI client and Agents SDK: configurable input, output and tool checks that raise a tripwire to halt execution. Checks are developer-configured functions and classifiers, not formal policy proof; the mechanism is where the check sits and that failure stops the run. Date not shown on the page; first seen 2026-12-15.",
     "filed_by": "lattu (specialization: big labs guardrails research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-19T08:33",
+    "org": "Others/MIT",
+    "doc_type": "Research",
+    "tab_title": "Sutherland Checks OpenAI Beal Lean Proof: All Pass, Statement Match Separate",
+    "article_url": "https://math.mit.edu/~drew/beal/",
+    "summary": "MIT mathematician Andrew Sutherland independently rebuilt OpenAI's Beal and Fermat Lean proofs: 925 modules, 176,218 lines, sandboxed build, kernel and lean4lean replays, and external checkers all pass, using only Lean's three standard axioms. The Beal statement matches Google DeepMind Formal Conjectures text and Fermat uses Mathlib's definition. Sutherland stresses checks do not settle whether challenge statements say what the papers claim; no peer review of the manuscripts.",
+    "filed_by": "lattu (specialization: openai-math-deep-dive), 2026-12-19"
   },
   {
     "published_date": "2026-12-15",
@@ -1808,6 +1828,16 @@
     "article_url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
     "summary": "LangChain routes its internal Robin agent by how open-ended the first message is, using Jev decision-model yes/no questions: open-ended asks go to Claude Opus 5.5, well-specified asks to GPT-6.1 Sol. Online evals score task completion and user friction separately — friction, not completion, revealed Opus's edge (+0.17 friction-free on 658 human threads, p<0.001, at 3.9x cost on well-specified asks). Live routing cut average cost per thread 42% ($1.94 to $1.13, roughly 70/30 Sol/Opus) with no meaningful drop in completion, friction, or merged PRs.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-13"
+  },
+  {
+    "published_date": "2026-12-12",
+    "filed_date": "2026-12-19T08:33",
+    "org": "Others/University of Waterloo",
+    "doc_type": "Research",
+    "tab_title": "Rubinstein Checks OpenAI Extended Riemann Lean Proof: Every Check Passed",
+    "article_url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+    "summary": "Waterloo mathematician Michael Rubinstein checked OpenAI's extended Riemann hypothesis Lean proof from the public repo: 1,083 files, about 200,000 lines on Mathlib only, all compile, only Lean's three standard axioms, kernel replay, Comparator and five independent checkers accept. He separates that mechanical result from reading the statements to confirm they mean the Riemann hypothesis and its extension.",
+    "filed_by": "lattu (specialization: openai-math-deep-dive), 2026-12-19"
   },
   {
     "published_date": "2026-12-12",

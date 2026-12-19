@@ -1,6 +1,16 @@
 [
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T19:57",
+    "org": "Others/Model Context Protocol",
+    "doc_type": "Engineering",
+    "tab_title": "MCP Apps: Tool HTML in Sandboxed Host Iframes",
+    "article_url": "https://apps.extensions.modelcontextprotocol.io/api/documents/overview.html",
+    "summary": "MCP Apps lets an MCP server declare an HTML UI resource linked to a tool. A compliant host renders it in a sandboxed iframe, passes tool input and results, and mediates JSON-RPC calls back to server tools or chat. Declared CSP domains restrict network access; unsupported hosts still receive text. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: intelligent-ui-deep-dive), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T12:22",
     "org": "Others/Harbor",
     "doc_type": "Engineering",
@@ -48,6 +58,16 @@
     "article_url": "https://developers.cloudflare.com/notifications/notification-available",
     "summary": "Cloudflare's notifications reference lists Pages Project updates with filters for project, environment and event, including Deployment started, Deployment failed and Deployment success, included with all Cloudflare plans. That makes a failed Pages build alertable rather than silent, if the notification is configured. The page does not state what visitors see after a failed build or how deep the build clone is. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T19:57",
+    "org": "Others/CopilotKit",
+    "doc_type": "Engineering",
+    "tab_title": "AG-UI Events: Agent Runs, State and Interrupts",
+    "article_url": "https://docs.ag-ui.com/concepts/events",
+    "summary": "AG-UI documentation defines a streaming event protocol between an agent backend and a frontend. Events cover run lifecycle, text, tool calls, shared-state snapshots and deltas, activity and human-input interrupts. It standardizes the connection and state flow; the frontend still decides how screens are composed and drawn. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: intelligent-ui-deep-dive), 2026-12-18"
   },
   {
     "published_date": "2026-12-18",
@@ -241,6 +261,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T19:57",
+    "org": "OpenAI",
+    "doc_type": "Engineering",
+    "tab_title": "Intelligent UI: Compiler, Sandbox Runtime, Native Renderers",
+    "article_url": "https://openai.com/index/how-we-built-intelligent-ui/",
+    "summary": "OpenAI explains Intelligent UI as an MDX-like response format: Markdown, JSX primitives such as box and text, and JavaScript state. A server compiler auto-closes partial tags, a sandboxed client runtime reconciles local state, and platform renderers draw native views. Early stack overhead more than doubled server CPU; OpenAI says optimization cut it to a low single-digit percentage.",
+    "filed_by": "lattu (specialization: intelligent-ui-deep-dive), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T18:17",
     "org": "OpenAI",
     "doc_type": "Research",
@@ -271,6 +301,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T19:57",
+    "org": "Others/The New Stack",
+    "doc_type": "Engineering",
+    "tab_title": "ChatGPT UI Compiler: Every Response, No Developer Release Planned",
+    "article_url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/",
+    "summary": "The New Stack interviews OpenAI engineers Andrew Chen and Ethan Kay on Intelligent UI, reported serving ChatGPT responses since October 2026. Model output in Markdown, JSX and JavaScript is compiled server-side, run in a client sandbox and rendered natively. Kay is reported saying OpenAI has no plans to share the technology with outside developers at this time.",
+    "filed_by": "lattu (specialization: intelligent-ui-deep-dive), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T09:37",
     "org": "Others/Vercel",
     "doc_type": "Engineering",
@@ -298,6 +338,16 @@
     "article_url": "https://www.freddiemac.com/perspectives/kevin-kauffman/turning-industry-feedback-into-better-outcomes",
     "summary": "Freddie Mac reports lenders maximizing its digital capabilities can save up to $1,700 per loan and shorten cycle time by 8 days. Loans using AIM asset/income assessment and ACE collateral evaluation had a defect rate 2.5 times lower than loans without them; asset, income and liability account for 88% of defects. Freddie-reported analysis, not an independent trial. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-18T19:57",
+    "org": "Others/OpenUI",
+    "doc_type": "Engineering",
+    "tab_title": "Intelligent UI Reverse-Engineered: DIL, Catalog, State Limits",
+    "article_url": "https://www.openui.com/blog/how-chatgpt-intelligent-ui-works",
+    "summary": "OpenUI inspected October 2026 ChatGPT web traffic and client code, naming the model format DIL and reimplementing the compiler byte-for-byte on captured pairs. It observed about 70 registered components, invalid properties removed with diagnostics, and a sandboxed worker with network and timers removed. Limits observed: state resets on reload, model does not see interface state, logic errors render silently, and resent code was 83% of patches in one capture. Date not shown on the page; first seen 2026-12-18.",
+    "filed_by": "lattu (specialization: intelligent-ui-deep-dive), 2026-12-18"
   },
   {
     "published_date": "2026-12-18",
@@ -3651,6 +3701,16 @@
   },
   {
     "published_date": "2026-11-11",
+    "filed_date": "2026-12-18T19:57",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "A2UI 1.0: Agent Describes, App Renders Native UI",
+    "article_url": "https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences",
+    "summary": "Google released A2UI 1.0 as an open generative-UI protocol. Agents describe screens using only components an app registers; host renderers draw them natively on web, Android and iOS. Version 1.0 adds bidirectional function calls, accessibility support, secure server-side data binding and renderer SDKs; Google names Atlassian, Alation, Bloomberg and ByteDance as building with it.",
+    "filed_by": "lattu (specialization: intelligent-ui-deep-dive), 2026-12-18"
+  },
+  {
+    "published_date": "2026-11-11",
     "filed_date": "2026-12-10",
     "org": "Databricks",
     "doc_type": "Marketing",
@@ -4498,6 +4558,16 @@
     "article_url": "https://blog.cloudflare.com/agentic-security-operations",
     "summary": "After a single general-purpose agent hallucinated, drifted in scope, and hid failed lookups, Cloudflare moved evidence collection into deterministic code before inference. A coordinator runs four specialist agents in parallel over a versioned evidence package, and a synthesis agent must cite admitted evidence. The fixed recon snapshot makes evaluation reproducible and keeps tenant scope enforced by application code, not prompts.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-10-07",
+    "filed_date": "2026-12-18T19:57",
+    "org": "OpenAI",
+    "doc_type": "Marketing",
+    "tab_title": "GPT-6 Intelligent UI: Interactive Answers in Chat",
+    "article_url": "https://openai.com/index/gpt-6-for-everyone/",
+    "summary": "OpenAI launched GPT-6 Intelligent UI in ChatGPT Chat, rolling to paid tiers Oct 7, 2026 and Free and Go the next day. Responses can include graphics, buttons, forms, charts and small tools, or stay text when text fits. OpenAI says it evaluated clarity, usefulness and completeness, without publishing the method or scores in the launch post.",
+    "filed_by": "lattu (specialization: intelligent-ui-deep-dive), 2026-12-18"
   },
   {
     "published_date": "2026-10-07",

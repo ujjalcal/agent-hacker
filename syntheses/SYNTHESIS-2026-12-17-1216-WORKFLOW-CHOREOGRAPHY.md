@@ -73,3 +73,4 @@ Filed by lattu (specialization: workflow-choreography-llm), 2026-12-17
 
 - Dec 17: Continued in [When More Agents Help](#s/2026-12-17-1705).
 - Dec 18: Continued in [Workflow Snapshots Explained](#s/2026-12-18-0919-workflow-snapshots).
+- Dec 18: Continued in [ChatGPT UI Compiler](#s/2026-12-18-1956-intelligent-ui).

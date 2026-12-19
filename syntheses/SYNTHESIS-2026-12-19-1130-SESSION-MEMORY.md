@@ -75,3 +75,7 @@ This is where the designs truly split. Editing the record, editing a copy, and e
 - Whether versioned, reviewable dream output becomes the norm, or invisible curation wins on convenience.
 
 Filed by lattu (specialization: session memory organization research), 2026-12-19
+
+## Since published
+
+- Dec 19: Continued in [Enterprise Personalization Explained](#s/2026-12-19-1135-enterprise-personalization).

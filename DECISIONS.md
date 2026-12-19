@@ -5,6 +5,7 @@ Agent Hacker works — not for routine filings.
 
 | Date | Decision | Why |
 |---|---|---|
+| 2026-12-19 | Salesforce and Adobe tracked as orgs | Maintainer steered enterprise personalization research; both are repeated central sources across CDP, decisioning, journey agents and surveys, so their engineering files as signal and announcements as Marketing under their own orgs instead of Others marketing-only |
 | 2026-12-19 | Physical Intelligence tracked as an org | Maintainer steered pi.website; its robot foundation-model research, partner deployments and API evidence file under its own org, distinct from Earendil Pi coding harness |
 | 2026-12-19 | TypeSafe tracked as an org | Maintainer steered decision-model research and company use cases; TypeSafe/Jev is a repeated central source, so its engineering and customer evidence file under its own org instead of Others marketing-only |
 | 2026-12-18 | 8090 tracked as an org | Maintainer steered a reality check on 8090 GTM hiring claims; its engineering writing, customer evidence and hiring pages file under its own org instead of Others marketing-only |

@@ -1,6 +1,16 @@
 [
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Salesforce",
+    "doc_type": "Engineering",
+    "tab_title": "Salesforce Data 360: Identity, Consent and Real-Time Customer Context",
+    "article_url": "https://architect.salesforce.com/docs/architect/fundamentals/guide/data-360-architecture.html",
+    "summary": "Salesforce's architecture guide describes identity resolution as a key ring over source records, not a golden record, with engagement, profile and catalog objects feeding real-time segments. Consent filters and unified preferences gate activation, while memory, NVMe and Iceberg/Parquet tiers separate in-session personalization from lakehouse history. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T04:07",
     "org": "Ramp",
     "doc_type": "Engineering",
@@ -11,6 +21,26 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Adobe",
+    "doc_type": "Engineering",
+    "tab_title": "Adobe Edge CDP: 100,000 Requests a Second, Decisions at the Edge",
+    "article_url": "https://business.adobe.com/au/blog/inside-the-architecture-of-adobe-real-time-cdp",
+    "summary": "Adobe describes edge segmentation combining the live event, incremental query state and a synchronized profile snapshot, so decisions happen near the customer without a hub roundtrip. Its load test ran 40 million profiles at 100,000 requests/second for 35 minutes, p50 under 50ms and p99 under 300ms; Coca-Cola, Home Depot and TSB results in the same post are vendor customer stories. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Adobe",
+    "doc_type": "Marketing",
+    "tab_title": "Adobe Journey Agent: Agents Draft, Simulate and Optimize Journeys",
+    "article_url": "https://business.adobe.com/blog/innovations-adobe-journey-optimizer-adobe-summit",
+    "summary": "Adobe's Journey Agent targets marketer work: ideating, generating, simulating, monitoring and optimizing journeys, with AI channel and path optimization and agentic experiment setup mostly marked coming soon. Content generation and quality checks are available now; the announcement reports no measured customer outcome. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:33",
     "org": "Google",
     "doc_type": "Engineering",
@@ -18,6 +48,16 @@
     "article_url": "https://cloud.google.com/gemini-enterprise-agent-platform/scale/memory-bank/use-with-adk",
     "summary": "In ADK, session service and Memory Bank are separate components. A callback sends recent events after each response or the full session at the end for extraction and consolidation. Retrieval timing is the developer's choice: PreloadMemoryTool injects memories at the start of every turn before the user turn, LoadMemoryTool lets the model decide, or a custom tool calls search_memory. Scope is user ID plus app name. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "Google AI Commerce Search: Catalog Plus Events, Retrained Daily",
+    "article_url": "https://cloud.google.com/retail/docs/features",
+    "summary": "Google's retail system trains sequence-based transformer models on a retailer's product catalog and user events, personalizing search, browse and recommendations from views, clicks and online or in-store purchases. Models retrain daily, predictions use recent activity in real time, and objectives can target conversion, click-through or revenue across web, app, email, kiosk and call center. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-12-19",
@@ -121,6 +161,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Microsoft",
+    "doc_type": "Engineering",
+    "tab_title": "Microsoft Consent: Per Contact Point, Purpose and Topic",
+    "article_url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/real-time-marketing-compliance-settings",
+    "summary": "Dynamics 365 Customer Insights stores consent per email address or phone number, not per contact record, under compliance profiles with commercial, transactional and tracking purposes and optional topics. Preference centers let customers change choices by brand and channel, and journeys enforce the configured model before sending. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:13",
     "org": "Microsoft",
     "doc_type": "Engineering",
@@ -148,6 +198,16 @@
     "article_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-what-agents-remember",
     "summary": "Copilot Studio agents save memories on request or automatically, judging relevance, durability beyond the current conversation, eligibility, and novelty: update an existing memory instead of duplicating, delete memories proven incorrect. An explicit remember request is evaluated, not guaranteed. Relative dates become specific dates, but dates do not set automatic deletion. Exclusions for secrets, other people's details, and confidential content guide model judgment; they are not a hard filter. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Others/Netflix",
+    "doc_type": "Engineering",
+    "tab_title": "Netflix Semantic IDs: Offline Gains, Online Test Still Ahead",
+    "article_url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
+    "summary": "Netflix gives each title a four-token semantic ID learned from content, so an LLM can generate recommendations for new titles with no viewing history, constrained to eligible catalog IDs. Offline, autoregressive generation beat multi-token prediction by 2.0% overall ranking and 7.3% discovery at 62% lower training cost; online experiments are still the next step.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-12-19",
@@ -1321,6 +1381,16 @@
   },
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Others/Airbnb",
+    "doc_type": "Engineering",
+    "tab_title": "Airbnb SIFT: Guest Journey Embedding, Sub-10ms Serving",
+    "article_url": "https://airbnb.tech/ai-ml/beyond-the-mlp-sequence-modeling-for-search-filter-ranking/",
+    "summary": "Airbnb replaced hand-built guest features with SIFT, a transformer over search and booking history producing a 32-dimension embedding, precomputed daily so search only runs small scoring heads inside a sub-10ms budget. Ranking filters by engagement times booking probability lifted uncancelled bookings 0.28% and 2.4% on two surfaces; hotel targeting added 0.76% marketplace-wide.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-16T01:51",
     "org": "Anthropic",
     "doc_type": "Research",
@@ -1878,6 +1948,16 @@
     "article_url": "https://openai.com/index/preserving-human-understanding/",
     "summary": "OpenAI head of alignment Kai Chen argues human understanding should be an explicit objective: train under weaker supervision so less capable evaluators can check work, reward legibility, and keep multi-agent and test-time compute inspectable. OpenAI says it is not pursuing full recursive self-improvement and asks workload owners to attest they understand their safety cases. Thesis: accept slower, less efficient systems over delegating judgment away.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-14",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Others/Amazon",
+    "doc_type": "Engineering",
+    "tab_title": "Amazon Seller Forums: Trees Rank, Rules Cap, LLM Filters",
+    "article_url": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
+    "summary": "Amazon scores 600 million seller-discussion pairs daily for over a million sellers: XGBoost ranks from business, behavior and 64-dimension content features, deterministic rules cap overexposure, and Claude only judges discussion quality. A four-week A/B test against a popularity feed lifted click-through 36% and voting engagement 57%.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-12-14",
@@ -3811,6 +3891,16 @@
   },
   {
     "published_date": "2026-11-23",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Adobe",
+    "doc_type": "Engineering",
+    "tab_title": "Adobe Decisioning: Eligibility and Caps Before Ranking",
+    "article_url": "https://experienceleague.adobe.com/en/docs/journey-optimizer/using/decisioning/experience-decisioning/decisioning-troubleshooting",
+    "summary": "Adobe Journey Optimizer selects items in order: eligibility by audience or decision-time rule, capping by events, impressions or clicks, then ranking by priority, formula or AI model. Fallback items show when nothing qualifies and ignore item dates and eligibility, making fallback rate a decision-quality KPI; policy changes can take 15 minutes to propagate.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-11-23",
     "filed_date": "2026-12-18T12:04",
     "org": "Others/OpenHack",
     "doc_type": "Engineering",
@@ -4988,6 +5078,16 @@
     "article_url": "https://arxiv.org/abs/2610.24206",
     "summary": "SWE-Bench Pro V2 repairs or retires 480 of 731 original tasks through agentic audits, expert adjudication, blind re-implementation, and verifier hardening, leaving a 642-task public split. Frontier agents resolve up to 99.4% of V2 tasks while a 51-task Hard split spreads systems from 52.9% to 98.0%. Benchmark validity work is now as important as benchmark creation.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-10-16",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Others/Spotify",
+    "doc_type": "Engineering",
+    "tab_title": "Spotify Generative Recommendations: Soft Tokens Carry the User",
+    "article_url": "https://engineering.atspotify.com/2026/10/advancing-generative-recommendation-inference-our-collaboration-with-nvidia-on-tensorrt-llm",
+    "summary": "Spotify launched LLM podcast recommendations in January 2026 using semantic IDs and beam search, personalizing through a soft token projected from its existing user embedding rather than pasting listening history into the prompt. TensorRT-LLM work cut beam-search cost up to 54% and scoring cost up to 7% on a 1.7B Qwen3 variant.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-10-15",
@@ -6630,6 +6730,16 @@
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
   },
   {
+    "published_date": "2026-06-24",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Others/Capital One",
+    "doc_type": "Research Paper",
+    "tab_title": "Capital One: Anonymous Web Intent Meets Logged-In Banking",
+    "article_url": "https://arxiv.org/abs/2606.26277",
+    "summary": "Capital One researchers encode pre-login web clickstreams into a session embedding and LLM-distilled intent labels, tackling the identity gap between anonymous browsing and authenticated app servicing. On mobile homepage tile ranking the embedding improved macro Recall@1 by 1.88% and cut log loss 13.38% over production baselines; interpretable labels cost about 7% performance.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
     "published_date": "2026-06-23",
     "filed_date": "2026-12-18T17:26",
     "org": "Others/Adrian Waldron",
@@ -7131,6 +7241,16 @@
   },
   {
     "published_date": "2026-05-12",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Others/Fei Huang",
+    "doc_type": "Research Paper",
+    "tab_title": "Fairness Audits: Standard Test Flags Zero of 34 Insurers",
+    "article_url": "https://arxiv.org/abs/2605.11614",
+    "summary": "Huang and Hooker show standard fairness regressions use invalid standard errors for deterministic pricing algorithms, because residuals are approximation error, not sampling noise. On 34 Illinois auto insurers, minority zip codes paid $34-$158 more per year than comparable-risk white zip codes; the standard proxy test flagged zero insurers, the corrected formula all 34.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-05-12",
     "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Engineering",
@@ -7188,6 +7308,16 @@
     "article_url": "https://arxiv.org:443/abs/2605.08261",
     "summary": "A 1MB replay script that blindly executes recorded actions without observing the screen outperforms frontier models on static computer-use benchmarks, with expected success exactly equal to the source agent's pass@k in deterministic environments. The paper traces this to non-principled environment design and evaluation methodology. It proposes PRISM design principles and DigiWorld, 15 sandboxed mobile apps with over 3.2 million verified configurations.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-05-06",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Others/Target",
+    "doc_type": "Engineering",
+    "tab_title": "TargetRun: Predicting Trips Lifted Rare Redeemers 78%",
+    "article_url": "https://tech.target.com/blog/targetrun-shopping-offers",
+    "summary": "TargetRun forecasts how many trips a guest will make in two to three weeks from 52 weeks of shopping sequences plus static profile features, feeding offer structure in its contextual recommendation engine. In a three-week live A/B test it was 15% more accurate, cut over-prediction 44%, and lifted redemption 78% among guests who rarely redeem.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-05-05",
@@ -7730,6 +7860,16 @@
     "filed_by": "lattu (specialization: practitioner-lab seeding — Cognition/Cursor/Stripe/Shopify), 2026-12-10"
   },
   {
+    "published_date": "2026-02-19",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Salesforce",
+    "doc_type": "Marketing",
+    "tab_title": "Salesforce Survey: 84% Still Run Generic Campaigns",
+    "article_url": "https://www.salesforce.com/news/stories/state-of-marketing-2026/",
+    "summary": "Salesforce's survey of 4,450 marketers found 84% running generic campaigns and 98% hitting personalization barriers, with data the most common culprit: only 58% had complete service-data access, 56% sales and 51% commerce. Vendor survey of self-reported practice, not measured customer outcomes.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
     "published_date": "2026-02-18",
     "filed_date": "2026-12-10",
     "org": "Anthropic",
@@ -8038,6 +8178,16 @@
     "article_url": "https://arxiv.org/abs/2601.06181",
     "summary": "LLM generates SMT constraints from Taiwan financial statutes and cases; the solver enforces consistency and computes the minimal factual change that restores legality. On 87 Taiwan FSC enforcement cases, SMT code generation was 86.2% correct with over 100x reasoning-efficiency improvement claimed. Neural proposes, symbolic decides, disagreement is measured.",
     "filed_by": "lattu (specialization: spec-v28), 2026-12-16"
+  },
+  {
+    "published_date": "2026-01-07",
+    "filed_date": "2026-12-19T11:38",
+    "org": "Others/Spotify",
+    "doc_type": "Engineering",
+    "tab_title": "Spotify: Personalization Serves, Experimentation Judges",
+    "article_url": "https://engineering.atspotify.com/2026/1/why-we-use-separate-tech-stacks-for-personalization-and-experimentation",
+    "summary": "Spotify keeps personalization in its ML stack and evaluation in its experimentation platform, because contextual bandits are a product feature that still needs A/B tests to prove value over the best average treatment. The post warns single-metric bandits can buy immediate listening with worse discovery, so guardrail metrics and delayed retention outcomes matter.",
+    "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-01-07",

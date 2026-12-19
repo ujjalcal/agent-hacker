@@ -1381,6 +1381,16 @@
   },
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-19T08:44",
+    "org": "Anthropic",
+    "doc_type": "Research",
+    "tab_title": "Productivity Up, Jobs and Pay Unmoved",
+    "article_url": "https://www.anthropic.com/document/economic-index-december-2026-report",
+    "summary": "Anthropic's December 2026 Economic Index finds labor productivity in AI-exposed industries up over 20% since late 2022 versus 3% elsewhere, with a cautious estimate that AI added 0.3-1 percentage points a year to US productivity growth since 2025. Unemployment and pay show no visible AI effect. Workers say AI could do 44% of their tasks alone, up from 36% in April; vendor-measured exposure, self-selected users.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-15T05:56",
     "org": "Anthropic",
     "doc_type": "Research",
@@ -3138,6 +3148,16 @@
     "article_url": "https://arxiv.org/abs/2612.08326",
     "summary": "IBM Research's Programmatic Inference compiles each request into an executable, request-specific program: the model writes decomposition, control flow, instruction-derived verifiers and local repair, Python does deterministic work, model calls handle semantic steps, and a failed check retries only that substep. Trained with SFT then GRPO on Granite-4.1-3B/8B, it beat direct generation by 4.7 and 5.3 points on instruction following across seven benchmarks, 4.4/5.0 overall. Verification moves inside the inference call.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-04",
+    "filed_date": "2026-12-19T08:44",
+    "org": "Others/Elad Gil",
+    "doc_type": "Opinion",
+    "tab_title": "Capital Now Buys Cognitive Labor Directly",
+    "article_url": "https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable",
+    "summary": "Investor Elad Gil argues AI makes capital and labor directly fungible for a growing set of cognitive tasks: money converts into tokens and agent workers instantly, at a price set by compute and capability rather than a labor market. He frames the elasticity of substitution as moving toward infinity, with verification, accountability, physical integration and goal-setting as remaining complements. Most of the body is a Claude write-up he prompted, so the thesis is his but the elaboration is model-drafted.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-19"
   },
   {
     "published_date": "2026-12-04",
@@ -5191,6 +5211,16 @@
   },
   {
     "published_date": "2026-09-22",
+    "filed_date": "2026-12-19T08:44",
+    "org": "Others/Epoch AI",
+    "doc_type": "Research",
+    "tab_title": "Fixed AI Capability: 13x Cheaper Yearly",
+    "article_url": "https://epoch.ai/publications/the-plunging-price-of-thought",
+    "summary": "Epoch AI measures the cost of a fixed level of AI performance falling about 47% per quarter since 2023, roughly 13x per year, across five math, science and game benchmarks. A 75% GPQA Diamond score fell from about 30 cents per question to 0.04 cents in under 18 months. Caveats: benchmark training may overstate real-task gains, and the rate assumes always buying the cheapest adequate model.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-19"
+  },
+  {
+    "published_date": "2026-09-22",
     "filed_date": "2026-12-16T14:20",
     "org": "Others/OpenClaw",
     "doc_type": "Engineering",
@@ -6658,6 +6688,16 @@
     "article_url": "https://openai.com/index/building-self-improving-tax-agents-with-codex/",
     "summary": "Tax AI, co-developed with Thrive Holdings for Crete's 30+ accounting firms, processed 7,000 returns in its pilot season, drafting with up to 97% accuracy, saving practitioners about a third of…",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-05-27",
+    "filed_date": "2026-12-19T08:44",
+    "org": "Others/Federal Reserve",
+    "doc_type": "Research Paper",
+    "tab_title": "734 CFOs: AI Rented, Employment Barely Moves",
+    "article_url": "https://www.richmondfed.org/-/media/RichmondFedOrg/research/national_economy/cfo_survey/academic_publications/AI_survey.pdf",
+    "summary": "Survey of 734 corporate executives finds AI adoption widespread but shallow, mostly subscriptions and services rather than owned capital. Firm-weighted employment is expected to fall less than 0.4% due to AI in 2026, with large firms cutting routine clerical roles and small firms adding technical ones. Productivity gains come mainly from innovation and demand channels, not capital deepening or labor cost-cutting.",
+    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-19"
   },
   {
     "published_date": "2026-05-25",

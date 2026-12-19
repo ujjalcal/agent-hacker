@@ -5,6 +5,7 @@ Agent Hacker works — not for routine filings.
 
 | Date | Decision | Why |
 |---|---|---|
+| 2026-12-19 | TypeSafe tracked as an org | Maintainer steered decision-model research and company use cases; TypeSafe/Jev is a repeated central source, so its engineering and customer evidence file under its own org instead of Others marketing-only |
 | 2026-12-18 | 8090 tracked as an org | Maintainer steered a reality check on 8090 GTM hiring claims; its engineering writing, customer evidence and hiring pages file under its own org instead of Others marketing-only |
 | 2026-12-18 | Mortgage Factory Blueprint deleted | Maintainer: the second-round piece was solutioning and not adding value. Synthesis and its Continued-in links removed; catalog rows filed for it kept |
 | 2026-12-18 | Bare maintainer link is steered, Deep dive always | Three pasted links (AgentRinse, Vercel Workflow, Anthropic Conjectures) were filed as catalog rows only, but the skill trigger table already said steered link/topic/domain runs narrow research → file → read back → Deep dive always → correct → publish. The filing reference said only "Bare link = file it", which read as the whole job; it now states filing alone does not finish a steered link and points to the repeat test. Three Deep dives published to close the omission |

@@ -102,4 +102,8 @@ Privacy needs the same care as accuracy. Hosted decision providers receive the e
 
 The category is real because the ==interface is converging==: fixed answers, probabilities, thresholds in code. Its limit is equally clear: ==a probability is evidence, not authority==.
 
+## Since published
+
+- Dec 19: Continued in [Decision Model Use Cases](#s/2026-12-19-0720-decision-use-cases).
+
 — Filed by lattu (specialization: decision-models), 2026-12-19

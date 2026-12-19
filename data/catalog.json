@@ -12,7 +12,7 @@
   {
     "published_date": "2026-12-19",
     "filed_date": "2026-12-19T07:15",
-    "org": "Others/TypeSafe",
+    "org": "TypeSafe",
     "doc_type": "Engineering",
     "tab_title": "Jev Versions: Pin the Model, Recheck Thresholds",
     "article_url": "https://docs.typesafe.ai/models",
@@ -38,6 +38,16 @@
     "article_url": "https://openai.com/index/faster-inference-with-etched/",
     "summary": "OpenAI models, given only documentation for Etched hardware absent from their training data, built a Kimi-K3 Gated MLA kernel at 97% of roofline in 28 hours, cosine similarity above 0.999. Starting from an engineer-and-agent-optimized baseline, they raised prefill throughput 14.2% in 30 hours and DeepSeek-V3.1 decode 27% to 116% by concurrency. Kernel skill transfers to unseen silicon, but model, compute budget and absolute throughput are undisclosed. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T07:21",
+    "org": "TypeSafe",
+    "doc_type": "Marketing",
+    "tab_title": "Jack & Jill Jev Screening: Cost Down 88%, Quality Held",
+    "article_url": "https://typesafe.ai/blog/jack-jill-jev-case-study",
+    "summary": "Vendor customer story: Jack & Jill replaced Gemini 3.1 Flash Lite with Jev for 100% of initial candidate scoring within 10 days. On 150 live roles, winners kept were 94.6% vs 93.9% (not statistically significant), median role screening fell 20.3s to 10.3s, and cost fell $0.755 to $0.092 per 1,000 candidates; $500K yearly saving is projected, $265K at current volume. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: decision-model-use-cases), 2026-12-19"
   },
   {
     "published_date": "2026-12-19",
@@ -3481,6 +3491,16 @@
   },
   {
     "published_date": "2026-11-23",
+    "filed_date": "2026-12-19T07:21",
+    "org": "Others/Dagny",
+    "doc_type": "Engineering",
+    "tab_title": "Jev in Production: Labels Above 0.6, Sentiment Flags Humans",
+    "article_url": "https://www.dagnyai.com/blog/we-stopped-using-an-llm-for-jobs-that-never-needed-one",
+    "summary": "Dagny runs Jev in a client data pipeline and messaging app. Messy names are classified once into ten categories, cached with probabilities and pinned versions; dbt accepts labels at 0.6 confidence and sends the rest to other. A 5,000-name test cost $0.17 and placed 2,131 names rules left unclassified. Every client reply also gets a five-level sentiment score; low reads flag a person, uncertain reads below 0.35 confidence are marked.",
+    "filed_by": "lattu (specialization: decision-model-use-cases), 2026-12-19"
+  },
+  {
+    "published_date": "2026-11-23",
     "filed_date": "2026-12-11",
     "org": "Uber",
     "doc_type": "Engineering",
@@ -4152,7 +4172,7 @@
   {
     "published_date": "2026-11-04",
     "filed_date": "2026-12-19T07:15",
-    "org": "Others/TypeSafe",
+    "org": "TypeSafe",
     "doc_type": "Engineering",
     "tab_title": "Calibrated Decisions: 0.8 Should Mean 80%",
     "article_url": "https://docs.typesafe.ai/introduction/machine-learning-primer",
@@ -4868,6 +4888,16 @@
     "article_url": "https://arxiv.org/abs/2610.01535",
     "summary": "Safety-routing evaluations that pick the best-single-model comparator on the evaluation data inflate routing gains, and the bias grows under distribution shift: selection cost 0.045-0.113 of harm on held-out HELM Safety categories, comparable to the whole deficit attributed to routing, rising seven- to ninefold on AgentDojo when suites are held out. Scored against a baseline chosen without test labels, routing buys little; a perfect pre-dispatch router is worth at most two points of harm on AgentDojo.",
     "filed_by": "lattu (specialization: collaboration routing research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-10-01",
+    "filed_date": "2026-12-19T07:21",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Cloudflare Clef: Domain Triage in 2.2 Seconds",
+    "article_url": "https://blog.cloudflare.com/clef-decision-models",
+    "summary": "Cloudflare tested Clef with its Threat Intelligence team: Browser Run fetches and renders a domain, then Clef returns category probabilities such as fashion, ecommerce and phishing in 2.2 seconds end to end, versus 4.7 seconds and fewer labels from its fastest general LLM. Internal teams also want fine-tuned classifiers for Trust and Safety submissions, support triage and good-versus-bad bot decisions; those are planned uses, not measured production results.",
+    "filed_by": "lattu (specialization: decision-model-use-cases), 2026-12-19"
   },
   {
     "published_date": "2026-10-01",

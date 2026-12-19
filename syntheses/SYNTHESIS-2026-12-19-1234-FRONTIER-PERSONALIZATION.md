@@ -74,3 +74,7 @@ Personalization therefore needs two evals, not one. Did it help the task? And di
 - Whether users get one control that truly means forget: profile, inferences, source records and future use.
 
 Filed by lattu (specialization: frontier personalization research), 2026-12-19
+
+## Since published
+
+- Dec 19: Continued in [Hyper-Personalized Customer Experience](#s/2026-12-19-1236-hyper-personalized-experience).

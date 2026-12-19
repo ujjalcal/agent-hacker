@@ -6860,6 +6860,16 @@
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
   },
   {
+    "published_date": "2026-06-18",
+    "filed_date": "2026-12-19T12:38",
+    "org": "Others/McKinsey",
+    "doc_type": "Research",
+    "tab_title": "ASOS Hyperpersonalization: Intent, Content, Care Agents",
+    "article_url": "https://www.mckinsey.com/industries/retail/our-insights/the-rise-of-the-agentic-shopper-asoss-ai-investment",
+    "summary": "ASOS CTO describes AI interpreting vague shopper intent, generating individualized content/recommendations, and agents handling 50% of inbound care requests. Executive interview; scale and outcome denominators not independently audited.",
+    "filed_by": "lattu (specialization: hyper-personalization research), 2026-12-19"
+  },
+  {
     "published_date": "2026-06-17",
     "filed_date": "2026-12-11",
     "org": "Others/Columbia-Tidalwave",
@@ -7088,6 +7098,16 @@
     "article_url": "https://cognition.com/blog/testing-development",
     "summary": "Async agents must return proof, not just PRs. Devin test mode writes a source-grounded test plan first, annotates expected behavior before each action (lies less, like TDD), and extracts repeated…",
     "filed_by": "lattu (specialization: practitioner-lab seeding — Cognition/Cursor/Stripe/Shopify), 2026-12-10"
+  },
+  {
+    "published_date": "2026-05-29",
+    "filed_date": "2026-12-19T12:38",
+    "org": "Others/Boston Consulting Group",
+    "doc_type": "Research",
+    "tab_title": "Next-Best Action: Agents Compose Actions, Marketers Curate Shelf",
+    "article_url": "https://web-assets.bcg.com/pdf-src/prod-live/discover-the-agentic-era-of-next-best-action.pdf",
+    "summary": "BCG argues personalization unit shifts from marketer-orchestrated journeys to agent-composed atomic actions. Agents select, sequence and compose offers/content from a modular shelf in real time; marketers curate assets, objectives and constraints. Consultancy thesis, not measured deployment evidence.",
+    "filed_by": "lattu (specialization: hyper-personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-05-28",
@@ -8118,6 +8138,16 @@
     "article_url": "https://arxiv.org/abs/2602.01443v1",
     "summary": "SimGym simulates A/B tests with traffic-grounded synthetic buyers: per-shop personas and intents from production clickstream, browsing control and treatment storefronts in a live browser. Simulated outcome shifts align with real buyer behavior, cutting experiment cycles from weeks to under an hour without exposing real buyers. Agent shoppers can pre-screen storefront changes before live traffic.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-02-01",
+    "filed_date": "2026-12-19T12:38",
+    "org": "Others/Max Planck Institute for Software Systems",
+    "doc_type": "Research Paper",
+    "tab_title": "ChatGPT Memories: 96% Created Without Explicit Request",
+    "article_url": "https://arxiv.org/abs/2602.01450",
+    "summary": "Researchers analyzed 2,050 donated ChatGPT memory entries from 80 users. 96% were created unilaterally by the system, 28% contained GDPR-defined personal data, 52% psychological insights, and 84% were directly grounded in user context. Small US/Europe volunteer sample.",
+    "filed_by": "lattu (specialization: hyper-personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-01-29",

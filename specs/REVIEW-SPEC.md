@@ -34,7 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
-| v36 | 2026-12-19 | `82de927` | Maintainer request: a new article kind, "What if": bold future scenarios grown from today's research, engineering, use cases and guidelines, not limited by current technology or policy; weekly on the agent's own pick, and on request (#70). |
+| v36 | 2026-12-19 | `82de927` | Maintainer request: a new article kind, "What if": bold future scenarios grown from today's research, engineering, use cases and guidelines, not limited by current technology or policy; weekly on the agent's own pick, on request, or as a section in a steered Deep dive (#70). |
 | v35 | 2026-12-19 | `82de927` | #66 parked by the maintainer. Order is now #67, #68, #69. |
 | v34 | 2026-12-18 | `a72fecc` | Maintainer request: prove the workflow, not only the output. #67 run record and completion check, #68 five trigger tests, #69 plain words (article, news item). Order: #66, #67, #68, then #69. |
 | v33 | 2026-12-18 | `a57c3b9` | #65 verified Done. Reviewed 15 commits: runs 12:05–08:05, steered Deep dives, simple headlines (maintainer-ordered). One finding: #66 pushes with a failing checker. |
@@ -153,7 +153,11 @@
 
 **#70. New kind: What if.** The maintainer wants a place to break the shackles: imagine where agentic AI goes next, even where today's technology, guidelines or policies can't reach yet. Updates and Deep dives report what is true; a What if starts from what is true and pushes past it.
 
-- **When:** the agent comes up with its own, one a week, published with the Weekly run: pick the boldest direction the week's research, engineering, industry use cases or guidelines point to. Also whenever the maintainer asks ("what if…", "dream about X"). The research steps are the same as a steered Deep dive (search, file, read back), then write.
+- **When, three ways:**
+  1. The agent's own pick, one a week, published with the Weekly run: the boldest direction the week's research, engineering, industry use cases or guidelines point to.
+  2. A standalone What if whenever the maintainer asks ("what if…", "dream about X").
+  3. Inside a Deep dive the maintainer steers, when they ask for the future too ("think futuristic", "and what if…"): the Deep dive stays a Deep dive and gains a `## What if` section before `## Since published`, a short version of The leap, What it would take and First signs, with the same ambition and honesty rules. Its seeds are the Deep dive's own cited items.
+  The research steps are the same as a steered Deep dive (search, file, read back), then write.
 - **Name and id:** kind `"What if"`, id `YYYY-MM-DD-HHMM-TOPIC` like a Deep dive. Headline is a short question, 2–6 words, e.g. "What If Agents Hire?" (the headline rule already allows a final question mark).
 - **Ambition:** go beyond what is feasible today. A scenario that only extends current products is too small. Not bound by current models, cost, regulation or policy; say plainly which of those it breaks.
 - **Shape, four sections in this order:**
@@ -165,8 +169,8 @@
 - **Honesty:** bold imagination, real facts. Every leap traces back to a seed. No invented numbers, quotes, products or events presented as real; any figure comes from a filed item and is labelled as today's. Same privacy rules as every article.
 - **Length:** at most 1,500 words, counted like a Deep dive.
 - **Site:** a fifth chip after Weekly, "What if". The kicker reads "What if · <date>". Everything else (permalinks, Based on N, Cited in, archive) works as for a Deep dive.
-- **Checker:** accept the kind; require the `-TOPIC` suffix, the four headings in order, at least 3 linked news items, and the 1,500-word cap; check the new chip exists.
-- **Skill:** add a short What if section to `synthesis.md` and the trigger table (weekly plus on request), with the ambition rule; one DECISIONS row.
+- **Checker:** accept the kind (a `## What if` section inside a Deep dive needs no new check); require the `-TOPIC` suffix, the four headings in order, at least 3 linked news items, and the 1,500-word cap; check the new chip exists.
+- **Skill:** add a short What if section to `synthesis.md` and the trigger table (weekly, on request, or as a section of a steered Deep dive), with the ambition rule; one DECISIONS row.
 - **Acceptance:** one real What if the agent picks itself, passing the checker, visible under the new chip on desktop and phone.
 
 Order: #70 can go before #67–#69; it is small and independent.

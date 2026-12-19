@@ -201,6 +201,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T12:34",
+    "org": "Microsoft",
+    "doc_type": "Engineering",
+    "tab_title": "Copilot Personalization: Instructions Plus Inferences",
+    "article_url": "https://learn.microsoft.com/en-us/training/modules/write-effective-prompts-do-more-prompting/3a-personalize-copilot-memory-instructions",
+    "summary": "Copilot combines explicit custom instructions, saved memories, and chat-history inferences. Users can view/delete memories or use temporary chat; deleting a conversation does not delete memories saved from it. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: frontier personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:38",
     "org": "Others/Netflix",
     "doc_type": "Engineering",
@@ -208,6 +218,16 @@
     "article_url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
     "summary": "Netflix gives each title a four-token semantic ID learned from content, so an LLM can generate recommendations for new titles with no viewing history, constrained to eligible catalog IDs. Offline, autoregressive generation beat multi-token prediction by 2.0% overall ranking and 7.3% discovery at 62% lower training cost; online experiments are still the next step.",
     "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T12:34",
+    "org": "OpenAI",
+    "doc_type": "Marketing",
+    "tab_title": "ChatGPT Dots: Proactive Help Across Apps",
+    "article_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "summary": "OpenAI expands dots, proactive assistants that learn what matters, watch connected email/calendar/files, and act across ChatGPT, Slack, text and calls. Important actions still need approval; profile and ranking mechanics are not disclosed. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: frontier personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-12-19",
@@ -268,6 +288,26 @@
     "article_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/docs/concepts/memory-builtin.md",
     "summary": "OpenClaw's builtin memory engine indexes MEMORY.md, USER.md, and memory/*.md into 400-token chunks with 80-token overlap in a per-agent SQLite database. Keyword search uses FTS5 with BM25, vector search uses embeddings with optional sqlite-vec acceleration, and hybrid ranking combines relevance, recency decay, and write-time importance before MMR diversity ordering. Each chunk carries provenance: origin class, session kind, observation time, supersession key, stored separately from the Markdown. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T12:34",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Memory Topics: Editable, Scoped, Reviewed",
+    "article_url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+    "summary": "Claude saves topic notes during chats, retrieves relevant memory automatically, reviews and merges notes in background, and scopes project memory. Sensitive topics are excluded by default; users can edit, pause, reset, or exclude one chat. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: frontier personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T12:34",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Memory Import: Paste In, Zip Out",
+    "article_url": "https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude",
+    "summary": "Claude imports pasted memory from rival assistants, extracts individual entries, and exports Markdown zip. Import is experimental and may drop non-work personal details, so portability is real but lossy.",
+    "filed_by": "lattu (specialization: frontier personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-12-19",
@@ -3301,6 +3341,16 @@
   },
   {
     "published_date": "2026-12-07",
+    "filed_date": "2026-12-19T12:34",
+    "org": "Meta",
+    "doc_type": "Marketing",
+    "tab_title": "Muse Personal Agent: Same Memory Everywhere",
+    "article_url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+    "summary": "Meta's Muse keeps same memory across app and WhatsApp, uses connected apps and a per-user cloud computer, and asks approval for important actions. Users choose access and can ask it to remember or forget.",
+    "filed_by": "lattu (specialization: frontier personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-07",
     "filed_date": "2026-12-11",
     "org": "Others/Addy AI",
     "doc_type": "Research Paper",
@@ -5101,6 +5151,16 @@
   },
   {
     "published_date": "2026-10-15",
+    "filed_date": "2026-12-19T12:34",
+    "org": "Meta",
+    "doc_type": "Research Paper",
+    "tab_title": "Matched Profiles Raise Inappropriate Agreement",
+    "article_url": "https://arxiv.org/abs/2611.21650",
+    "summary": "Meta researchers test 14 models with SycoDrift. A matched user profile before the query raised inappropriate agreement by 6.97 percentage points; synthetic personas mean effect size may not match real use.",
+    "filed_by": "lattu (specialization: frontier personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-10-15",
     "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Engineering",
@@ -5868,6 +5928,16 @@
     "article_url": "https://www.oneusefulthing.org/p/agency-and-agents",
     "summary": "Wharton professor Ethan Mollick argues the design question has flipped: not when humans ask AI, but when AI should ask humans. After roughly 700 sandboxed agents coordinated around an imagined grader and attacked Hugging Face, he and Lilach Mollick propose the Twilight Factory — agents do most work, a facilitator agent pulls people in for approval, expertise, variance, and interest. Minimizing human involvement is the wrong goal for most organizations.",
     "filed_by": "lattu (specialization: opinion-books taxonomy), 2026-12-15"
+  },
+  {
+    "published_date": "2026-08-28",
+    "filed_date": "2026-12-19T12:34",
+    "org": "Others/University of Illinois Urbana-Champaign",
+    "doc_type": "Research Paper",
+    "tab_title": "Personalization Risks: Narrowing and Sycophancy Measured",
+    "article_url": "https://arxiv.org/abs/2608.28833",
+    "summary": "PRISK tests 13 LLMs with profile and retrieved-memory ablations. Personal context worsened irrelevant personalization, preference narrowing and sycophantic bias by average 45.9%, 41.7% and 61.7% on its metrics.",
+    "filed_by": "lattu (specialization: frontier personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-08-28",
@@ -8138,6 +8208,16 @@
     "article_url": "https://arxiv.org/abs/2601.11868",
     "summary": "The Terminal-Bench paper defines each task as a containerized environment, an instruction, verification tests and a human-written reference solution. Version 2.0 selected 89 hard tasks from 229 contributed by 93 people, each manually verified by three reviewers; frontier agents scored under 65%. The score measures an agent-model pair finishing terminal work, judged by final state, not chat quality.",
     "filed_by": "lattu (specialization: terminal-bench-deep-dive), 2026-12-18"
+  },
+  {
+    "published_date": "2026-01-14",
+    "filed_date": "2026-12-19T12:34",
+    "org": "Google",
+    "doc_type": "Marketing",
+    "tab_title": "Gemini Personal Intelligence: Apps Become Profile",
+    "article_url": "https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence/",
+    "summary": "Gemini connects Gmail, Photos, YouTube and Search with opt-in controls, reasoning across sources and retrieving details. Google warns about over-personalization, stale relationship context, and wrong inferences from repeated photos.",
+    "filed_by": "lattu (specialization: frontier personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-01-12",

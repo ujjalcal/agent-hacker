@@ -74,3 +74,6 @@ Filed by lattu (specialization: agent memory architectures research), 2026-12-19
 
 - Dec 19: Continued in [Session Memory Organization](#s/2026-12-19-1130-session-memory), which goes store by store: exact technology, injection timing and budget, importance scoring, and what a correction edits.
 - Dec 19: Corrected: OpenClaw dreaming is not merely optional or version-varying. [Current OpenClaw docs](https://docs.openclaw.ai/concepts/memory) say dreaming was removed after stable 2026.12.15 and beta 2026.12.18-beta.1; earlier versions still run it when enabled, and promoted `MEMORY.md` entries stay in place.
+- Dec 19: Continued in [Frontier Personalization Explained](#s/2026-12-19-1234-frontier-personalization).
+- Dec 19: Continued in [Hyper-Personalized Customer Experience](#s/2026-12-19-1236-hyper-personalized-experience).
+- Dec 19: Continued in [RL Changes Memory Architecture](#s/2026-12-19-1344-rl-memory).

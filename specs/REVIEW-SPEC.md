@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v34** |
-| Date | 2026-12-16 |
-| Reviewed baseline | `main` at `8e7a1b5`: 559 rows, 75 syntheses. Earlier: v33 `a72fecc`, v32 `444c38c`, v31 `dcb170b`, v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Spec version | **v36** |
+| Date | 2026-12-19 |
+| Reviewed baseline | `main` at `82de927`: 838 rows, 119 syntheses. Earlier: v35 `297efa0`, v34 `aeb46de`, v33 `a72fecc`, v32 `444c38c`, v31 `dcb170b`, v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,8 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v36 | 2026-12-19 | `82de927` | Maintainer request: a new article kind, "What if": bold future scenarios grown from today's research, engineering, use cases and guidelines, not limited by current technology or policy; weekly on the agent's own pick, on request, or as a section in a steered Deep dive (#70). |
+| v35 | 2026-12-19 | `82de927` | #66 parked by the maintainer. Order is now #67, #68, #69. |
 | v34 | 2026-12-18 | `a72fecc` | Maintainer request: prove the workflow, not only the output. #67 run record and completion check, #68 five trigger tests, #69 plain words (article, news item). Order: #66, #67, #68, then #69. |
 | v33 | 2026-12-18 | `a57c3b9` | #65 verified Done. Reviewed 15 commits: runs 12:05–08:05, steered Deep dives, simple headlines (maintainer-ordered). One finding: #66 pushes with a failing checker. |
 | v32 | 2026-12-17 | `065086c` | Reviewed runs 21:05, 02:05, 07:05 and the maintainer-ordered calibration, mode taxonomy and exact-card links. One finding: #65 agent signature shown on the site. |
@@ -138,13 +140,48 @@
 | 63 | Three "Based on N articles" counts still higher than the filed sources linked | Agent | v29 findings | Done (`e3cae70`) |
 | 64 | New article types: Competitions and Conferences | Agent | v30 findings | Done (`5f9f125`) |
 | 65 | Agent signature line shown to readers on the 07:05 Update; fix and guard | Agent | v32 findings | Done (`2b8dfd5`) |
-| 66 | Commits pushed with a failing checker: built pages not regenerated | Agent | v33 findings | Open |
+| 66 | Commits pushed with a failing checker: built pages not regenerated | Agent | v33 findings | Parked (v35) |
 | 67 | Run record at the start of every run; completion check before every push | Agent | v34 findings | Open |
 | 68 | Five trigger tests, run whenever the routing text changes | Agent | v34 findings | Open |
 | 69 | Plain words: "article" for our pieces, "news item" for filed links; site nav "Articles · News" | Agent | v34 findings | Open |
+| 70 | New article kind "What if": imagine the future from filed evidence | Agent | v36 findings | Open |
 
 ---
 
+
+## v36 findings (maintainer request: dream of the future)
+
+**#70. New kind: What if.** The maintainer wants a place to break the shackles: imagine where agentic AI goes next, even where today's technology, guidelines or policies can't reach yet. Updates and Deep dives report what is true; a What if starts from what is true and pushes past it.
+
+- **When, three ways:**
+  1. The agent's own pick, one a week, published with the Weekly run: the boldest direction the week's research, engineering, industry use cases or guidelines point to.
+  2. A standalone What if whenever the maintainer asks ("what if…", "dream about X").
+  3. Inside a Deep dive the maintainer steers, when they ask for the future too ("think futuristic", "and what if…"): the Deep dive stays a Deep dive and gains a `## What if` section before `## Since published`, a short version of The leap, What it would take and First signs, with the same ambition and honesty rules. Its seeds are the Deep dive's own cited items.
+  The research steps are the same as a steered Deep dive (search, file, read back), then write.
+- **Name and id:** kind `"What if"`, id `YYYY-MM-DD-HHMM-TOPIC` like a Deep dive. Headline is a short question, 2–6 words, e.g. "What If Agents Hire?" (the headline rule already allows a final question mark).
+- **Ambition:** go beyond what is feasible today. A scenario that only extends current products is too small. Not bound by current models, cost, regulation or policy; say plainly which of those it breaks.
+- **Shape, four sections in this order:**
+  1. `## The seeds`: what is real now that points this way, drawn from research, engineering, industry use cases and guidelines. Every claim linked to a filed news item; this is what "Based on N items" counts.
+  2. `## The leap`: the future scenario, told vividly as one picture of a day or a year, years out if needed. Written as imagination ("could", "would"), never as fact.
+  3. `## What it would take`: the breakthroughs, rule changes or new institutions needed, and which current limits it breaks. These are things to overcome, not reasons to stop.
+  4. `## First signs`: concrete, checkable signals that would show it starting.
+  Then `## Since published` as usual.
+- **Honesty:** bold imagination, real facts. Every leap traces back to a seed. No invented numbers, quotes, products or events presented as real; any figure comes from a filed item and is labelled as today's. Same privacy rules as every article.
+- **Length:** at most 1,500 words, counted like a Deep dive.
+- **Site:** a fifth chip after Weekly, "What if". The kicker reads "What if · <date>". Everything else (permalinks, Based on N, Cited in, archive) works as for a Deep dive.
+- **Checker:** accept the kind (a `## What if` section inside a Deep dive needs no new check); require the `-TOPIC` suffix, the four headings in order, at least 3 linked news items, and the 1,500-word cap; check the new chip exists.
+- **Skill:** add a short What if section to `synthesis.md` and the trigger table (weekly, on request, or as a section of a steered Deep dive), with the ambition rule; one DECISIONS row.
+- **Acceptance:** one real What if the agent picks itself, passing the checker, visible under the new chip on desktop and phone.
+
+Order: #70 can go before #67–#69; it is small and independent.
+
+## v35: #66 parked
+
+The maintainer parked #66. Why it is safe to park: Cloudflare runs `build.py` on every deploy and serves only what it builds, and the deploy of `82de927` succeeded, so readers see current pages. The stale copies are only the committed `index.html`, `news.html` and other built files on GitHub; a fresh rebuild of `82de927` gives 0 errors (838 rows, 119 syntheses).
+
+Cause, for whenever it is picked up: the agent does run `build.py` (every commit carries the regenerated `data/catalog.csv`), but it commits only files under `data/`, `syntheses/`, `scripts/` and `DECISIONS.md`, so the rebuilt root files are left out. Fix then: commit with `git add -A` at publish. Do not untrack the built files: `index.html`, `news.html` and `feed.xml` are also the templates `build.py` patches, and `llms.txt` is hand-written.
+
+While parked, `check.py` on a fresh clone shows these "run build.py" errors; they are expected and not a finding. Order is now #67 → #68 → #69.
 
 ## v34 findings (maintainer request: prove the workflow)
 

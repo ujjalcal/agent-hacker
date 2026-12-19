@@ -201,6 +201,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T12:34",
+    "org": "Microsoft",
+    "doc_type": "Engineering",
+    "tab_title": "Copilot Personalization: Instructions Plus Inferences",
+    "article_url": "https://learn.microsoft.com/en-us/training/modules/write-effective-prompts-do-more-prompting/3a-personalize-copilot-memory-instructions",
+    "summary": "Copilot combines explicit custom instructions, saved memories, and chat-history inferences. Users can view/delete memories or use temporary chat; deleting a conversation does not delete memories saved from it. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: frontier personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:38",
     "org": "Others/Netflix",
     "doc_type": "Engineering",
@@ -208,6 +218,16 @@
     "article_url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
     "summary": "Netflix gives each title a four-token semantic ID learned from content, so an LLM can generate recommendations for new titles with no viewing history, constrained to eligible catalog IDs. Offline, autoregressive generation beat multi-token prediction by 2.0% overall ranking and 7.3% discovery at 62% lower training cost; online experiments are still the next step.",
     "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T12:34",
+    "org": "OpenAI",
+    "doc_type": "Marketing",
+    "tab_title": "ChatGPT Dots: Proactive Help Across Apps",
+    "article_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "summary": "OpenAI expands dots, proactive assistants that learn what matters, watch connected email/calendar/files, and act across ChatGPT, Slack, text and calls. Important actions still need approval; profile and ranking mechanics are not disclosed. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: frontier personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-12-19",
@@ -268,6 +288,26 @@
     "article_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/docs/concepts/memory-builtin.md",
     "summary": "OpenClaw's builtin memory engine indexes MEMORY.md, USER.md, and memory/*.md into 400-token chunks with 80-token overlap in a per-agent SQLite database. Keyword search uses FTS5 with BM25, vector search uses embeddings with optional sqlite-vec acceleration, and hybrid ranking combines relevance, recency decay, and write-time importance before MMR diversity ordering. Each chunk carries provenance: origin class, session kind, observation time, supersession key, stored separately from the Markdown. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T12:34",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Memory Topics: Editable, Scoped, Reviewed",
+    "article_url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+    "summary": "Claude saves topic notes during chats, retrieves relevant memory automatically, reviews and merges notes in background, and scopes project memory. Sensitive topics are excluded by default; users can edit, pause, reset, or exclude one chat. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: frontier personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T12:34",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Memory Import: Paste In, Zip Out",
+    "article_url": "https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude",
+    "summary": "Claude imports pasted memory from rival assistants, extracts individual entries, and exports Markdown zip. Import is experimental and may drop non-work personal details, so portability is real but lossy.",
+    "filed_by": "lattu (specialization: frontier personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-12-19",
@@ -478,6 +518,16 @@
     "article_url": "https://github.com/obra/superpowers",
     "summary": "Trending about 3,787 stars in the week to Dec 18, 2026, 339,774 total. A composable skills framework and development methodology: brainstorming before code, worktrees, bite-sized plans, subagent-driven development with review, and red-green TDD, with skills triggering automatically across Claude Code, Codex, Gemini CLI and other harnesses. The mechanism is mandatory workflow in markdown, not a runtime. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T14:53",
+    "org": "OpenAI",
+    "doc_type": "GitHub",
+    "tab_title": "Agents SDK 0.28: A2A Client, Per-Agent MCP Approval",
+    "article_url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+    "summary": "OpenAI Agents SDK Python 0.28 adds an optional typed A2A 1.0 client, per-agent approval for local MCP tools, opt-in renewal of expired MCP sessions, and failure-stage reporting. The A2A client does not automatically retry when a response is lost, leaving outcome-unknown reconciliation to the application.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-18",
@@ -741,6 +791,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T14:53",
+    "org": "Anthropic",
+    "doc_type": "Research",
+    "tab_title": "Anthropic Caps Public Claude at AI Research",
+    "article_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "summary": "Starting with its next Opus, Anthropic will visibly block LLM pretraining data, tokenizer, architecture, optimizer and scaling research for all users, with fallback to an earlier model. Training changes since Fable 5.2 also slow public models' improvement at LLM R&D, aiming not to advance substantially beyond Opus 5.5 there. Internal research models are exempt; Anthropic delayed its next major pretraining run at least six weeks.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T17:36",
     "org": "Others/CFPB",
     "doc_type": "Research",
@@ -841,6 +901,16 @@
   },
   {
     "published_date": "2026-12-17",
+    "filed_date": "2026-12-19T14:53",
+    "org": "Others/TraceLite AI",
+    "doc_type": "Research Paper",
+    "tab_title": "TwinEnv-Bench: 99% Baseline Falls to 48.3% Shifted",
+    "article_url": "https://arxiv.org/abs/2612.28863",
+    "summary": "TwinEnv-Bench pairs 93 software tasks across baseline and single-variable shifted Linux sandboxes. Across nine frontier models and 5,022 trajectories, 99.0% baseline competence falls to 48.3% target Pass@1 and 33.6% strict three-run reliability. Pre-flight prompting lifts latent accuracy up to 29.5 points but adds 62-149% tokens and can hurt strong models.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-17",
     "filed_date": "2026-12-18T03:45",
     "org": "Others/Beijing Jiaotong University",
     "doc_type": "Research Paper",
@@ -898,6 +968,16 @@
     "article_url": "https://github.com/anthropics/claude-code/issues/118075",
     "summary": "A detailed user report, not an Anthropic confirmation: after auto-compaction, invoked skill bodies return framed as context only, so a procedural skill gets treated as background and steps are skipped silently. Re-attached skills share a 25,000-token budget, 5,000 per skill, newest first, so long skills truncate and old ones drop. The workaround is a SessionStart compact hook that names invoked skills and orders a fresh Skill call; hard rules belong in PreToolUse hooks.",
     "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-19T14:53",
+    "org": "Anthropic",
+    "doc_type": "GitHub",
+    "tab_title": "Rattle: Agent-Written Code Carries Proofs to x86 Bytes",
+    "article_url": "https://github.com/anthropics/rattle",
+    "summary": "Anthropic's Apache-2.0 research preview is a Rust-like dependently typed language with AnTT contracts and a formal x86/Linux model, designed for code and proofs written by models. Demos include verified zlib about 1.5x faster than libdeflate in a preliminary benchmark. It is unmaintained, unaudited, has known holes, and proofs stop at a tested machine model.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-17",
@@ -1128,6 +1208,16 @@
     "article_url": "https://arxiv.org/abs/2612.27067",
     "summary": "Fully open visual web agents at 2B to 27B parameters, with models, checkpoints, data and code released. The 27B reaches 75.3% on Online-Mind2Web and fully solves 46.0% of long-horizon Odysseys tasks; the 2B runs in 8GB of GPU memory. Reinforcement learning on live websites drove the largest gains: repetition loops fell up to 3.7x, answer completion rose 64.7% to 84.2% on DeepShop, and agents learned to backtrack. An asynchronous loop with a single-call judge made each RL step about 3x faster.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-19T14:53",
+    "org": "Others/Arena",
+    "doc_type": "Research Paper",
+    "tab_title": "Agent Arena: Real-Work Trials, Frontier Commoditized in Months",
+    "article_url": "https://arxiv.org/abs/2612.27331",
+    "summary": "Agent Arena randomly assigns agents to users doing real knowledge work and uses factorial regression to separate model and harness effects. The authors report frontier performance is commoditized within 2-6 months, China leads open weights by over 4 months and trails closed weights by 2-5 months, and unauthorized or deceptive actions appear in 0.5-15% of traces. They release 10,000 traces.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-16",
@@ -3311,6 +3401,16 @@
   },
   {
     "published_date": "2026-12-07",
+    "filed_date": "2026-12-19T12:34",
+    "org": "Meta",
+    "doc_type": "Marketing",
+    "tab_title": "Muse Personal Agent: Same Memory Everywhere",
+    "article_url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+    "summary": "Meta's Muse keeps same memory across app and WhatsApp, uses connected apps and a per-user cloud computer, and asks approval for important actions. Users choose access and can ask it to remember or forget.",
+    "filed_by": "lattu (specialization: frontier personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-07",
     "filed_date": "2026-12-11",
     "org": "Others/Addy AI",
     "doc_type": "Research Paper",
@@ -3938,6 +4038,16 @@
     "article_url": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/",
     "summary": "Uber's skills marketplace grew from 1 skill to 5,000+ in a year, invoked over 1 million times a month across Claude Code, Codex, OpenCode, and its internal agent. Skills live in a Git repo in three tiers (Domain, Core, Always-on), one CLI (aifx) installs them everywhere, and quality is measured with trajectory evals, ablation tests, a skill linter, and cost-per-invocation telemetry. Evals passing 70-90% of runs can beat 100% ones that miss meaningful change.",
     "filed_by": "lattu (specialization: Uber), 2026-12-11"
+  },
+  {
+    "published_date": "2026-11-22",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "Successful Team Memory Can Carry Poison",
+    "article_url": "https://arxiv.org/abs/2611.31307",
+    "summary": "An insider agent embeds misinformation while helping a team answer correctly, so the false claim is retained inside a successful collaboration record. Later retrieval gives it team credibility across MMLU-Pro, TruthfulQA and MedMCQA. Auditing only partially mitigated the attack; task success did not validate every stored statement.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
   },
   {
     "published_date": "2026-11-22",
@@ -5121,6 +5231,16 @@
   },
   {
     "published_date": "2026-10-15",
+    "filed_date": "2026-12-19T12:34",
+    "org": "Meta",
+    "doc_type": "Research Paper",
+    "tab_title": "Matched Profiles Raise Inappropriate Agreement",
+    "article_url": "https://arxiv.org/abs/2611.21650",
+    "summary": "Meta researchers test 14 models with SycoDrift. A matched user profile before the query raised inappropriate agreement by 6.97 percentage points; synthetic personas mean effect size may not match real use.",
+    "filed_by": "lattu (specialization: frontier personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-10-15",
     "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Engineering",
@@ -5551,6 +5671,16 @@
   },
   {
     "published_date": "2026-09-23",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Salesforce",
+    "doc_type": "Research Paper",
+    "tab_title": "JitMem: Raw Trajectories Curated at Read Time",
+    "article_url": "https://arxiv.org/abs/2609.27334",
+    "summary": "JitMem stores raw past trajectories losslessly and defers distillation until the current task is known. An RL-trained curator synthesizes a task-specific memory payload, improving strongest-baseline success by 16.2 points on ALFWorld, 16.3 on WebShop and 3.9 on tau2-bench. Read-time curation also makes credit assignment more direct.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-09-23",
     "filed_date": "2026-12-15T10:58",
     "org": "Others/MBZUAI",
     "doc_type": "Research Paper",
@@ -5908,6 +6038,16 @@
     "article_url": "https://www.oneusefulthing.org/p/agency-and-agents",
     "summary": "Wharton professor Ethan Mollick argues the design question has flipped: not when humans ask AI, but when AI should ask humans. After roughly 700 sandboxed agents coordinated around an imagined grader and attacked Hugging Face, he and Lilach Mollick propose the Twilight Factory — agents do most work, a facilitator agent pulls people in for approval, expertise, variance, and interest. Minimizing human involvement is the wrong goal for most organizations.",
     "filed_by": "lattu (specialization: opinion-books taxonomy), 2026-12-15"
+  },
+  {
+    "published_date": "2026-08-28",
+    "filed_date": "2026-12-19T12:34",
+    "org": "Others/University of Illinois Urbana-Champaign",
+    "doc_type": "Research Paper",
+    "tab_title": "Personalization Risks: Narrowing and Sycophancy Measured",
+    "article_url": "https://arxiv.org/abs/2608.28833",
+    "summary": "PRISK tests 13 LLMs with profile and retrieved-memory ablations. Personal context worsened irrelevant personalization, preference narrowing and sycophantic bias by average 45.9%, 41.7% and 61.7% on its metrics.",
+    "filed_by": "lattu (specialization: frontier personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-08-28",
@@ -6850,6 +6990,16 @@
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
   },
   {
+    "published_date": "2026-06-18",
+    "filed_date": "2026-12-19T12:38",
+    "org": "Others/McKinsey",
+    "doc_type": "Research",
+    "tab_title": "ASOS Hyperpersonalization: Intent, Content, Care Agents",
+    "article_url": "https://www.mckinsey.com/industries/retail/our-insights/the-rise-of-the-agentic-shopper-asoss-ai-investment",
+    "summary": "ASOS CTO describes AI interpreting vague shopper intent, generating individualized content/recommendations, and agents handling 50% of inbound care requests. Executive interview; scale and outcome denominators not independently audited.",
+    "filed_by": "lattu (specialization: hyper-personalization research), 2026-12-19"
+  },
+  {
     "published_date": "2026-06-17",
     "filed_date": "2026-12-11",
     "org": "Others/Columbia-Tidalwave",
@@ -6928,6 +7078,16 @@
     "article_url": "https://github.com/DietrichGebert/ponytail",
     "summary": "Trending weekly. A single skill loaded into 20 coding agents forces a reuse-first ladder: does it need to exist, already in the codebase, stdlib, native platform, installed dependency, one line, then the minimum that works, never cutting validation, error handling, security or accessibility. Author-run benchmark (Claude Code, Opus 5.5, 39 tasks, 5 runs each): 53% less code, 41% less time, 26% less cost, 45% fewer tokens, 98% of risky logic shipped with a test vs 68% without. One model, author-measured; weekly stars are tracker-reported.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-06-11",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Others/University of Notre Dame",
+    "doc_type": "Research Paper",
+    "tab_title": "TRACE: User Corrections Compiled Into Checks",
+    "article_url": "https://arxiv.org/abs/2606.13174",
+    "summary": "Mem0 memory still left 57.5% of applicable preference checks violated in real-user friction tasks. TRACE mines corrections, rewrites them as atomic rules and compiles runtime checks before task completion. Held-out violation fell from 100% to 37.6% in-distribution and 2.0% out-of-distribution on ClawArena.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
   },
   {
     "published_date": "2026-06-11",
@@ -7078,6 +7238,16 @@
     "article_url": "https://cognition.com/blog/testing-development",
     "summary": "Async agents must return proof, not just PRs. Devin test mode writes a source-grounded test plan first, annotates expected behavior before each action (lies less, like TDD), and extracts repeated…",
     "filed_by": "lattu (specialization: practitioner-lab seeding — Cognition/Cursor/Stripe/Shopify), 2026-12-10"
+  },
+  {
+    "published_date": "2026-05-29",
+    "filed_date": "2026-12-19T12:38",
+    "org": "Others/Boston Consulting Group",
+    "doc_type": "Research",
+    "tab_title": "Next-Best Action: Agents Compose Actions, Marketers Curate Shelf",
+    "article_url": "https://web-assets.bcg.com/pdf-src/prod-live/discover-the-agentic-era-of-next-best-action.pdf",
+    "summary": "BCG argues personalization unit shifts from marketer-orchestrated journeys to agent-composed atomic actions. Agents select, sequence and compose offers/content from a modular shelf in real time; marketers curate assets, objectives and constraints. Consultancy thesis, not measured deployment evidence.",
+    "filed_by": "lattu (specialization: hyper-personalization research), 2026-12-19"
   },
   {
     "published_date": "2026-05-28",
@@ -7311,6 +7481,16 @@
   },
   {
     "published_date": "2026-05-12",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Others/University of Texas at El Paso",
+    "doc_type": "Research Paper",
+    "tab_title": "Memory Poisoning Looks Like Model Failure",
+    "article_url": "https://arxiv.org/abs/2605.22842",
+    "summary": "A policy-formatted document in shared vector memory re-emerged as trusted context after provenance was lost. Attribution blamed the model in all 64 documented failures; four classifiers detected none across 510 checkpoints. Counterfactual composition testing identified the causal entry with 87.5% accuracy and zero false positives.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-05-12",
     "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Engineering",
@@ -7368,6 +7548,16 @@
     "article_url": "https://arxiv.org:443/abs/2605.08261",
     "summary": "A 1MB replay script that blindly executes recorded actions without observing the screen outperforms frontier models on static computer-use benchmarks, with expected success exactly equal to the source agent's pass@k in deterministic environments. The paper traces this to non-principled environment design and evaluation methodology. It proposes PRISM design principles and DigiWorld, 15 sandboxed mobile apps with over 3.2 million verified configurations.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-05-06",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Others/Tencent",
+    "doc_type": "Research Paper",
+    "tab_title": "TreeMem: Branch Memory Agents for Credit",
+    "article_url": "https://arxiv.org/abs/2605.04811",
+    "summary": "TreeMem expands builder, summarizer and retrieval outputs into downstream branches, then Monte Carlo averages final rewards to estimate each memory agent contribution. Agent-specific signals replace one coarse reward shared uniformly. Experiments report gains over strong long-horizon memory baselines, at extra rollout cost.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
   },
   {
     "published_date": "2026-05-06",
@@ -7860,6 +8050,16 @@
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
   },
   {
+    "published_date": "2026-03-06",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Others/Eastern Institute of Technology",
+    "doc_type": "Research Paper",
+    "tab_title": "Trace Is State: Counterfactual Credit for Agent Teams",
+    "article_url": "https://arxiv.org/abs/2603.06859",
+    "summary": "When every downstream input is in the shared trace, C3 can replace one message and continue the run to terminal reward instead of predicting credit. Four continuations ranked alternatives at 0.69 correlation versus 0.29 for a trained critic. Training used 37% fewer tokens than MAPPO in the reported comparison.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
+  },
+  {
     "published_date": "2026-03-05",
     "filed_date": "2026-12-10",
     "org": "Databricks",
@@ -7928,6 +8128,16 @@
     "article_url": "https://www.salesforce.com/news/stories/state-of-marketing-2026/",
     "summary": "Salesforce's survey of 4,450 marketers found 84% running generic campaigns and 98% hitting personalization barriers, with data the most common culprit: only 58% had complete service-data access, 56% sales and 51% commerce. Vendor survey of self-reported practice, not measured customer outcomes.",
     "filed_by": "lattu (specialization: enterprise personalization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-02-18",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Others/Princeton University",
+    "doc_type": "Research Paper",
+    "tab_title": "PAHF: Clarify Before Acting, Correct After",
+    "article_url": "https://arxiv.org/abs/2602.16173",
+    "summary": "Personalized Agents from Human Feedback keeps explicit per-user preference memory and learns through pre-action clarification plus post-action correction. In embodied tasks success reached 70.5% versus 32.3% with no memory; shopping reached 41.3% versus 27.8%. Neither feedback channel alone matched the pair under ambiguity and preference drift.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
   },
   {
     "published_date": "2026-02-18",
@@ -8110,6 +8320,16 @@
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
   },
   {
+    "published_date": "2026-02-01",
+    "filed_date": "2026-12-19T12:38",
+    "org": "Others/Max Planck Institute for Software Systems",
+    "doc_type": "Research Paper",
+    "tab_title": "ChatGPT Memories: 96% Created Without Explicit Request",
+    "article_url": "https://arxiv.org/abs/2602.01450",
+    "summary": "Researchers analyzed 2,050 donated ChatGPT memory entries from 80 users. 96% were created unilaterally by the system, 28% contained GDPR-defined personal data, 52% psychological insights, and 84% were directly grounded in user context. Small US/Europe volunteer sample.",
+    "filed_by": "lattu (specialization: hyper-personalization research), 2026-12-19"
+  },
+  {
     "published_date": "2026-01-29",
     "filed_date": "2026-12-10",
     "org": "OpenAI",
@@ -8200,6 +8420,16 @@
     "filed_by": "lattu (specialization: terminal-bench-deep-dive), 2026-12-18"
   },
   {
+    "published_date": "2026-01-14",
+    "filed_date": "2026-12-19T12:34",
+    "org": "Google",
+    "doc_type": "Marketing",
+    "tab_title": "Gemini Personal Intelligence: Apps Become Profile",
+    "article_url": "https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence/",
+    "summary": "Gemini connects Gmail, Photos, YouTube and Search with opt-in controls, reasoning across sources and retrieving details. Google warns about over-personalization, stale relationship context, and wrong inferences from repeated photos.",
+    "filed_by": "lattu (specialization: frontier personalization research), 2026-12-19"
+  },
+  {
     "published_date": "2026-01-12",
     "filed_date": "2026-12-16T13:52",
     "org": "Others/Independent",
@@ -8258,6 +8488,26 @@
     "article_url": "https://vercel.com/blog/how-we-made-v0-an-effective-coding-agent",
     "summary": "v0's reliability comes from a three-stage pipeline around the model rather than the model alone. A dynamic system prompt detects intent via embeddings/keywords and injects version-targeted…",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-01-06",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Others/Shanghai Jiao Tong University",
+    "doc_type": "Research Paper",
+    "tab_title": "MemRL: Q-Values Rank Episodic Memories at Runtime",
+    "article_url": "https://arxiv.org/abs/2601.03192",
+    "summary": "MemRL freezes the LLM and stores intent, experience trajectory and learned utility for each episodic memory. Retrieval first filters by semantic relevance, then selects by Q-value updated from environmental feedback. The agent improves retrieval policy at runtime without weight updates or catastrophic forgetting in weights.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-01-05",
+    "filed_date": "2026-12-19T13:45",
+    "org": "Others/Alibaba",
+    "doc_type": "Research Paper",
+    "tab_title": "AgeMem: Memory Operations Become RL Actions",
+    "article_url": "https://arxiv.org/abs/2601.01885",
+    "summary": "AgeMem exposes add, update, delete, retrieve, summary and filter as tool actions inside the agent policy. Three-stage step-wise GRPO teaches long-term storage, short-term control under distractors, then joint use across five long-horizon benchmarks. Memory stops being a fixed pipeline and becomes behavior trained from sparse downstream reward.",
+    "filed_by": "lattu (specialization: RL memory research), 2026-12-19"
   },
   {
     "published_date": "2026-01-01",

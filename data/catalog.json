@@ -11,6 +11,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "ADK Memory: Developer Chooses Injection Timing",
+    "article_url": "https://cloud.google.com/gemini-enterprise-agent-platform/scale/memory-bank/use-with-adk",
+    "summary": "In ADK, session service and Memory Bank are separate components. A callback sends recent events after each response or the full session at the end for extraction and consolidation. Retrieval timing is the developer's choice: PreloadMemoryTool injects memories at the start of every turn before the user turn, LoadMemoryTool lets the model decide, or a custom tool calls search_memory. Scope is user ID plus app name. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:13",
     "org": "Anthropic",
     "doc_type": "Engineering",
@@ -21,6 +31,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Code Sessions: Local Transcripts, Resume Restores",
+    "article_url": "https://code.claude.com/docs/en/sessions",
+    "summary": "A Claude Code session is a saved conversation tied to a project directory, written continuously to local transcript files. Resume by name, session ID, picker, or .jsonl path restores messages, tool calls and results. After compaction, resume continues from the last compaction summary plus unsummarized and later messages; summarized messages are not loaded again. New sessions start with fresh context unless resumed. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:13",
     "org": "Google",
     "doc_type": "Engineering",
@@ -28,6 +48,26 @@
     "article_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/memory-bank",
     "summary": "Google Memory Bank is managed long-term memory: each scope isolates a collection of self-contained facts, an LLM extracts meaningful information then consolidates against existing memories asynchronously, and similarity search retrieves by identity into the prompt. TTL expiration, revision history and IAM scope conditions included. Google warns stored false information can poison future sessions. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "Memory Bank Retrieval: Scope First, Then Similarity",
+    "article_url": "https://docs.cloud.google.com/gemini/platform/scale/memory-bank/fetch-memories",
+    "summary": "Memory Bank retrieval is scope-exact: only memories with the identical scope are considered. Similarity search compares embedding vectors of facts against the query and returns most similar first by Euclidean distance, top_k defaulting to 3; without search parameters it returns all memories in scope. Console shows scope, fact, created and updated times, with edit, view revisions, and delete per memory. Metadata and system-field filters narrow retrieval. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "Gemini Sessions: Events and State, Memory Separate",
+    "article_url": "https://docs.cloud.google.com/gemini/platform/scale/sessions",
+    "summary": "A Gemini platform session is the chronological sequence of messages and actions for one interaction, stored as events with flexible schema, plus temporary state relevant only to the current conversation. Memory is personalized information accessed across sessions, a separate concern. Sessions support create, resume, append events, list, and delete, with dedicated IAM roles, VPC Service Controls, and customer-managed encryption keys. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
   },
   {
     "published_date": "2026-12-19",
@@ -61,6 +101,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "OpenAI",
+    "doc_type": "Engineering",
+    "tab_title": "ChatGPT Memory Controls: Summary Is Not the Store",
+    "article_url": "https://help.openai.com/en/articles/8590148-memory-faq",
+    "summary": "OpenAI's memory summary is a high-level view that does not include every detail or source Memory can reference. Users can correct summary text, choose Don't mention this again (reduces references, deletes nothing), and see Sources below some responses, though Sources may not show every factor. Saved memories live separately from chat history, so full removal can require deleting summary items, saved memories, source chats, files, and disconnecting apps. Deleted saved-memory logs may be kept up to 30 days. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:13",
     "org": "Microsoft",
     "doc_type": "Engineering",
@@ -91,6 +141,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Microsoft",
+    "doc_type": "Engineering",
+    "tab_title": "Copilot Studio Memory Criteria: Relevance, Durability, Novelty",
+    "article_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-what-agents-remember",
+    "summary": "Copilot Studio agents save memories on request or automatically, judging relevance, durability beyond the current conversation, eligibility, and novelty: update an existing memory instead of duplicating, delete memories proven incorrect. An explicit remember request is evaluated, not guaranteed. Relative dates become specific dates, but dates do not set automatic deletion. Exclusions for secrets, other people's details, and confidential content guide model judgment; they are not a hard filter. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T07:15",
     "org": "OpenAI",
     "doc_type": "Marketing",
@@ -118,6 +178,36 @@
     "article_url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
     "summary": "Claude API context editing clears old tool results and thinking blocks server-side before the prompt reaches the model, default trigger 100,000 input tokens keeping 3 recent tool uses. Paired with the memory tool, Claude writes details to memory files before clearing, and is warned near the threshold to save what matters. The application keeps the full unmodified history. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "lattu (specialization: agent memory architectures research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Dreams Write a New Store, Never Edit the Old",
+    "article_url": "https://platform.claude.com/docs/en/managed-agents/dreams",
+    "summary": "A dream is an asynchronous job taking one memory store plus 1 to 100 past sessions. It merges duplicates, replaces stale or contradicted entries with the latest value, and surfaces new insights into a separate output store. The input store is never modified: review the output, attach it to future sessions, edit it via the Memory Stores API, or discard it. Instructions steer synthesis, not line edits. Research preview. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Anthropic",
+    "doc_type": "Engineering",
+    "tab_title": "Claude Memory Stores: Mounted Files, Immutable Versions",
+    "article_url": "https://platform.claude.com/docs/en/managed-agents/memory",
+    "summary": "Each Managed Agents session starts fresh; memory stores carry state across sessions. A store mounts as a directory under /mnt/memory/ in the sandbox, read and written with file tools, while only a short mount note enters the system prompt. Max 8 stores per session, 100 kB per memory, 10,000 memories per store. Every change creates an immutable version kept about 30 days, with rollback by writing old content back and redaction for secrets or PII. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Others/OpenClaw",
+    "doc_type": "GitHub",
+    "tab_title": "OpenClaw Memory Index: SQLite FTS5 Plus Vectors",
+    "article_url": "https://raw.githubusercontent.com/openclaw/openclaw/main/docs/concepts/memory-builtin.md",
+    "summary": "OpenClaw's builtin memory engine indexes MEMORY.md, USER.md, and memory/*.md into 400-token chunks with 80-token overlap in a per-agent SQLite database. Keyword search uses FTS5 with BM25, vector search uses embeddings with optional sqlite-vec acceleration, and hybrid ranking combines relevance, recency decay, and write-time importance before MMR diversity ordering. Each chunk carries provenance: origin class, session kind, observation time, supersession key, stored separately from the Markdown. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
   },
   {
     "published_date": "2026-12-19",
@@ -1378,6 +1468,16 @@
     "article_url": "https://code.claude.com/docs/en/eval-builder",
     "summary": "Claude Code's /eval-builder mines Git history or incident records for PRs that introduced bugs later fixed, pairs them with healthy PRs, and replays /code-review on each as merged (3x at high effort by default), scoring recall (bug caught if >half of reviews rate it important) and noise on healthy PRs. At 20 bug PRs about a third is held out as a final check; docs advise >=20 buggy plus as many healthy, pinned model, run twice before changing REVIEW.md. Also tests Approvals classifiers. Date not shown on the page; first seen 2026-12-15.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-15"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-19T11:33",
+    "org": "Microsoft",
+    "doc_type": "Engineering",
+    "tab_title": "Copilot Memory Votes: Upvote, Downvote, 28-Day Expiry",
+    "article_url": "https://code.visualstudio.com/docs/agents/run/memory",
+    "summary": "VS Code Copilot harness uses cloud Copilot Memory shared with Copilot CLI, cloud agent, and code review: repository facts with code citations and user preferences across repositories. The agent recalls at session start, upvotes verified memories instead of duplicating, and downvotes outdated ones while storing a corrected replacement. Asking to forget downvotes rather than deletes; permanent deletion is in GitHub settings. Unused facts auto-delete after 28 days; validation resets the timer.",
+    "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
   },
   {
     "published_date": "2026-12-15",

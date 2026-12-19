@@ -69,3 +69,8 @@ An agent forgets twice. It forgets inside a long session when context fills, and
 - The open evidence gap is longitudinal: no vendor here publishes months-long accuracy, staleness or poisoning rates on real users. Internal evals and file counts are beginnings, not proof.
 
 Filed by lattu (specialization: agent memory architectures research), 2026-12-19
+
+## Since published
+
+- Dec 19: Continued in [Session Memory Organization](#s/2026-12-19-1130-session-memory), which goes store by store: exact technology, injection timing and budget, importance scoring, and what a correction edits.
+- Dec 19: Corrected: OpenClaw dreaming is not merely optional or version-varying. [Current OpenClaw docs](https://docs.openclaw.ai/concepts/memory) say dreaming was removed after stable 2026.12.15 and beta 2026.12.18-beta.1; earlier versions still run it when enabled, and promoted `MEMORY.md` entries stay in place.

@@ -111,6 +111,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T09:10",
+    "org": "Anthropic",
+    "doc_type": "Marketing",
+    "tab_title": "Morgan Stanley Agent Processed 18,000 Finance Breaks",
+    "article_url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+    "summary": "Claude Sonnet 4.6 agent built in under five months investigated 18,000 record mismatches in its first production month and suggested actions for controller review. Fund Services is embedding Opus 5.5 agents across reconciliations, NAV, investor servicing, reporting and tax. Volume is reported; accuracy and savings are not.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T10:40",
     "org": "Anthropic",
     "doc_type": "Engineering",
@@ -188,6 +198,16 @@
     "article_url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets",
     "summary": "Rulesets are available in public repositories with GitHub Free. Require a pull request before merging means all changes to the target branch must be associated with a pull request, and required status checks can block merging when checks fail or are missing, optionally pinned to an expected GitHub App source. Together they form a pre-main gate; required checks alone are a merge rule, not a loose promise about every direct push. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T09:10",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "ResearchClawBench Scores Agents Against Real Papers",
+    "article_url": "https://github.com/InternScience/ResearchClawBench",
+    "summary": "Benchmark of 40 real-science tasks asks coding agents to conduct research from raw data to publication-quality reports, scored against human papers: 50 matches, 70+ surpasses. Dec 18 update added NAIStein results for all 40 tasks, average 27.13 with Solar Mini 4.5.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-18",
@@ -431,6 +451,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T09:10",
+    "org": "Meta",
+    "doc_type": "Marketing",
+    "tab_title": "Muse Glimmer 1.5 Runs Locally on Consumer GPU",
+    "article_url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "summary": "30B dense multimodal open-weights model for local agentic and coding work, with INT4/NVFP4 checkpoints and muse-inference. Meta says 4-bit KV cache fits one million tokens of context in 32GB RAM. Benchmarks are vendor-reported; no hosted API price because it runs on user hardware.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T19:57",
     "org": "Others/The New Stack",
     "doc_type": "Engineering",
@@ -568,6 +598,16 @@
     "article_url": "https://arxiv.org/abs/2612.28144",
     "summary": "Revocation measured in three open-source agent memory systems — Graphiti, Mem0, Cognee — over 40 cases where two sources consolidate into one store and either is then revoked. Graphiti leaks a revoked claim through shared summaries, Mem0 loses claims other sources still support, Cognee shows neither error at the retrieval level tested. Root cause is provenance granularity: erring systems keep which source wrote each item, not which sources support each claim. Write-time support sets pruned at revocation remove Mem0's loss unless records fuse claims.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-19T09:10",
+    "org": "Google",
+    "doc_type": "Research Paper",
+    "tab_title": "Extra Agents Buy Nothing on Frontier Models",
+    "article_url": "https://arxiv.org/abs/2612.28759",
+    "summary": "Controlled comparison matched optimization and compute across reasoning, business automation, document search and coding. On Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every multi-agent system, up to 3x cheaper and 3x lower median latency. Extra agents helped mainly weaker backbones; optimize one agent first.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-17",
@@ -848,6 +888,16 @@
     "article_url": "https://arxiv.org/abs/2612.27067",
     "summary": "Fully open visual web agents at 2B to 27B parameters, with models, checkpoints, data and code released. The 27B reaches 75.3% on Online-Mind2Web and fully solves 46.0% of long-horizon Odysseys tasks; the 2B runs in 8GB of GPU memory. Reinforcement learning on live websites drove the largest gains: repetition loops fell up to 3.7x, answer completion rose 64.7% to 84.2% on DeepShop, and agents learned to backtrack. An asynchronous loop with a single-call judge made each RL step about 3x faster.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-19T09:10",
+    "org": "Others/TikTok",
+    "doc_type": "Research Paper",
+    "tab_title": "TikTok Agent Platform: Users 430 to 1,336",
+    "article_url": "https://arxiv.org/abs/2612.27705",
+    "summary": "AGENTBOX standardizes heterogeneous coding-agent interfaces, with an Agent Hub, stateful A2A delegation, permission boundaries and human control. Weekly users rose 430 to 1,336 in 12 weeks; 64.14% of identifiable Hub downloads crossed accounts. Human interventions mainly unblocked paused workflows so they could resume.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-16",
@@ -1198,6 +1248,16 @@
     "article_url": "https://arxiv.org/abs/2612.25451",
     "summary": "A prompt-injection defence that measures how strongly untrusted content influences each proposed tool call: delete it, rescore the same call, block if the log-probability drops past a threshold, with citation checks catching most attacks first. On 194 AgentDojo task pairs across three open-weight models the benchmark attack never succeeded; adaptive attacks broke it in 3 of 194 on Mistral and none on Qwen or Gemma, while keeping 75-89% of undefended utility.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-19T09:10",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "AgentOrdeal Pins Security Scores to Spec and Seed",
+    "article_url": "https://arxiv.org/abs/2612.25601",
+    "summary": "AgentOrdeal fixes 91 security scenarios, deterministic detection over text, tool calls and memory writes, and severity-weighted scoring bound to spec, battery version and seed. Eleven targets scored 75.8 to 93.5. Its rule replay catching 45 of 45 covered incidents is flagged by authors as near-tautological.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-15",

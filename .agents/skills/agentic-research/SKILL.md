@@ -54,9 +54,11 @@ is not fuzzy: execute it whole, no quizzing.
 
 ## Publish
 0. Every run writes a receipt (`references/receipts.md`): start it with
-   `python3 scripts/receipts.py new scheduled|steered|weekly`, fill each
-   lane as you search, list every filed URL and article slug before
-   publishing. Rows or articles without a receipt fail the check.
+   `python3 scripts/receipts.py new scheduled|steered|weekly` before the
+   first search, fill each lane as you search (every filed item is a
+   lane candidate), list every filed URL and article slug before
+   publishing. Rows or articles without a receipt, or a receipt dated
+   after its work, fail the check.
 1. `python3 scripts/build.py --dist dist && python3 scripts/check.py`
 2. Fix every error. Never push with errors.
 3. One batched commit and push to `main`.

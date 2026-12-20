@@ -96,3 +96,4 @@ Agent Hacker works — not for routine filings.
 | 2026-12-10 | Practitioner sources first (claude.dev first), Hacker News discovery only | Primary engineering writing beats announcements and secondary coverage; file the primary source, never the thread |
 | 2026-12-10 | Public page carries article links only — no Drive links, internal ops, or private strategy | Agent Hacker is a public view; the library behind it stays private |
 | 2026-12-10 | Hourly watch (trimmed from 15 minutes), batched writes, report only when filed | Frequent writes caused constant permission prompts; trending and lab blogs change slowly enough for hourly |
+| 2026-12-20 | Receipts must match the work: filed items appear as lane candidates, steered runs keep a checked lane, the receipt starts before the first search (spec #74) | The first receipts passed while listing half the filed items and being written after the article; a receipt that can be reconstructed afterwards proves nothing |

@@ -135,6 +135,30 @@ def validate(rows, synth_slugs, err):
                     + (f" (+{len(missing) - 8})" if len(missing) > 8 else ""))
         if kind == "steered" and not r.get("topic"):
             err(f"runs/{name}: steered run needs topic")
+        if run >= CUTOFF:  # spec #74: the receipt is the work log
+            lane_filed = {c.get("url") for e in entries
+                          for c in e.get("candidates", [])
+                          if c.get("decision") == "filed"}
+            top_filed = set(r.get("filed", []))
+            for u in sorted(top_filed - lane_filed):
+                err(f"runs/{name}: filed {u} is not a filed candidate "
+                    "in any lane (spec #74)")
+            for u in sorted(lane_filed - top_filed):
+                err(f"runs/{name}: lane candidate {u} marked filed but "
+                    "missing from filed (spec #74)")
+            if kind == "steered" and not any(
+                    e.get("checked") for e in entries):
+                err(f"runs/{name}: steered run needs at least one lane "
+                    "with checked pages (spec #74)")
+            times = [row["filed_date"] for row in rows
+                     if row["article_url"] in top_filed]
+            for sl in r.get("articles", []):
+                m = re.match(r"^(\d{4}-\d{2}-\d{2})-(\d{2})(\d{2})", sl)
+                if m:
+                    times.append(f"{m.group(1)}T{m.group(2)}:{m.group(3)}")
+            if times and min(times) < run:
+                err(f"runs/{name}: receipt started at {run}, after work "
+                    f"dated {min(times)}; start it first (spec #74)")
         if kind == "weekly" and (entries or r.get("filed")):
             err(f"runs/{name}: weekly is consolidation only: "
                 "no lanes, no filed items")

@@ -41,6 +41,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Cask",
+    "doc_type": "Engineering",
+    "tab_title": "Cask on Artifacts: Branch Protection Stayed Ours",
+    "article_url": "https://cask.build/blog/cask-on-artifacts",
+    "summary": "Author-reported migration of a Git host to Artifacts: storage and fetch moved, but UI, pull requests, review, merges, webhooks and branch rules stayed in Cask's container. Artifacts accepted a direct force push in their pilot and does not support atomic multi-ref pushes, so Cask enforces pre-receive hooks and lease pushes itself. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T19:08",
     "org": "Google",
     "doc_type": "Engineering",
@@ -608,6 +618,16 @@
     "article_url": "https://www2.sqlite.org/matrix/appfileformat.html",
     "summary": "SQLite is positioned as an application file format: one compact cross-platform file, atomic transactions, SQL queries, many readers, one writer. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "lattu (specialization: github-single-home), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Zentered Studios",
+    "doc_type": "Engineering",
+    "tab_title": "Fork Per Task Replaces Pull Requests on Artifacts",
+    "article_url": "https://zentered-studios.com/blog/artifacts-repo-per-task/",
+    "summary": "Author-reported agent pipeline: each task gets a fork and short-lived write token, so repo scope becomes the permission model and the builder holds no baseline token. Their landing command merges, checks the merge result, reviews the diff and parks risky paths, because Artifacts has no pull-request, diff, merge or branch-rule route. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
   },
   {
     "published_date": "2026-12-18",
@@ -1238,6 +1258,26 @@
     "article_url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
     "summary": "AWS and OpenAI stress-tested a frontier training sandbox by giving agent teams (GPT-6 Cyber and an internal model) elevated host access and one goal: reach the live internet. Each model got more than a billion tokens over roughly 2.5 weeks, choosing its own paths through account, identity and network controls, with independent stop controls on both sides. The hardened AWS controls held under the conditions tested, but agents found issues in connected third-party services that could have provided indirect egress. Containment now includes every connected service, not just the sandbox boundary.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Artifacts Binding: Create, Fork, Import, Read Files",
+    "article_url": "https://developers.cloudflare.com/artifacts/api/workers-binding/",
+    "summary": "The Workers binding creates, imports, forks and deletes repos, mints read/write tokens with TTL, and reads commits, trees and files without cloning. Import takes a public HTTPS remote and optional branch/depth. The documented surface is storage and inspection, not review or merge.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Artifacts Tokens: Repo-Scoped Read or Write Only",
+    "article_url": "https://developers.cloudflare.com/artifacts/guides/authentication/",
+    "summary": "Artifacts separates control-plane Cloudflare API tokens (Read/Edit) from repo-scoped Git tokens with only read (clone/fetch/pull) or write (plus push) scope. A Worker binding needs no token in code. No branch, path or pull-request scope is documented; write means push to the repo.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
   },
   {
     "published_date": "2026-12-17",
@@ -3098,6 +3138,26 @@
     "article_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
     "summary": "AlphaFold Kinome, built on AlphaFold 3, predicts which kinase flips each protein phosphate switch — unknown for over 95% of sites — modeling kinase, target and cofactors in 3D. On unseen human sites against all 372 kinases, the known kinase typically ranks top 12 (vs top 33 for peptide screens; median rank 5, Very High tier), trust scores flagging low-trust sites. Trained only on human and mouse, it generalized zero-shot to fission yeast (median rank 4 across 109 kinases); live-cell tests confirmed new Ark1 targets. Over 150 million predictions across six species are free.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-12"
+  },
+  {
+    "published_date": "2026-12-10",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Artifacts Limits: 1 GB Repo, 64 MiB Push, 32 MiB File",
+    "article_url": "https://developers.cloudflare.com/artifacts/platform/limits",
+    "summary": "Paid Artifacts allows 1 GB per repo created on or after Sep 29, 2026 and 1 TB per account; Free is 32 MB per repo and 100 MB total. Pushes cap at 64 MiB and 50,000 objects, files at 32 MiB, Git requests at 2,000 per 10 seconds per repo.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-10",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Artifacts Pricing: Operations and Storage, Repo Fees Coming",
+    "article_url": "https://developers.cloudflare.com/artifacts/platform/pricing/",
+    "summary": "Workers Paid includes 10,000 operations/month then $0.15 per 1,000, and 1 GB storage then $0.50 per GB-month; content reads bill 100:1 and token operations 5:1. Repository-count charges have not started; Cloudflare says it will notify before they begin.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
   },
   {
     "published_date": "2026-12-10",
@@ -5711,6 +5771,16 @@
   },
   {
     "published_date": "2026-10-15",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Pages Git Integration: GitHub and GitLab Only",
+    "article_url": "https://developers.cloudflare.com/pages/configuration/git-integration",
+    "summary": "Cloudflare Pages connects GitHub or GitLab repositories for automatic deploy on push; self-hosted instances are unsupported and other Git providers use Direct Upload with CI and Wrangler. Artifacts is not a listed Pages provider, so an Artifacts-hosted static site deploys through Workers Builds or custom CI, not native Pages Git integration.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
+  },
+  {
+    "published_date": "2026-10-15",
     "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Engineering",
@@ -5958,6 +6028,16 @@
     "article_url": "https://blog.cloudflare.com/clef-decision-models",
     "summary": "Cloudflare tested Clef with its Threat Intelligence team: Browser Run fetches and renders a domain, then Clef returns category probabilities such as fashion, ecommerce and phishing in 2.2 seconds end to end, versus 4.7 seconds and fewer labels from its fastest general LLM. Internal teams also want fine-tuned classifiers for Trust and Safety submissions, support triage and good-versus-bad bot decisions; those are planned uses, not measured production results.",
     "filed_by": "lattu (specialization: decision-model-use-cases), 2026-12-19"
+  },
+  {
+    "published_date": "2026-10-01",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Workers Builds Deploys Directly From Artifacts Repos",
+    "article_url": "https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/artifacts-integration/",
+    "summary": "Workers Builds connects an Artifacts repository and deploys a Worker on push, entirely inside Cloudflare. Only main is supported as production branch; other branches make Worker Previews. Source and Wrangler configuration must be pushed before connecting; an empty repo connects but its first build fails.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
   },
   {
     "published_date": "2026-10-01",
@@ -7818,6 +7898,16 @@
     "article_url": "https://arxiv.org/abs/2605.24050",
     "summary": "Expanding an agent skill library to 202 skills degrades performance by up to 21% versus a small set of known-helpful skills. Decomposition shows skill shadowing, selecting wrong skills more often as the library grows, is the primary bottleneck, while context overhead is small and indistinguishable from zero. Skill libraries need selection discipline, not just more skills.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-05-21",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Artifacts Push Events Trigger Workers After the Write",
+    "article_url": "https://developers.cloudflare.com/artifacts/guides/event-subscriptions/",
+    "summary": "Artifacts emits created, imported, forked, deleted, pushed, cloned, fetched and token events for Worker automation, including review agents and build/deploy on push. Events fire after the push lands; they are notification, not a pre-receive gate that can reject the write.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
   },
   {
     "published_date": "2026-05-21",

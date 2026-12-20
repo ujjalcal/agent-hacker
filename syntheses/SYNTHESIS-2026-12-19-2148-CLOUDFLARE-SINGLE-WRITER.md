@@ -74,3 +74,7 @@ No primary source measures commit-back failure rates or agent behavior under acc
 - Whether GitHub ships a hosted API runtime or push-time path walls on free public repos.
 - Whether Cloudflare exports make Durable Object logs portable enough to leave cheaply.
 - Whether agent platforms standardize scoped write tokens instead of repository keys.
+
+## Since published
+
+- Dec 19: Confirmed by [Cloudflare Has Git?](#s/2026-12-19-2213-cloudflare-git) — Artifacts plus Workers Builds puts git, deploy and API in one Cloudflare account, but repo-scoped write tokens still carry no branch, path or review gate.

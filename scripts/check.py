@@ -736,6 +736,7 @@ def main():
             ROOT / "syntheses-archive.json"]
     scan += list(ROOT.glob("*.md")) + list((ROOT / "agents").glob("*.md"))
     scan += list((ROOT / "syntheses").glob("*.md"))
+    scan += list((ROOT / "runs").glob("*.json")) if (ROOT / "runs").exists() else []
     scan += list((ROOT / ".agents/skills").rglob("*.md"))
     for p in scan:
         t = p.read_text(errors="ignore")
@@ -747,6 +748,10 @@ def main():
         # UUIDs inside public article URLs are links, not private stamps
         if UUID.search(re.sub(r"https?://\S+", "", t)):
             err(f"{p.relative_to(ROOT)}: UUID stamp/id present")
+
+    # spec #72: run receipts prove each run searched its lanes
+    import receipts as _receipts
+    _receipts.validate(rows, md_slugs, err)
 
     # feed + headers
     feed = (ROOT / "feed.xml").read_text()

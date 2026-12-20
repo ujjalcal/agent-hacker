@@ -8,6 +8,12 @@ Deep dives are topic-specific and Weekly is overall general plus deep
 dive — taxonomy in `references/synthesis.md` § Three modes; a prior
 Deep dive's thread never captures the general cycle's agenda.
 
+The lanes themselves (every tracked company, angle, discovery surface
+and slow lane, with cadence and starting sources) are data in
+`data/lanes.json`; this file explains why each exists and how to sweep.
+A scheduled run proves its sweep with a run receipt
+(`references/receipts.md`).
+
 Calibration target (maintainer, 2026-12-16): **the latest in agentic
 overall** — breadth across the whole frontier, newest first. No single
 theme is the center; neuro-symbolic is one angle among many.

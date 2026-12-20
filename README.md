@@ -10,6 +10,9 @@ Live: https://news.ujjalb.com — Analysis at `/`, News at `/news`
 - `data/catalog.json` — catalog rows, source of truth (edit via
   `scripts/add_row.py` or by hand; count derived from the file)
 - `syntheses/SYNTHESIS-*.md` — synthesis markdown, source of truth
+- `data/lanes.json` — the search lanes a scheduled run must cover
+- `runs/*.json` — one receipt per run: lanes searched, newest item seen,
+  candidates and what was filed (`scripts/receipts.py`, spec #72)
 - `templates/index.html` (Analysis) and `templates/news.html` (News) —
   page templates; edit layout and scripts here
 - `index.html`, `news.html`, `news-data.js`, `syntheses-archive.json`,

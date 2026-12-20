@@ -1,0 +1,403 @@
+{
+ "_about": "Search lanes for scheduled runs (spec #72). A scheduled run's receipt in runs/ must cover every lane whose cadence_days is 0, and each other lane at least once per cadence_days. sources are where this lane's filed items have come from (derived from the catalog), a starting point; the receipt names the pages actually checked. Edit here to add or remove a lane; angles.md explains why each angle exists.",
+ "lanes": [
+  {
+   "id": "org-anthropic",
+   "kind": "company",
+   "name": "Anthropic",
+   "cadence_days": 0,
+   "sources": [
+    "https://anthropic.com/research/",
+    "https://claude.com/resources/",
+    "https://code.claude.com/docs/",
+    "https://anthropic.com/engineering/"
+   ]
+  },
+  {
+   "id": "org-openai",
+   "kind": "company",
+   "name": "OpenAI",
+   "cadence_days": 0,
+   "sources": [
+    "https://openai.com/index/",
+    "https://openai.com/safety-alignment/",
+    "https://github.com/openai/"
+   ]
+  },
+  {
+   "id": "org-google",
+   "kind": "company",
+   "name": "Google",
+   "cadence_days": 0,
+   "sources": [
+    "https://developers.googleblog.com/",
+    "https://blog.google/innovation-and-ai/",
+    "https://cloud.google.com/blog/",
+    "https://research.google/blog/"
+   ]
+  },
+  {
+   "id": "org-microsoft",
+   "kind": "company",
+   "name": "Microsoft",
+   "cadence_days": 0,
+   "sources": [
+    "https://learn.microsoft.com/en-us/",
+    "https://devblogs.microsoft.com/agent-framework/",
+    "https://commandline.microsoft.com/",
+    "https://devblogs.microsoft.com/foundry/"
+   ]
+  },
+  {
+   "id": "org-aws",
+   "kind": "company",
+   "name": "AWS",
+   "cadence_days": 0,
+   "sources": [
+    "https://aws.amazon.com/blogs/",
+    "https://amazon.science/blog/",
+    "https://aws.amazon.com/aws-startups/",
+    "https://builder.aws.com/content/"
+   ]
+  },
+  {
+   "id": "org-meta",
+   "kind": "company",
+   "name": "Meta",
+   "cadence_days": 0,
+   "sources": [
+    "https://research.meta.ai/blog/",
+    "https://engineering.fb.com/",
+    "https://muse.ai/blog/",
+    "https://github.com/facebookresearch/"
+   ]
+  },
+  {
+   "id": "org-databricks",
+   "kind": "company",
+   "name": "Databricks",
+   "cadence_days": 0,
+   "sources": [
+    "https://databricks.com/blog/"
+   ]
+  },
+  {
+   "id": "org-perplexity",
+   "kind": "company",
+   "name": "Perplexity",
+   "cadence_days": 0,
+   "sources": [
+    "https://perplexity.ai/hub/"
+   ]
+  },
+  {
+   "id": "org-scale-ai",
+   "kind": "company",
+   "name": "Scale AI",
+   "cadence_days": 0,
+   "sources": [
+    "https://labs.scale.com/blog/"
+   ]
+  },
+  {
+   "id": "org-harvey",
+   "kind": "company",
+   "name": "Harvey",
+   "cadence_days": 0,
+   "sources": [
+    "https://harvey.ai/blog/"
+   ]
+  },
+  {
+   "id": "org-ramp",
+   "kind": "company",
+   "name": "Ramp",
+   "cadence_days": 0,
+   "sources": [
+    "https://builders.ramp.com/post/",
+    "https://labs.ramp.com/research/"
+   ]
+  },
+  {
+   "id": "org-shopify",
+   "kind": "company",
+   "name": "Shopify",
+   "cadence_days": 0,
+   "sources": [
+    "https://shopify.engineering/"
+   ]
+  },
+  {
+   "id": "org-uber",
+   "kind": "company",
+   "name": "Uber",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "org-spacex",
+   "kind": "company",
+   "name": "SpaceX",
+   "cadence_days": 0,
+   "sources": [
+    "https://grok.com/news/"
+   ]
+  },
+  {
+   "id": "org-cognition",
+   "kind": "company",
+   "name": "Cognition",
+   "cadence_days": 0,
+   "sources": [
+    "https://cognition.com/blog/"
+   ]
+  },
+  {
+   "id": "org-thinking-machines",
+   "kind": "company",
+   "name": "Thinking Machines",
+   "cadence_days": 0,
+   "sources": [
+    "https://thinkingmachines.ai/news/",
+    "https://thinkingmachines.ai/blog/"
+   ]
+  },
+  {
+   "id": "org-stripe",
+   "kind": "company",
+   "name": "Stripe",
+   "cadence_days": 0,
+   "sources": [
+    "https://stripe.dev/blog/"
+   ]
+  },
+  {
+   "id": "org-palantir",
+   "kind": "company",
+   "name": "Palantir",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "org-cursor",
+   "kind": "company",
+   "name": "Cursor",
+   "cadence_days": 0,
+   "sources": [
+    "https://cursor.com/blog/"
+   ]
+  },
+  {
+   "id": "org-decagon",
+   "kind": "company",
+   "name": "Decagon",
+   "cadence_days": 0,
+   "sources": [
+    "https://decagon.ai/blog/"
+   ]
+  },
+  {
+   "id": "org-physical-intelligence",
+   "kind": "company",
+   "name": "Physical Intelligence",
+   "cadence_days": 0,
+   "sources": [
+    "https://pi.website/blog/"
+   ]
+  },
+  {
+   "id": "org-8090",
+   "kind": "company",
+   "name": "8090",
+   "cadence_days": 0,
+   "sources": [
+    "https://8090.ai/"
+   ]
+  },
+  {
+   "id": "org-deepseek",
+   "kind": "company",
+   "name": "DeepSeek",
+   "cadence_days": 0,
+   "sources": [
+    "https://github.com/deepseek-ai/"
+   ]
+  },
+  {
+   "id": "org-salesforce",
+   "kind": "company",
+   "name": "Salesforce",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "org-adobe",
+   "kind": "company",
+   "name": "Adobe",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "org-typesafe",
+   "kind": "company",
+   "name": "TypeSafe",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "org-manifest",
+   "kind": "company",
+   "name": "Manifest",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "angle-models-harness",
+   "kind": "angle",
+   "name": "Models & harness",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "angle-coding-agents",
+   "kind": "angle",
+   "name": "Coding agents",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "angle-computer-browser-use",
+   "kind": "angle",
+   "name": "Computer & browser use",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "angle-multi-agent",
+   "kind": "angle",
+   "name": "Multi-agent & orchestration",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "angle-memory-context",
+   "kind": "angle",
+   "name": "Memory & context",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "angle-evals",
+   "kind": "angle",
+   "name": "Evals",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "angle-safety-security",
+   "kind": "angle",
+   "name": "Safety & security",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "angle-infra-cost",
+   "kind": "angle",
+   "name": "Infra & cost",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "angle-production",
+   "kind": "angle",
+   "name": "Production deployments",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "angle-open-source",
+   "kind": "angle",
+   "name": "Open source",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "angle-protocols",
+   "kind": "angle",
+   "name": "Protocols",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "angle-neuro-symbolic",
+   "kind": "angle",
+   "name": "Neuro-symbolic",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "industry",
+   "kind": "angle",
+   "name": "Industry (one per run, rotation in angles.md)",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "surface-github-trending",
+   "kind": "surface",
+   "name": "GitHub trending (weekly view)",
+   "cadence_days": 0,
+   "sources": [
+    "https://github.com/trending?since=weekly"
+   ]
+  },
+  {
+   "id": "surface-arxiv",
+   "kind": "surface",
+   "name": "arXiv listings for the frontier angles",
+   "cadence_days": 0,
+   "sources": [
+    "https://arxiv.org/list/cs.AI/recent",
+    "https://arxiv.org/list/cs.MA/recent",
+    "https://arxiv.org/list/cs.CL/recent"
+   ]
+  },
+  {
+   "id": "surface-hacker-news",
+   "kind": "surface",
+   "name": "Hacker News (discovery only; file the primary source)",
+   "cadence_days": 0,
+   "sources": [
+    "https://news.ycombinator.com/"
+   ]
+  },
+  {
+   "id": "slow-opinion",
+   "kind": "slow",
+   "name": "Opinion",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "slow-competitions",
+   "kind": "slow",
+   "name": "Competitions and hackathons",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "slow-conferences",
+   "kind": "slow",
+   "name": "Conferences",
+   "cadence_days": 0,
+   "sources": []
+  },
+  {
+   "id": "slow-books",
+   "kind": "slow",
+   "name": "Books",
+   "cadence_days": 30,
+   "sources": []
+  }
+ ]
+}

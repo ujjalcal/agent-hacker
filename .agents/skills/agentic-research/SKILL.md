@@ -23,12 +23,12 @@ filed, and a hand-off loses it. Stage 1 may search angles in parallel.
 
 | # | Stage | Job | Output | Reference |
 |---|---|---|---|---|
-| 1 | Find | Search: broad (all angles) or narrow (the steered link or topic) | Candidate list, not committed | `references/angles.md` |
+| 1 | Find | Search: broad (every due lane in `data/lanes.json`) or narrow (the steered link or topic); record each lane in the run receipt | Candidate list + run receipt `runs/<date>-<HHMM>.json` | `references/angles.md`, `references/receipts.md` |
 | 2 | File | Signal test and `scripts/add_row.py` for each candidate | Catalog rows | `references/filing.md` |
 | 3 | Read back | Read earlier syntheses against the new rows: the last 14 days, plus any older one that shares the topic (search syntheses and catalog by keyword). For each: confirms, extends, contradicts, or corrects a stated claim | Thread note, not committed: `builds_on` ids; corrections (synthesis, claim, new source, what changed) | `references/readback.md` |
 | 4 | Write | Update (strict test), Deep dive (always) or Weekly, using the thread note | Synthesis file | `references/synthesis.md` + agent-hacker-taste skill |
 | 5 | Correct | For each correction or confirmation in the thread note, add a dated bullet to that earlier synthesis's `## Since published` section; add "Continued in" for every id in the new synthesis's `builds_on` | Edited earlier syntheses | `references/readback.md` |
-| 6 | Publish | Build, check, commit, push, verify | One commit | Publish below |
+| 6 | Publish | Complete the receipt (filed URLs, article slugs), build, check, commit, push, verify | One commit | Publish below |
 
 Mode taxonomy (Deep dive topic-specific; general search broader/latest
 every cycle; Weekly overall general plus deep dive): one home in
@@ -38,7 +38,7 @@ every cycle; Weekly overall general plus deep dive): one home in
 |---|---|
 | Scheduled, every 5 hours (general search) | 1 broad latest → 2 → 3 → 4 Update if the strict test passes → 5 → 6. Report only if rows were filed or a synthesis was written |
 | Steered (link, topic or domain) | 1 narrow, topic-specific → 2 → 3 → 4 Deep dive, always → 5 → 6. Report the rows filed and the deep dive's title |
-| Weekly, Friday 15:13 ET | 3 across the whole week and anything it builds on → 4 Weekly (overall general + deep-dive component) → 5 → 6. No 1 or 2 |
+| Weekly, Friday 15:13 ET | 3 across the whole week and anything it builds on → 4 Weekly (overall general + deep-dive component) → 5 → 6. No 1 or 2: no web search, no new rows; a consolidation of the week's articles and items. Receipt kind `weekly` with no lanes |
 
 Stage 5 runs even when stage 4 writes nothing: a correction found by a
 scheduled run that fails the strict test is still published.
@@ -53,6 +53,10 @@ recommended framing, not a questionnaire. A clear link, topic or order
 is not fuzzy: execute it whole, no quizzing.
 
 ## Publish
+0. Every run writes a receipt (`references/receipts.md`): start it with
+   `python3 scripts/receipts.py new scheduled|steered|weekly`, fill each
+   lane as you search, list every filed URL and article slug before
+   publishing. Rows or articles without a receipt fail the check.
 1. `python3 scripts/build.py --dist dist && python3 scripts/check.py`
 2. Fix every error. Never push with errors.
 3. One batched commit and push to `main`.

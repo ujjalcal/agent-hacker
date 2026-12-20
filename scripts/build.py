@@ -485,16 +485,25 @@ def render_mermaid(lines, source_name="synthesis"):
 MONTHS3 = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep",
            "Oct", "Nov", "Dec")
 CONTINUED = re.compile(r"^- (?:%s) \d{1,2}: Continued in " % "|".join(MONTHS3))
+CONTINUED_NOTE = re.compile(
+    r"^- (?:%s) \d{1,2}: Continued in \[[^\]]*\]\(#s/([^)]+)\)(.*)$"
+    % "|".join(MONTHS3))
 SP_DATE = re.compile(r"^- (%s) (\d{1,2}):" % "|".join(MONTHS3))
 
 
 def with_continued(lines, file_date, children):
     """spec #73: "Continued in" bullets are generated from builds_on.
-    Hand-typed ones are dropped; one bullet per child, merged by date
+    Hand-typed ones are replaced (a note typed after
+    the link is kept); one bullet per child, merged by date
     into ## Since published (created when missing)."""
+    notes = {}  # a note typed after a hand line's link is kept
+    for ln in lines:
+        mm = CONTINUED_NOTE.match(ln.rstrip())
+        if mm and mm.group(2).strip(" ."):
+            notes[mm.group(1)] = mm.group(2)
     lines = [ln for ln in lines if not CONTINUED.match(ln.rstrip())]
     gen = [f'- {MONTHS3[int(d[5:7]) - 1]} {int(d[8:10])}: Continued in '
-           f'[{t}](#s/{s}).' for d, s, t in children]
+           f'[{t}](#s/{s})' + notes.get(s, ".") for d, s, t in children]
     try:
         start = next(i for i, ln in enumerate(lines)
                      if ln.rstrip() == "## Since published")

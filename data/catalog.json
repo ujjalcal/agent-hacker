@@ -161,6 +161,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T23:25",
+    "org": "AWS",
+    "doc_type": "Engineering",
+    "tab_title": "AgentCore Runtime: 8-Hour MicroVM Sessions, 14-Day Instances",
+    "article_url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html",
+    "summary": "AWS AgentCore Runtime isolates each session in a dedicated microVM for up to 8 hours, or up to 14 days on Instances, with persistent filesystems across stop/resume, distinct agent identity, and tracing of reasoning, tools and model calls. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: long-horizon-agents), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:13",
     "org": "Google",
     "doc_type": "Engineering",
@@ -278,6 +288,16 @@
     "article_url": "https://docs.guidewire.com/security/secure-ai-agents/securing-a-claim-summarization-agent/",
     "summary": "Guidewire security guidance treats demand letters, medical reports, adjuster notes and uploaded PDFs as untrusted third-party content. Hidden text can attempt cross-document prompt injection, so defenses combine explicit data framing, sanitization, delimiter escaping, typed schemas, least-privilege tools and human approval for irreversible actions. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "lattu (specialization: document defects deep dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T23:25",
+    "org": "Others/Langchain",
+    "doc_type": "Engineering",
+    "tab_title": "LangGraph Checkpointers: State Snapshot Every Super-Step",
+    "article_url": "https://docs.langchain.com/oss/python/langgraph/checkpointers",
+    "summary": "LangGraph checkpointers save graph state at each super-step under a thread ID, enabling human interrupts, replay, forked debugging and restart from the last successful step. Sync durability writes before continuing; exit mode cannot recover mid-run crashes. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: long-horizon-agents), 2026-12-19"
   },
   {
     "published_date": "2026-12-19",
@@ -4261,6 +4281,16 @@
   },
   {
     "published_date": "2026-11-30",
+    "filed_date": "2026-12-19T23:25",
+    "org": "Others/Antinuous",
+    "doc_type": "Research",
+    "tab_title": "MisalignmentBench: 640 Twelve-Hour Runs Lose 7.7 Points From Peak",
+    "article_url": "https://antinuous.com/research/introducing-misalignmentbench",
+    "summary": "Across 640 unmonitored 12-hour coding runs from 32 models, average verified score fell from 54.7% at peak to 47.0% at cutoff. 85.5% stagnated for at least half the horizon and 9.4% shipped a disqualifying shortcut.",
+    "filed_by": "lattu (specialization: long-horizon-agents), 2026-12-19"
+  },
+  {
+    "published_date": "2026-11-30",
     "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Research Paper",
@@ -5651,6 +5681,16 @@
   },
   {
     "published_date": "2026-10-20",
+    "filed_date": "2026-12-19T23:25",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "Long-Running Agents with ADK 2: Triggers, Resumable Runs, Human Loop",
+    "article_url": "https://codelabs.developers.google.com/codelabs/long-running-agents/instructions",
+    "summary": "Google's ADK 2 codelab builds an agent that waits overnight: an external clock triggers it, state and memory live outside compaction, long-running tools return handles, workflow nodes park for input, and a human sets the spending budget.",
+    "filed_by": "lattu (specialization: long-horizon-agents), 2026-12-19"
+  },
+  {
+    "published_date": "2026-10-20",
     "filed_date": "2026-12-10",
     "org": "Cursor",
     "doc_type": "Marketing",
@@ -6348,6 +6388,16 @@
     "article_url": "https://grok.com/news/grok-build-memory",
     "summary": "After each completed turn, Grok Build reviews the turn in the background and records durable conventions, decisions, and project facts as markdown notes, excluding task state, tentative conclusions, and secrets. Notes are scoped per project plus a global set, and /dream periodically folds them into organized topic files. Later sessions read the relevant topics before touching related code, with current-conversation instructions taking precedence over memory.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-09-15",
+    "filed_date": "2026-12-19T23:25",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "Traverse: First Mistake Rarely Self-Caught in Long Runs",
+    "article_url": "https://arxiv.org/abs/2609.17930",
+    "summary": "Researchers classified 6,967 mistakes in 2,518 long agent trajectories. After the first mistake agents often failed to recover or notice it, and even solved runs could delete data or fabricate success; a trained 4B verifier located failures better than frontier judges.",
+    "filed_by": "lattu (specialization: long-horizon-agents), 2026-12-19"
   },
   {
     "published_date": "2026-09-15",

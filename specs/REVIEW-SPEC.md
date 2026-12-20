@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v38** |
+| Spec version | **v39** |
 | Date | 2026-12-20 |
-| Reviewed baseline | `main` at `6f32555`: 865 rows, 123 syntheses. Earlier: v37 `3602cd7`, v36 `65235e8`, v35 `297efa0`, v34 `aeb46de`, v33 `a72fecc`, v32 `444c38c`, v31 `dcb170b`, v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `e99079d`: 865 rows, 123 syntheses. Earlier: v38 `6f32555`, v37 `3602cd7`, v36 `65235e8`, v35 `297efa0`, v34 `aeb46de`, v33 `a72fecc`, v32 `444c38c`, v31 `dcb170b`, v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v39 | 2026-12-20 | `e99079d` | Maintainer request: #73 shared settings and allowed links moved to data files; "Continued in" generated from `builds_on`. Implemented by the reviewer. |
 | v38 | 2026-12-20 | `6f32555` | Maintainer request (MVP): #72 run receipts and search lanes, implemented by the reviewer. Agent's part: write a receipt every run from 2026-12-20 10:00 ET. |
 | v37 | 2026-12-20 | `9cf8174` | Maintainer request: #71 (page templates, News data file, built pages not committed), implemented by the reviewer at the maintainer's request. #66 resolved by it. |
 | v36 | 2026-12-19 | `82de927` | Maintainer request: a new article kind, "What if": bold future scenarios grown from today's research, engineering, use cases and guidelines, not limited by current technology or policy; weekly on the agent's own pick, on request, or as a section in a steered Deep dive (#70). |
@@ -149,9 +150,21 @@
 | 70 | New article kind "What if": imagine the future from filed evidence | Agent | v36 findings | Open |
 | 71 | Page templates in `templates/`; News data in `news-data.js`; built pages not committed | Reviewer (maintainer request) | v37 findings | Done (`9cf8174`) |
 | 72 | Run receipts and search lanes: every run proves what it searched | Reviewer built it (`6f32555`); Agent writes receipts | v38 findings | Built; agent adoption open |
+| 73 | `data/config.json`, `data/background_links.json`; "Continued in" generated from `builds_on` | Reviewer (maintainer request) | v39 findings | Done (`e99079d`) |
 
 ---
 
+
+## v39 findings: #73 data out of code and prose
+
+**#73. Done (`e99079d`).**
+
+- `data/config.json`: the doc type list (was in four places) and the page size limit. `build.py`, `check.py` and `add_row.py` read it.
+- `data/background_links.json`: the 65 allowed outside links, moved out of `check.py`. `references/synthesis.md` points to it.
+- "Continued in" is generated at build from every later article's `builds_on`, with the current title, merged by date into `## Since published`. Hand-typed lines are ignored. Four `builds_on` gaps were filled so no existing link was lost; Regulated Decisions gains its missing link to Neuro-Symbolic.
+- Agent: stop typing "Continued in". Keep writing Confirmed by / Contradicted by / Corrected: / Revised bullets by hand. `builds_on` must list every article the new one continues (SKILL.md stage 5, `references/readback.md`).
+
+Not done (not requested yet): `date_verified` for the 91 guessed dates; an `agent` field in place of free-text `filed_by`; a data file for the home page's article list; `agents.json` for outside agents.
 
 ## v38 findings: #72 run receipts (MVP)
 

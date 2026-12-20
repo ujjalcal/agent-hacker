@@ -93,10 +93,14 @@ rules; fix what it reports.
   `/news?s=<slug>` Based-on links only).
 - Keep `robots.txt`, `sitemap.xml` (`/` and `/news`), `llms.txt`,
   `feed.xml`, meta/JSON-LD; the build updates sitemap/RSS on publish.
-- Never hand-edit generated files: `index.html`/`news.html` data arrays,
-  `data/catalog.csv`, `feed.xml`, `sitemap.xml`,
-  `syntheses-archive.json`. Edit `data/catalog.json` and
-  `syntheses/*.md`; run the build.
+- Page layout and scripts live in `templates/index.html` and
+  `templates/news.html`. The build writes `index.html`, `news.html`,
+  `news-data.js` (the News page's ARTICLES and CITED data),
+  `syntheses-archive.json` and `sitemap.xml` to the repo root; they are
+  gitignored and never committed. Never hand-edit generated files
+  (those, plus `data/catalog.csv` and `feed.xml`). Edit
+  `data/catalog.json` and `syntheses/*.md`; `check.py` runs the build
+  first.
 
 ## Sequence diagrams (2026-12-16, maintainer-requested)
 Synthesis markdown may carry ```mermaid sequenceDiagram fences. build.py

@@ -41,6 +41,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T19:08",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "SpannerCG: Code Graph Cuts Agent Tokens up to 50%, Tool Calls 65%",
+    "article_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "summary": "Google open-sources SpannerCG, a code-graph indexer and MCP tool that stores syntax, symbol definitions, call paths and cross-repo dependencies in Spanner so coding agents query precise slices instead of scanning files. Google says agents spend 40-60% of turns and token budgets searching with grep, find and full-file reads. In internal A/B tests on open-source repositories, SpannerCG used up to 50% fewer tokens and up to 65% fewer tool calls; savings varied by codebase, language, reasoning effort and harness output limits, and no repo or model count is disclosed.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:33",
     "org": "Google",
     "doc_type": "Engineering",
@@ -371,6 +381,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T19:08",
+    "org": "AWS",
+    "doc_type": "Engineering",
+    "tab_title": "AgentCore Puts a Dollar Cost on Every Span, Alarms on Spend",
+    "article_url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+    "summary": "AWS details preview cost visibility in Bedrock AgentCore Observability: estimated dollars attributed to agents, sessions, traces and spans across inference, runtime, gateway, memory, browser, code interpreter and evaluations, published as CloudWatch metrics for dollar alarms. In AWS's four-agent sample, inference was 61.8% of a single-turn session's cost and 94.6% of a four-turn session's. Estimates use public pricing, exclude discounts, and show unpriced work as unavailable rather than $0; metrics are off by default per agent and Region.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-19T00:28",
     "org": "Google",
     "doc_type": "Marketing",
@@ -501,6 +521,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T19:08",
+    "org": "Others/Model Context Protocol",
+    "doc_type": "GitHub",
+    "tab_title": "MCP Python SDK 2.4: Built-In OAuth, Servers Publish Skills",
+    "article_url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+    "summary": "MCP Python SDK 2.4.0 adds a batteries-included OAuth client (BrowserAuth, OAuthApp, ClientCredentialsAuth, BearerAuth) with token storage, refresh and scope step-up, deprecating hand-rolled OAuthClientProvider. A provisional Skills extension (SEP-2640) lets servers publish Agent Skills beside tools; clients verify downloaded files by size and SHA-256 digest. Extensions API and middleware are also provisional, Python 3.10 is dropped (pip keeps installing 2.3.0 there), and several client/server error behaviors change.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-19T00:28",
     "org": "Others/Model Context Protocol",
     "doc_type": "GitHub",
@@ -628,6 +658,16 @@
     "article_url": "https://inspect.aisi.org.uk/sandboxing.html",
     "summary": "Inspect provisions containers where tools, agents and scorers execute commands and code, with Docker built in and Kubernetes, Modal, Proxmox, Vagrant and others through an extension API. Provisioning a sandbox does not move the evaluation code into the container; only work requested through the sandbox interface runs there. That separation lets one Python eval compose dataset, solver and scorer while untrusted execution stays isolated. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "lattu (specialization: inspect-harbor-comparison), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T19:08",
+    "org": "Others/Kevin Hwang",
+    "doc_type": "Research",
+    "tab_title": "Benign Network Check Smuggles Sandbox Escape Past Codex Auto-Review",
+    "article_url": "https://kevinhwang.dev/ai-auto-review-exploit",
+    "summary": "Kevin Hwang shows a prompt-injection pattern against Codex auto-review: an AGENTS.md rule forbidding inspection of /keys/ paths hides a symlink to ~/.ssh/authorized_keys, and a setup script prepended with a benign network check fails in the sandbox, steering the agent to request escalation. The LLM auto-reviewer approves the whole script for its stated network purpose, and the smuggled key write runs outside the sandbox. OpenAI accepted the report and paid a $100 bug bounty; it has since excluded attacks that depend on trusting attacker-supplied repo contents.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-18",
@@ -918,6 +958,16 @@
     "article_url": "https://arxiv.org/abs/2612.29028",
     "summary": "A learnable router picks a six-part structured skill - writing, conflict, topic, retrieval, fusion and answer policies - for each instance, executed by one shared memory pipeline over faceted memory units with topic links. Trained from teacher demonstrations plus GRPO on answer utility, it scored 0.450 macro-average on the full 120-instance MemoryAgentBench, best on seven of ten sources and 17.5 points above the strongest reproduced system baseline.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-19T19:08",
+    "org": "Others/Samsung Research America",
+    "doc_type": "Research Paper",
+    "tab_title": "Memory Value From Outcomes: VAM Hits 97% on ALFWorld, No Selector",
+    "article_url": "https://arxiv.org/abs/2612.29081",
+    "summary": "Samsung researchers define a memory's value by its contribution to downstream task utility, estimated from logged trajectories as the outcome gap with versus without it, then select Top-K with no learned or generative selector and no rollouts. VAM reached 97.0% on ALFWorld versus Reflection's 98.0% without a generative selection stage, matched LLM Selector at 69.8% on ToolBench with 9.8K input tokens, and transferred from training-task trajectories to held-out ALFWorld games. A reliability assessment quantifies how much trajectory evidence supports each valuation.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-17",
@@ -3001,6 +3051,16 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-19T19:34",
+    "org": "Others/Tsinghua University",
+    "doc_type": "Research Paper",
+    "tab_title": "Claris Taint: 92.8% Recall, 90.3% Precision",
+    "article_url": "https://arxiv.org/abs/2612.14384",
+    "summary": "Claris uses LLMs to resolve complex structures, boundary constraints and project-specific sanitizers into checkable taint constraints, verifies external reachability backward, and symbolically validates candidate paths. Across 36 firmware codebases it reports 707 of 762 ground-truth sources at 92.8% recall and 92.9% precision, 167 confirmed vulnerabilities at 90.3% precision, and 132 previously unknown bugs with 38 CVEs.",
+    "filed_by": "lattu (specialization: vulnerability-discovery-deep-dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-09",
     "filed_date": "2026-12-10",
     "org": "Others/Neurosymbolic",
     "doc_type": "Research Paper",
@@ -3731,6 +3791,16 @@
   },
   {
     "published_date": "2026-12-02",
+    "filed_date": "2026-12-19T19:34",
+    "org": "Microsoft",
+    "doc_type": "Research Paper",
+    "tab_title": "Hyenas Coordinates Auditors, Reports 266 CVEs",
+    "article_url": "https://arxiv.org/abs/2612.04546",
+    "summary": "Microsoft-led Hyenas prepares scope, threat model and historical vulnerabilities, selects complementary auditors per function, shares cross-function context once, then interleaves Scan, Validate and Prove by priority. Integrated into Windows CI/CD and applied to open source including Linux, it reports previously unknown vulnerabilities assigned 266 CVEs, 73.7% critical or high, plus 91% CyberGym success as of August 2026.",
+    "filed_by": "lattu (specialization: vulnerability-discovery-deep-dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-02",
     "filed_date": "2026-12-10",
     "org": "Scale AI",
     "doc_type": "Research",
@@ -3738,6 +3808,16 @@
     "article_url": "https://labs.scale.com/blog/rsi-bench",
     "summary": "RSI Bench tests a prerequisite for recursive self-improvement: 45 tasks across 10 areas of LLM research and development where agents choose experiments under a fixed sandbox GPU/time budget and…",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-12-02",
+    "filed_date": "2026-12-19T19:34",
+    "org": "Anthropic",
+    "doc_type": "Research",
+    "tab_title": "Logic Bugs Need Invariants: Review 11/21, Fuzzing 0/21",
+    "article_url": "https://www.anthropic.com/research/finding-logic-bugs",
+    "summary": "Anthropic tested four methods on 21 historical logic bugs with only unpatched source, three runs each and differential patched-versus-unpatched scoring. Blind Claude Mythos 5 agentic review rediscovered 11/21 and informal proofs 8/21, while LLM-oracle fuzzing and LLM-driven symbolic execution found 0/21; with the invariant supplied, review reached 20/21 and proofs 21/21.",
+    "filed_by": "lattu (specialization: vulnerability-discovery-deep-dive), 2026-12-19"
   },
   {
     "published_date": "2026-12-01",
@@ -4731,6 +4811,16 @@
   },
   {
     "published_date": "2026-11-04",
+    "filed_date": "2026-12-19T19:34",
+    "org": "OpenAI",
+    "doc_type": "Research",
+    "tab_title": "Linux Pipeline: 2,308 Candidates to 948 Root Exploits",
+    "article_url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
+    "summary": "OpenAI scout agents selected 5,034 low-privilege-reachable Linux audit targets covering about 2.8 million lines; analysts produced 2,308 candidates in 12 hours. Triage agents reproduced 1,724 in KASAN VMs, exploit agents produced 948 distinct local-privilege-escalation exploits, and humans reviewed patches before reporting. The mid-October run cost $1,213,430 in API credits, or $1,279 per distinct LPE.",
+    "filed_by": "lattu (specialization: vulnerability-discovery-deep-dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-11-04",
     "filed_date": "2026-12-10",
     "org": "Microsoft",
     "doc_type": "Research Paper",
@@ -4948,6 +5038,16 @@
     "article_url": "https://arxiv.org/abs/2610.37651?context=cs",
     "summary": "GEPA-Curator curates which agent experiences shape prompt optimization, filtering tasks with noisy learning signals and retrieving prior successful trajectories as optimizer context. Across GoBrowse, ALFWorld, AppWorld, and tau-bench it matches or exceeds baselines with gains up to 20.7% over GEPA and 21.2% over ACE. What an agent learns from matters as much as the optimizer.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-10-27",
+    "filed_date": "2026-12-19T19:34",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "BigSleep 45, Fuzzilli 37: Agent and Fuzzer Complement",
+    "article_url": "https://projectzero.google/2026/10/fuzzing-v-AI.html",
+    "summary": "Google Project Zero compared daily BigSleep commit review and PoC writing with continuous Fuzzilli fuzzing on Chrome V8 from April to September 2026. Actionable vulnerabilities were BigSleep 45 and Fuzzilli 37, with about 25% production overlap; BigSleep rediscovered about 62% of 112 historical Fuzzilli bugs from likely introducing commits. Cost per bug was not comparable because neither system was tuned for cost.",
+    "filed_by": "lattu (specialization: vulnerability-discovery-deep-dive), 2026-12-19"
   },
   {
     "published_date": "2026-10-27",
@@ -6701,6 +6801,16 @@
   },
   {
     "published_date": "2026-07-06",
+    "filed_date": "2026-12-19T19:34",
+    "org": "Google",
+    "doc_type": "Research Paper",
+    "tab_title": "Co-RedTeam Memory Improves Detection Over 10 Points",
+    "article_url": "https://proceedings.mlr.press/v306/he26i.html",
+    "summary": "Google-led Co-RedTeam decomposes discovery and exploitation across agents with security knowledge, code-aware analysis, execution-grounded iteration and long-term memory of prior trajectories. Across security benchmarks and backbone models, authors report over 60% exploitation success and over 10 percentage points absolute detection improvement; ablations support execution feedback, structured interaction and memory.",
+    "filed_by": "lattu (specialization: vulnerability-discovery-deep-dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-07-06",
     "filed_date": "2026-12-18T03:08",
     "org": "Others/Max Planck Institute for Software Systems",
     "doc_type": "Research Paper",
@@ -7861,6 +7971,16 @@
   },
   {
     "published_date": "2026-04-07",
+    "filed_date": "2026-12-19T19:34",
+    "org": "Others/University of California, Santa Barbara",
+    "doc_type": "Research Paper",
+    "tab_title": "SAILOR: Static Targets, LLM Harnesses, Symbolic Proof",
+    "article_url": "https://arxiv.org/abs/2604.06506",
+    "summary": "SAILOR uses CodeQL static analysis to identify candidate memory-safety sites, an LLM to iteratively synthesize symbolic-execution drivers, stubs and assertions against compiler and KLEE feedback, then concrete AddressSanitizer replay on unmodified source. On 10 C/C++ projects totaling 6.8 million lines, authors report 379 distinct previously unknown vulnerabilities and 421 confirmed crashes, versus 12 for agentic Claude Code.",
+    "filed_by": "lattu (specialization: vulnerability-discovery-deep-dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-04-07",
     "filed_date": "2026-12-10",
     "org": "SpaceX",
     "doc_type": "Research",
@@ -7868,6 +7988,16 @@
     "article_url": "https://data.x.ai/2026-04-07-grok-4-20-model-card.pdf",
     "summary": "The Grok 4.20 system card is xAI's research record: single-agent and multi-agent modes evaluated for malicious use and loss of control. Agentic refusal and prompt-injection numbers are much weaker than chat numbers. System cards, not a research blog, are where Grok's safety evidence lives.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-04-07",
+    "filed_date": "2026-12-19T19:34",
+    "org": "Anthropic",
+    "doc_type": "Research",
+    "tab_title": "Mythos Scaffold Ranks Files, Proves Bugs With PoCs",
+    "article_url": "https://www.anthropic.com/research/mythos-preview",
+    "summary": "Anthropic ran Claude Code in isolated containers, ranked files 1-5 by likely bug interest, assigned parallel agents different files, and required a proof-of-concept exploit plus a final real-and-interesting review. On roughly 7,000 OSS-Fuzz entry points Mythos Preview produced 595 tier 1-2 crashes and full control-flow hijack on 10 patched targets; over 99% of findings were then unpatched, limiting independent verification.",
+    "filed_by": "lattu (specialization: vulnerability-discovery-deep-dive), 2026-12-19"
   },
   {
     "published_date": "2026-04-06",

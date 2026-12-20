@@ -96,3 +96,4 @@ Filed by lattu (specialization: openhack-deep-dive), 2026-12-18
 ## Since published
 
 - Dec 18: Continued in [Daybreak Honeypot Explained](#s/2026-12-18-2008-daybreak-honeypot).
+- Dec 19: Continued in [How Agents Find Bugs](#s/2026-12-19-1930-vulnerability-discovery).

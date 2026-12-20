@@ -109,6 +109,11 @@ def clean_link(u):
     return u
 
 def main():
+    # spec #71: pages are built outputs (gitignored), so build first;
+    # a fresh clone then checks cleanly.
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import build as _b
+    _b.build_all()
     rows = json.loads((ROOT / "data/catalog.json").read_text())
     ref = max(r["filed_date"][:10] for r in rows)
     ref_d = date.fromisoformat(ref)
@@ -232,6 +237,12 @@ def main():
     # the full filed library lives on /news.
     text = (ROOT / "index.html").read_text()
     news = (ROOT / "news.html").read_text() if (ROOT / "news.html").exists() else ""
+    data_js = (ROOT / "news-data.js").read_text() \
+        if (ROOT / "news-data.js").exists() else ""
+    if not data_js:
+        err("news-data.js missing; run build.py (spec #71)")
+    if '<script src="/news-data.js"></script>' not in news:
+        err("news.html must load /news-data.js (spec #71)")
     if not news:
         err("news.html missing; Analysis/News split incomplete")
     for page, name in ((text, "index.html"), (news, "news.html")):
@@ -278,8 +289,8 @@ def main():
     if style_of(text) != style_of(news):
         err("index/news style blocks drifted; keep one design system")
     # news.html ARTICLES must equal catalog-derived articles
-    i = news.index("var ARTICLES=") + len("var ARTICLES=")
-    arts, _ = json.JSONDecoder().raw_decode(news[i:])
+    i = data_js.index("var ARTICLES=") + len("var ARTICLES=")
+    arts, _ = json.JSONDecoder().raw_decode(data_js[i:])
     if len(arts) != len(rows):
         err(f"news ARTICLES {len(arts)} != catalog {len(rows)}; run build.py")
     else:
@@ -536,8 +547,8 @@ def main():
         if "__small" not in news or "Others (small)" not in news:
             err("news.html missing Others (small) company grouping")
         # CITED map + card Cited-in must equal build-derived citations
-        ci = news.index("var CITED=") + len("var CITED=")
-        cited_map, _ = json.JSONDecoder().raw_decode(news[ci:])
+        ci = data_js.index("var CITED=") + len("var CITED=")
+        cited_map, _ = json.JSONDecoder().raw_decode(data_js[ci:])
         want_map, want_by_url = _build.citations(
             rows, _build.load_syntheses())
         if cited_map != want_map:
@@ -712,14 +723,16 @@ def main():
             err(f"{name} {len(page)} bytes > 900KB page-size guard")
 
     # spec v32 #65: agent signature never reaches readers
-    for name in ("index.html", "news.html", "syntheses-archive.json"):
+    for name in ("index.html", "news.html", "news-data.js",
+                 "syntheses-archive.json"):
         if "specialization:" in (ROOT / name).read_text(errors="ignore"):
             err(f"{name}: agent signature (specialization:) shown "
                 "to readers (spec #65)")
 
     # privacy scan: no Drive ids/links, no UUID stamps in current tree text
     scan = [ROOT / "data/catalog.json", ROOT / "data/catalog.csv",
-            ROOT / "index.html", ROOT / "news.html", ROOT / "feed.xml",
+            ROOT / "index.html", ROOT / "news.html", ROOT / "news-data.js",
+            ROOT / "feed.xml",
             ROOT / "syntheses-archive.json"]
     scan += list(ROOT.glob("*.md")) + list((ROOT / "agents").glob("*.md"))
     scan += list((ROOT / "syntheses").glob("*.md"))
@@ -743,6 +756,7 @@ def main():
         err("feed.xml still has midnight-UTC item dates; run build.py")
     headers = (ROOT / "_headers").read_text() if (ROOT / "_headers").exists() else ""
     for need in ("Content-Security-Policy", "connect-src 'self'",
+                 "script-src 'self'", "/news-data.js",
                  "X-Content-Type-Options",
                  "Referrer-Policy", "frame-ancestors",
                  "Cache-Control: no-cache, must-revalidate"):
@@ -761,8 +775,9 @@ def main():
     redirects = (ROOT / "_redirects").read_text()
     if re.search(r"^/news\b", redirects, re.M):
         err("_redirects must not redirect /news")
-    if "news.html" not in _build.ALLOWLIST:
-        err("build ALLOWLIST missing news.html")
+    for need in ("news.html", "news-data.js"):
+        if need not in _build.ALLOWLIST:
+            err(f"build ALLOWLIST missing {need}")
 
     # registry: every agent profile is indexed
     registry = (ROOT / "AGENT_REGISTRY.md").read_text()

@@ -135,3 +135,8 @@ World models remain the least settled layer. A simulator trained on contaminated
 The next memory architecture will not ask only, “What do we remember?” It will ask ==who earned the right to influence the future==, and what evidence proves it.
 
 Filed by lattu (specialization: RL memory research), 2026-12-19
+
+## Since published
+
+- Dec 19: Continued in [Agent Costs Get Measured](#s/2026-12-19-1905).
+- Dec 19: Confirmed by [VAM](https://arxiv.org/abs/2612.29081): memory valued by downstream outcome gap reached 97.0% on ALFWorld with no generative selector.

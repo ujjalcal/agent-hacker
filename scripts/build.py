@@ -38,8 +38,12 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 FIELDS = ["published_date", "filed_date", "org", "doc_type", "tab_title",
           "article_url", "summary", "filed_by"]
-ALLOWLIST = ["index.html", "news.html", "feed.xml", "robots.txt", "sitemap.xml",
+ALLOWLIST = ["index.html", "news.html", "news-data.js", "feed.xml", "robots.txt", "sitemap.xml",
              "llms.txt", "_redirects", "_headers", "syntheses-archive.json"]
+# spec #71: index.html and news.html are built from templates/ into the
+# repo root; the outputs are gitignored and Cloudflare builds them.
+TEMPLATES = ROOT / "templates"
+NEWS_DATA = "news-data.js"
 # Page-size cap: embedding every synthesis grows index.html ~750 KB/month
 # at 4-5 runs/day. Embed recent only; archive the rest as lazy JSON.
 EMBED_MAX = 60
@@ -624,7 +628,7 @@ def build_index(rows):
 
     # --- Analysis home: syntheses + Recently filed strip, no full feed
     path = ROOT / "index.html"
-    text = path.read_text()
+    text = (TEMPLATES / "index.html").read_text()
     embedded, archive = split_syntheses(synths)
     _, s0, s1 = extract_array(text, "SYNTHeses")
     text = text[:s0] + json.dumps([public_synth(s) for s in embedded],
@@ -666,12 +670,13 @@ def build_index(rows):
 
     # --- News page: full filed library
     path = ROOT / "news.html"
-    text = path.read_text()
-    _, a0, a1 = extract_array(text, "ARTICLES")
-    text = text[:a0] + json.dumps(articles(rows, cited_by_url),
-                                  ensure_ascii=False) + text[a1:]
-    _, c0, c1 = extract_array(text, "CITED")
-    text = text[:c0] + json.dumps(cited_map, ensure_ascii=False) + text[c1:]
+    text = (TEMPLATES / "news.html").read_text()
+    # spec #71: the filed library is data, loaded by the page from
+    # news-data.js, so news.html stays small as the catalog grows.
+    (ROOT / NEWS_DATA).write_text(
+        "var ARTICLES=" + json.dumps(articles(rows, cited_by_url),
+                                     ensure_ascii=False) + ";\n"
+        "var CITED=" + json.dumps(cited_map, ensure_ascii=False) + ";\n")
     text = re.sub(r'var REF="[^"]*", YEST="[^"]*", WEEKSTART="[^"]*";',
                   f'var REF="{ref}", YEST="{yest}", WEEKSTART="{week}";', text)
     from collections import Counter
@@ -767,15 +772,20 @@ def write_dist(dist):
     print(f"dist allowlist ({len(names)}): {', '.join(sorted(names))}")
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--dist", help="also write publish allowlist to this dir")
-    args = ap.parse_args()
+def build_all():
     rows = load_catalog()
     write_csv(rows)
     ref, synths = build_index(rows)
     build_feed(rows, synths, ref)
     build_sitemap(ref)
+    return rows, synths, ref
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dist", help="also write publish allowlist to this dir")
+    args = ap.parse_args()
+    rows, synths, ref = build_all()
     print(f"built: {len(rows)} rows, {len(synths)} syntheses, REF {ref}")
     if args.dist:
         write_dist(args.dist)

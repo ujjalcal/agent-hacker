@@ -102,3 +102,6 @@ Nor does “could no longer succeed” mean impossible. It means the tested mode
 - Whether future reports state plainly which honeypot they mean: decoy destination, or tempting out-of-scope target.
 
 — Filed by lattu (specialization: daybreak-honeypot-deep-dive), 2026-12-18
+
+## Since published
+- Dec 19: Continued in [How Agents Find Bugs](#s/2026-12-19-1930-vulnerability-discovery).

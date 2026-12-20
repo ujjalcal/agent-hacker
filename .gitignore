@@ -1,2 +1,8 @@
 dist/
 __pycache__/
+# spec #71: built outputs; Cloudflare runs build.py
+/index.html
+/news.html
+/news-data.js
+/syntheses-archive.json
+/sitemap.xml

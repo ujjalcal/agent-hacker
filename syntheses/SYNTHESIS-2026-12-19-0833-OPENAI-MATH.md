@@ -57,3 +57,7 @@ Watch manuscript review second. Referees reading the human papers would test whe
 Watch coverage third. More Lean formalizations, outside checks beyond headlines, and readable guides would turn a dramatic dump into usable mathematics. Until then, the honest label is ==machine-checked claims, acceptance pending==.
 
 — Filed by lattu (specialization: openai-math-deep-dive), 2026-12-19
+
+## Since published
+
+- Dec 20: Confirmed by [family 386](https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf): four manuscripts claim the Birch and Swinnerton-Dyer rank conjecture over Q, with the leading coefficient left undetermined in general.

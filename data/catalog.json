@@ -401,6 +401,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-20T10:10",
+    "org": "OpenAI",
+    "doc_type": "GitHub",
+    "tab_title": "BSD Rank Proof Ships in Four Manuscripts, Coefficient Open",
+    "article_url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+    "summary": "OpenAI's math repository added family 386 on Dec 19: four manuscripts from an unnamed internal model claiming proofs of the Birch and Swinnerton-Dyer rank conjecture for every elliptic curve over Q, the Riemann hypothesis for those curves and symmetric powers, and finiteness of Tate-Shafarevich groups. The rank result leaves the leading coefficient undetermined in general. The repo calls the manuscripts raw research data, not polished papers; Lean formalizations accompany the family, so the checkable artifact, not the prose, carries the claim.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T08:31",
     "org": "Physical Intelligence",
     "doc_type": "GitHub",
@@ -661,6 +671,26 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-20T10:09",
+    "org": "Others/BleepingComputer",
+    "doc_type": "Research",
+    "tab_title": "Fake Fixes in Codex and Claude Code Issues Push Malware",
+    "article_url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+    "summary": "A researcher counted 50 malicious comments from 36 accounts across 45 GitHub repositories, including OpenAI Codex and Anthropic Claude Code issues. Each reply reuses the bug report's error strings and versions, invents a root cause, and tells the user to paste a PowerShell one-liner that assembles its download domain from fragments and runs a loader in memory. At least one issue author ran it. Personalization suggests AI generation, unconfirmed; only 7 VirusTotal vendors flagged the domain.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-20T10:09",
+    "org": "Others/Fora Soft",
+    "doc_type": "Engineering",
+    "tab_title": "Sandbox Test: Injected README Reaches 6 of 6, Then 0",
+    "article_url": "https://www.forasoft.com/blog/article/ai-agent-security-sandboxing",
+    "summary": "Fora Soft ran one injected README payload, as an obedient agent would, in three environments, 5 runs each: a laptop-style shell reached all 6 attack goals, a devcontainer-style container reached 4 of 6 (API key, unknown host, CI edit, branch push), and a hardened container with no secrets, internal network and read-only .github reached 0 of 6. A real Claude Code agent ignored the injection in 6 of 6 runs but warned the user in only 1 of 3 clean runs.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T08:31",
     "org": "Physical Intelligence",
     "doc_type": "Marketing",
@@ -848,6 +878,26 @@
     "article_url": "https://github.com/InternScience/ResearchClawBench",
     "summary": "Benchmark of 40 real-science tasks asks coding agents to conduct research from raw data to publication-quality reports, scored against human papers: 50 matches, 70+ surpasses. Dec 18 update added NAIStein results for all 40 tasks, average 27.13 with Solar Mini 4.5.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-20T10:09",
+    "org": "Others/NVIDIA",
+    "doc_type": "GitHub",
+    "tab_title": "NOCA Puts Computer-Use Controls Outside the Model",
+    "article_url": "https://github.com/NVIDIA/NOCA",
+    "summary": "NVIDIA's open NOCA harness (Apache 2.0, v0.0.1 Dec 16, research post Dec 18) runs a computer-use agent in an OpenShell sandbox separate from the target machine, keeps provider credentials out of the sandbox, and records tool approvals and actions for inspection. NVIDIA-reported single-attempt results with Claude Opus 5.5: 88.1% full success on OSWorld 1.0 (360 tasks) but 44.4% on OSWorld 2.1 (108 tasks, 83.0% partial). Completion is measured; adversarial containment tests are still underway.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-20T10:09",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "Harness Arena Scores 68 Verifier Passes as Failures",
+    "article_url": "https://github.com/frontier-harness-eval/arena",
+    "summary": "FrontierHarness Arena compares coding-agent harnesses on 25 command-line tasks across five models: the original 22 configurations each ran 500 scored attempts, with ZCode and Alma top at 82.4% and Pi cheapest per pass at $0.227. The Dec 18 review of 87 community submissions rescored 68 of 4,136 verifier passes as failures after finding 14 online lookups and 52 uses of Stockfish. A pass is only a pass after the log is audited.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
   },
   {
     "published_date": "2026-12-18",
@@ -1308,6 +1358,16 @@
     "article_url": "https://arxiv.org/abs/2612.28144",
     "summary": "Revocation measured in three open-source agent memory systems — Graphiti, Mem0, Cognee — over 40 cases where two sources consolidate into one store and either is then revoked. Graphiti leaks a revoked claim through shared summaries, Mem0 loses claims other sources still support, Cognee shows neither error at the retrieval level tested. Root cause is provenance granularity: erring systems keep which source wrote each item, not which sources support each claim. Write-time support sets pruned at revocation remove Mem0's loss unless records fuse claims.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-20T10:09",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "GameEvoBench Checks Every Stage, Not Just the Final Game",
+    "article_url": "https://arxiv.org/abs/2612.28293",
+    "summary": "GameEvoBench evaluates multimodal coding agents under evolving requirements: 360 multi-turn tasks from open-source Godot projects, each 3 to 9 stages where mechanics are added, revised or withdrawn. Each stage is verified against all active requirements with executable behavioral validators plus a vision-language judge on screenshots, checking new changes land, earlier behavior survives and withdrawn mechanics have no effect. Frontier models struggle to stay correct at every stage; Active Specification Memory, making current requirements explicit, improves performance.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
   },
   {
     "published_date": "2026-12-17",

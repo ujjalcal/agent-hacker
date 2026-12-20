@@ -101,6 +101,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:30",
+    "org": "OpenAI",
+    "doc_type": "Engineering",
+    "tab_title": "ChatGPT MCP Events: Webhook Only, Draft Spec, User Sets the Task",
+    "article_url": "https://developers.openai.com/plugins/build/mcp-events",
+    "summary": "OpenAI's plugin docs: ChatGPT subscribes to MCP server events in eligible web and cloud desktop Work chats and dots, webhook delivery and callback verification only, following the draft specification rather than Final SEP-3415; polling, streaming and gap/terminated notifications are unsupported. The user chooses what to monitor and how to respond, workspace controls apply, payloads are capped at 256 KiB and user-authored text is data, not instructions. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: mcp-events), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:13",
     "org": "Google",
     "doc_type": "Engineering",
@@ -408,6 +418,16 @@
     "article_url": "https://www.pi.website/",
     "summary": "Physical Intelligence says it is building learning algorithms for a model that can control any robot to do any task. Its homepage leads with the Pi API waitlist and research from pi0 through pi1. The claim is general-purpose physical intelligence; access to the newest models is partner beta, not a public product. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "lattu (specialization: physical intelligence research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:30",
+    "org": "Others/Svix",
+    "doc_type": "Engineering",
+    "tab_title": "MCP Events Support Survey: ChatGPT Webhook, Claude None, Draft Split",
+    "article_url": "https://www.svix.com/blog/mcp-events/",
+    "summary": "Svix surveys MCP Events support as of Dec 2, 2026: ChatGPT shipping webhook-only on the draft spec, OpenCode push on Final, Hermes and OpenClaw experimental webhook, Claude, Claude Code and VS Code feature requests only, official TypeScript and Python SDK pull requests still open then. Draft and Final disagree on the capability key and webhook-id, so servers reaching both advertise both shapes. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: mcp-events), 2026-12-19"
   },
   {
     "published_date": "2026-12-18",
@@ -3640,6 +3660,16 @@
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-10"
   },
   {
+    "published_date": "2026-12-06",
+    "filed_date": "2026-12-19T21:30",
+    "org": "Others/Daniel Avila",
+    "doc_type": "Engineering",
+    "tab_title": "MCP Events Auto-Update: AITMPL Polls Component Changes Every 15 Minutes",
+    "article_url": "https://medium.com/@dan.avila7/mcp-events-the-first-step-toward-agent-auto-update-907c7f20f806",
+    "summary": "Daniel Avila (Dec 6, 2026) explains MCP Events (SEP-3415, Final Nov 19, 2026) poll, push and webhook delivery, then pitches his AITMPL server: component.updated and component.removed events carry a content hash and an npx install command, polled every 15 minutes for installed component ids. The auto-update step is the author's proposal and product, not a protocol feature; the event only tells the agent something changed.",
+    "filed_by": "lattu (specialization: mcp-events), 2026-12-19"
+  },
+  {
     "published_date": "2026-12-05",
     "filed_date": "2026-12-15T20:08",
     "org": "Others/Carnegie Mellon University",
@@ -3888,6 +3918,16 @@
     "article_url": "https://www.anthropic.com/research/finding-logic-bugs",
     "summary": "Anthropic tested four methods on 21 historical logic bugs with only unpatched source, three runs each and differential patched-versus-unpatched scoring. Blind Claude Mythos 5 agentic review rediscovered 11/21 and informal proofs 8/21, while LLM-oracle fuzzing and LLM-driven symbolic execution found 0/21; with the invariant supplied, review reached 20/21 and proofs 21/21.",
     "filed_by": "lattu (specialization: vulnerability-discovery-deep-dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-01",
+    "filed_date": "2026-12-19T21:30",
+    "org": "Others/Agentic AI Foundation",
+    "doc_type": "Engineering",
+    "tab_title": "MCP Events Design: Client Watches, Model Runs Only on Events",
+    "article_url": "https://aaif.io/blog/mcp-events-teaching-agents-to-react",
+    "summary": "Peter Alexander (Dec 1, 2026), SEP-3415 author, explains the design: a server lists event types like tools, the client subscribes with arguments and does the watching, and the model only runs when an event arrives. Three delivery modes, none mandatory, because serverless servers, NAT-bound clients and cost-sensitive clients are disjoint; subscriptions carry a client-suggested, server-granted TTL to fit the stateless 2026-07-28 core.",
+    "filed_by": "lattu (specialization: mcp-events), 2026-12-19"
   },
   {
     "published_date": "2026-12-01",
@@ -4251,6 +4291,16 @@
   },
   {
     "published_date": "2026-11-20",
+    "filed_date": "2026-12-19T21:30",
+    "org": "Others/Model Context Protocol",
+    "doc_type": "GitHub",
+    "tab_title": "MCP Events Beta Spec: Breaking Changes Rare, Schema Evolves Additively",
+    "article_url": "https://github.com/modelcontextprotocol/ext-events/blob/main/specification/beta/events/events.mdx",
+    "summary": "The ext-events repository publishes the Events specification at Beta stage: real usage welcome, breaking changes expected rare and documented, schema identifier may change content under the same name so pin a commit. Servers evolve input and payload schemas additively, publish breaking changes under a new event name, and may send notifications/events/list_changed on an opted-in subscriptions/listen stream.",
+    "filed_by": "lattu (specialization: mcp-events), 2026-12-19"
+  },
+  {
+    "published_date": "2026-11-20",
     "filed_date": "2026-12-19T21:26",
     "org": "OpenAI",
     "doc_type": "Research",
@@ -4268,6 +4318,16 @@
     "article_url": "https://github.com/NVIDIA-NeMo/Guardrails/releases",
     "summary": "NVIDIA's Apache-2.0 NeMo Guardrails 0.25.0 adds per-tool call and result rails using regex, CEL expressions or an LLM judge, a hooks server checking Claude Code and Codex tool calls before execution, and an experimental gateway around model APIs. It deprecates the LLMRails engine and both Colang runtimes, removal no earlier than 0.27.0. The open guardrail framework is moving from dialog flows to checking actions at the tool boundary.",
     "filed_by": "lattu (specialization: open source guardrails research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-11-19",
+    "filed_date": "2026-12-19T21:30",
+    "org": "Others/Model Context Protocol",
+    "doc_type": "GitHub",
+    "tab_title": "SEP-3415 Events Extension Final: Poll, Push, Signed Webhooks",
+    "article_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/seps/3415-events-extension.md",
+    "summary": "SEP-3415 (created Oct 5, 2026, Final Nov 19) defines io.modelcontextprotocol/events for protocol 2026-07-28+: events/list with input and payload schemas, delivery by events/poll, events/stream or signed webhook via events/subscribe under a refreshed TTL. Cursors enable resume; at-least-once only with a durable upstream, no exactly-once or cross-subscription ordering, payloads are untrusted data and receipt grants no authority to act.",
+    "filed_by": "lattu (specialization: mcp-events), 2026-12-19"
   },
   {
     "published_date": "2026-11-19",

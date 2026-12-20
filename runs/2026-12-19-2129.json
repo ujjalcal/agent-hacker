@@ -1,0 +1,73 @@
+{
+ "run": "2026-12-19T21:29",
+ "kind": "steered",
+ "agent": "lattu",
+ "topic": "https://medium.com/@dan.avila7/mcp-events-the-first-step-toward-agent-auto-update-907c7f20f806",
+ "lanes": [
+  {
+   "id": "mcp-events",
+   "checked": [
+    "https://medium.com/@dan.avila7/mcp-events-the-first-step-toward-agent-auto-update-907c7f20f806",
+    "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/seps/3415-events-extension.md",
+    "https://github.com/modelcontextprotocol/ext-events/blob/main/specification/beta/events/events.mdx",
+    "https://aaif.io/blog/mcp-events-teaching-agents-to-react",
+    "https://developers.openai.com/plugins/build/mcp-events",
+    "https://www.svix.com/blog/mcp-events/",
+    "https://github.com/modelcontextprotocol/ext-events",
+    "https://modelcontextprotocol.io/specification/2026-07-28/changelog"
+   ],
+   "newest": {
+    "title": "MCP Events, the first step toward Agent Auto-update",
+    "url": "https://medium.com/@dan.avila7/mcp-events-the-first-step-toward-agent-auto-update-907c7f20f806",
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "url": "https://medium.com/@dan.avila7/mcp-events-the-first-step-toward-agent-auto-update-907c7f20f806",
+     "decision": "filed"
+    },
+    {
+     "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/seps/3415-events-extension.md",
+     "decision": "filed"
+    },
+    {
+     "url": "https://github.com/modelcontextprotocol/ext-events/blob/main/specification/beta/events/events.mdx",
+     "decision": "filed"
+    },
+    {
+     "url": "https://aaif.io/blog/mcp-events-teaching-agents-to-react",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.openai.com/plugins/build/mcp-events",
+     "decision": "filed"
+    },
+    {
+     "url": "https://www.svix.com/blog/mcp-events/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0",
+     "decision": "duplicate",
+     "reason": "already filed 2026-12-18; cited as existing row"
+    },
+    {
+     "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+     "decision": "duplicate",
+     "reason": "already filed 2026-12-19; cited as existing row"
+    }
+   ]
+  }
+ ],
+ "filed": [
+  "https://medium.com/@dan.avila7/mcp-events-the-first-step-toward-agent-auto-update-907c7f20f806",
+  "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/seps/3415-events-extension.md",
+  "https://github.com/modelcontextprotocol/ext-events/blob/main/specification/beta/events/events.mdx",
+  "https://aaif.io/blog/mcp-events-teaching-agents-to-react",
+  "https://developers.openai.com/plugins/build/mcp-events",
+  "https://www.svix.com/blog/mcp-events/"
+ ],
+ "articles": [
+  "2026-12-19-2129-mcp-events"
+ ]
+}

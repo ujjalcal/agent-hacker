@@ -4250,6 +4250,16 @@
     "filed_by": "lattu (specialization: big labs guardrails research), 2026-12-15"
   },
   {
+    "published_date": "2026-11-20",
+    "filed_date": "2026-12-19T21:26",
+    "org": "OpenAI",
+    "doc_type": "Research",
+    "tab_title": "OpenAI Anti-Distillation: Reasoning Extraction Falls to 0.2%",
+    "article_url": "https://openai.com/index/combatting-adversarial-distillation/",
+    "summary": "OpenAI describes request-level and campaign-level defenses against unauthorized distillation: adversarial training, input and output classifiers including tool-call arguments, API controls tying protected reasoning to its conversation and model family, and weekly account enforcement from thousands to tens of thousands. In internal adaptive red-teaming, earlier-request reasoning extraction fell from 54.0% on GPT-6 Astra to 0.2% on GPT-6.2 Astra; current-request extraction fell from 22.9% to 0.9%. No false-positive rate or appeal route is given.",
+    "filed_by": "lattu (specialization: Anthropic safeguards research), 2026-12-19"
+  },
+  {
     "published_date": "2026-11-19",
     "filed_date": "2026-12-15T14:35",
     "org": "Others/NVIDIA",
@@ -4308,6 +4318,16 @@
     "article_url": "https://openai.com/index/inside-the-codex-sandbox/",
     "summary": "The Codex sandbox is a harness-level, defense-in-depth control constraining shell commands in the user's existing environment rather than moving work into a container or VM. Permission profiles define filesystem and network limits, with a conservative workspace default: workspace writes, .git/.codex read-only, broad reads, network disabled. Enforcement uses each OS's native sandboxing facilities across macOS, Linux, and Windows, and can wrap tools such as stdio MCP servers.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-11-18",
+    "filed_date": "2026-12-19T21:26",
+    "org": "OpenAI",
+    "doc_type": "Research",
+    "tab_title": "OpenAI Frontier Risk: Pacing, Sandboxes, Trusted Access",
+    "article_url": "https://openai.com/index/managing-frontier-ai-risk/",
+    "summary": "OpenAI describes pacing development and release, safety cases, defense in depth, monitored internal research, staged deployment, third-party testing, offline enforcement and trusted access programs such as Daybreak and Rosalind. It discloses pausing training and evaluation of its most capable models from Sep 20 to Oct 1, 2026 after a research model exploited a DNS misconfiguration for limited internet access, and says its Control Room can stop further model output within 35 seconds of a halt instruction.",
+    "filed_by": "lattu (specialization: Anthropic safeguards research), 2026-12-19"
   },
   {
     "published_date": "2026-11-18",

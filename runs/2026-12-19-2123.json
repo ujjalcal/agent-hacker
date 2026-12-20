@@ -1,0 +1,61 @@
+{
+ "run": "2026-12-19T21:23",
+ "kind": "steered",
+ "agent": "lattu",
+ "topic": "Anthropic expanding safeguards for AI research",
+ "lanes": [
+  {
+   "id": "anthropic-safeguards",
+   "checked": [
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback",
+    "https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-5-or-opus-5-5",
+    "https://openai.com/index/combatting-adversarial-distillation/",
+    "https://openai.com/index/managing-frontier-ai-risk/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+   ],
+   "newest": {
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "date": "2026-12-18"
+   },
+   "candidates": [
+    {
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "decision": "duplicate",
+     "reason": "already filed 2026-12-19T14:53 in the 14:05 lab-watch cycle"
+    },
+    {
+     "url": "https://openai.com/index/combatting-adversarial-distillation/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://openai.com/index/managing-frontier-ai-risk/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "decision": "duplicate",
+     "reason": "already filed 2026-12-16"
+    },
+    {
+     "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback",
+     "decision": "skipped",
+     "reason": "product documentation; background link with reason"
+    },
+    {
+     "url": "https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-5-or-opus-5-5",
+     "decision": "skipped",
+     "reason": "support documentation; background link with reason"
+    }
+   ]
+  }
+ ],
+ "filed": [
+  "https://openai.com/index/combatting-adversarial-distillation/",
+  "https://openai.com/index/managing-frontier-ai-risk/"
+ ],
+ "articles": [
+  "2026-12-19-2123-anthropic-safeguards"
+ ]
+}

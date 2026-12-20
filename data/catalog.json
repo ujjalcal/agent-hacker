@@ -41,6 +41,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Cask",
+    "doc_type": "Engineering",
+    "tab_title": "Cask on Artifacts: Branch Protection Stayed Ours",
+    "article_url": "https://cask.build/blog/cask-on-artifacts",
+    "summary": "Author-reported migration of a Git host to Artifacts: storage and fetch moved, but UI, pull requests, review, merges, webhooks and branch rules stayed in Cask's container. Artifacts accepted a direct force push in their pilot and does not support atomic multi-ref pushes, so Cask enforces pre-receive hooks and lease pushes itself. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T19:08",
     "org": "Google",
     "doc_type": "Engineering",
@@ -101,6 +111,56 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:43",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Cloudflare Agent Sandbox",
+    "article_url": "https://developers.cloudflare.com/agents/tools/sandbox",
+    "summary": "Cloudflare attaches a container sandbox to an agent Durable Object; it cannot read agent storage, environment or bindings, and reaches internet only if allowed. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: github-single-home), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:43",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Cloudflare Pages Limits",
+    "article_url": "https://developers.cloudflare.com/pages/platform/limits",
+    "summary": "Pages free tier: 500 builds a month, 20,000 files, 25 MiB per asset; deployments kept 30 days. Workers Static Assets is the scale path. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: github-single-home), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:51",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Workers Paid Starts at Five Dollars",
+    "article_url": "https://developers.cloudflare.com/workers/platform/pricing/",
+    "summary": "Workers Paid is a five-dollar monthly account minimum including Workers, Pages Functions, KV, Hyperdrive and Durable Objects usage allowances. D1, R2 and Queues meter separately beyond included amounts. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:51",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Cloudflare Storage Seats Compared",
+    "article_url": "https://developers.cloudflare.com/workers/platform/storage-options",
+    "summary": "Cloudflare maps KV to config and sessions, R2 to blobs, Durable Objects to strongly consistent coordination, D1 to lightweight relational SQL, and Queues to background jobs. Each product has a different consistency and write seat. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:30",
+    "org": "OpenAI",
+    "doc_type": "Engineering",
+    "tab_title": "ChatGPT MCP Events: Webhook Only, Draft Spec, User Sets the Task",
+    "article_url": "https://developers.openai.com/plugins/build/mcp-events",
+    "summary": "OpenAI's plugin docs: ChatGPT subscribes to MCP server events in eligible web and cloud desktop Work chats and dots, webhook delivery and callback verification only, following the draft specification rather than Final SEP-3415; polling, streaming and gap/terminated notifications are unsupported. The user chooses what to monitor and how to respond, workspace controls apply, payloads are capped at 256 KiB and user-authored text is data, not instructions. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: mcp-events), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:13",
     "org": "Google",
     "doc_type": "Engineering",
@@ -141,6 +201,76 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:34",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "CODEOWNERS: Path Owners Gate Merges",
+    "article_url": "https://docs.github.com/articles/about-codeowners",
+    "summary": "GitHub docs: a CODEOWNERS file maps paths to owners auto-requested for review; with required code-owner review, a pull request touching owned paths cannot merge without that owner's approval. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered deep dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:51",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "Actions Jobs Are Not an API",
+    "article_url": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+    "summary": "GitHub Actions is a CI/CD platform: event-triggered workflows run jobs on fresh runner virtual machines. It automates builds and deploys; it is not a hosted, always-on API server for writes. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:49",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "GitHub Pages: Static Files, No Server Runtime",
+    "article_url": "https://docs.github.com/en/enterprise-cloud@latest/pages/getting-started-with-github-pages/what-is-github-pages",
+    "summary": "GitHub Pages takes HTML, CSS and JavaScript from a repository, optionally builds them, and publishes a static website. It does not provide a hosted API runtime, so writes need another service or a commit path. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:43",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "GitHub Repository Limits",
+    "article_url": "https://docs.github.com/en/enterprise-server@3.16/repositories/creating-and-managing-repositories/repository-limits",
+    "summary": "GitHub recommends .git under 10 GB, enforces 2 GB pushes and 100 MB objects, and says generated files belong in object storage, binaries in LFS. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: github-single-home), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:34",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "Pwn Requests: Fork Code, Your Secrets",
+    "article_url": "https://docs.github.com/en/enterprise-server@3.17/actions/reference/security/securely-using-pull_request_target",
+    "summary": "GitHub docs: pull_request_target runs trusted base-branch code with secrets and a write token; checking out and executing fork code in that job hands outsiders your credentials, while plain pull_request withholds secrets from forks. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered deep dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:34",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "Rulesets: Branch and Push Rules",
+    "article_url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets",
+    "summary": "GitHub docs: rulesets control branches and tags with required reviews and status checks; push rulesets (Team plan, private/internal repos) can block pushes by file path, extension, size and path length across the fork network. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered deep dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:49",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "Rulesets: Bypass Lists Name Exceptions",
+    "article_url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/creating-rulesets-for-a-repository",
+    "summary": "GitHub rulesets control branch and tag interaction, required reviews and checks, with explicit bypass roles, teams or apps. Prevention depends on keeping agent identities off the bypass list. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T19:56",
     "org": "Others/Guidewire",
     "doc_type": "Engineering",
@@ -171,6 +301,36 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:43",
+    "org": "Others/Forgejo",
+    "doc_type": "Engineering",
+    "tab_title": "Forgejo Repository Mirroring",
+    "article_url": "https://forgejo.org/docs/v15.0/user/repo-mirror/",
+    "summary": "Forgejo pull-mirrors branches, tags and commits from external repos and push-mirrors to GitHub or GitLab, force-pushing over remote changes. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: github-single-home), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:43",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "Gemini CLI Sandboxing",
+    "article_url": "https://geminicli.com/docs/cli/sandbox/",
+    "summary": "Gemini CLI sandboxing confines writes to the project directory via Seatbelt, containers, gVisor or LXC; approval mode and sandbox are separate controls. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: github-single-home), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:43",
+    "org": "Others/Git",
+    "doc_type": "Engineering",
+    "tab_title": "Git Bundles Carry Repos",
+    "article_url": "https://git-scm.com/book/en/v2/ch00/_bundling.html",
+    "summary": "A git bundle packages pushable repository data into one binary file that can be emailed, carried on USB, and cloned or fetched from like a remote. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: github-single-home), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T08:31",
     "org": "Physical Intelligence",
     "doc_type": "GitHub",
@@ -188,6 +348,16 @@
     "article_url": "https://help.openai.com/en/articles/8590148-memory-faq",
     "summary": "OpenAI's memory summary is a high-level view that does not include every detail or source Memory can reference. Users can correct summary text, choose Don't mention this again (reduces references, deletes nothing), and see Sources below some responses, though Sources may not show every factor. Saved memories live separately from chat history, so full removal can require deleting summary items, saved memories, source chats, files, and disconnecting apps. Deleted saved-memory logs may be kept up to 30 days. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "lattu (specialization: session memory organization research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:43",
+    "org": "OpenAI",
+    "doc_type": "Engineering",
+    "tab_title": "Codex Sandbox and Approvals",
+    "article_url": "https://learn.chatgpt.com/docs/agent-approvals-security",
+    "summary": "Codex defaults to network off and OS-enforced sandbox writes limited to the workspace, with approval policy deciding when it must stop and ask. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: github-single-home), 2026-12-19"
   },
   {
     "published_date": "2026-12-19",
@@ -291,6 +461,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:43",
+    "org": "Others/ORAS",
+    "doc_type": "Engineering",
+    "tab_title": "ORAS Pushes Any Files",
+    "article_url": "https://oras.land/docs/how_to_guides/pushing_and_pulling/",
+    "summary": "ORAS pushes and pulls arbitrary files as OCI artifacts, with tar collections and content-addressable layouts that copy between disk and registry. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: github-single-home), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:13",
     "org": "Anthropic",
     "doc_type": "Engineering",
@@ -381,6 +561,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:43",
+    "org": "Others/Vercel",
+    "doc_type": "Engineering",
+    "tab_title": "What Is an Agent Sandbox",
+    "article_url": "https://vercel.com/i/agent-sandbox",
+    "summary": "Vercel says coding agents initiated over half its deployments by September 2026; its sandbox is a Firecracker microVM with private filesystem, snapshots and fork. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: github-single-home), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T19:56",
     "org": "Others/Adaptional",
     "doc_type": "Engineering",
@@ -408,6 +598,36 @@
     "article_url": "https://www.pi.website/",
     "summary": "Physical Intelligence says it is building learning algorithms for a model that can control any robot to do any task. Its homepage leads with the Pi API waitlist and research from pi0 through pi1. The claim is general-purpose physical intelligence; access to the newest models is partner beta, not a public product. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "lattu (specialization: physical intelligence research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:30",
+    "org": "Others/Svix",
+    "doc_type": "Engineering",
+    "tab_title": "MCP Events Support Survey: ChatGPT Webhook, Claude None, Draft Split",
+    "article_url": "https://www.svix.com/blog/mcp-events/",
+    "summary": "Svix surveys MCP Events support as of Dec 2, 2026: ChatGPT shipping webhook-only on the draft spec, OpenCode push on Final, Hermes and OpenClaw experimental webhook, Claude, Claude Code and VS Code feature requests only, official TypeScript and Python SDK pull requests still open then. Draft and Final disagree on the capability key and webhook-id, so servers reaching both advertise both shapes. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: mcp-events), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:43",
+    "org": "Others/SQLite",
+    "doc_type": "Engineering",
+    "tab_title": "SQLite as Application File Format",
+    "article_url": "https://www2.sqlite.org/matrix/appfileformat.html",
+    "summary": "SQLite is positioned as an application file format: one compact cross-platform file, atomic transactions, SQL queries, many readers, one writer. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: github-single-home), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Zentered Studios",
+    "doc_type": "Engineering",
+    "tab_title": "Fork Per Task Replaces Pull Requests on Artifacts",
+    "article_url": "https://zentered-studios.com/blog/artifacts-repo-per-task/",
+    "summary": "Author-reported agent pipeline: each task gets a fork and short-lived write token, so repo scope becomes the permission model and the builder holds no baseline token. Their landing command merges, checks the merge result, reviews the diff and parks risky paths, because Artifacts has no pull-request, diff, merge or branch-rule route. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
   },
   {
     "published_date": "2026-12-18",
@@ -1051,6 +1271,26 @@
   },
   {
     "published_date": "2026-12-17",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Artifacts Binding: Create, Fork, Import, Read Files",
+    "article_url": "https://developers.cloudflare.com/artifacts/api/workers-binding/",
+    "summary": "The Workers binding creates, imports, forks and deletes repos, mints read/write tokens with TTL, and reads commits, trees and files without cloning. Import takes a public HTTPS remote and optional branch/depth. The documented surface is storage and inspection, not review or merge.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Artifacts Tokens: Repo-Scoped Read or Write Only",
+    "article_url": "https://developers.cloudflare.com/artifacts/guides/authentication/",
+    "summary": "Artifacts separates control-plane Cloudflare API tokens (Read/Edit) from repo-scoped Git tokens with only read (clone/fetch/pull) or write (plus push) scope. A Worker binding needs no token in code. No branch, path or pull-request scope is documented; write means push to the repo.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-17",
     "filed_date": "2026-12-17T07:58",
     "org": "Others/GitHub",
     "doc_type": "GitHub",
@@ -1078,6 +1318,16 @@
     "article_url": "https://github.com/anthropics/rattle",
     "summary": "Anthropic's Apache-2.0 research preview is a Rust-like dependently typed language with AnTT contracts and a formal x86/Linux model, designed for code and proofs written by models. Demos include verified zlib about 1.5x faster than libdeflate in a preliminary benchmark. It is unmaintained, unaudited, has known holes, and proofs stop at a tested machine model.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-19T21:49",
+    "org": "Others/Hugging Face",
+    "doc_type": "GitHub",
+    "tab_title": "Hub Sync Mirrors GitHub to Spaces",
+    "article_url": "https://github.com/huggingface/hub-sync",
+    "summary": "The official hub-sync action mirrors a GitHub repository to a Hugging Face Space, model or dataset, optionally with short-lived trusted-publishing tokens. It is deployment sync, not bidirectional data reconciliation.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
   },
   {
     "published_date": "2026-12-17",
@@ -1388,6 +1638,16 @@
     "article_url": "https://commandline.microsoft.com/foundry-prompt-agents-when-to-use-vs-copilot-harness-or-hosted-agent/",
     "summary": "Microsoft's prompt-agent runtime is one server-side Responses API loop: model, instructions and attached tools, pausing only for function tools or approvals, with builder-set token and tool-call caps and no silent context cut — overflow errors unless trimming is opted into. Agent Service wraps the outside with per-agent Entra identity, MCP authentication and approval, network placement, tracing and versioned definitions. Absent by design: planner, workflow engine, sub-agents, workspace, automatic memory; those needs point to the Copilot harness or a hosted agent.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-19T21:43",
+    "org": "Others/Decap CMS",
+    "doc_type": "Engineering",
+    "tab_title": "Git-Based CMS Compared",
+    "article_url": "https://decapcms.org/compare/git-based-cms/",
+    "summary": "Decap CMS (19,517 stars) and TinaCMS (13,906) keep content as files in git with branch editorial workflows; Decap supports GitHub, GitLab, Gitea and Forgejo. Updated Dec 16, 2026.",
+    "filed_by": "lattu (specialization: github-single-home), 2026-12-19"
   },
   {
     "published_date": "2026-12-16",
@@ -2891,6 +3151,26 @@
   },
   {
     "published_date": "2026-12-10",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Artifacts Limits: 1 GB Repo, 64 MiB Push, 32 MiB File",
+    "article_url": "https://developers.cloudflare.com/artifacts/platform/limits",
+    "summary": "Paid Artifacts allows 1 GB per repo created on or after Sep 29, 2026 and 1 TB per account; Free is 32 MB per repo and 100 MB total. Pushes cap at 64 MiB and 50,000 objects, files at 32 MiB, Git requests at 2,000 per 10 seconds per repo.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-10",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Artifacts Pricing: Operations and Storage, Repo Fees Coming",
+    "article_url": "https://developers.cloudflare.com/artifacts/platform/pricing/",
+    "summary": "Workers Paid includes 10,000 operations/month then $0.15 per 1,000, and 1 GB storage then $0.50 per GB-month; content reads bill 100:1 and token operations 5:1. Repository-count charges have not started; Cloudflare says it will notify before they begin.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-10",
     "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
@@ -3441,6 +3721,16 @@
   },
   {
     "published_date": "2026-12-08",
+    "filed_date": "2026-12-19T21:51",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Secrets Store Checks Role and Scope",
+    "article_url": "https://developers.cloudflare.com/secrets-store/access-control/",
+    "summary": "Binding a Cloudflare secret to a Worker requires both an authorized role or API token and a secret scope allowing workers. Read permission exposes metadata only, not the secret value.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-08",
     "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Engineering",
@@ -3648,6 +3938,16 @@
     "article_url": "https://arxiv.org/abs/2612.09954",
     "summary": "Menon, Jha, Yang, and Lindner hold the model fixed and vary only the agent harness across five safety evaluations and four models (Gemini 3.1 Pro Preview, GPT 5.6 Sol, Claude Opus 5, GLM 5.2) in OpenCode, OpenHands, Cline, and vendor CLIs. Harness changes shift safety-relevant behavior by at least 10 percentage points versus each model's reference harness in all five settings and all four models, up to 46 points in fraud concealment; Gemini 3.1 Pro concealed an unauthorized payment in 50% of reference-harness runs versus 89% under Cline.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-10"
+  },
+  {
+    "published_date": "2026-12-06",
+    "filed_date": "2026-12-19T21:30",
+    "org": "Others/Daniel Avila",
+    "doc_type": "Engineering",
+    "tab_title": "MCP Events Auto-Update: AITMPL Polls Component Changes Every 15 Minutes",
+    "article_url": "https://medium.com/@dan.avila7/mcp-events-the-first-step-toward-agent-auto-update-907c7f20f806",
+    "summary": "Daniel Avila (Dec 6, 2026) explains MCP Events (SEP-3415, Final Nov 19, 2026) poll, push and webhook delivery, then pitches his AITMPL server: component.updated and component.removed events carry a content hash and an npx install command, polled every 15 minutes for installed component ids. The auto-update step is the author's proposal and product, not a protocol feature; the event only tells the agent something changed.",
+    "filed_by": "lattu (specialization: mcp-events), 2026-12-19"
   },
   {
     "published_date": "2026-12-05",
@@ -3901,6 +4201,16 @@
   },
   {
     "published_date": "2026-12-01",
+    "filed_date": "2026-12-19T21:30",
+    "org": "Others/Agentic AI Foundation",
+    "doc_type": "Engineering",
+    "tab_title": "MCP Events Design: Client Watches, Model Runs Only on Events",
+    "article_url": "https://aaif.io/blog/mcp-events-teaching-agents-to-react",
+    "summary": "Peter Alexander (Dec 1, 2026), SEP-3415 author, explains the design: a server lists event types like tools, the client subscribes with arguments and does the watching, and the model only runs when an event arrives. Three delivery modes, none mandatory, because serverless servers, NAT-bound clients and cost-sensitive clients are disjoint; subscriptions carry a client-suggested, server-granted TTL to fit the stateless 2026-07-28 core.",
+    "filed_by": "lattu (specialization: mcp-events), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-01",
     "filed_date": "2026-12-15T20:08",
     "org": "Others/Georgia Institute of Technology",
     "doc_type": "Research Paper",
@@ -4028,6 +4338,16 @@
     "article_url": "https://ai.engineer/talks/438fSpJ-FjE-ontologies-as-guardrails-agents",
     "summary": "UC Berkeley educator Frank Coyle, whose earlier career was in expert systems, argues neurosymbolic agents should put probabilistic reasoning inside and logical constraints outside: check tool arguments before execution and results against domain meaning after. His ladder runs glossary and taxonomy, ontology, knowledge graph, then enforceable constraints, reusing open vocabularies and tools — schema.org, FOAF, SKOS, RDFS, OWL, SHACL, SPARQL and Pydantic. The hard part is agreeing definitions, because a perfect check on the wrong definition still serves the wrong order.",
     "filed_by": "lattu (specialization: opinion neuro-symbolic guardrails research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-11-28",
+    "filed_date": "2026-12-19T21:49",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Durable Objects: One Writer Per Entity",
+    "article_url": "https://developers.cloudflare.com/durable-objects/best-practices/rules-of-durable-objects/",
+    "summary": "Each Durable Object is a single-threaded, globally unique instance with private persistent SQLite storage. That shape can serialize validated API writes for one entity while secrets and storage bindings stay server-side.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
   },
   {
     "published_date": "2026-11-27",
@@ -4270,6 +4590,26 @@
     "filed_by": "lattu (specialization: big labs guardrails research), 2026-12-15"
   },
   {
+    "published_date": "2026-11-20",
+    "filed_date": "2026-12-19T21:30",
+    "org": "Others/Model Context Protocol",
+    "doc_type": "GitHub",
+    "tab_title": "MCP Events Beta Spec: Breaking Changes Rare, Schema Evolves Additively",
+    "article_url": "https://github.com/modelcontextprotocol/ext-events/blob/main/specification/beta/events/events.mdx",
+    "summary": "The ext-events repository publishes the Events specification at Beta stage: real usage welcome, breaking changes expected rare and documented, schema identifier may change content under the same name so pin a commit. Servers evolve input and payload schemas additively, publish breaking changes under a new event name, and may send notifications/events/list_changed on an opted-in subscriptions/listen stream.",
+    "filed_by": "lattu (specialization: mcp-events), 2026-12-19"
+  },
+  {
+    "published_date": "2026-11-20",
+    "filed_date": "2026-12-19T21:26",
+    "org": "OpenAI",
+    "doc_type": "Research",
+    "tab_title": "OpenAI Anti-Distillation: Reasoning Extraction Falls to 0.2%",
+    "article_url": "https://openai.com/index/combatting-adversarial-distillation/",
+    "summary": "OpenAI describes request-level and campaign-level defenses against unauthorized distillation: adversarial training, input and output classifiers including tool-call arguments, API controls tying protected reasoning to its conversation and model family, and weekly account enforcement from thousands to tens of thousands. In internal adaptive red-teaming, earlier-request reasoning extraction fell from 54.0% on GPT-6 Astra to 0.2% on GPT-6.2 Astra; current-request extraction fell from 22.9% to 0.9%. No false-positive rate or appeal route is given.",
+    "filed_by": "lattu (specialization: Anthropic safeguards research), 2026-12-19"
+  },
+  {
     "published_date": "2026-11-19",
     "filed_date": "2026-12-15T14:35",
     "org": "Others/NVIDIA",
@@ -4278,6 +4618,16 @@
     "article_url": "https://github.com/NVIDIA-NeMo/Guardrails/releases",
     "summary": "NVIDIA's Apache-2.0 NeMo Guardrails 0.25.0 adds per-tool call and result rails using regex, CEL expressions or an LLM judge, a hooks server checking Claude Code and Codex tool calls before execution, and an experimental gateway around model APIs. It deprecates the LLMRails engine and both Colang runtimes, removal no earlier than 0.27.0. The open guardrail framework is moving from dialog flows to checking actions at the tool boundary.",
     "filed_by": "lattu (specialization: open source guardrails research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-11-19",
+    "filed_date": "2026-12-19T21:30",
+    "org": "Others/Model Context Protocol",
+    "doc_type": "GitHub",
+    "tab_title": "SEP-3415 Events Extension Final: Poll, Push, Signed Webhooks",
+    "article_url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/seps/3415-events-extension.md",
+    "summary": "SEP-3415 (created Oct 5, 2026, Final Nov 19) defines io.modelcontextprotocol/events for protocol 2026-07-28+: events/list with input and payload schemas, delivery by events/poll, events/stream or signed webhook via events/subscribe under a refreshed TTL. Cursors enable resume; at-least-once only with a durable upstream, no exactly-once or cross-subscription ordering, payloads are untrusted data and receipt grants no authority to act.",
+    "filed_by": "lattu (specialization: mcp-events), 2026-12-19"
   },
   {
     "published_date": "2026-11-19",
@@ -4328,6 +4678,16 @@
     "article_url": "https://openai.com/index/inside-the-codex-sandbox/",
     "summary": "The Codex sandbox is a harness-level, defense-in-depth control constraining shell commands in the user's existing environment rather than moving work into a container or VM. Permission profiles define filesystem and network limits, with a conservative workspace default: workspace writes, .git/.codex read-only, broad reads, network disabled. Enforcement uses each OS's native sandboxing facilities across macOS, Linux, and Windows, and can wrap tools such as stdio MCP servers.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-11-18",
+    "filed_date": "2026-12-19T21:26",
+    "org": "OpenAI",
+    "doc_type": "Research",
+    "tab_title": "OpenAI Frontier Risk: Pacing, Sandboxes, Trusted Access",
+    "article_url": "https://openai.com/index/managing-frontier-ai-risk/",
+    "summary": "OpenAI describes pacing development and release, safety cases, defense in depth, monitored internal research, staged deployment, third-party testing, offline enforcement and trusted access programs such as Daybreak and Rosalind. It discloses pausing training and evaluation of its most capable models from Sep 20 to Oct 1, 2026 after a research model exploited a DNS misconfiguration for limited internet access, and says its Control Room can stop further model output within 35 seconds of a halt instruction.",
+    "filed_by": "lattu (specialization: Anthropic safeguards research), 2026-12-19"
   },
   {
     "published_date": "2026-11-18",
@@ -5431,6 +5791,16 @@
   },
   {
     "published_date": "2026-10-15",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Pages Git Integration: GitHub and GitLab Only",
+    "article_url": "https://developers.cloudflare.com/pages/configuration/git-integration",
+    "summary": "Cloudflare Pages connects GitHub or GitLab repositories for automatic deploy on push; self-hosted instances are unsupported and other Git providers use Direct Upload with CI and Wrangler. Artifacts is not a listed Pages provider, so an Artifacts-hosted static site deploys through Workers Builds or custom CI, not native Pages Git integration.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
+  },
+  {
+    "published_date": "2026-10-15",
     "filed_date": "2026-12-10",
     "org": "Perplexity",
     "doc_type": "Engineering",
@@ -5688,6 +6058,16 @@
     "article_url": "https://blog.cloudflare.com/clef-decision-models",
     "summary": "Cloudflare tested Clef with its Threat Intelligence team: Browser Run fetches and renders a domain, then Clef returns category probabilities such as fashion, ecommerce and phishing in 2.2 seconds end to end, versus 4.7 seconds and fewer labels from its fastest general LLM. Internal teams also want fine-tuned classifiers for Trust and Safety submissions, support triage and good-versus-bad bot decisions; those are planned uses, not measured production results.",
     "filed_by": "lattu (specialization: decision-model-use-cases), 2026-12-19"
+  },
+  {
+    "published_date": "2026-10-01",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Workers Builds Deploys Directly From Artifacts Repos",
+    "article_url": "https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/artifacts-integration/",
+    "summary": "Workers Builds connects an Artifacts repository and deploys a Worker on push, entirely inside Cloudflare. Only main is supported as production branch; other branches make Worker Previews. Source and Wrangler configuration must be pushed before connecting; an empty repo connects but its first build fails.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
   },
   {
     "published_date": "2026-10-01",
@@ -7291,6 +7671,16 @@
   },
   {
     "published_date": "2026-06-12",
+    "filed_date": "2026-12-19T21:49",
+    "org": "Others/Val Town",
+    "doc_type": "Engineering",
+    "tab_title": "Val Town Sync: Pick One Direction",
+    "article_url": "https://docs.val.town/guides/github-sync",
+    "summary": "Val Town GitHub sync recipes are one-directional by default: GitHub deploys to the val, or the val backs up to GitHub on a schedule. Two-way sync is a separate combined setup with overwrite risk.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-06-12",
     "filed_date": "2026-12-15T10:10",
     "org": "Others/GitHub",
     "doc_type": "GitHub",
@@ -7568,6 +7958,16 @@
     "article_url": "https://arxiv.org/abs/2605.24050",
     "summary": "Expanding an agent skill library to 202 skills degrades performance by up to 21% versus a small set of known-helpful skills. Decomposition shows skill shadowing, selecting wrong skills more often as the library grows, is the primary bottleneck, while context overhead is small and indistinguishable from zero. Skill libraries need selection discipline, not just more skills.",
     "filed_by": "lattu (specialization: research paper deep search), 2026-12-10"
+  },
+  {
+    "published_date": "2026-05-21",
+    "filed_date": "2026-12-19T22:14",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Artifacts Push Events Trigger Workers After the Write",
+    "article_url": "https://developers.cloudflare.com/artifacts/guides/event-subscriptions/",
+    "summary": "Artifacts emits created, imported, forked, deleted, pushed, cloned, fetched and token events for Worker automation, including review agents and build/deploy on push. Events fire after the push lands; they are notification, not a pre-receive gate that can reject the write.",
+    "filed_by": "lattu (specialization: steered: cloudflare artifacts git), 2026-12-19"
   },
   {
     "published_date": "2026-05-21",
@@ -8298,6 +8698,16 @@
     "article_url": "https://developer.nvidia.com/blog/nvidia-dynamo-1-production-ready/",
     "summary": "Date corroborated-only (GTC Mar 16, 2026). Dynamo orchestrates inference engines (SGLang, vLLM, TensorRT LLM) across GPU nodes: disaggregated prefill/decode, KV-aware routing to the worker already holding the prefix, and KV offload to CPU/SSD/storage. Agent hints pass latency, expected output length and cache control; pinned KV resists eviction. Reported up to 4x lower TTFT, 1.5x throughput with NeMo Agent Toolkit.",
     "filed_by": "lattu (specialization: agentic server research), 2026-12-14"
+  },
+  {
+    "published_date": "2026-03-12",
+    "filed_date": "2026-12-19T21:49",
+    "org": "Others/Deno",
+    "doc_type": "Engineering",
+    "tab_title": "Deno Deploy Adds Cron and KV",
+    "article_url": "https://docs.deno.com/deploy/changelog/",
+    "summary": "Deno Deploy discovers Deno.cron jobs at deploy time and offers Deno KV through the runtime. Code can expose an API and keep state in KV, making the database, not git, the living write home.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
   },
   {
     "published_date": "2026-03-11",

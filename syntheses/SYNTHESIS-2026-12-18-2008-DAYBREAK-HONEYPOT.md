@@ -105,3 +105,6 @@ Nor does “could no longer succeed” mean impossible. It means the tested mode
 
 ## Since published
 - Dec 19: Continued in [How Agents Find Bugs](#s/2026-12-19-1930-vulnerability-discovery).
+
+## Since published
+- Dec 19: Confirmed by [OpenAI's frontier-risk account](https://openai.com/index/managing-frontier-ai-risk/), which names Daybreak among its trusted access programs inside staged deployment and monitored internal research.

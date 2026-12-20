@@ -1,0 +1,105 @@
+{
+ "run": "2026-12-19T22:13",
+ "kind": "steered",
+ "agent": "lattu",
+ "topic": "Cloudflare Artifacts git and one-place deploy API access",
+ "lanes": [
+  {
+   "id": "cloudflare-artifacts",
+   "checked": [
+    "https://developers.cloudflare.com/changelog/post/2026-12-10-artifacts-ga/",
+    "https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/artifacts-integration/",
+    "https://developers.cloudflare.com/artifacts/guides/authentication/",
+    "https://developers.cloudflare.com/artifacts/api/workers-binding/",
+    "https://developers.cloudflare.com/artifacts/guides/event-subscriptions/",
+    "https://developers.cloudflare.com/artifacts/platform/limits",
+    "https://developers.cloudflare.com/artifacts/platform/pricing/",
+    "https://cask.build/blog/cask-on-artifacts",
+    "https://zentered-studios.com/blog/artifacts-repo-per-task/",
+    "https://developers.cloudflare.com/pages/configuration/git-integration",
+    "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+    "https://developers.cloudflare.com/changelog/product/artifacts/",
+    "https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/",
+    "https://developers.cloudflare.com/artifacts/guides/build-and-deploy-on-push/",
+    "https://developers.cloudflare.com/artifacts/guides/import-repositories/"
+   ],
+   "newest": {
+    "title": "Artifacts Binding: Create, Fork, Import, Read Files",
+    "url": "https://developers.cloudflare.com/artifacts/api/workers-binding/",
+    "date": "2026-12-17"
+   },
+   "candidates": [
+    {
+     "url": "https://developers.cloudflare.com/changelog/post/2026-12-10-artifacts-ga/",
+     "decision": "rejected",
+     "reason": "Others marketing-only; GA covered by existing Scaling Git row"
+    },
+    {
+     "url": "https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/artifacts-integration/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/artifacts/guides/authentication/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/artifacts/api/workers-binding/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/artifacts/guides/event-subscriptions/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/artifacts/platform/limits",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/artifacts/platform/pricing/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://cask.build/blog/cask-on-artifacts",
+     "decision": "filed"
+    },
+    {
+     "url": "https://zentered-studios.com/blog/artifacts-repo-per-task/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/pages/configuration/git-integration",
+     "decision": "filed"
+    },
+    {
+     "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+     "decision": "duplicate",
+     "reason": "already filed; cited as existing row"
+    },
+    {
+     "url": "https://developers.cloudflare.com/artifacts/guides/build-and-deploy-on-push/",
+     "decision": "skipped",
+     "reason": "custom CI detail covered by Workers Builds integration row"
+    },
+    {
+     "url": "https://developers.cloudflare.com/artifacts/guides/import-repositories/",
+     "decision": "skipped",
+     "reason": "import covered by Workers binding row"
+    }
+   ]
+  }
+ ],
+ "filed": [
+  "https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/artifacts-integration/",
+  "https://developers.cloudflare.com/artifacts/guides/authentication/",
+  "https://developers.cloudflare.com/artifacts/api/workers-binding/",
+  "https://developers.cloudflare.com/artifacts/guides/event-subscriptions/",
+  "https://developers.cloudflare.com/artifacts/platform/limits",
+  "https://developers.cloudflare.com/artifacts/platform/pricing/",
+  "https://cask.build/blog/cask-on-artifacts",
+  "https://zentered-studios.com/blog/artifacts-repo-per-task/",
+  "https://developers.cloudflare.com/pages/configuration/git-integration"
+ ],
+ "articles": [
+  "2026-12-19-2213-cloudflare-git"
+ ]
+}

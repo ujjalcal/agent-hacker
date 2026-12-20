@@ -8,6 +8,7 @@ published_date required.
 import csv
 import hashlib
 import json
+import subprocess
 import re
 import sys
 from collections import Counter
@@ -43,13 +44,49 @@ def clean_link(u):
     u = re.sub(r"(arxiv\.org/abs/[\w.]+)v\d+$", r"\1", u)
     return u
 
+CONTENT_PATHS = ("data/", "syntheses/", "runs/")
+RULE_PATHS = ("scripts/", ".agents/", "templates/", "_headers")
+GENERATED = ("data/catalog.csv",)  # rebuilt by build.py on every run
+
+
+def mixed_commit_check():
+    """spec #75: a change set that touches content and the rules that
+    check content is refused; rule changes ship in their own commit."""
+    try:
+        out = subprocess.run(
+            ["git", "status", "--porcelain", "--untracked-files=all"],
+            cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    except (OSError, subprocess.CalledProcessError):
+        return  # no git (e.g. a build host): nothing to compare
+    paths = [ln[3:].split(" -> ")[-1].strip('"') for ln in out.splitlines()]
+    paths = [p for p in paths if p not in GENERATED]
+    content = sorted(p for p in paths if p.startswith(CONTENT_PATHS))
+    rules = sorted(p for p in paths if p.startswith(RULE_PATHS))
+    if content and rules:
+        err("uncommitted changes touch both content ("
+            + ", ".join(content[:3]) + ") and rules ("
+            + ", ".join(rules[:3]) + "): commit rule changes separately "
+            "(spec #75)")
+
+
 def main():
     # spec #71: pages are built outputs (gitignored), so build first;
     # a fresh clone then checks cleanly.
     sys.path.insert(0, str(ROOT / "scripts"))
     import build as _b
     _b.build_all()
-    rows = json.loads((ROOT / "data/catalog.json").read_text())
+    cat_text = (ROOT / "data/catalog.json").read_text()
+    rows = json.loads(cat_text)
+    # spec #75: the catalog is written only by add_row.py, so it must be
+    # byte-identical to what add_row.py writes (order, indent, escaping)
+    import add_row as _add_row
+    canon = json.dumps(sorted(rows, key=_add_row.sort_key),
+                       ensure_ascii=False, indent=2) + "\n"
+    if cat_text != canon:
+        err("data/catalog.json is not as scripts/add_row.py writes it "
+            "(order, indent or escaping changed): file rows only through "
+            "add_row.py (spec #75)")
+    mixed_commit_check()
     ref = max(r["filed_date"][:10] for r in rows)
     ref_d = date.fromisoformat(ref)
 

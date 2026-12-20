@@ -83,6 +83,8 @@
   "https://docs.espressif.com/projects/esp-jumpstart/en/latest/esp32/security.html": "product security documentation",
   "https://monogoto.io/2026/05/12/softsim-for-nordic-nrf91/": "vendor SoftSIM explainer; Others marketing-only, cited for profile identity and starting price",
   "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback": "product docs, frontier_llm refusal category, billing, fallback visibility and sticky routing",
-  "https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-5-or-opus-5-5": "support docs, current frontier LLM fallback behavior and feedback route"
+  "https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-5-or-opus-5-5": "support docs, current frontier LLM fallback behavior and feedback route",
+  "https://docs.aws.amazon.com/sagemaker/latest/dg/customizing-models-distillation-sequence-level-knowledge-distillation.html": "product docs, no publication date shown",
+  "https://developers.openai.com/cookbook/examples/leveraging_model_distillation_to_fine-tune_a_model": "product cookbook, no publication date shown"
  }
 }

@@ -2101,6 +2101,16 @@
   },
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-20T08:27",
+    "org": "Google",
+    "doc_type": "Research Paper",
+    "tab_title": "Model Specializer Paper: Verification Gates Cut Failures 15% to 5%",
+    "article_url": "https://arxiv.org/abs/2612.25603",
+    "summary": "Chufan Gao and 18 Google co-authors describe an agentic system that profiles data, partitions it, selects metrics and evaluates a baseline before routing to supervised fine-tuning or automated prompt optimization. Across 50 runs on five primary tasks, held-out performance improved in 76% of runs, averaging +11.7 points for open models and +7.5 for API models. In 150 adversarial simulated-user runs, preconditions and response auditing cut failures from about 15% to 5%; evaluation was in a simplified simulated environment.",
+    "filed_by": "lattu (specialization: model-specializer), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-16T21:07",
     "org": "AWS",
     "doc_type": "Engineering",

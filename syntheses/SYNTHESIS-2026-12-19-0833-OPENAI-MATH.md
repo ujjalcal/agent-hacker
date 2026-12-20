@@ -60,4 +60,5 @@ Watch coverage third. More Lean formalizations, outside checks beyond headlines,
 
 ## Since published
 
+- Dec 19: Continued in [Capability Outruns Deployment](#s/2026-12-19-1109-capability-gaps).
 - Dec 20: Confirmed by [family 386](https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf): four manuscripts claim the Birch and Swinnerton-Dyer rank conjecture over Q, with the leading coefficient left undetermined in general.

@@ -63,6 +63,10 @@ back, `references/readback.md`) decides the thread; writing carries it:
   confirms, contradicts, or corrects. A synthesis id is its file name
   without `SYNTHESIS-` and `.md`, lowercased; `#s/<id>` is its
   permalink on the site.
+- Builds-on opening stays short. One predecessor per bullet: linked
+  title plus one correlation clause. Never stack every `builds_on`
+  title, their summaries, and this piece's thesis into one opening
+  bullet — the thesis gets its own line after the thread is named.
 - Article links are evidence only and never carry a synthesis title.
 - No closing See also list: it repeats the opening. Forward links
   live on the earlier synthesis as dated `## Since published`
@@ -185,14 +189,34 @@ kind and date-only names.
   `## Blind spots`, `## What to watch`, filed-by line last
   (not rendered).
   `## Since published` is added later by stage 5 and renders last.
+- Headlines are 2–6 simple words, prefer 3–5. The words say what
+  the article is about, in plain spoken language. No clever phrase,
+  metaphor, personification, abstract noun stack, or two-sentence
+  punchline. A stranger must know the topic in five seconds. The
+  point sentence in metadata and the opening carry the argument;
+  the headline only names the subject. `check.py` enforces 2–6
+  words and no sentence punctuation except a final question mark.
+  Never an internal angle label ("Legal Angle:", "Industry:").
 - Inline claim links on the key phrase, number, or org, in site and
   markdown. No Evidence section.
-- 14–18 `==highlights==` in a Deep dive (10–14 Update): scanning anchors, roughly one per paragraph/bullet cluster, every section; short phrases only; mixed format must not reduce the count.
-- Format, length limits and voice: the agent-hacker-taste skill is
-  the one home (mixed bullets/paragraphs, bullet and paragraph word
-  limits, plain explanation first); `check.py` enforces the limits
-  on new syntheses. Plain lines in the markdown render as
-  paragraphs, `- ` lines as bullets.
+- Mixed format: bullets for scan points (lists, numbers, comparisons,
+  caveats, builds-on links); paragraphs for story, explanation, and
+  verdict flow. A piece that is all bullets reads like notes; a piece
+  that is all paragraphs cannot be scanned.
+- Length limits: a bullet at most 45 words, a paragraph at most 70
+  words. Count words with links and `==` highlight marks stripped;
+  `check.py` enforces both on new syntheses. One idea per bullet,
+  one movement of thought per paragraph. Split compound units: a
+  claim, its number, its caveat, and its meaning are separate
+  bullets or paragraphs when together they form a wall.
+- 14–18 `==highlights==` in a Deep dive (10–14 Update): scanning
+  anchors, roughly one per paragraph/bullet cluster, every section;
+  short phrases only, never whole sentences; mixed format must not
+  reduce the count. If a bullet carries a number, a contrast, or
+  the point of its section and nothing is highlighted, highlight
+  the shortest phrase that carries it.
+- Voice judgment lives in the agent-hacker-taste skill. Plain lines
+  in the markdown render as paragraphs, `- ` lines as bullets.
 - Confirmed vs unconfirmed kept separate; verified numbers/dates.
 - English only. Neutral public tone.
 - Privacy: no maintainer's private work or strategy, in any industry.

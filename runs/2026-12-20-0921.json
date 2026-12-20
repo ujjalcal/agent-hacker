@@ -1,0 +1,93 @@
+{
+ "run": "2026-12-20T09:21",
+ "kind": "steered",
+ "agent": "lattu",
+ "topic": "Cloudflare Wrangler what is it",
+ "lanes": [
+  {
+   "id": "cloudflare-wrangler",
+   "checked": [
+    "https://developers.cloudflare.com/workers/wrangler/commands",
+    "https://developers.cloudflare.com/workers/wrangler/configuration/",
+    "https://developers.cloudflare.com/workers/local-development",
+    "https://developers.cloudflare.com/workers/versions-and-deployments/",
+    "https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks",
+    "https://developers.cloudflare.com/workers/authorization",
+    "https://developers.cloudflare.com/workers/ci-cd/builds/configuration/",
+    "https://developers.cloudflare.com/artifacts/api/wrangler",
+    "https://developers.cloudflare.com/workers/local-development/environment-variables",
+    "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+    "https://developers.cloudflare.com/cf/agents/",
+    "https://developers.cloudflare.com/workers/wrangler/commands/pages",
+    "https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/"
+   ],
+   "newest": {
+    "title": "Cloudflare's own MCP servers",
+    "url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+    "date": "2026-12-14"
+   },
+   "candidates": [
+    {
+     "url": "https://developers.cloudflare.com/workers/wrangler/commands",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/workers/wrangler/configuration/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/workers/local-development",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/workers/versions-and-deployments/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/workers/authorization",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/workers/ci-cd/builds/configuration/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/artifacts/api/wrangler",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/workers/local-development/environment-variables",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/cf/agents/",
+     "decision": "filed"
+    }
+   ]
+  }
+ ],
+ "filed": [
+  "https://developers.cloudflare.com/workers/wrangler/commands",
+  "https://developers.cloudflare.com/workers/wrangler/configuration/",
+  "https://developers.cloudflare.com/workers/local-development",
+  "https://developers.cloudflare.com/workers/versions-and-deployments/",
+  "https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks",
+  "https://developers.cloudflare.com/workers/authorization",
+  "https://developers.cloudflare.com/workers/ci-cd/builds/configuration/",
+  "https://developers.cloudflare.com/artifacts/api/wrangler",
+  "https://developers.cloudflare.com/workers/local-development/environment-variables",
+  "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+  "https://developers.cloudflare.com/cf/agents/"
+ ],
+ "articles": [
+  "2026-12-20-0921-cloudflare-wrangler"
+ ]
+}

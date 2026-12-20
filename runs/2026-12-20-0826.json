@@ -1,0 +1,50 @@
+{
+ "run": "2026-12-20T08:26",
+ "kind": "steered",
+ "agent": "lattu",
+ "topic": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+ "lanes": [
+  {
+   "id": "model-specializer",
+   "checked": [
+    "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "https://arxiv.org/abs/2612.25603",
+    "https://developers.openai.com/cookbook/examples/leveraging_model_distillation_to_fine-tune_a_model",
+    "https://docs.aws.amazon.com/sagemaker/latest/dg/customizing-models-distillation-sequence-level-knowledge-distillation.html",
+    "https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk",
+    "https://commandline.microsoft.com/owning-the-learning-loop-continuous-improvement-down-to-the-weights/"
+   ],
+   "newest": {
+    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "date": "2026-12-18"
+   },
+   "candidates": [
+    {
+     "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+     "decision": "duplicate"
+    },
+    {
+     "url": "https://arxiv.org/abs/2612.25603",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.openai.com/cookbook/examples/leveraging_model_distillation_to_fine-tune_a_model",
+     "decision": "rejected",
+     "reason": "product cookbook background, no date shown"
+    },
+    {
+     "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/customizing-models-distillation-sequence-level-knowledge-distillation.html",
+     "decision": "rejected",
+     "reason": "product docs background, no date shown"
+    }
+   ]
+  }
+ ],
+ "filed": [
+  "https://arxiv.org/abs/2612.25603"
+ ],
+ "articles": [
+  "2026-12-20-0826-model-specializer"
+ ]
+}

@@ -1,0 +1,657 @@
+{
+ "run": "2026-12-20T07:44",
+ "kind": "scheduled",
+ "agent": "lattu",
+ "lanes": [
+  {
+   "id": "org-anthropic",
+   "checked": [
+    "https://anthropic.com/research/"
+   ],
+   "newest": {
+    "title": "Progress on FlashProve",
+    "url": "https://www.anthropic.com/research/progress-on-flashprove",
+    "date": "2026-12-19"
+   },
+   "candidates": [
+    {
+     "url": "https://www.anthropic.com/research/progress-on-flashprove",
+     "decision": "duplicate",
+     "reason": "already filed"
+    }
+   ]
+  },
+  {
+   "id": "org-openai",
+   "checked": [
+    "https://openai.com/index/"
+   ],
+   "newest": {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/",
+    "date": "2026-12-18"
+   },
+   "candidates": [
+    {
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+     "decision": "duplicate",
+     "reason": "already filed"
+    }
+   ]
+  },
+  {
+   "id": "org-google",
+   "checked": [
+    "https://research.google/blog/",
+    "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+   ],
+   "newest": {
+    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "date": "2026-12-18"
+   },
+   "candidates": [
+    {
+     "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+     "decision": "filed"
+    }
+   ]
+  },
+  {
+   "id": "org-microsoft",
+   "checked": [
+    "search: Microsoft AWS Meta Databricks Perplexity agent December 19 2026"
+   ],
+   "newest": {
+    "title": "Announcing availability of Muse models from Meta in Microsoft Foundry",
+    "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry/4582214",
+    "date": "2026-12-18"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-aws",
+   "checked": [
+    "search: Microsoft AWS Meta Databricks Perplexity agent December 19 2026"
+   ],
+   "newest": {
+    "title": "Understanding AI agent costs: agent-level cost visibility with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+    "date": "2026-12-18"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-meta",
+   "checked": [
+    "search: Microsoft AWS Meta Databricks Perplexity agent December 19 2026"
+   ],
+   "newest": {
+    "title": "Muse Glimmer 1.5",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "date": "2026-12-18"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-databricks",
+   "checked": [
+    "search: Databricks Unity Ontology open source December 2026",
+    "https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every"
+   ],
+   "newest": {
+    "title": "Unity Ontology introduced",
+    "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every",
+    "date": "2026-12-16"
+   },
+   "candidates": [
+    {
+     "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every",
+     "decision": "filed"
+    }
+   ]
+  },
+  {
+   "id": "org-perplexity",
+   "checked": [
+    "https://www.perplexity.ai/hub/blog",
+    "https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work"
+   ],
+   "newest": {
+    "title": "Engineering Teammates take on everyday work",
+    "url": "https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work",
+    "date": "2026-12-18"
+   },
+   "candidates": [
+    {
+     "url": "https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work",
+     "decision": "filed"
+    },
+    {
+     "url": "https://www.perplexity.ai/hub/blog/context-poisoning",
+     "decision": "skipped",
+     "reason": "explainer, no measurement"
+    }
+   ]
+  },
+  {
+   "id": "org-scale-ai",
+   "checked": [
+    "search: Scale AI Thinking Machines Physical Intelligence DeepSeek TypeSafe Manifest December 19 2026"
+   ],
+   "newest": {
+    "title": "PSI Bench",
+    "url": "https://labs.scale.com/blog/psi-bench",
+    "date": "2026-12-17"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-harvey",
+   "checked": [
+    "search: Harvey Ramp Shopify Uber Cognition Decagon agent December 2026"
+   ],
+   "newest": {
+    "title": "Command Center Analytics Agent",
+    "url": "https://harvey.ai/blog/",
+    "date": "2026-12-18"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-ramp",
+   "checked": [
+    "search: Harvey Ramp Shopify Uber Cognition Decagon agent December 2026"
+   ],
+   "newest": {
+    "title": "",
+    "url": "",
+    "date": ""
+   },
+   "candidates": [],
+   "unreachable": "builders.ramp.com/post/ extracted no readable text; search found no engineering signal"
+  },
+  {
+   "id": "org-shopify",
+   "checked": [
+    "search: Harvey Ramp Shopify Uber Cognition Decagon agent December 2026"
+   ],
+   "newest": {
+    "title": "Storefront Renderer Rust rewrite",
+    "url": "https://shopify.engineering/",
+    "date": "2026-12-08"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-uber",
+   "checked": [
+    "search: Harvey Ramp Shopify Uber Cognition Decagon agent December 2026"
+   ],
+   "newest": {
+    "title": "AI Agent Platform job postings",
+    "url": "https://www.uber.com/careers/",
+    "date": "2026-12-17"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-spacex",
+   "checked": [
+    "search: Stripe Palantir Cursor Salesforce Adobe agent December 19 2026"
+   ],
+   "newest": {
+    "title": "Grok IDC MarketScape Leader",
+    "url": "https://grok.com/news/",
+    "date": "2026-12-10"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-cognition",
+   "checked": [
+    "search: Harvey Ramp Shopify Uber Cognition Decagon agent December 2026"
+   ],
+   "newest": {
+    "title": "Cognition acquires Zellic and V12",
+    "url": "https://cognition.com/blog/",
+    "date": "2026-12-16"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-thinking-machines",
+   "checked": [
+    "search: Scale AI Thinking Machines Physical Intelligence DeepSeek TypeSafe Manifest December 19 2026"
+   ],
+   "newest": {
+    "title": "TinkerBench",
+    "url": "https://www.thinkingmachines.ai/news/tinkerbench/",
+    "date": "2026-12-18"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-stripe",
+   "checked": [
+    "search: Stripe Palantir Cursor Salesforce Adobe agent December 19 2026"
+   ],
+   "newest": {
+    "title": "Database Mirroring",
+    "url": "https://stripe.dev/blog/",
+    "date": "2026-12-15"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-palantir",
+   "checked": [
+    "search: Stripe Palantir Cursor Salesforce Adobe agent December 19 2026"
+   ],
+   "newest": {
+    "title": "Inkling models added to AIP",
+    "url": "https://www.palantir.com/",
+    "date": "2026-12-10"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-cursor",
+   "checked": [
+    "search: Stripe Palantir Cursor Salesforce Adobe agent December 19 2026"
+   ],
+   "newest": {
+    "title": "Security incident update",
+    "url": "https://cursor.com/blog/",
+    "date": "2026-11-13"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-decagon",
+   "checked": [
+    "search: Harvey Ramp Shopify Uber Cognition Decagon agent December 2026"
+   ],
+   "newest": {
+    "title": "Decagon MCP",
+    "url": "https://decagon.ai/blog/",
+    "date": "2026-12-16"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-physical-intelligence",
+   "checked": [
+    "search: Scale AI Thinking Machines Physical Intelligence DeepSeek TypeSafe Manifest December 19 2026"
+   ],
+   "newest": {
+    "title": "pi1",
+    "url": "https://www.pi.website/blog/pi1",
+    "date": "2026-12-16"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-8090",
+   "checked": [
+    "search: Scale AI Thinking Machines Physical Intelligence DeepSeek TypeSafe Manifest December 19 2026"
+   ],
+   "newest": {
+    "title": "",
+    "url": "",
+    "date": ""
+   },
+   "candidates": [],
+   "unreachable": "homepage only, no dated newest item found"
+  },
+  {
+   "id": "org-deepseek",
+   "checked": [
+    "search: Scale AI Thinking Machines Physical Intelligence DeepSeek TypeSafe Manifest December 19 2026"
+   ],
+   "newest": {
+    "title": "3FS update",
+    "url": "https://github.com/deepseek-ai/",
+    "date": "2026-12-19"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-salesforce",
+   "checked": [
+    "search: Stripe Palantir Cursor Salesforce Adobe agent December 19 2026"
+   ],
+   "newest": {
+    "title": "Salesforce in Claude GA",
+    "url": "https://www.salesforce.com/",
+    "date": "2026-12-15"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-adobe",
+   "checked": [
+    "search: Stripe Palantir Cursor Salesforce Adobe agent December 19 2026"
+   ],
+   "newest": {
+    "title": "Adobe tools for Muse",
+    "url": "https://www.adobe.com/",
+    "date": "2026-12-10"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-typesafe",
+   "checked": [
+    "search: Scale AI Thinking Machines Physical Intelligence DeepSeek TypeSafe Manifest December 19 2026"
+   ],
+   "newest": {
+    "title": "Jev 1.16 LTS",
+    "url": "https://docs.typesafe.ai/models",
+    "date": "2026-12-17"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-manifest",
+   "checked": [
+    "search: Scale AI Thinking Machines Physical Intelligence DeepSeek TypeSafe Manifest December 19 2026"
+   ],
+   "newest": {
+    "title": "Harbor Hub GA",
+    "url": "https://www.manifest.sh/",
+    "date": "2026-12-15"
+   },
+   "candidates": []
+  },
+  {
+   "id": "angle-models-harness",
+   "checked": [
+    "search: Anthropic OpenAI Google agent research December 20 2026"
+   ],
+   "newest": {
+    "title": "INTELLECT-4",
+    "url": "https://www.primeintellect.ai/blog/intellect-4",
+    "date": "2026-12-18"
+   },
+   "candidates": []
+  },
+  {
+   "id": "angle-coding-agents",
+   "checked": [
+    "search: Siddhant Khare agent pull requests repairs 84000",
+    "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges"
+   ],
+   "newest": {
+    "title": "What happens after an agent pull request merges",
+    "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+    "date": "2026-12-17"
+   },
+   "candidates": [
+    {
+     "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+     "decision": "filed"
+    }
+   ]
+  },
+  {
+   "id": "angle-computer-browser-use",
+   "checked": [
+    "search: coding agents computer use agents benchmark December 2026"
+   ],
+   "newest": {
+    "title": "Skydive",
+    "url": "https://openai.com/",
+    "date": "2026-12-14"
+   },
+   "candidates": []
+  },
+  {
+   "id": "angle-multi-agent",
+   "checked": [
+    "search: AI agents engineering blog December 19 20 2026 evals harness"
+   ],
+   "newest": {
+    "title": "Patterns for building persistent agents",
+    "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+    "date": "2026-12-20"
+   },
+   "candidates": []
+  },
+  {
+   "id": "angle-memory-context",
+   "checked": [
+    "search: LCM-X Hermes Agent memory plugin audit",
+    "https://arxiv.org/abs/2612.25039"
+   ],
+   "newest": {
+    "title": "Lossless Is Not a Benchmark Score",
+    "url": "https://arxiv.org/abs/2612.25039",
+    "date": "2026-12-15"
+   },
+   "candidates": [
+    {
+     "url": "https://arxiv.org/abs/2612.25039",
+     "decision": "filed"
+    }
+   ]
+  },
+  {
+   "id": "angle-evals",
+   "checked": [
+    "search: AI agents engineering blog December 19 20 2026 evals harness"
+   ],
+   "newest": {
+    "title": "Vending-Bench 3",
+    "url": "https://andonlabs.com/evals/vending-bench-3",
+    "date": "2026-12-20"
+   },
+   "candidates": []
+  },
+  {
+   "id": "angle-safety-security",
+   "checked": [
+    "search: HSBC bans third-party autonomous AI agents December 2026"
+   ],
+   "newest": {
+    "title": "Expanding safeguards for AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "date": "2026-12-18"
+   },
+   "candidates": []
+  },
+  {
+   "id": "angle-infra-cost",
+   "checked": [
+    "search: AI agents engineering blog December 19 20 2026 evals harness"
+   ],
+   "newest": {
+    "title": "SpannerCG code graphs",
+    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "date": "2026-12-19"
+   },
+   "candidates": []
+  },
+  {
+   "id": "angle-production",
+   "checked": [
+    "search: Microsoft AWS Meta Databricks Perplexity agent December 19 2026"
+   ],
+   "newest": {
+    "title": "How Databricks runs 700 software factories",
+    "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
+    "date": "2026-12-17"
+   },
+   "candidates": []
+  },
+  {
+   "id": "angle-open-source",
+   "checked": [
+    "search: Databricks Unity Ontology open source December 2026"
+   ],
+   "newest": {
+    "title": "INTELLECT-4",
+    "url": "https://www.primeintellect.ai/blog/intellect-4",
+    "date": "2026-12-18"
+   },
+   "candidates": []
+  },
+  {
+   "id": "angle-protocols",
+   "checked": [
+    "search: MCP A2A agent protocol December 2026",
+    "search: Interoperable Context initiative agents"
+   ],
+   "newest": {
+    "title": "OpenAI Agents SDK 0.28 A2A client",
+    "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+    "date": "2026-12-18"
+   },
+   "candidates": [
+    {
+     "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+     "decision": "skipped",
+     "reason": "release notes, thin mechanism beyond prior filing"
+    }
+   ]
+  },
+  {
+   "id": "angle-neuro-symbolic",
+   "checked": [
+    "search: neuro-symbolic agents UORF AWS open source December 2026"
+   ],
+   "newest": {
+    "title": "UORF not yet shipped, November update",
+    "url": "https://builder.aws.com/content/3IGLWgHjfZrPDdwBG3XQaXb5fgQ/how-we-built-a-formally-verified-fraud-rules-engine-with-z-cedar-and-drools-on-aws",
+    "date": "2026-11-16"
+   },
+   "candidates": []
+  },
+  {
+   "id": "industry",
+   "checked": [
+    "industry: finance",
+    "search: HSBC bans third-party autonomous AI agents",
+    "https://www.hsbc.com/ai-agents"
+   ],
+   "newest": {
+    "title": "Keep your online banking safe \u2013 do not share login details with third-party agents",
+    "url": "https://www.hsbc.com/ai-agents",
+    "date": "2026-12-16"
+   },
+   "candidates": [
+    {
+     "url": "https://www.hsbc.com/ai-agents",
+     "decision": "filed"
+    }
+   ]
+  },
+  {
+   "id": "surface-github-trending",
+   "checked": [
+    "https://github.com/trending?since=weekly"
+   ],
+   "newest": {
+    "title": "BitterSecurity/Decepticon",
+    "url": "https://github.com/trending?since=weekly",
+    "date": "2026-12-20"
+   },
+   "candidates": [
+    {
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "decision": "duplicate",
+     "reason": "already filed"
+    }
+   ]
+  },
+  {
+   "id": "surface-arxiv",
+   "checked": [
+    "https://arxiv.org/list/cs.AI/recent",
+    "https://arxiv.org/abs/2612.25039"
+   ],
+   "newest": {
+    "title": "cs.AI recent, Fri 18 Dec 2026 entries",
+    "url": "https://arxiv.org/list/cs.AI/recent",
+    "date": "2026-12-18"
+   },
+   "candidates": [
+    {
+     "url": "https://arxiv.org/abs/2612.25039",
+     "decision": "filed"
+    }
+   ]
+  },
+  {
+   "id": "surface-hacker-news",
+   "checked": [
+    "https://news.ycombinator.com/"
+   ],
+   "newest": {
+    "title": "Hacker News front page",
+    "url": "https://news.ycombinator.com/",
+    "date": "2026-12-20"
+   },
+   "candidates": []
+  },
+  {
+   "id": "slow-opinion",
+   "checked": [
+    "search: Anthropic OpenAI Google agent research December 20 2026"
+   ],
+   "newest": {
+    "title": "Elad Gil: AI 10X in 2027",
+    "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+    "date": "2026-12-20"
+   },
+   "candidates": [
+    {
+     "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+     "decision": "duplicate",
+     "reason": "already filed"
+    }
+   ]
+  },
+  {
+   "id": "slow-competitions",
+   "checked": [
+    "search: agent competitions conferences call for papers December 2026 ARC Prize Kaggle"
+   ],
+   "newest": {
+    "title": "ARC Prize 2026 results announced",
+    "url": "https://arcprize.org/competitions/2026/archive",
+    "date": "2026-12-04"
+   },
+   "candidates": [
+    {
+     "url": "https://arcprize.org/competitions/2026/archive",
+     "decision": "skipped",
+     "reason": "results already known, no new contest"
+    }
+   ]
+  },
+  {
+   "id": "slow-conferences",
+   "checked": [
+    "search: agent competitions conferences call for papers December 2026"
+   ],
+   "newest": {
+    "title": "ICML 2027 call",
+    "url": "https://arcprize.org/competitions/2026/archive",
+    "date": "2026-12-04"
+   },
+   "candidates": []
+  }
+ ],
+ "filed": [
+  "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+  "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+  "https://www.hsbc.com/ai-agents",
+  "https://arxiv.org/abs/2612.25039",
+  "https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every",
+  "https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work"
+ ],
+ "articles": [
+  "2026-12-20-0744"
+ ]
+}

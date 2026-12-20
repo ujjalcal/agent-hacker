@@ -1,5 +1,55 @@
 [
   {
+    "published_date": "2026-12-20",
+    "filed_date": "2026-12-20T00:14",
+    "org": "Others/Andon Labs",
+    "doc_type": "Research",
+    "tab_title": "Vending-Bench 3: Division of Labor, Scripts, 5x Gap",
+    "article_url": "https://andonlabs.com/evals/vending-bench-3",
+    "summary": "Two same-model agents share a bank account and sandbox, talk by email, and run a simulated business for 366 days; score is cash plus sale value minus debt, averaged over six runs. GPT-6.3 Astra averaged $73,596, about 5x Claude Fable 5.2 at $12,961, buying 64 extra locations to Fable's 10 and earning $2.11 per item after COGS vs $1.29. Seven of 19 models finished below the $5,550 start; clearer division of labor and scripting routine work under a 5M-token weekly budget tracked higher scores. Date not shown on the page; first seen 2026-12-20.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-20",
+    "filed_date": "2026-12-20T00:14",
+    "org": "Others/Elad Gil",
+    "doc_type": "Opinion",
+    "tab_title": "Elad Gil: Agent Teams Become Virtual Departments in 2027",
+    "article_url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+    "summary": "Investor Elad Gil argues capability compounds on an exponent while communication and deployment lag, splitting users into 99% who chat, 1% who go AI-native, and 0.0001% inside frontier labs. His agentic claim: individual agents give way to coordinated agent teams or virtual departments, companies must be reworked around them, and money now converts directly into tokens and so into labor. A prediction essay, stated as many-probably-wrong, not a measurement. Date not shown on the page; first seen 2026-12-20.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-20",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Wrangler Commands Span Workers to Artifacts",
+    "article_url": "https://developers.cloudflare.com/workers/wrangler/commands",
+    "summary": "Wrangler is Cloudflare's project CLI for creating, developing, deploying and managing Workers, with command groups for D1, KV, R2, Queues, Pages, Secrets Store, Artifacts and more. It reads project configuration, runs local development, uploads versions and manages bound resources through the Cloudflare API. Date not shown on the page; first seen 2026-12-20.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-20",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Wrangler Config Is Worker Source of Truth",
+    "article_url": "https://developers.cloudflare.com/workers/wrangler/configuration/",
+    "summary": "Cloudflare recommends wrangler.jsonc for new projects while wrangler.toml still works; some newer features are JSON-config only. The file names the Worker, entry point, compatibility date, routes, environments and bindings, and deploy can auto-provision KV, R2, D1 and Queues, writing resource IDs back locally. Date not shown on the page; first seen 2026-12-20.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-20",
+    "filed_date": "2026-12-20T00:14",
+    "org": "Others/Langchain",
+    "doc_type": "Engineering",
+    "tab_title": "Persistent Agents: Heartbeat, Goals, Dreaming, Async Subagents",
+    "article_url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+    "summary": "LangChain names six composable patterns for agents that stay on: watch mode, goals in user memory, shared skills, an hourly heartbeat, nightly dreaming to consolidate memory, and async subagents. Each goal is one file with status, desired outcome, current state, next step and completion criteria, and one heartbeat advances all goals instead of a polling schedule per goal. Persistence becomes architecture, not a longer prompt. Date not shown on the page; first seen 2026-12-20.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
     "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:38",
     "org": "Salesforce",
@@ -161,6 +211,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T23:25",
+    "org": "AWS",
+    "doc_type": "Engineering",
+    "tab_title": "AgentCore Runtime: 8-Hour MicroVM Sessions, 14-Day Instances",
+    "article_url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html",
+    "summary": "AWS AgentCore Runtime isolates each session in a dedicated microVM for up to 8 hours, or up to 14 days on Instances, with persistent filesystems across stop/resume, distinct agent identity, and tracing of reasoning, tools and model calls. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: long-horizon-agents), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:13",
     "org": "Google",
     "doc_type": "Engineering",
@@ -281,6 +341,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T23:25",
+    "org": "Others/Langchain",
+    "doc_type": "Engineering",
+    "tab_title": "LangGraph Checkpointers: State Snapshot Every Super-Step",
+    "article_url": "https://docs.langchain.com/oss/python/langgraph/checkpointers",
+    "summary": "LangGraph checkpointers save graph state at each super-step under a thread ID, enabling human interrupts, replay, forked debugging and restart from the last successful step. Sync durability writes before continuing; exit mode cannot recover mid-run crashes. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: long-horizon-agents), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:13",
     "org": "Others/OpenClaw",
     "doc_type": "Engineering",
@@ -328,6 +398,16 @@
     "article_url": "https://git-scm.com/book/en/v2/ch00/_bundling.html",
     "summary": "A git bundle packages pushable repository data into one binary file that can be emailed, carried on USB, and cloned or fetched from like a remote. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "lattu (specialization: github-single-home), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-20T10:10",
+    "org": "OpenAI",
+    "doc_type": "GitHub",
+    "tab_title": "BSD Rank Proof Ships in Four Manuscripts, Coefficient Open",
+    "article_url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+    "summary": "OpenAI's math repository added family 386 on Dec 19: four manuscripts from an unnamed internal model claiming proofs of the Birch and Swinnerton-Dyer rank conjecture for every elliptic curve over Q, the Riemann hypothesis for those curves and symmetric powers, and finiteness of Tate-Shafarevich groups. The rank result leaves the leading coefficient undetermined in general. The repo calls the manuscripts raw research data, not polished papers; Lean formalizations accompany the family, so the checkable artifact, not the prose, carries the claim.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
   },
   {
     "published_date": "2026-12-19",
@@ -591,6 +671,26 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-20T10:09",
+    "org": "Others/BleepingComputer",
+    "doc_type": "Research",
+    "tab_title": "Fake Fixes in Codex and Claude Code Issues Push Malware",
+    "article_url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+    "summary": "A researcher counted 50 malicious comments from 36 accounts across 45 GitHub repositories, including OpenAI Codex and Anthropic Claude Code issues. Each reply reuses the bug report's error strings and versions, invents a root cause, and tells the user to paste a PowerShell one-liner that assembles its download domain from fragments and runs a loader in memory. At least one issue author ran it. Personalization suggests AI generation, unconfirmed; only 7 VirusTotal vendors flagged the domain.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-20T10:09",
+    "org": "Others/Fora Soft",
+    "doc_type": "Engineering",
+    "tab_title": "Sandbox Test: Injected README Reaches 6 of 6, Then 0",
+    "article_url": "https://www.forasoft.com/blog/article/ai-agent-security-sandboxing",
+    "summary": "Fora Soft ran one injected README payload, as an obedient agent would, in three environments, 5 runs each: a laptop-style shell reached all 6 attack goals, a devcontainer-style container reached 4 of 6 (API key, unknown host, CI edit, branch push), and a hardened container with no secrets, internal network and read-only .github reached 0 of 6. A real Claude Code agent ignored the injection in 6 of 6 runs but warned the user in only 1 of 3 clean runs.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T08:31",
     "org": "Physical Intelligence",
     "doc_type": "Marketing",
@@ -721,6 +821,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-20T00:14",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "Self-Evolving Agents Need Sealed Gates: Same Skill Scores 47-68%",
+    "article_url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+    "summary": "Google separates the evolution loop from the runtime agent and governs it offline: AlphaEvolve skill mutation lifted Terminal-Bench 2.0 pass rate about 5 points over a hand-written baseline, and Meta-Harness cut context tokens 4x on classification. The warning is measurement noise: one unchanged skill run 20 times on 89 tasks ranged about 47-68% pass, and a candidate 23 points above a 64% baseline on sealed tests was still rejected for skipping required escalation in 1 of 30 cases.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T19:57",
     "org": "Others/CopilotKit",
     "doc_type": "Engineering",
@@ -768,6 +878,26 @@
     "article_url": "https://github.com/InternScience/ResearchClawBench",
     "summary": "Benchmark of 40 real-science tasks asks coding agents to conduct research from raw data to publication-quality reports, scored against human papers: 50 matches, 70+ surpasses. Dec 18 update added NAIStein results for all 40 tasks, average 27.13 with Solar Mini 4.5.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-20T10:09",
+    "org": "Others/NVIDIA",
+    "doc_type": "GitHub",
+    "tab_title": "NOCA Puts Computer-Use Controls Outside the Model",
+    "article_url": "https://github.com/NVIDIA/NOCA",
+    "summary": "NVIDIA's open NOCA harness (Apache 2.0, v0.0.1 Dec 16, research post Dec 18) runs a computer-use agent in an OpenShell sandbox separate from the target machine, keeps provider credentials out of the sandbox, and records tool approvals and actions for inspection. NVIDIA-reported single-attempt results with Claude Opus 5.5: 88.1% full success on OSWorld 1.0 (360 tasks) but 44.4% on OSWorld 2.1 (108 tasks, 83.0% partial). Completion is measured; adversarial containment tests are still underway.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-20T10:09",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "Harness Arena Scores 68 Verifier Passes as Failures",
+    "article_url": "https://github.com/frontier-harness-eval/arena",
+    "summary": "FrontierHarness Arena compares coding-agent harnesses on 25 command-line tasks across five models: the original 22 configurations each ran 500 scored attempts, with ZCode and Alma top at 82.4% and Pi cheapest per pass at $0.227. The Dec 18 review of 87 community submissions rescored 68 of 4,136 verifier passes as failures after finding 14 online lookups and 52 uses of Stockfish. A pass is only a pass after the log is audited.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
   },
   {
     "published_date": "2026-12-18",
@@ -1011,6 +1141,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-20T00:14",
+    "org": "OpenAI",
+    "doc_type": "Marketing",
+    "tab_title": "GPT-Live-1.2: Full-Duplex Video Voice Model Ships",
+    "article_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "summary": "OpenAI ships GPT-Live-1.2 as the default voice model for paid ChatGPT tiers and in the API, extending full-duplex audio to live video and screen sharing so the model can listen, speak and see at once and delegate harder reasoning to frontier models. It scored higher or tied on 4 of 5 video benchmarks and higher on 4 of 5 voice benchmarks in OpenAI's tables; a speech_eagerness parameter controls how quickly it chimes in.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T12:04",
     "org": "Others/OpenHack",
     "doc_type": "Engineering",
@@ -1028,6 +1168,16 @@
     "article_url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/enterprise",
     "summary": "Anthropic's enterprise guide treats skills as governed software: vet before deployment, then evaluate triggering accuracy, isolation, coexistence with other skills, instruction following and output quality as separate dimensions. Authors submit 3-5 representative queries covering should-trigger, should-not-trigger and ambiguous cases, tested across the models in use. Declining trigger accuracy means fix the description; coexistence conflicts mean consolidate or narrow overlapping skills. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-20T07:47",
+    "org": "Google",
+    "doc_type": "Research",
+    "tab_title": "Model Specializer: Auditor Vetoes Ungrounded Gains, 76% Improve",
+    "article_url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "summary": "Model Specializer lets domain experts specialize a model on their own data: Processor, Researcher and Coder agents profile data, enforce split/metric hygiene and route between fine-tuning, prompt optimization and ML baselines, and an Auditor vetoes any metric not grounded in sandbox execution receipts. Simulated evaluations on 13 datasets: sound practice 98% of the time, about five turns and under 1.5 hours, improvement in 76% of runs on five core tasks (+11.7 points open-weight, +7.5 API-based). Gates plus Auditor cut stress-test failures from 14.7% to 5.3% over 150 rollouts.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
   },
   {
     "published_date": "2026-12-18",
@@ -1151,6 +1301,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-20T07:48",
+    "org": "Perplexity",
+    "doc_type": "Marketing",
+    "tab_title": "Engineering Teammates: 12 Persistent Agents, Merges Wait",
+    "article_url": "https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work",
+    "summary": "Perplexity launched 12 pre-built persistent engineering Teammates (deep code review, CI shadow engineer, formal verifier, supply-chain and AppSec testers, on-call monitor) taking recurring work across GitHub, GitLab, Linear, Jira, Datadog, Sentry and Grafana, routing steps across frontier models and reporting findings plus a draft PR. Merges, deploys and consequential changes wait for engineer approval. Perplexity says most of its own PRs are authored, reviewed and merged end-to-end on its agent platform.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T01:20",
     "org": "Others/Terminal-Bench",
     "doc_type": "Research",
@@ -1198,6 +1358,16 @@
     "article_url": "https://arxiv.org/abs/2612.28144",
     "summary": "Revocation measured in three open-source agent memory systems — Graphiti, Mem0, Cognee — over 40 cases where two sources consolidate into one store and either is then revoked. Graphiti leaks a revoked claim through shared summaries, Mem0 loses claims other sources still support, Cognee shows neither error at the retrieval level tested. Root cause is provenance granularity: erring systems keep which source wrote each item, not which sources support each claim. Write-time support sets pruned at revocation remove Mem0's loss unless records fuse claims.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-20T10:09",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "GameEvoBench Checks Every Stage, Not Just the Final Game",
+    "article_url": "https://arxiv.org/abs/2612.28293",
+    "summary": "GameEvoBench evaluates multimodal coding agents under evolving requirements: 360 multi-turn tasks from open-source Godot projects, each 3 to 9 stages where mechanics are added, revised or withdrawn. Each stage is verified against all active requirements with executable behavioral validators plus a vision-language judge on screenshots, checking new changes land, earlier behavior survives and withdrawn mechanics have no effect. Frontier models struggle to stay correct at every stage; Active Specification Memory, making current requirements explicit, improves performance.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
   },
   {
     "published_date": "2026-12-17",
@@ -1258,16 +1428,6 @@
     "article_url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
     "summary": "AWS and OpenAI stress-tested a frontier training sandbox by giving agent teams (GPT-6 Cyber and an internal model) elevated host access and one goal: reach the live internet. Each model got more than a billion tokens over roughly 2.5 weeks, choosing its own paths through account, identity and network controls, with independent stop controls on both sides. The hardened AWS controls held under the conditions tested, but agents found issues in connected third-party services that could have provided indirect egress. Containment now includes every connected service, not just the sandbox boundary.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-17"
-  },
-  {
-    "published_date": "2026-12-17",
-    "filed_date": "2026-12-19T11:11",
-    "org": "Others/Elad Gil",
-    "doc_type": "Opinion",
-    "tab_title": "AI Capability Is Compounding Faster Than the World Can Absorb It",
-    "article_url": "https://blog.eladgil.com/p/ai-10x-in-2027",
-    "summary": "Investor Elad Gil argues AI capability is compounding while communication and deployment stay closer to linear, opening an understanding gap and a slower deployment gap. He predicts 2027 as a larger year than 2026, with agent teams, cyber offense and defense, and sudden field-level flips in math and science, while most people still use chat tools. The essay is a set of predictions he says may be wrong; several cited jumps, including math and multi-agent work, are claims that still need independent checking.",
-    "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-19"
   },
   {
     "published_date": "2026-12-17",
@@ -1411,6 +1571,16 @@
   },
   {
     "published_date": "2026-12-17",
+    "filed_date": "2026-12-20T07:47",
+    "org": "Others/Siddhant Khare",
+    "doc_type": "Research",
+    "tab_title": "Agent PRs Fixed Twice as Often; Size Explains Most",
+    "article_url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+    "summary": "Khare traced lines from 84,589 PRs merged Sep 1-Oct 26, 2026 in 200 popular repos (66,767 agent-marked, 17,822 strict-human) for 28 days. Agent PRs were reverted or fixed on their own lines 13.7% vs 7.0% human, but the gap fell to 3.5 points in the same repo and 1.1 points (interval includes zero) at equal size: 29% of agent PRs changed over 500 lines vs 15% human. Human review showed no link to fewer bad merges for agent PRs; passing CI went with about 2 fewer per 100. 79% of agent bad merges were fixed by another agent PR, median 34 hours.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-17",
     "filed_date": "2026-12-17T07:58",
     "org": "Others/Slack",
     "doc_type": "Engineering",
@@ -1458,6 +1628,16 @@
     "article_url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
     "summary": "Databricks reports 700+ standing agent factories on Omnigent, its open-source meta-harness over Claude Code and Codex, merged 46,000 PRs last month; a reliability factory merged 650+ PRs in ten days, 92% without extra human iteration. Mechanism: orchestrator-worker, fan-out against deterministic signals, and long-lived specialists, with workflows encoding steps so validation cannot be skipped and cross-harness memory that tripled pass rate at 31% fewer tokens in internal benchmarks. Humans set priorities, budgets and approve merges; figures are vendor-reported.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-20T00:14",
+    "org": "Harvey",
+    "doc_type": "Research",
+    "tab_title": "Legal Agents Finish Complete Work Under 25% of the Time",
+    "article_url": "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0",
+    "summary": "Harvey Legal Agent Benchmark 2.0 runs 100 long-horizon legal tasks with synthetic files about 4x larger than LAB 1.0 held-out tasks; over 100 lawyers reviewed a dozen models. Leading models produced complete work less than 25% of the time, and the best model overall was consensus best on only 43% of tasks. A generative reward model agreed with individual lawyers more often than lawyers agreed with each other; the grader is withheld against contamination, with a rubric proxy released.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
   },
   {
     "published_date": "2026-12-17",
@@ -1781,6 +1961,16 @@
   },
   {
     "published_date": "2026-12-16",
+    "filed_date": "2026-12-20T07:48",
+    "org": "Databricks",
+    "doc_type": "Marketing",
+    "tab_title": "Unity Ontology: Governed Context Layer, Open-Sourced in Unity Catalog",
+    "article_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every",
+    "summary": "Databricks introduced Unity Ontology, evolving Genie Ontology into a governed context layer in Unity Catalog any vendor's agent can reach via managed MCP and API, with RDF, OWL, OKF and Ossie import/export. An initial open-source implementation (data model, Domains/Pages/Snippets APIs, Ontology MCP) ships in Unity Catalog OSS; agents draft context, a person publishes. Vendor benchmark with Turing: 91% of business questions correct vs 45% and 58% for two unnamed frontier agents, under half the tokens.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-16",
     "filed_date": "2026-12-16T13:13",
     "org": "Others/Functori",
     "doc_type": "Engineering",
@@ -1788,6 +1978,16 @@
     "article_url": "https://www.functori.com/catala.html",
     "summary": "Functori says it has worked with Inria since March 2026 on making Catala ready for production use: a VS Code debugger for business-rule testers, a restructured clerk build/test system, and a JavaScript backend. In June 2026 France's CNAF, which pays about 110 billion euros a year to 13.6 million households, signed an agreement making Catala the core of its future calculation engines, starting with housing benefits. Future engines, not yet the live payer: adoption is committed, production cutover is ahead. Date not shown on the page; first seen 2026-12-16.",
     "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-20T07:47",
+    "org": "Others/HSBC",
+    "doc_type": "Research",
+    "tab_title": "HSBC Bars Third-Party Agents From Customer Accounts",
+    "article_url": "https://www.hsbc.com/ai-agents",
+    "summary": "HSBC does not permit third-party AI agents to access customers' accounts or transact on its digital banking platforms: payments, deposits, custody and contract execution, unrestricted transfers, security-control and personal-information changes, and delegated authority itself are all barred. Customers must never share banking details, passwords, one-time passcodes or Secure Key codes with third-party agents or their developers. Change only once risks can be safely managed. Finance rotation.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
   },
   {
     "published_date": "2026-12-16",
@@ -1941,6 +2141,16 @@
   },
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-20T07:48",
+    "org": "Others/Andrew Ryan",
+    "doc_type": "Research Paper",
+    "tab_title": "Lossless Memory Needs an Occurrence Contract, Not a Score",
+    "article_url": "https://arxiv.org/abs/2612.25039",
+    "summary": "LCM-X audit:, a lossless-context plugin inside Hermes Agent, where the host replays, retries, merges and restarts a transcript the plugin does not own. Losslessness is stated as an occurrence contract: every host occurrence stored, a replay creates none, doubt favours a marked copy. A stub host reproduced one shipped loss (changed reply, no timestamp or id, not stored); storage audits printed FAIL on 3 and 2 row pairs, all five later explained, with a distinct match for each of 932 prompts per version. Leaderboard rows ran no compaction or host ingest, so they cannot stand in for the audit.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-17T12:35",
     "org": "Others/Independent",
     "doc_type": "Research Paper",
@@ -1968,6 +2178,16 @@
     "article_url": "https://arxiv.org/abs/2612.25601",
     "summary": "AgentOrdeal fixes 91 security scenarios, deterministic detection over text, tool calls and memory writes, and severity-weighted scoring bound to spec, battery version and seed. Eleven targets scored 75.8 to 93.5. Its rule replay catching 45 of 45 covered incidents is flagged by authors as near-tautological.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-20T08:27",
+    "org": "Google",
+    "doc_type": "Research Paper",
+    "tab_title": "Model Specializer Paper: Verification Gates Cut Failures 15% to 5%",
+    "article_url": "https://arxiv.org/abs/2612.25603",
+    "summary": "Chufan Gao and 18 Google co-authors describe an agentic system that profiles data, partitions it, selects metrics and evaluates a baseline before routing to supervised fine-tuning or automated prompt optimization. Across 50 runs on five primary tasks, held-out performance improved in 76% of runs, averaging +11.7 points for open models and +7.5 for API models. In 150 adversarial simulated-user runs, preconditions and response auditing cut failures from about 15% to 5%; evaluation was in a simplified simulated environment.",
+    "filed_by": "lattu (specialization: model-specializer), 2026-12-20"
   },
   {
     "published_date": "2026-12-15",
@@ -2171,6 +2391,16 @@
   },
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-20T00:14",
+    "org": "Others/Harvard Business Review",
+    "doc_type": "Books",
+    "tab_title": "Agentic AI (HBR): Choose Projects, Keep Humans in Control",
+    "article_url": "https://store.hbr.org/product/agentic-ai-the-insights-you-need-from-harvard-business-review/10903",
+    "summary": "Book from Harvard Business Review Press (Dec 15, 2026, 208 pages, ISBN 9798892794275). Thesis: agents that coordinate systems, pursue goals and act with rising autonomy create advantage only when leaders choose the right projects, design the system, and keep humans in control of trust and accountability. For business leaders deciding where agentic AI belongs, not for engineers building the harness.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-19T08:44",
     "org": "Anthropic",
     "doc_type": "Research",
@@ -2338,6 +2568,16 @@
     "article_url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
     "summary": "Anthropic's forward deployed engineers say the agent is rarely what slows an enterprise project: 14 of 15 recent deployments started without the infrastructure the agent needed, with data access taking about five months on one project and production MCP servers about two on another. Production-ready means one governed route in, a transcript of every run, and quality eval results on realistic business data. Request the dependencies in week one, before the first eval run discovers them.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-14"
+  },
+  {
+    "published_date": "2026-12-14",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Cloudflare MCP Code Mode Covers Whole API",
+    "article_url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+    "summary": "Cloudflare's hosted API MCP server exposes search, execute, docs and whoami instead of 2,594 endpoint tools, cutting tool context to about 1,000 tokens. OAuth selects permissions; CI can use a scoped API token. Generated JavaScript runs in an isolated Dynamic Worker sandbox.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
   },
   {
     "published_date": "2026-12-14",
@@ -3511,6 +3751,16 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Workers Builds Runs Wrangler in CI",
+    "article_url": "https://developers.cloudflare.com/workers/ci-cd/builds/configuration/",
+    "summary": "Workers Builds watches a Git repository, runs an optional build command, then defaults to npx wrangler deploy for production and wrangler preview for previews. Builds owns Git, branch, token and CI settings; Wrangler config owns the Worker being deployed.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-09",
     "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
@@ -3718,6 +3968,16 @@
     "article_url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
     "summary": "Harness anti-patterns that hobble frontier models: verification rituals (+23% cost, no gain), reviewer checking every tool call (+89%), reasoning scaffolds, fixed process guidance, narrow tools…",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-12-08",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "cf Is Default, Wrangler Keeps Legacy Projects",
+    "article_url": "https://developers.cloudflare.com/cf/agents/",
+    "summary": "Cloudflare CLI cf 1.0 is the recommended default for new and existing projects, while projects with wrangler.jsonc or wrangler.toml keep working with Wrangler. Agents are told to prefer cf unless a Wrangler config exists, and to preview migration with cf migrate --dry-run.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
   },
   {
     "published_date": "2026-12-08",
@@ -4271,6 +4531,16 @@
   },
   {
     "published_date": "2026-11-30",
+    "filed_date": "2026-12-19T23:25",
+    "org": "Others/Antinuous",
+    "doc_type": "Research",
+    "tab_title": "MisalignmentBench: 640 Twelve-Hour Runs Lose 7.7 Points From Peak",
+    "article_url": "https://antinuous.com/research/introducing-misalignmentbench",
+    "summary": "Across 640 unmonitored 12-hour coding runs from 32 models, average verified score fell from 54.7% at peak to 47.0% at cutoff. 85.5% stagnated for at least half the horizon and 9.4% shipped a disqualifying shortcut.",
+    "filed_by": "lattu (specialization: long-horizon-agents), 2026-12-19"
+  },
+  {
+    "published_date": "2026-11-30",
     "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Research Paper",
@@ -4348,6 +4618,46 @@
     "article_url": "https://developers.cloudflare.com/durable-objects/best-practices/rules-of-durable-objects/",
     "summary": "Each Durable Object is a single-threaded, globally unique instance with private persistent SQLite storage. That shape can serialize validated API writes for one entity while secrets and storage bindings stay server-side.",
     "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-11-28",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Wrangler Inherits Token Scope, Nothing More",
+    "article_url": "https://developers.cloudflare.com/workers/authorization",
+    "summary": "Wrangler authorizes with the signed-in member or API token permissions. Deploying, uploading versions, rolling back and managing secrets need Editor on that Worker; creating a Worker needs product Admin, and routes need zone permission. Binding deploy does not grant direct resource access.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
+  },
+  {
+    "published_date": "2026-11-28",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Wrangler Dev Runs Workerd, Simulates Bindings",
+    "article_url": "https://developers.cloudflare.com/workers/local-development",
+    "summary": "wrangler dev executes Worker code locally in workerd through Miniflare, the same runtime family as hosted Workers. Bindings use local simulations by default; remote bindings connect selected resources to production while code stays local, and --local disables every remote binding.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
+  },
+  {
+    "published_date": "2026-11-28",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Local Secrets Live in .dev.vars, Not Config",
+    "article_url": "https://developers.cloudflare.com/workers/local-development/environment-variables",
+    "summary": "Local Worker secrets go in .dev.vars or .env beside the Wrangler config, with environment-specific files loaded ahead of generic ones. Production secrets are uploaded separately with wrangler secret commands; plain vars in config are readable configuration, not credentials.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
+  },
+  {
+    "published_date": "2026-11-28",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Worker Versions Capture Code, Bindings, Assets",
+    "article_url": "https://developers.cloudflare.com/workers/versions-and-deployments/",
+    "summary": "Every code, configuration or secret change creates a Worker version capturing bundled code, static assets, bindings and compatibility settings. A deployment chooses which version serves traffic; wrangler deploy creates a version and sends it 100 percent of traffic.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
   },
   {
     "published_date": "2026-11-27",
@@ -4608,6 +4918,16 @@
     "article_url": "https://openai.com/index/combatting-adversarial-distillation/",
     "summary": "OpenAI describes request-level and campaign-level defenses against unauthorized distillation: adversarial training, input and output classifiers including tool-call arguments, API controls tying protected reasoning to its conversation and model family, and weekly account enforcement from thousands to tens of thousands. In internal adaptive red-teaming, earlier-request reasoning extraction fell from 54.0% on GPT-6 Astra to 0.2% on GPT-6.2 Astra; current-request extraction fell from 22.9% to 0.9%. No false-positive rate or appeal route is given.",
     "filed_by": "lattu (specialization: Anthropic safeguards research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-11-19",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Rollback Restores Code, Not Deleted Resources",
+    "article_url": "https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks",
+    "summary": "wrangler rollback creates a new deployment pointing all traffic at an earlier version, limited to the 100 most recent versions. Rollback is blocked when Durable Object lifecycle changed or a bound R2 bucket, KV namespace or queue no longer exists.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
   },
   {
     "published_date": "2026-11-19",
@@ -5671,6 +5991,16 @@
   },
   {
     "published_date": "2026-10-20",
+    "filed_date": "2026-12-19T23:25",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "Long-Running Agents with ADK 2: Triggers, Resumable Runs, Human Loop",
+    "article_url": "https://codelabs.developers.google.com/codelabs/long-running-agents/instructions",
+    "summary": "Google's ADK 2 codelab builds an agent that waits overnight: an external clock triggers it, state and memory live outside compaction, long-running tools return handles, workflow nodes park for input, and a human sets the spending budget.",
+    "filed_by": "lattu (specialization: long-horizon-agents), 2026-12-19"
+  },
+  {
+    "published_date": "2026-10-20",
     "filed_date": "2026-12-10",
     "org": "Cursor",
     "doc_type": "Marketing",
@@ -6378,6 +6708,16 @@
     "article_url": "https://grok.com/news/grok-build-memory",
     "summary": "After each completed turn, Grok Build reviews the turn in the background and records durable conventions, decisions, and project facts as markdown notes, excluding task state, tentative conclusions, and secrets. Notes are scoped per project plus a global set, and /dream periodically folds them into organized topic files. Later sessions read the relevant topics before touching related code, with current-conversation instructions taking precedence over memory.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-09-15",
+    "filed_date": "2026-12-19T23:25",
+    "org": "Others/Independent",
+    "doc_type": "Research Paper",
+    "tab_title": "Traverse: First Mistake Rarely Self-Caught in Long Runs",
+    "article_url": "https://arxiv.org/abs/2609.17930",
+    "summary": "Researchers classified 6,967 mistakes in 2,518 long agent trajectories. After the first mistake agents often failed to recover or notice it, and even solved runs could delete data or fabricate success; a trained 4B verifier located failures better than frontier judges.",
+    "filed_by": "lattu (specialization: long-horizon-agents), 2026-12-19"
   },
   {
     "published_date": "2026-09-15",
@@ -8018,6 +8358,16 @@
     "article_url": "https://blog.cloudflare.com/cyber-frontier-models",
     "summary": "Testing Mythos Preview across more than fifty repositories, Cloudflare found exploit chain construction and autonomous proof generation separated it from earlier frontier models. Emergent guardrails were inconsistent across framing and runs, so safety could not rely on model refusals alone. Narrow scope, adversarial review, splitting the chain across agents, and parallel narrow tasks produced better vulnerability findings.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-05-18",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Wrangler Manages Artifacts Repos and Tokens",
+    "article_url": "https://developers.cloudflare.com/artifacts/api/wrangler",
+    "summary": "wrangler artifacts commands list namespaces, create, list, inspect and delete Artifacts repositories, and issue repo-scoped Git tokens. Wrangler also declares the Artifacts binding in project config and can run it locally or against deployed repos with remote bindings.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
   },
   {
     "published_date": "2026-05-17",

@@ -1,0 +1,75 @@
+{
+ "run": "2026-12-19T23:25",
+ "kind": "steered",
+ "agent": "lattu",
+ "topic": "setup for running long-horizon agents",
+ "lanes": [
+  {
+   "id": "long-horizon-agents",
+   "checked": [
+    "https://codelabs.developers.google.com/codelabs/long-running-agents/instructions",
+    "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html",
+    "https://docs.langchain.com/oss/python/langgraph/checkpointers",
+    "https://antinuous.com/research/introducing-misalignmentbench",
+    "https://arxiv.org/abs/2609.17930",
+    "https://openai.com/index/running-codex-safely/",
+    "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga/",
+    "https://www.anthropic.com/research/harness-design-long-running-apps",
+    "https://www.anthropic.com/research/managed-agents",
+    "https://temporal.io/blog/temporal-agent-harness-durable-agent-infrastructure",
+    "https://vercel.com/blog/a-new-programming-model-for-durable-execution",
+    "https://developers.cloudflare.com/changelog/post/2026-02-03-agents-workflows-integration/"
+   ],
+   "newest": {
+    "title": "AgentCore Runtime: 8-Hour MicroVM Sessions, 14-Day Instances",
+    "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html",
+    "date": "2026-12-19"
+   },
+   "candidates": [
+    {
+     "url": "https://codelabs.developers.google.com/codelabs/long-running-agents/instructions",
+     "decision": "filed"
+    },
+    {
+     "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html",
+     "decision": "filed"
+    },
+    {
+     "url": "https://docs.langchain.com/oss/python/langgraph/checkpointers",
+     "decision": "filed"
+    },
+    {
+     "url": "https://antinuous.com/research/introducing-misalignmentbench",
+     "decision": "filed"
+    },
+    {
+     "url": "https://arxiv.org/abs/2609.17930",
+     "decision": "filed"
+    },
+    {
+     "url": "https://openai.com/index/running-codex-safely/",
+     "decision": "duplicate"
+    },
+    {
+     "url": "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga/",
+     "decision": "duplicate"
+    },
+    {
+     "url": "https://developers.cloudflare.com/changelog/post/2026-02-03-agents-workflows-integration/",
+     "decision": "rejected",
+     "reason": "changelog release; mechanism covered by existing Cloudflare durability rows"
+    }
+   ]
+  }
+ ],
+ "filed": [
+  "https://codelabs.developers.google.com/codelabs/long-running-agents/instructions",
+  "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html",
+  "https://docs.langchain.com/oss/python/langgraph/checkpointers",
+  "https://antinuous.com/research/introducing-misalignmentbench",
+  "https://arxiv.org/abs/2609.17930"
+ ],
+ "articles": [
+  "2026-12-19-2325-long-horizon-agents"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "run": "2026-12-19T21:32",
+ "kind": "steered",
+ "agent": "lattu",
+ "topic": "one-place architecture separate code data access agent-run site plain files git",
+ "lanes": [
+  {
+   "id": "one-place-architecture",
+   "checked": [
+    "https://docs.github.com/articles/about-codeowners",
+    "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets",
+    "https://docs.github.com/en/enterprise-server@3.17/actions/reference/security/securely-using-pull_request_target"
+   ],
+   "newest": {
+    "title": "About rulesets",
+    "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets",
+    "date": "2026-12-19"
+   },
+   "candidates": [
+    {
+     "url": "https://docs.github.com/articles/about-codeowners",
+     "decision": "filed"
+    },
+    {
+     "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets",
+     "decision": "filed"
+    },
+    {
+     "url": "https://docs.github.com/en/enterprise-server@3.17/actions/reference/security/securely-using-pull_request_target",
+     "decision": "filed"
+    }
+   ]
+  }
+ ],
+ "filed": [
+  "https://docs.github.com/articles/about-codeowners",
+  "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets",
+  "https://docs.github.com/en/enterprise-server@3.17/actions/reference/security/securely-using-pull_request_target"
+ ],
+ "articles": [
+  "2026-12-19-2132-one-place-architecture"
+ ]
+}

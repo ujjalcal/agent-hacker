@@ -151,6 +151,36 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:34",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "CODEOWNERS: Path Owners Gate Merges",
+    "article_url": "https://docs.github.com/articles/about-codeowners",
+    "summary": "GitHub docs: a CODEOWNERS file maps paths to owners auto-requested for review; with required code-owner review, a pull request touching owned paths cannot merge without that owner's approval. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered deep dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:34",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "Pwn Requests: Fork Code, Your Secrets",
+    "article_url": "https://docs.github.com/en/enterprise-server@3.17/actions/reference/security/securely-using-pull_request_target",
+    "summary": "GitHub docs: pull_request_target runs trusted base-branch code with secrets and a write token; checking out and executing fork code in that job hands outsiders your credentials, while plain pull_request withholds secrets from forks. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered deep dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:34",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "Rulesets: Branch and Push Rules",
+    "article_url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets",
+    "summary": "GitHub docs: rulesets control branches and tags with required reviews and status checks; push rulesets (Team plan, private/internal repos) can block pushes by file path, extension, size and path length across the fork network. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered deep dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T19:56",
     "org": "Others/Guidewire",
     "doc_type": "Engineering",

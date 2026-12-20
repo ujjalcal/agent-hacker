@@ -88,3 +88,7 @@ No primary source measures agent merge-conflict rates on shared data files, or c
 - Whether GitHub ships push-time path rules on free public repos.
 - Whether sandbox snapshots become the portable workspace format agents carry between homes.
 - Whether SQLite-in-git tooling matures from index to source of truth.
+
+## Since published
+
+- Dec 19: Corrected: SQLite in git solves query, not access; repo writers bypass any API and a deployed bundle diverges without one canonical writer — see [One Writer, One Home](#s/2026-12-19-2148-cloudflare-single-writer).

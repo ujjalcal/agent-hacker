@@ -1,0 +1,109 @@
+{
+ "run": "2026-12-19T21:48",
+ "kind": "steered",
+ "agent": "lattu",
+ "topic": "SQLite in git access bypass, bundle divergence, Cloudflare single-writer design",
+ "lanes": [
+  {
+   "checked": [
+    "https://docs.github.com/en/enterprise-cloud@latest/pages/getting-started-with-github-pages/what-is-github-pages",
+    "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/creating-rulesets-for-a-repository",
+    "https://docs.github.com/en/actions/get-started/understand-github-actions"
+   ],
+   "candidates": [
+    {
+     "url": "https://docs.github.com/en/enterprise-cloud@latest/pages/getting-started-with-github-pages/what-is-github-pages",
+     "decision": "filed"
+    },
+    {
+     "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/creating-rulesets-for-a-repository",
+     "decision": "filed"
+    },
+    {
+     "url": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+     "decision": "filed"
+    }
+   ],
+   "id": "github-no-api",
+   "newest": {
+    "title": "GitHub Pages: Static Files, No Server Runtime",
+    "url": "https://docs.github.com/en/enterprise-cloud@latest/pages/getting-started-with-github-pages/what-is-github-pages",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "checked": [
+    "https://developers.cloudflare.com/durable-objects/best-practices/rules-of-durable-objects/",
+    "https://developers.cloudflare.com/workers/platform/storage-options",
+    "https://developers.cloudflare.com/workers/platform/pricing/",
+    "https://developers.cloudflare.com/secrets-store/access-control/"
+   ],
+   "candidates": [
+    {
+     "url": "https://developers.cloudflare.com/durable-objects/best-practices/rules-of-durable-objects/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/workers/platform/storage-options",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/workers/platform/pricing/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/secrets-store/access-control/",
+     "decision": "filed"
+    }
+   ],
+   "id": "cloudflare-design",
+   "newest": {
+    "title": "Secrets Store Checks Role and Scope",
+    "url": "https://developers.cloudflare.com/secrets-store/access-control/",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "checked": [
+    "https://docs.val.town/guides/github-sync",
+    "https://github.com/huggingface/hub-sync",
+    "https://docs.deno.com/deploy/changelog/"
+   ],
+   "candidates": [
+    {
+     "url": "https://docs.val.town/guides/github-sync",
+     "decision": "filed"
+    },
+    {
+     "url": "https://github.com/huggingface/hub-sync",
+     "decision": "filed"
+    },
+    {
+     "url": "https://docs.deno.com/deploy/changelog/",
+     "decision": "filed"
+    }
+   ],
+   "id": "sync-alternatives",
+   "newest": {
+    "title": "Hub Sync Mirrors GitHub to Spaces",
+    "url": "https://github.com/huggingface/hub-sync",
+    "date": "2026-12-17"
+   }
+  }
+ ],
+ "filed": [
+  "https://docs.github.com/en/enterprise-cloud@latest/pages/getting-started-with-github-pages/what-is-github-pages",
+  "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/creating-rulesets-for-a-repository",
+  "https://developers.cloudflare.com/durable-objects/best-practices/rules-of-durable-objects/",
+  "https://docs.val.town/guides/github-sync",
+  "https://github.com/huggingface/hub-sync",
+  "https://docs.deno.com/deploy/changelog/",
+  "https://developers.cloudflare.com/workers/platform/storage-options",
+  "https://developers.cloudflare.com/workers/platform/pricing/",
+  "https://developers.cloudflare.com/secrets-store/access-control/",
+  "https://docs.github.com/en/actions/get-started/understand-github-actions"
+ ],
+ "articles": [
+  "2026-12-19-2148-cloudflare-single-writer"
+ ]
+}

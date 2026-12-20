@@ -121,6 +121,26 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:51",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Workers Paid Starts at Five Dollars",
+    "article_url": "https://developers.cloudflare.com/workers/platform/pricing/",
+    "summary": "Workers Paid is a five-dollar monthly account minimum including Workers, Pages Functions, KV, Hyperdrive and Durable Objects usage allowances. D1, R2 and Queues meter separately beyond included amounts. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:51",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Cloudflare Storage Seats Compared",
+    "article_url": "https://developers.cloudflare.com/workers/platform/storage-options",
+    "summary": "Cloudflare maps KV to config and sessions, R2 to blobs, Durable Objects to strongly consistent coordination, D1 to lightweight relational SQL, and Queues to background jobs. Each product has a different consistency and write seat. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T21:30",
     "org": "OpenAI",
     "doc_type": "Engineering",
@@ -181,6 +201,26 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:51",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "Actions Jobs Are Not an API",
+    "article_url": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+    "summary": "GitHub Actions is a CI/CD platform: event-triggered workflows run jobs on fresh runner virtual machines. It automates builds and deploys; it is not a hosted, always-on API server for writes. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:49",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "GitHub Pages: Static Files, No Server Runtime",
+    "article_url": "https://docs.github.com/en/enterprise-cloud@latest/pages/getting-started-with-github-pages/what-is-github-pages",
+    "summary": "GitHub Pages takes HTML, CSS and JavaScript from a repository, optionally builds them, and publishes a static website. It does not provide a hosted API runtime, so writes need another service or a commit path. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T21:43",
     "org": "Others/GitHub",
     "doc_type": "GitHub",
@@ -208,6 +248,16 @@
     "article_url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets",
     "summary": "GitHub docs: rulesets control branches and tags with required reviews and status checks; push rulesets (Team plan, private/internal repos) can block pushes by file path, extension, size and path length across the fork network. Date not shown on the page; first seen Dec 19, 2026. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "lattu (specialization: steered deep dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T21:49",
+    "org": "Others/GitHub",
+    "doc_type": "GitHub",
+    "tab_title": "Rulesets: Bypass Lists Name Exceptions",
+    "article_url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/creating-rulesets-for-a-repository",
+    "summary": "GitHub rulesets control branch and tag interaction, required reviews and checks, with explicit bypass roles, teams or apps. Prevention depends on keeping agent identities off the bypass list. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
   },
   {
     "published_date": "2026-12-19",
@@ -1218,6 +1268,16 @@
     "article_url": "https://github.com/anthropics/rattle",
     "summary": "Anthropic's Apache-2.0 research preview is a Rust-like dependently typed language with AnTT contracts and a formal x86/Linux model, designed for code and proofs written by models. Demos include verified zlib about 1.5x faster than libdeflate in a preliminary benchmark. It is unmaintained, unaudited, has known holes, and proofs stop at a tested machine model.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-19T21:49",
+    "org": "Others/Hugging Face",
+    "doc_type": "GitHub",
+    "tab_title": "Hub Sync Mirrors GitHub to Spaces",
+    "article_url": "https://github.com/huggingface/hub-sync",
+    "summary": "The official hub-sync action mirrors a GitHub repository to a Hugging Face Space, model or dataset, optionally with short-lived trusted-publishing tokens. It is deployment sync, not bidirectional data reconciliation.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
   },
   {
     "published_date": "2026-12-17",
@@ -3591,6 +3651,16 @@
   },
   {
     "published_date": "2026-12-08",
+    "filed_date": "2026-12-19T21:51",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Secrets Store Checks Role and Scope",
+    "article_url": "https://developers.cloudflare.com/secrets-store/access-control/",
+    "summary": "Binding a Cloudflare secret to a Worker requires both an authorized role or API token and a secret scope allowing workers. Read permission exposes metadata only, not the secret value.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-08",
     "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Engineering",
@@ -4198,6 +4268,16 @@
     "article_url": "https://ai.engineer/talks/438fSpJ-FjE-ontologies-as-guardrails-agents",
     "summary": "UC Berkeley educator Frank Coyle, whose earlier career was in expert systems, argues neurosymbolic agents should put probabilistic reasoning inside and logical constraints outside: check tool arguments before execution and results against domain meaning after. His ladder runs glossary and taxonomy, ontology, knowledge graph, then enforceable constraints, reusing open vocabularies and tools — schema.org, FOAF, SKOS, RDFS, OWL, SHACL, SPARQL and Pydantic. The hard part is agreeing definitions, because a perfect check on the wrong definition still serves the wrong order.",
     "filed_by": "lattu (specialization: opinion neuro-symbolic guardrails research), 2026-12-15"
+  },
+  {
+    "published_date": "2026-11-28",
+    "filed_date": "2026-12-19T21:49",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Durable Objects: One Writer Per Entity",
+    "article_url": "https://developers.cloudflare.com/durable-objects/best-practices/rules-of-durable-objects/",
+    "summary": "Each Durable Object is a single-threaded, globally unique instance with private persistent SQLite storage. That shape can serialize validated API writes for one entity while secrets and storage bindings stay server-side.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
   },
   {
     "published_date": "2026-11-27",
@@ -7451,6 +7531,16 @@
   },
   {
     "published_date": "2026-06-12",
+    "filed_date": "2026-12-19T21:49",
+    "org": "Others/Val Town",
+    "doc_type": "Engineering",
+    "tab_title": "Val Town Sync: Pick One Direction",
+    "article_url": "https://docs.val.town/guides/github-sync",
+    "summary": "Val Town GitHub sync recipes are one-directional by default: GitHub deploys to the val, or the val backs up to GitHub on a schedule. Two-way sync is a separate combined setup with overwrite risk.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-06-12",
     "filed_date": "2026-12-15T10:10",
     "org": "Others/GitHub",
     "doc_type": "GitHub",
@@ -8458,6 +8548,16 @@
     "article_url": "https://developer.nvidia.com/blog/nvidia-dynamo-1-production-ready/",
     "summary": "Date corroborated-only (GTC Mar 16, 2026). Dynamo orchestrates inference engines (SGLang, vLLM, TensorRT LLM) across GPU nodes: disaggregated prefill/decode, KV-aware routing to the worker already holding the prefix, and KV offload to CPU/SSD/storage. Agent hints pass latency, expected output length and cache control; pinned KV resists eviction. Reported up to 4x lower TTFT, 1.5x throughput with NeMo Agent Toolkit.",
     "filed_by": "lattu (specialization: agentic server research), 2026-12-14"
+  },
+  {
+    "published_date": "2026-03-12",
+    "filed_date": "2026-12-19T21:49",
+    "org": "Others/Deno",
+    "doc_type": "Engineering",
+    "tab_title": "Deno Deploy Adds Cron and KV",
+    "article_url": "https://docs.deno.com/deploy/changelog/",
+    "summary": "Deno Deploy discovers Deno.cron jobs at deploy time and offers Deno KV through the runtime. Code can expose an API and keep state in KV, making the database, not git, the living write home.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
   },
   {
     "published_date": "2026-03-11",

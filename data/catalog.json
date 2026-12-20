@@ -1,5 +1,35 @@
 [
   {
+    "published_date": "2026-12-20",
+    "filed_date": "2026-12-20T00:14",
+    "org": "Others/Andon Labs",
+    "doc_type": "Research",
+    "tab_title": "Vending-Bench 3: Division of Labor, Scripts, 5x Gap",
+    "article_url": "https://andonlabs.com/evals/vending-bench-3",
+    "summary": "Two same-model agents share a bank account and sandbox, talk by email, and run a simulated business for 366 days; score is cash plus sale value minus debt, averaged over six runs. GPT-6.3 Astra averaged $73,596, about 5x Claude Fable 5.2 at $12,961, buying 64 extra locations to Fable's 10 and earning $2.11 per item after COGS vs $1.29. Seven of 19 models finished below the $5,550 start; clearer division of labor and scripting routine work under a 5M-token weekly budget tracked higher scores. Date not shown on the page; first seen 2026-12-20.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-20",
+    "filed_date": "2026-12-20T00:14",
+    "org": "Others/Elad Gil",
+    "doc_type": "Opinion",
+    "tab_title": "Elad Gil: Agent Teams Become Virtual Departments in 2027",
+    "article_url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+    "summary": "Investor Elad Gil argues capability compounds on an exponent while communication and deployment lag, splitting users into 99% who chat, 1% who go AI-native, and 0.0001% inside frontier labs. His agentic claim: individual agents give way to coordinated agent teams or virtual departments, companies must be reworked around them, and money now converts directly into tokens and so into labor. A prediction essay, stated as many-probably-wrong, not a measurement. Date not shown on the page; first seen 2026-12-20.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-20",
+    "filed_date": "2026-12-20T00:14",
+    "org": "Others/Langchain",
+    "doc_type": "Engineering",
+    "tab_title": "Persistent Agents: Heartbeat, Goals, Dreaming, Async Subagents",
+    "article_url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+    "summary": "LangChain names six composable patterns for agents that stay on: watch mode, goals in user memory, shared skills, an hourly heartbeat, nightly dreaming to consolidate memory, and async subagents. Each goal is one file with status, desired outcome, current state, next step and completion criteria, and one heartbeat advances all goals instead of a polling schedule per goal. Persistence becomes architecture, not a longer prompt. Date not shown on the page; first seen 2026-12-20.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
     "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:38",
     "org": "Salesforce",
@@ -741,6 +771,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-20T00:14",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "Self-Evolving Agents Need Sealed Gates: Same Skill Scores 47-68%",
+    "article_url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+    "summary": "Google separates the evolution loop from the runtime agent and governs it offline: AlphaEvolve skill mutation lifted Terminal-Bench 2.0 pass rate about 5 points over a hand-written baseline, and Meta-Harness cut context tokens 4x on classification. The warning is measurement noise: one unchanged skill run 20 times on 89 tasks ranged about 47-68% pass, and a candidate 23 points above a 64% baseline on sealed tests was still rejected for skipping required escalation in 1 of 30 cases.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T19:57",
     "org": "Others/CopilotKit",
     "doc_type": "Engineering",
@@ -1031,6 +1071,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-20T00:14",
+    "org": "OpenAI",
+    "doc_type": "Marketing",
+    "tab_title": "GPT-Live-1.2: Full-Duplex Video Voice Model Ships",
+    "article_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "summary": "OpenAI ships GPT-Live-1.2 as the default voice model for paid ChatGPT tiers and in the API, extending full-duplex audio to live video and screen sharing so the model can listen, speak and see at once and delegate harder reasoning to frontier models. It scored higher or tied on 4 of 5 video benchmarks and higher on 4 of 5 voice benchmarks in OpenAI's tables; a speech_eagerness parameter controls how quickly it chimes in.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-18T12:04",
     "org": "Others/OpenHack",
     "doc_type": "Engineering",
@@ -1048,6 +1098,16 @@
     "article_url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/enterprise",
     "summary": "Anthropic's enterprise guide treats skills as governed software: vet before deployment, then evaluate triggering accuracy, isolation, coexistence with other skills, instruction following and output quality as separate dimensions. Authors submit 3-5 representative queries covering should-trigger, should-not-trigger and ambiguous cases, tested across the models in use. Declining trigger accuracy means fix the description; coexistence conflicts mean consolidate or narrow overlapping skills. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "lattu (specialization: steered-deep-dives), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-20T07:47",
+    "org": "Google",
+    "doc_type": "Research",
+    "tab_title": "Model Specializer: Auditor Vetoes Ungrounded Gains, 76% Improve",
+    "article_url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "summary": "Model Specializer lets domain experts specialize a model on their own data: Processor, Researcher and Coder agents profile data, enforce split/metric hygiene and route between fine-tuning, prompt optimization and ML baselines, and an Auditor vetoes any metric not grounded in sandbox execution receipts. Simulated evaluations on 13 datasets: sound practice 98% of the time, about five turns and under 1.5 hours, improvement in 76% of runs on five core tasks (+11.7 points open-weight, +7.5 API-based). Gates plus Auditor cut stress-test failures from 14.7% to 5.3% over 150 rollouts.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
   },
   {
     "published_date": "2026-12-18",
@@ -1168,6 +1228,16 @@
     "article_url": "https://www.openui.com/blog/how-chatgpt-intelligent-ui-works",
     "summary": "OpenUI inspected October 2026 ChatGPT web traffic and client code, naming the model format DIL and reimplementing the compiler byte-for-byte on captured pairs. It observed about 70 registered components, invalid properties removed with diagnostics, and a sandboxed worker with network and timers removed. Limits observed: state resets on reload, model does not see interface state, logic errors render silently, and resent code was 83% of patches in one capture. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "lattu (specialization: intelligent-ui-deep-dive), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-20T07:48",
+    "org": "Perplexity",
+    "doc_type": "Marketing",
+    "tab_title": "Engineering Teammates: 12 Persistent Agents, Merges Wait",
+    "article_url": "https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work",
+    "summary": "Perplexity launched 12 pre-built persistent engineering Teammates (deep code review, CI shadow engineer, formal verifier, supply-chain and AppSec testers, on-call monitor) taking recurring work across GitHub, GitLab, Linear, Jira, Datadog, Sentry and Grafana, routing steps across frontier models and reporting findings plus a draft PR. Merges, deploys and consequential changes wait for engineer approval. Perplexity says most of its own PRs are authored, reviewed and merged end-to-end on its agent platform.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
   },
   {
     "published_date": "2026-12-18",
@@ -1421,6 +1491,16 @@
   },
   {
     "published_date": "2026-12-17",
+    "filed_date": "2026-12-20T07:47",
+    "org": "Others/Siddhant Khare",
+    "doc_type": "Research",
+    "tab_title": "Agent PRs Fixed Twice as Often; Size Explains Most",
+    "article_url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+    "summary": "Khare traced lines from 84,589 PRs merged Sep 1-Oct 26, 2026 in 200 popular repos (66,767 agent-marked, 17,822 strict-human) for 28 days. Agent PRs were reverted or fixed on their own lines 13.7% vs 7.0% human, but the gap fell to 3.5 points in the same repo and 1.1 points (interval includes zero) at equal size: 29% of agent PRs changed over 500 lines vs 15% human. Human review showed no link to fewer bad merges for agent PRs; passing CI went with about 2 fewer per 100. 79% of agent bad merges were fixed by another agent PR, median 34 hours.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-17",
     "filed_date": "2026-12-17T07:58",
     "org": "Others/Slack",
     "doc_type": "Engineering",
@@ -1468,6 +1548,16 @@
     "article_url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
     "summary": "Databricks reports 700+ standing agent factories on Omnigent, its open-source meta-harness over Claude Code and Codex, merged 46,000 PRs last month; a reliability factory merged 650+ PRs in ten days, 92% without extra human iteration. Mechanism: orchestrator-worker, fan-out against deterministic signals, and long-lived specialists, with workflows encoding steps so validation cannot be skipped and cross-harness memory that tripled pass rate at 31% fewer tokens in internal benchmarks. Humans set priorities, budgets and approve merges; figures are vendor-reported.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-20T00:14",
+    "org": "Harvey",
+    "doc_type": "Research",
+    "tab_title": "Legal Agents Finish Complete Work Under 25% of the Time",
+    "article_url": "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0",
+    "summary": "Harvey Legal Agent Benchmark 2.0 runs 100 long-horizon legal tasks with synthetic files about 4x larger than LAB 1.0 held-out tasks; over 100 lawyers reviewed a dozen models. Leading models produced complete work less than 25% of the time, and the best model overall was consensus best on only 43% of tasks. A generative reward model agreed with individual lawyers more often than lawyers agreed with each other; the grader is withheld against contamination, with a rubric proxy released.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
   },
   {
     "published_date": "2026-12-17",
@@ -1791,6 +1881,16 @@
   },
   {
     "published_date": "2026-12-16",
+    "filed_date": "2026-12-20T07:48",
+    "org": "Databricks",
+    "doc_type": "Marketing",
+    "tab_title": "Unity Ontology: Governed Context Layer, Open-Sourced in Unity Catalog",
+    "article_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every",
+    "summary": "Databricks introduced Unity Ontology, evolving Genie Ontology into a governed context layer in Unity Catalog any vendor's agent can reach via managed MCP and API, with RDF, OWL, OKF and Ossie import/export. An initial open-source implementation (data model, Domains/Pages/Snippets APIs, Ontology MCP) ships in Unity Catalog OSS; agents draft context, a person publishes. Vendor benchmark with Turing: 91% of business questions correct vs 45% and 58% for two unnamed frontier agents, under half the tokens.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-16",
     "filed_date": "2026-12-16T13:13",
     "org": "Others/Functori",
     "doc_type": "Engineering",
@@ -1798,6 +1898,16 @@
     "article_url": "https://www.functori.com/catala.html",
     "summary": "Functori says it has worked with Inria since March 2026 on making Catala ready for production use: a VS Code debugger for business-rule testers, a restructured clerk build/test system, and a JavaScript backend. In June 2026 France's CNAF, which pays about 110 billion euros a year to 13.6 million households, signed an agreement making Catala the core of its future calculation engines, starting with housing benefits. Future engines, not yet the live payer: adoption is committed, production cutover is ahead. Date not shown on the page; first seen 2026-12-16.",
     "filed_by": "lattu (specialization: catala-z3-lean-adoption), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-16",
+    "filed_date": "2026-12-20T07:47",
+    "org": "Others/HSBC",
+    "doc_type": "Research",
+    "tab_title": "HSBC Bars Third-Party Agents From Customer Accounts",
+    "article_url": "https://www.hsbc.com/ai-agents",
+    "summary": "HSBC does not permit third-party AI agents to access customers' accounts or transact on its digital banking platforms: payments, deposits, custody and contract execution, unrestricted transfers, security-control and personal-information changes, and delegated authority itself are all barred. Customers must never share banking details, passwords, one-time passcodes or Secure Key codes with third-party agents or their developers. Change only once risks can be safely managed. Finance rotation.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
   },
   {
     "published_date": "2026-12-16",
@@ -1948,6 +2058,16 @@
     "article_url": "https://arxiv.org/abs/2612.24873",
     "summary": "DiME pairs a fixed language model with an external memory of methodological principles distilled from experience, with no model retraining and no correct-answer labels. On BioMysteryBench it lifts Claude Opus 5.5 to 85.6%, above the best leaderboard entry, and DeepSeek V4.1 Flash from 67.8% to 76.7%, with gains on six further benchmarks. In a Crohn's disease analysis, blinded experts preferred DiME interpretations and most nominated drug targets kept their direction in an independent cohort of over 3,000 patients. Preprint, author-run; no clinical benefit shown.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-16"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-20T07:48",
+    "org": "Others/Andrew Ryan",
+    "doc_type": "Research Paper",
+    "tab_title": "Lossless Memory Needs an Occurrence Contract, Not a Score",
+    "article_url": "https://arxiv.org/abs/2612.25039",
+    "summary": "LCM-X audit:, a lossless-context plugin inside Hermes Agent, where the host replays, retries, merges and restarts a transcript the plugin does not own. Losslessness is stated as an occurrence contract: every host occurrence stored, a replay creates none, doubt favours a marked copy. A stub host reproduced one shipped loss (changed reply, no timestamp or id, not stored); storage audits printed FAIL on 3 and 2 row pairs, all five later explained, with a distinct match for each of 932 prompts per version. Leaderboard rows ran no compaction or host ingest, so they cannot stand in for the audit.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
   },
   {
     "published_date": "2026-12-15",
@@ -2178,6 +2298,16 @@
     "article_url": "https://sn1persecurity.com/wordpress/ai-pentesting-tools-benchmark/",
     "summary": "Vendor-run comparison on three public apps and 53 known vulnerabilities: Sn1per found 41 and proved 23, ARTEX found 33 and proved 13, Strix found 24 and proved 21. Same model and scorer, but Sn1per had credentials, prior tuning, far more time and 1,164 rows; answer keys were visible on two targets. Useful mainly for its found-versus-proven scoring and disclosed limits.",
     "filed_by": "lattu (specialization: openhack-deep-dive), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-15",
+    "filed_date": "2026-12-20T00:14",
+    "org": "Others/Harvard Business Review",
+    "doc_type": "Books",
+    "tab_title": "Agentic AI (HBR): Choose Projects, Keep Humans in Control",
+    "article_url": "https://store.hbr.org/product/agentic-ai-the-insights-you-need-from-harvard-business-review/10903",
+    "summary": "Book from Harvard Business Review Press (Dec 15, 2026, 208 pages, ISBN 9798892794275). Thesis: agents that coordinate systems, pursue goals and act with rising autonomy create advantage only when leaders choose the right projects, design the system, and keep humans in control of trust and accountability. For business leaders deciding where agentic AI belongs, not for engineers building the harness.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-20"
   },
   {
     "published_date": "2026-12-15",

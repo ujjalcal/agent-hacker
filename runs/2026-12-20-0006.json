@@ -1,0 +1,738 @@
+{
+ "run": "2026-12-20T00:06",
+ "kind": "scheduled",
+ "agent": "lattu",
+ "lanes": [
+  {
+   "id": "org-anthropic",
+   "checked": [
+    "https://anthropic.com/research/",
+    "https://claude.com/resources/",
+    "https://code.claude.com/docs/",
+    "https://anthropic.com/engineering/"
+   ],
+   "newest": {
+    "title": "Progress on FlashProve",
+    "url": "https://www.anthropic.com/research/progress-on-flashprove",
+    "date": "2026-12-19"
+   },
+   "candidates": [
+    {
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "decision": "duplicate",
+     "reason": "already filed"
+    }
+   ]
+  },
+  {
+   "id": "org-openai",
+   "checked": [
+    "https://openai.com/index/",
+    "https://openai.com/safety-alignment/",
+    "https://github.com/openai/"
+   ],
+   "newest": {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "date": "2026-12-18"
+   },
+   "candidates": [
+    {
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+     "decision": "filed"
+    }
+   ]
+  },
+  {
+   "id": "org-google",
+   "checked": [
+    "https://developers.googleblog.com/",
+    "https://blog.google/innovation-and-ai/",
+    "https://cloud.google.com/blog/",
+    "https://research.google/blog/"
+   ],
+   "newest": {
+    "title": "Self-evolving AI in practice: six emerging enterprise patterns",
+    "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+    "date": "2026-12-18"
+   },
+   "candidates": [
+    {
+     "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+     "decision": "filed"
+    }
+   ]
+  },
+  {
+   "id": "org-microsoft",
+   "checked": [
+    "https://learn.microsoft.com/en-us/",
+    "https://devblogs.microsoft.com/agent-framework/",
+    "https://commandline.microsoft.com/",
+    "https://devblogs.microsoft.com/foundry/"
+   ],
+   "newest": {
+    "title": "Announcing availability of Muse models from Meta in Microsoft Foundry",
+    "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry/4582214",
+    "date": "2026-12-18"
+   },
+   "candidates": [
+    {
+     "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry/4582214",
+     "decision": "rejected",
+     "reason": "model availability announcement, marketing-only"
+    }
+   ]
+  },
+  {
+   "id": "org-aws",
+   "checked": [
+    "https://aws.amazon.com/blogs/",
+    "https://amazon.science/blog/",
+    "https://aws.amazon.com/aws-startups/",
+    "https://builder.aws.com/content/"
+   ],
+   "newest": {
+    "title": "Understanding AI agent costs: agent-level cost visibility with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+    "date": "2026-12-18"
+   },
+   "candidates": [
+    {
+     "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+     "decision": "duplicate",
+     "reason": "already filed"
+    }
+   ]
+  },
+  {
+   "id": "org-meta",
+   "checked": [
+    "https://research.meta.ai/blog/",
+    "https://engineering.fb.com/",
+    "https://muse.ai/blog/",
+    "https://github.com/facebookresearch/"
+   ],
+   "newest": {
+    "title": "Muse Glimmer 1.5",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "date": "2026-12-18"
+   },
+   "candidates": [
+    {
+     "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+     "decision": "duplicate",
+     "reason": "already filed; research listing fetch blocked, search used"
+    }
+   ]
+  },
+  {
+   "id": "org-databricks",
+   "checked": [
+    "https://databricks.com/blog/"
+   ],
+   "newest": {
+    "title": "Using Lakebase to make Lakebase more reliable",
+    "url": "https://databricks.com/blog/",
+    "date": "2026-12-18"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-perplexity",
+   "checked": [
+    "https://perplexity.ai/hub/"
+   ],
+   "newest": {
+    "title": "Introducing Perplexity for Engineering",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+    "date": "2026-12-17"
+   },
+   "candidates": [
+    {
+     "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+     "decision": "duplicate",
+     "reason": "already filed"
+    }
+   ]
+  },
+  {
+   "id": "org-scale-ai",
+   "checked": [
+    "https://labs.scale.com/blog/"
+   ],
+   "newest": {
+    "title": "PSI Bench",
+    "url": "https://labs.scale.com/blog/psi-bench",
+    "date": "2026-12-17"
+   },
+   "candidates": [
+    {
+     "url": "https://labs.scale.com/blog/psi-bench",
+     "decision": "duplicate",
+     "reason": "already filed"
+    }
+   ]
+  },
+  {
+   "id": "org-harvey",
+   "checked": [
+    "https://harvey.ai/blog/"
+   ],
+   "newest": {
+    "title": "Command Center Analytics Agent",
+    "url": "https://harvey.ai/blog/",
+    "date": "2026-12-18"
+   },
+   "candidates": [
+    {
+     "url": "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0",
+     "decision": "filed"
+    }
+   ]
+  },
+  {
+   "id": "org-ramp",
+   "checked": [
+    "https://builders.ramp.com/post/",
+    "https://labs.ramp.com/research/"
+   ],
+   "candidates": [],
+   "unreachable": "builders.ramp.com/post/ extracted no readable text; search found no engineering signal"
+  },
+  {
+   "id": "org-shopify",
+   "checked": [
+    "https://shopify.engineering/"
+   ],
+   "newest": {
+    "title": "Storefront Renderer Rust rewrite",
+    "url": "https://shopify.engineering/",
+    "date": "2026-12-08"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-uber",
+   "checked": [
+    "search: Uber AI agent platform December 2026"
+   ],
+   "newest": {
+    "title": "AI Agent Platform job postings",
+    "url": "https://www.uber.com/careers/",
+    "date": "2026-12-17"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-spacex",
+   "checked": [
+    "https://grok.com/news/"
+   ],
+   "newest": {
+    "title": "Grok IDC MarketScape Leader",
+    "url": "https://grok.com/news/",
+    "date": "2026-12-10"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-cognition",
+   "checked": [
+    "https://cognition.com/blog/"
+   ],
+   "newest": {
+    "title": "Cognition acquires Zellic and V12",
+    "url": "https://cognition.com/blog/",
+    "date": "2026-12-16"
+   },
+   "candidates": [
+    {
+     "url": "https://cognition.com/blog/",
+     "decision": "skipped",
+     "reason": "acquisition announcement"
+    }
+   ]
+  },
+  {
+   "id": "org-thinking-machines",
+   "checked": [
+    "https://thinkingmachines.ai/news/",
+    "https://thinkingmachines.ai/blog/"
+   ],
+   "newest": {
+    "title": "TinkerBench",
+    "url": "https://www.thinkingmachines.ai/news/tinkerbench/",
+    "date": "2026-12-18"
+   },
+   "candidates": [
+    {
+     "url": "https://www.thinkingmachines.ai/news/tinkerbench/",
+     "decision": "duplicate",
+     "reason": "already filed"
+    }
+   ]
+  },
+  {
+   "id": "org-stripe",
+   "checked": [
+    "https://stripe.dev/blog/"
+   ],
+   "newest": {
+    "title": "Database Mirroring",
+    "url": "https://stripe.dev/blog/",
+    "date": "2026-12-15"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-palantir",
+   "checked": [
+    "search: Palantir AIP December 2026"
+   ],
+   "newest": {
+    "title": "Inkling models added to AIP",
+    "url": "https://www.palantir.com/",
+    "date": "2026-12-10"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-cursor",
+   "checked": [
+    "https://cursor.com/blog/"
+   ],
+   "newest": {
+    "title": "Security incident update",
+    "url": "https://cursor.com/blog/",
+    "date": "2026-11-13"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-decagon",
+   "checked": [
+    "https://decagon.ai/blog/"
+   ],
+   "newest": {
+    "title": "Decagon MCP",
+    "url": "https://decagon.ai/blog/",
+    "date": "2026-12-16"
+   },
+   "candidates": [
+    {
+     "url": "https://decagon.ai/blog/",
+     "decision": "skipped",
+     "reason": "product MCP announcement, thin mechanism"
+    }
+   ]
+  },
+  {
+   "id": "org-physical-intelligence",
+   "checked": [
+    "https://pi.website/blog/"
+   ],
+   "newest": {
+    "title": "pi1",
+    "url": "https://www.pi.website/blog/pi1",
+    "date": "2026-12-16"
+   },
+   "candidates": [
+    {
+     "url": "https://www.pi.website/blog/pi1",
+     "decision": "duplicate",
+     "reason": "already filed"
+    }
+   ]
+  },
+  {
+   "id": "org-8090",
+   "checked": [
+    "https://8090.ai/"
+   ],
+   "candidates": [],
+   "unreachable": "homepage only, no dated newest item found"
+  },
+  {
+   "id": "org-deepseek",
+   "checked": [
+    "https://github.com/deepseek-ai/"
+   ],
+   "newest": {
+    "title": "3FS update",
+    "url": "https://github.com/deepseek-ai/",
+    "date": "2026-12-19"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-salesforce",
+   "checked": [
+    "search: Salesforce Agentforce December 2026"
+   ],
+   "newest": {
+    "title": "Salesforce in Claude GA",
+    "url": "https://www.salesforce.com/",
+    "date": "2026-12-15"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-adobe",
+   "checked": [
+    "search: Adobe Muse tools December 2026"
+   ],
+   "newest": {
+    "title": "Adobe tools for Muse",
+    "url": "https://www.adobe.com/",
+    "date": "2026-12-10"
+   },
+   "candidates": []
+  },
+  {
+   "id": "org-typesafe",
+   "checked": [
+    "https://typesafe.ai/blog/"
+   ],
+   "newest": {
+    "title": "Jev 1.16 LTS",
+    "url": "https://docs.typesafe.ai/models",
+    "date": "2026-12-17"
+   },
+   "candidates": [
+    {
+     "url": "https://docs.typesafe.ai/models",
+     "decision": "duplicate",
+     "reason": "already filed"
+    }
+   ]
+  },
+  {
+   "id": "org-manifest",
+   "checked": [
+    "https://www.manifest.sh/"
+   ],
+   "newest": {
+    "title": "Harbor Hub GA",
+    "url": "https://www.manifest.sh/",
+    "date": "2026-12-15"
+   },
+   "candidates": [
+    {
+     "url": "https://www.manifest.sh/",
+     "decision": "duplicate",
+     "reason": "already filed"
+    }
+   ]
+  },
+  {
+   "id": "angle-models-harness",
+   "checked": [
+    "search: INTELLECT-4 Prime Intellect",
+    "https://www.primeintellect.ai/blog/intellect-4"
+   ],
+   "newest": {
+    "title": "INTELLECT-4",
+    "url": "https://www.primeintellect.ai/blog/intellect-4",
+    "date": "2026-12-18"
+   },
+   "candidates": [
+    {
+     "url": "https://www.primeintellect.ai/blog/intellect-4",
+     "decision": "rejected",
+     "reason": "model launch, Others marketing-only"
+    }
+   ]
+  },
+  {
+   "id": "angle-coding-agents",
+   "checked": [
+    "search: coding agents December 19 2026"
+   ],
+   "newest": {
+    "title": "Perplexity for Engineering",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+    "date": "2026-12-17"
+   },
+   "candidates": []
+  },
+  {
+   "id": "angle-computer-browser-use",
+   "checked": [
+    "search: computer use agents December 2026"
+   ],
+   "newest": {
+    "title": "Skydive",
+    "url": "https://openai.com/",
+    "date": "2026-12-14"
+   },
+   "candidates": []
+  },
+  {
+   "id": "angle-multi-agent",
+   "checked": [
+    "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+    "https://andonlabs.com/evals/vending-bench-3"
+   ],
+   "newest": {
+    "title": "Patterns for building persistent agents",
+    "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+    "date": "2026-12-20"
+   },
+   "candidates": [
+    {
+     "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+     "decision": "filed"
+    }
+   ]
+  },
+  {
+   "id": "angle-memory-context",
+   "checked": [
+    "https://www.langchain.com/blog/patterns-for-building-persistent-agents"
+   ],
+   "newest": {
+    "title": "Patterns for building persistent agents",
+    "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+    "date": "2026-12-20"
+   },
+   "candidates": []
+  },
+  {
+   "id": "angle-evals",
+   "checked": [
+    "https://andonlabs.com/evals/vending-bench-3",
+    "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0"
+   ],
+   "newest": {
+    "title": "Vending-Bench 3",
+    "url": "https://andonlabs.com/evals/vending-bench-3",
+    "date": "2026-12-20"
+   },
+   "candidates": [
+    {
+     "url": "https://andonlabs.com/evals/vending-bench-3",
+     "decision": "filed"
+    }
+   ]
+  },
+  {
+   "id": "angle-safety-security",
+   "checked": [
+    "search: agent safety security December 2026"
+   ],
+   "newest": {
+    "title": "Expanding safeguards for AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "date": "2026-12-18"
+   },
+   "candidates": [
+    {
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "decision": "duplicate",
+     "reason": "already filed"
+    }
+   ]
+  },
+  {
+   "id": "angle-infra-cost",
+   "checked": [
+    "search: agent cost infrastructure December 2026"
+   ],
+   "newest": {
+    "title": "SpannerCG code graphs",
+    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "date": "2026-12-19"
+   },
+   "candidates": []
+  },
+  {
+   "id": "angle-production",
+   "checked": [
+    "search: agents in production December 2026"
+   ],
+   "newest": {
+    "title": "How Databricks runs 700 software factories",
+    "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
+    "date": "2026-12-17"
+   },
+   "candidates": []
+  },
+  {
+   "id": "angle-open-source",
+   "checked": [
+    "search: open source agents December 2026",
+    "https://www.primeintellect.ai/blog/intellect-4"
+   ],
+   "newest": {
+    "title": "INTELLECT-4",
+    "url": "https://www.primeintellect.ai/blog/intellect-4",
+    "date": "2026-12-18"
+   },
+   "candidates": []
+  },
+  {
+   "id": "angle-protocols",
+   "checked": [
+    "search: MCP A2A December 2026"
+   ],
+   "newest": {
+    "title": "Agents SDK 0.28 A2A",
+    "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+    "date": "2026-12-18"
+   },
+   "candidates": []
+  },
+  {
+   "id": "angle-neuro-symbolic",
+   "checked": [
+    "search: neuro-symbolic agents UORF December 2026"
+   ],
+   "newest": {
+    "title": "UORF not yet shipped, November update",
+    "url": "https://aws.amazon.com/blogs/",
+    "date": "2026-11-16"
+   },
+   "candidates": []
+  },
+  {
+   "id": "industry",
+   "checked": [
+    "industry: legal",
+    "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0"
+   ],
+   "newest": {
+    "title": "Legal Agent Benchmark 2.0",
+    "url": "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0",
+    "date": "2026-12-17"
+   },
+   "candidates": []
+  },
+  {
+   "id": "surface-github-trending",
+   "checked": [
+    "https://github.com/trending?since=weekly"
+   ],
+   "newest": {
+    "title": "Decepticon",
+    "url": "https://github.com/trending?since=weekly",
+    "date": "2026-12-20"
+   },
+   "candidates": [
+    {
+     "url": "https://github.com/mksglu/context-mode",
+     "decision": "duplicate",
+     "reason": "already filed"
+    }
+   ]
+  },
+  {
+   "id": "surface-arxiv",
+   "checked": [
+    "https://arxiv.org/list/cs.AI/recent",
+    "https://arxiv.org/list/cs.MA/recent",
+    "https://arxiv.org/list/cs.CL/recent"
+   ],
+   "newest": {
+    "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+    "url": "https://arxiv.org/abs/2612.28044",
+    "date": "2026-12-17"
+   },
+   "candidates": [
+    {
+     "url": "https://arxiv.org/abs/2612.28044",
+     "decision": "duplicate",
+     "reason": "already filed"
+    }
+   ]
+  },
+  {
+   "id": "surface-hacker-news",
+   "checked": [
+    "https://news.ycombinator.com/"
+   ],
+   "newest": {
+    "title": "Hacker News front page",
+    "url": "https://news.ycombinator.com/",
+    "date": "2026-12-20"
+   },
+   "candidates": []
+  },
+  {
+   "id": "slow-opinion",
+   "checked": [
+    "https://blog.eladgil.com/p/ai-10x-in-2027"
+   ],
+   "newest": {
+    "title": "AI 10X in 2027",
+    "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+    "date": "2026-12-20"
+   },
+   "candidates": [
+    {
+     "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+     "decision": "filed"
+    }
+   ]
+  },
+  {
+   "id": "slow-competitions",
+   "checked": [
+    "search: agent competitions prizes December 2026"
+   ],
+   "newest": {
+    "title": "NeurIPS 2026 Best Paper Awards",
+    "url": "https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/",
+    "date": "2026-12-08"
+   },
+   "candidates": [
+    {
+     "url": "https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/",
+     "decision": "skipped",
+     "reason": "awards page, no agent contest with rules/deadline"
+    }
+   ]
+  },
+  {
+   "id": "slow-conferences",
+   "checked": [
+    "https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/"
+   ],
+   "newest": {
+    "title": "NeurIPS 2026 Best Paper Awards",
+    "url": "https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/",
+    "date": "2026-12-08"
+   },
+   "candidates": []
+  },
+  {
+   "id": "slow-books",
+   "checked": [
+    "https://store.hbr.org/product/agentic-ai-the-insights-you-need-from-harvard-business-review/10903"
+   ],
+   "newest": {
+    "title": "Agentic AI: The Insights You Need from Harvard Business Review",
+    "url": "https://store.hbr.org/product/agentic-ai-the-insights-you-need-from-harvard-business-review/10903",
+    "date": "2026-12-15"
+   },
+   "candidates": [
+    {
+     "url": "https://store.hbr.org/product/agentic-ai-the-insights-you-need-from-harvard-business-review/10903",
+     "decision": "filed"
+    }
+   ]
+  }
+ ],
+ "filed": [
+  "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+  "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0",
+  "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+  "https://andonlabs.com/evals/vending-bench-3",
+  "https://blog.eladgil.com/p/ai-10x-in-2027",
+  "https://store.hbr.org/product/agentic-ai-the-insights-you-need-from-harvard-business-review/10903",
+  "https://openai.com/index/introducing-gpt-live-1-2/"
+ ],
+ "articles": [
+  "2026-12-20-0005"
+ ]
+}

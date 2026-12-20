@@ -18,8 +18,8 @@ from urllib.parse import urlparse, parse_qsl
 ROOT = Path(__file__).resolve().parent.parent
 FIELDS = ["published_date", "filed_date", "org", "doc_type", "tab_title",
           "article_url", "summary", "filed_by"]
-TYPES = {"Engineering", "Research", "Research Paper", "Marketing", "GitHub",
-         "Opinion", "Books", "Competitions", "Conferences"}
+CONFIG = json.loads((ROOT / "data/config.json").read_text())
+TYPES = set(CONFIG["doc_types"])
 FILED_BY = re.compile(r"^[a-z0-9][a-z0-9-]* \(specialization: [^)]+\), \d{4}-\d{2}-\d{2}$")
 UUID = re.compile(r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b")
 errors = []
@@ -35,73 +35,8 @@ def err(m):
 # notices), older than 12 months, or Others marketing-only
 # counter-evidence. Every other external link in every
 # synthesis must be a catalog row (after URL cleaning).
-BACKGROUND_LINKS = {
-    "https://singlefamily.fanniemae.com/applications-technology/du-validation-service": "product page, Others marketing-only",
-    "https://investor.blend.com/news/news-details/2026/Early-Production-Results-for-Blends-Autopilot-Show-What-Agentic-AI-Means-For-Lending/default.aspx": "vendor production claim; Others marketing-only, cited as vendor evidence",
-    "https://www.ocrolus.com/blog/reduce-cost-per-loan-mortgage/": "vendor client study; Others marketing-only, cited as vendor evidence",
-    "https://mortgagetech.ice.com/blog/the-ai-native-mortgage-supporting-intelligent-compliant-adoption": "vendor architecture claim; Others marketing-only",
-    "https://tavant.com/article/ai-powered-touchless-mortgage-lending-automation-platform": "vendor claim; Others marketing-only, cited as vendor evidence",
-    "https://confersolutions.ai/": "vendor product page, Others marketing-only, cited as vendor claim",
-    "https://www.consumerfinance.gov/compliance/circulars/circular-2022-03-adverse-action-notification-requirements-in-connection-with-credit-decisions-based-on-complex-algorithms/": "government guidance, 2022, older than 12 months",
-    "https://www.fhfa.gov/advisory-bulletin/ab-2022-02": "government guidance, revised May 2025, older than 12 months",
-    "https://www.ftc.gov/business-guidance/blog/2024/05/safeguards-rule-notification-requirement-now-effect": "government guidance, 2024, older than 12 months",
-    "https://cursor.com/docs/rules#project-rules": "product docs (rule application modes)",
-    "https://developers.openai.com/plugins/concepts/skills": "product docs (skill loading)",
-    "https://ai.meta.com/research/publications/llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents/": "paper Apr 2025, older than 12 months",
-    "https://arxiv.org/abs/2511.04161": "first submitted Nov 2025, older than 12 months",
-    "https://arxiv.org/abs/2511.09769": "first submitted Nov 2025, older than 12 months",
-    "https://arxiv.org/abs/2511.17607": "submitted Nov 2025, older than 12 months",
-    "https://aws.amazon.com/about-aws/whats-new/2025/08/automated-reasoning-checks-amazon-bedrock-guardrails/": "GA announcement Aug 2025, older than 12 months",
-    "https://beeckcenter.georgetown.edu/the-digital-benefits-network-and-massive-data-institute-experiment-with-ai-to-translate-public-benefits-policies-into-software-code/": "Mar 2025 report, older than 12 months",
-    "https://beeckcenter.georgetown.edu/wp-content/uploads/2022/02/Benefit-Eligibility-Rules.pdf": "Feb 2022 report, older than 12 months",
-    "https://www.cncf.io/announcements/2021/02/04/cloud-native-computing-foundation-announces-open-policy-agent-graduation/": "2021 announcement, older than 12 months",
-    "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill": "government notice, Oct 2025, older than 12 months",
-    "https://arxiv.org/abs/2612.15392": "pure-math background reference, no agentic content",
-    "https://www.claymath.org/millennium/Riemann-Hypothesis/": "background problem explainer, undated",
-    "https://reflex-prover.github.io": "project page companion to the filed ReFlex paper row",
-    "https://assets.catala-lang.org/catala.html": "compiler man page (docs)",
-    "https://book.catala-lang.org/en/2-4-states-dynamic.html": "tutorial chapter (docs)",
-    "https://www.ibm.com/docs/en/odmoc?topic=work-decision-tables": "product docs",
-    "https://aws.amazon.com/greenlight/": "product page, undated",
-    "https://aws.amazon.com/security/provable-security/": "product overview page, undated",
-    "https://code.claude.com/docs/en/agent-sdk/overview": "docs",
-    "https://developers.openai.com/api/docs/guides/agents": "docs",
-    "https://developers.openai.com/api/docs/guides/agents-api/observability": "docs",
-    "https://developers.openai.com/api/docs/guides/agents/integrations-observability": "docs",
-    "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability.html": "docs",
-    "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-core-concepts.html": "docs page, cited for Dogwood/Cedar choice",
-    "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html": "docs",
-    "https://docs.cloud.google.com/gemini-enterprise-agent-platform/agents": "docs",
-    "https://docs.cloud.google.com/gemini-enterprise-agent-platform/optimize/observability/traces": "docs",
-    "https://docs.langchain.com/langsmith/fleet/essentials": "docs",
-    "https://docs.langchain.com/langsmith/observability": "docs",
-    "https://learn.chatgpt.com/docs/codex-sdk": "docs",
-    "https://learn.microsoft.com/en-us/microsoft-agent-365/overview": "docs",
-    "https://openai.github.io/openai-agents-python/": "docs",
-    "https://platform.claude.com/docs/en/managed-agents/observability": "docs",
-    "https://platform.claude.com/docs/en/managed-agents/overview": "docs",
-    "https://platform.claude.com/docs/en/managed-agents/permission-policies": "docs",
-    "https://www.palantir.com/docs/foundry/agent-manager/overview/": "docs",
-    "https://www.palantir.com/docs/foundry/agent-manager/session-debugging/": "docs",
-    "https://www.palantir.com/docs/foundry/agent-sdk/overview/": "docs",
-    "https://github.com/HarnessRouter/harnessrouter": "repo homepage, background reference",
-    "https://github.com/anomalyco/opencode": "repo homepage, background reference",
-    "https://github.com/earendil-works/pi": "repo homepage, background reference",
-    "https://github.com/mvschwarz/openrig": "repo homepage, background reference",
-    "https://github.com/omnigent-ai/omnigent": "repo homepage, background reference",
-    "https://github.com/openclaw/openclaw": "repo homepage, background reference",
-    "https://camunda.com/blog/2026/04/why-bpmn-still-matters-especially-in-the-age-of-ai/": "vendor thesis with product funnel; Others marketing-only, cited as counter-evidence",
-    "https://hub.openhands.dev/blog/new-in-agent-canvas-september-2026": "release roundup; Others marketing-only",
-    "https://sakana.ai/sakana-code-release/": "product launch; Others marketing-only",
-    "https://temporal.io/blog/ai-framework-integrations": "GA announcement; Others marketing-only",
-    "https://vercel.com/blog/ai-sdk-7": "release post; Others marketing-only",
-    "https://www.ibm.com/new/announcements/introducing-the-agentic-control-plane": "product announcement; Others marketing-only",
-    "https://www.inria.fr/fr/cnaf-inria-convention-partenariat-catala-2026": "partnership announcement, no date shown",
-    "https://www.warp.dev/blog/next-hard-problems-software-engineering": "founder essay funnelling to product; fails Opinion gate, Others marketing-only",
-    "https://www.citadelsecurities.com/careers/details/quantitative-ai-technical-staff/": "job posting, not an article",
-    "https://www.deshaw.com/careers/applied-ai-engineer-5375": "job posting, not an article",
-    "https://www.instagram.com/p/DaLcSADkT5T/": "secondary funding summary; no primary announcement found, cited as unverified report",
-}
+BACKGROUND_LINKS = json.loads(
+    (ROOT / "data/background_links.json").read_text())["links"]
 
 def clean_link(u):
     u = re.sub(r"arxiv\.org/(?:html|pdf)/", "arxiv.org/abs/", u)
@@ -719,8 +654,9 @@ def main():
             if body.count("<svg") < len(fences):
                 err(f"synthesis {slug}: rendered SVG missing from body")
     for page, name in ((text, "index.html"), (news, "news.html")):
-        if len(page) > 900_000:
-            err(f"{name} {len(page)} bytes > 900KB page-size guard")
+        if len(page) > CONFIG["page_size_max_bytes"]:
+            err(f"{name} {len(page)} bytes > "
+                f"{CONFIG['page_size_max_bytes']} page-size guard")
 
     # spec v32 #65: agent signature never reaches readers
     for name in ("index.html", "news.html", "news-data.js",

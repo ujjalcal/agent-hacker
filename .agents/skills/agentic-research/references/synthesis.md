@@ -88,7 +88,7 @@ the claim is reworded or labelled as a pattern, not a cause.
    row's URL. Every article a claim rests on is filed as a catalog row
    (spec #59); background links that are not articles (docs, product
    pages, government notices) may stay unfiled only on the
-   `BACKGROUND_LINKS` allowlist in `check.py`, with a reason. The
+   allowlist in `data/background_links.json`, with a reason. The
    checker errors on any other unfiled external link, in every
    synthesis.
 2. New first, background labelled. Lead with what is new; older catalog

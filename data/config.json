@@ -1,0 +1,15 @@
+{
+ "_about": "Shared settings read by build.py, check.py and add_row.py (spec #73). Change a rule here, once.",
+ "doc_types": [
+  "Research",
+  "Research Paper",
+  "Engineering",
+  "Marketing",
+  "GitHub",
+  "Opinion",
+  "Books",
+  "Competitions",
+  "Conferences"
+ ],
+ "page_size_max_bytes": 900000
+}

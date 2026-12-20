@@ -23,8 +23,9 @@ ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "data/catalog.json"
 FIELDS = ["published_date", "filed_date", "org", "doc_type", "tab_title",
           "article_url", "summary", "filed_by"]
-TYPES = ("Engineering", "Research", "Research Paper", "Marketing",
-         "GitHub", "Opinion", "Books", "Competitions", "Conferences")
+# spec #73: shared settings live in data/config.json
+TYPES = tuple(json.loads(
+    (ROOT / "data/config.json").read_text())["doc_types"])
 TRACKING = ("scid", "ref", "fbclid", "gclid", "mc_cid", "mc_eid")
 ET = ZoneInfo("America/New_York")
 

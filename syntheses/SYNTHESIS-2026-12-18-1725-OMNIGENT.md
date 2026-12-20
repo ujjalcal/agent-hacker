@@ -1,6 +1,6 @@
 # Omnigent Reality Check
 
-<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 18, 2026 · 5:25 PM ET", "point": "Omnigent is real open-source infrastructure and good enough to pilot for multi-harness teams, but alpha maturity, policy bypass issues and vendor-only scale evidence keep it short of a settled control plane.", "meta": "Based on 9 items", "builds_on": ["2026-12-18-1305", "2026-12-18-1037-deterministic-skill-gates"]} -->
+<!-- agent-hacker {"kind": "Deep dive", "date": "Dec 18, 2026 · 5:25 PM ET", "point": "Omnigent is real open-source infrastructure and good enough to pilot for multi-harness teams, but alpha maturity, policy bypass issues and vendor-only scale evidence keep it short of a settled control plane.", "meta": "Based on 9 items", "builds_on": ["2026-12-18-1305", "2026-12-18-1037-deterministic-skill-gates", "2026-12-14-harnesses"]} -->
 
 Picture ==one control room== for every coding agent. Claude Code, Codex, Pi and custom agents share sessions, policies, sandboxes and history. That is [Omnigent](https://omnigent.ai/). The question is whether the control room is finished.
 

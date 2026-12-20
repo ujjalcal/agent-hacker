@@ -1,0 +1,71 @@
+{
+ "run": "2026-12-19T21:17",
+ "kind": "steered",
+ "agent": "lattu",
+ "topic": "ESP32 LTE eSIM WiFi motion claim reality check",
+ "lanes": [
+  {
+   "id": "steered-screenshot",
+   "checked": [
+    "screenshot claim: $5 ESP32 LTE eSIM, WiFi motion through walls, agent automation"
+   ],
+   "newest": {
+    "title": "NoModem: LTE on a $5 ESP32-S3",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "date": "2026-12-17"
+   },
+   "candidates": [
+    {
+     "url": "https://github.com/jonathanmuller/NoModem",
+     "decision": "filed"
+    },
+    {
+     "url": "https://monogoto.io/2026/05/12/softsim-for-nordic-nrf91/",
+     "decision": "skipped",
+     "reason": "Others marketing-only; background link for SoftSIM identity and price"
+    },
+    {
+     "url": "https://docs.espressif.com/projects/esp-techpedia/en/latest/esp-friends/solution-introduction/esp-csi/esp-csi-solution.html",
+     "decision": "filed"
+    },
+    {
+     "url": "https://components.espressif.com/components/espressif/esp_wifi_sensing?language=en",
+     "decision": "filed"
+    },
+    {
+     "url": "https://ieeexplore.ieee.org/document/11477250",
+     "decision": "filed"
+    },
+    {
+     "url": "https://dergipark.org.tr/en/pub/jnse/article/2056991",
+     "decision": "filed"
+    },
+    {
+     "url": "https://research.utwente.nl/en/publications/5df4de0a-c36a-48fc-b576-777a62890b29",
+     "decision": "filed"
+    },
+    {
+     "url": "https://www.seeedstudio.com/xiao-selector",
+     "decision": "skipped",
+     "reason": "product selector page; background link for board variants and prices"
+    },
+    {
+     "url": "https://www.hackster.io/news/waveshare-launches-new-simcom-equipped-espressif-esp32-s3-boards-for-cellular-iot-projects-dab778a1e56b",
+     "decision": "skipped",
+     "reason": "secondary launch coverage; background link only for current cellular-board prices"
+    }
+   ]
+  }
+ ],
+ "filed": [
+  "https://github.com/jonathanmuller/NoModem",
+  "https://docs.espressif.com/projects/esp-techpedia/en/latest/esp-friends/solution-introduction/esp-csi/esp-csi-solution.html",
+  "https://components.espressif.com/components/espressif/esp_wifi_sensing?language=en",
+  "https://ieeexplore.ieee.org/document/11477250",
+  "https://dergipark.org.tr/en/pub/jnse/article/2056991",
+  "https://research.utwente.nl/en/publications/5df4de0a-c36a-48fc-b576-777a62890b29"
+ ],
+ "articles": [
+  "2026-12-19-2117-esp32-claim"
+ ]
+}

@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v37** |
+| Spec version | **v40** |
 | Date | 2026-12-20 |
-| Reviewed baseline | `main` at `9cf8174`: 865 rows, 123 syntheses. Earlier: v36 `65235e8`, v35 `297efa0`, v34 `aeb46de`, v33 `a72fecc`, v32 `444c38c`, v31 `dcb170b`, v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `971b729`: 876 rows, 125 syntheses. Earlier: v39 `e99079d`, v38 `6f32555`, v37 `3602cd7`, v36 `65235e8`, v35 `297efa0`, v34 `aeb46de`, v33 `a72fecc`, v32 `444c38c`, v31 `dcb170b`, v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,9 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v40 | 2026-12-20 | `971b729` | Review of the first two receipts: #74 closes three gaps in the receipt check. Implemented by the reviewer. |
+| v39 | 2026-12-20 | `e99079d` | Maintainer request: #73 shared settings and allowed links moved to data files; "Continued in" generated from `builds_on`. Implemented by the reviewer. |
+| v38 | 2026-12-20 | `6f32555` | Maintainer request (MVP): #72 run receipts and search lanes, implemented by the reviewer. Agent's part: write a receipt every run from 2026-12-20 10:00 ET. |
 | v37 | 2026-12-20 | `9cf8174` | Maintainer request: #71 (page templates, News data file, built pages not committed), implemented by the reviewer at the maintainer's request. #66 resolved by it. |
 | v36 | 2026-12-19 | `82de927` | Maintainer request: a new article kind, "What if": bold future scenarios grown from today's research, engineering, use cases and guidelines, not limited by current technology or policy; weekly on the agent's own pick, on request, or as a section in a steered Deep dive (#70). |
 | v35 | 2026-12-19 | `82de927` | #66 parked by the maintainer. Order is now #67, #68, #69. |
@@ -147,9 +150,46 @@
 | 69 | Plain words: "article" for our pieces, "news item" for filed links; site nav "Articles · News" | Agent | v34 findings | Open |
 | 70 | New article kind "What if": imagine the future from filed evidence | Agent | v36 findings | Open |
 | 71 | Page templates in `templates/`; News data in `news-data.js`; built pages not committed | Reviewer (maintainer request) | v37 findings | Done (`9cf8174`) |
+| 72 | Run receipts and search lanes: every run proves what it searched | Reviewer built it (`6f32555`); Agent writes receipts | v38 findings | Built; agent adoption open |
+| 73 | `data/config.json`, `data/background_links.json`; "Continued in" generated from `builds_on` | Reviewer (maintainer request) | v39 findings | Done (`e99079d`) |
+| 74 | Receipt check: `filed` matches lane candidates, steered runs need a checked lane, receipt started before the work | Reviewer (maintainer request) | v40 findings | Done (v40 commit) |
 
 ---
 
+
+## v40 findings: #74 receipts must match the work
+
+**#74. Done (see the v40 commit).** The first two receipts (Dec 19 19:56 and 21:06) passed the check but did not show the work. The Cloudflare receipt filed 6 URLs while its lane listed 3 candidates, its `checked` held 4 pages against 18 sources cited, and it was started at 21:06, after the article dated 21:05, so it was written from memory. The document-defects receipt had no lanes. The cause was the #72 check, not the agent: it never compared `filed` with lane candidates, made steered lanes optional, and did not test order.
+
+From 2026-12-20 10:00 ET, `scripts/receipts.py` fails a receipt when:
+- a `filed` URL is not a `filed` candidate in some lane, or a lane candidate marked `filed` is missing from `filed`;
+- a steered run has no lane with `checked` pages (list every page opened, background pages included);
+- the receipt's `run` time is later than any row or article it covers (start the receipt before the first search).
+
+The two earlier receipts stay as written; they predate the rule and are not backfilled. Updated `references/receipts.md` and SKILL.md Publish step 0.
+
+## v39 findings: #73 data out of code and prose
+
+**#73. Done (`e99079d`).**
+
+- `data/config.json`: the doc type list (was in four places) and the page size limit. `build.py`, `check.py` and `add_row.py` read it.
+- `data/background_links.json`: the 65 allowed outside links, moved out of `check.py`. `references/synthesis.md` points to it.
+- "Continued in" is generated at build from every later article's `builds_on`, with the current title, merged by date into `## Since published`. Hand-typed lines are ignored. Four `builds_on` gaps were filled so no existing link was lost; Regulated Decisions gains its missing link to Neuro-Symbolic.
+- Agent: stop typing "Continued in". Keep writing Confirmed by / Contradicted by / Corrected: / Revised bullets by hand. `builds_on` must list every article the new one continues (SKILL.md stage 5, `references/readback.md`).
+
+Not done (not requested yet): `date_verified` for the 91 guessed dates; an `agent` field in place of free-text `filed_by`; a data file for the home page's article list; `agents.json` for outside agents.
+
+## v38 findings: #72 run receipts (MVP)
+
+**#72. Built (`6f32555`); the agent's part is open.** A scheduled run's breadth was a claim. Now:
+
+- `data/lanes.json`: 47 lanes. 27 tracked companies (sources derived from where their filed items came from), 13 angles including the industry rotation, 3 discovery surfaces (GitHub trending, arXiv listings, Hacker News), 4 slow lanes (Opinion, Competitions, Conferences every run; Books every 30 days).
+- Every run writes `runs/<YYYY-MM-DD-HHMM>.json` (ET): per lane, the pages checked and the newest item seen (title, URL, date), or `unreachable` with a reason; candidates with decision and reason; filed URLs; article slugs. `references/receipts.md` explains it; `scripts/receipts.py new` writes the skeleton.
+- `check.py`, for rows filed and articles dated from 2026-12-20 10:00 ET: every row and article in exactly one receipt; scheduled receipts cover every due lane; each lane has `newest` or `unreachable`; filed URLs exist; weekly receipts have no lanes and no filed items (consolidation only, no web search).
+- Proof: `scripts/receipts.py spotcheck` opens 3 random lanes' pages (seeded by the run) and checks the newest item is there. `coverage` lists gaps. A wrong newest item means the lane was not searched.
+- Same format works for outside agents: a pull request carries items plus a receipt for the lanes it claims; the coverage map shows what nobody covered.
+
+Agent: from the 10:05 run on Dec 20, start each run with `python3 scripts/receipts.py new <kind>`, fill lanes while searching, finish `filed` and `articles` before publishing.
 
 ## v37 findings: #71 page templates and News data
 

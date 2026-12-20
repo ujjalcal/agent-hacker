@@ -49,8 +49,9 @@ NEWS_DATA = "news-data.js"
 EMBED_MAX = 60
 EMBED_DAYS = 30
 ARCHIVE_FILE = "syntheses-archive.json"
-DOC_TYPES = ("Research", "Research Paper", "Engineering", "Marketing",
-             "GitHub", "Opinion", "Books", "Competitions", "Conferences")
+# spec #73: shared settings live in data/config.json
+DOC_TYPES = tuple(json.loads(
+    (ROOT / "data/config.json").read_text())["doc_types"])
 ET = ZoneInfo("America/New_York")
 
 
@@ -481,7 +482,61 @@ def render_mermaid(lines, source_name="synthesis"):
 
 
 
-def parse_synthesis(path):
+MONTHS3 = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep",
+           "Oct", "Nov", "Dec")
+CONTINUED = re.compile(r"^- (?:%s) \d{1,2}: Continued in " % "|".join(MONTHS3))
+CONTINUED_NOTE = re.compile(
+    r"^- (?:%s) \d{1,2}: Continued in \[[^\]]*\]\(#s/([^)]+)\)(.*)$"
+    % "|".join(MONTHS3))
+SP_DATE = re.compile(r"^- (%s) (\d{1,2}):" % "|".join(MONTHS3))
+
+
+def with_continued(lines, file_date, children):
+    """spec #73: "Continued in" bullets are generated from builds_on.
+    Hand-typed ones are replaced (a note typed after
+    the link is kept); one bullet per child, merged by date
+    into ## Since published (created when missing)."""
+    notes = {}  # a note typed after a hand line's link is kept
+    for ln in lines:
+        mm = CONTINUED_NOTE.match(ln.rstrip())
+        if mm and mm.group(2).strip(" ."):
+            notes[mm.group(1)] = mm.group(2)
+    lines = [ln for ln in lines if not CONTINUED.match(ln.rstrip())]
+    gen = [f'- {MONTHS3[int(d[5:7]) - 1]} {int(d[8:10])}: Continued in '
+           f'[{t}](#s/{s})' + notes.get(s, ".") for d, s, t in children]
+    try:
+        start = next(i for i, ln in enumerate(lines)
+                     if ln.rstrip() == "## Since published")
+    except StopIteration:
+        if not gen:
+            return lines
+        while lines and not lines[-1].strip():
+            lines.pop()
+        sig = [i for i, ln in enumerate(lines) if SIGNATURE.match(ln.strip())]
+        at = sig[-1] if sig else len(lines)
+        block = ["## Since published", ""] + gen + [""]
+        return lines[:at] + block + lines[at:]
+    end = next((i for i in range(start + 1, len(lines))
+                if lines[i].startswith("## ")
+                or SIGNATURE.match(lines[i].strip())), len(lines))
+    body = [ln for ln in lines[start + 1:end] if ln.startswith("- ")]
+    other = [ln for ln in lines[start + 1:end]
+             if ln.strip() and not ln.startswith("- ")]
+    y0, m0 = int(file_date[:4]), int(file_date[5:7])
+
+    def key(ln):
+        mm = SP_DATE.match(ln)
+        if not mm:
+            return (9999, 99, 99)
+        mon = MONTHS3.index(mm.group(1)) + 1
+        return (y0 if mon >= m0 else y0 + 1, mon, int(mm.group(2)))
+    merged = sorted(body + gen, key=key)
+    if not merged and not other:
+        return lines[:start] + lines[end:]
+    return lines[:start + 1] + [""] + other + merged + [""] + lines[end:]
+
+
+def parse_synthesis(path, children=()):
     m = re.match(r"SYNTHESIS-(\d{4}-\d{2}-\d{2})(?:-(\d{4}))?(?:-(.+))?\.md$",
                  path.name)
     if not m:
@@ -494,7 +549,7 @@ def parse_synthesis(path):
     raw = path.read_text()
     links = re.findall(r"\]\((https://[^)\s]+)\)",
                        raw.split("## Since published")[0])
-    lines = raw.splitlines()
+    lines = with_continued(raw.splitlines(), m.group(1), children)
     title = meta = None
     blocks, cur = [], None  # (heading|None, [bullets])
     i = 0
@@ -576,8 +631,32 @@ def parse_synthesis(path):
 
 
 def load_syntheses():
-    synths = [parse_synthesis(p)
-              for p in (ROOT / "syntheses").glob("SYNTHESIS-*.md")]
+    paths = list((ROOT / "syntheses").glob("SYNTHESIS-*.md"))
+    # first pass: slug, title, builds_on, to generate "Continued in"
+    heads = {}
+    for p in paths:
+        mm = re.match(r"SYNTHESIS-(\d{4}-\d{2}-\d{2})(?:-(\d{4}))?(?:-(.+))?\.md$",
+                      p.name)
+        if not mm:
+            continue
+        slug = mm.group(1) + (f"-{mm.group(2)}" if mm.group(2) else "") + \
+            ("-" + mm.group(3).lower() if mm.group(3) else "")
+        raw = p.read_text()
+        t = re.search(r"^# (.+)$", raw, re.M)
+        mt = re.search(r"^<!-- agent-hacker (\{.*\}) -->$", raw, re.M)
+        builds = json.loads(mt.group(1)).get("builds_on", []) if mt else []
+        heads[slug] = (mm.group(1), t.group(1).strip() if t else slug, builds)
+    kids = {}
+    for slug, (d, t, builds) in sorted(heads.items()):
+        for b in builds:
+            kids.setdefault(b, []).append((d, slug, t))
+    synths = []
+    for p in paths:
+        mm = re.match(r"SYNTHESIS-(\d{4}-\d{2}-\d{2})(?:-(\d{4}))?(?:-(.+))?\.md$",
+                      p.name)
+        slug = (mm.group(1) + (f"-{mm.group(2)}" if mm.group(2) else "") +
+                ("-" + mm.group(3).lower() if mm.group(3) else "")) if mm else ""
+        synths.append(parse_synthesis(p, kids.get(slug, ())))
     rank = {"Update": 0, "Deep dive": 1, "Daily": 2, "Weekly": 3}
     synths.sort(key=lambda s: (s["_file_date"], s["_minutes"],
                                -rank.get(s["kind"], 4), s["slug"]),

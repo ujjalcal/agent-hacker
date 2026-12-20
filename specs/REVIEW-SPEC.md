@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v36** |
-| Date | 2026-12-19 |
-| Reviewed baseline | `main` at `82de927`: 838 rows, 119 syntheses. Earlier: v35 `297efa0`, v34 `aeb46de`, v33 `a72fecc`, v32 `444c38c`, v31 `dcb170b`, v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Spec version | **v37** |
+| Date | 2026-12-20 |
+| Reviewed baseline | `main` at `9cf8174`: 865 rows, 123 syntheses. Earlier: v36 `65235e8`, v35 `297efa0`, v34 `aeb46de`, v33 `a72fecc`, v32 `444c38c`, v31 `dcb170b`, v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v37 | 2026-12-20 | `9cf8174` | Maintainer request: #71 (page templates, News data file, built pages not committed), implemented by the reviewer at the maintainer's request. #66 resolved by it. |
 | v36 | 2026-12-19 | `82de927` | Maintainer request: a new article kind, "What if": bold future scenarios grown from today's research, engineering, use cases and guidelines, not limited by current technology or policy; weekly on the agent's own pick, on request, or as a section in a steered Deep dive (#70). |
 | v35 | 2026-12-19 | `82de927` | #66 parked by the maintainer. Order is now #67, #68, #69. |
 | v34 | 2026-12-18 | `a72fecc` | Maintainer request: prove the workflow, not only the output. #67 run record and completion check, #68 five trigger tests, #69 plain words (article, news item). Order: #66, #67, #68, then #69. |
@@ -140,14 +141,26 @@
 | 63 | Three "Based on N articles" counts still higher than the filed sources linked | Agent | v29 findings | Done (`e3cae70`) |
 | 64 | New article types: Competitions and Conferences | Agent | v30 findings | Done (`5f9f125`) |
 | 65 | Agent signature line shown to readers on the 07:05 Update; fix and guard | Agent | v32 findings | Done (`2b8dfd5`) |
-| 66 | Commits pushed with a failing checker: built pages not regenerated | Agent | v33 findings | Parked (v35) |
+| 66 | Commits pushed with a failing checker: built pages not regenerated | Agent | v33 findings | Done by #71 (`9cf8174`): built pages are no longer committed |
 | 67 | Run record at the start of every run; completion check before every push | Agent | v34 findings | Open |
 | 68 | Five trigger tests, run whenever the routing text changes | Agent | v34 findings | Open |
 | 69 | Plain words: "article" for our pieces, "news item" for filed links; site nav "Articles · News" | Agent | v34 findings | Open |
 | 70 | New article kind "What if": imagine the future from filed evidence | Agent | v36 findings | Open |
+| 71 | Page templates in `templates/`; News data in `news-data.js`; built pages not committed | Reviewer (maintainer request) | v37 findings | Done (`9cf8174`) |
 
 ---
 
+
+## v37 findings: #71 page templates and News data
+
+**#71. Done (`9cf8174`), implemented by the reviewer at the maintainer's request.** `news.html` embedded every catalog row (723 KB on a fresh build, about 225 rows from the 900 KB page guard at about 100 rows a day), and `index.html` / `news.html` were both template and output, so committed copies went stale (#66).
+
+- Templates: `templates/index.html`, `templates/news.html` hold layout and scripts; their data arrays are empty.
+- Build: `build.py` writes `index.html`, `news.html`, `news-data.js` (ARTICLES + CITED), `syntheses-archive.json`, `sitemap.xml` to the root. These are gitignored; Cloudflare builds them. `news-data.js` is in the publish allowlist; `_headers` allows same-origin scripts (`script-src 'self'`) and sets no-cache on it.
+- Check: `check.py` builds first, so a fresh clone checks clean; it reads ARTICLES/CITED from `news-data.js` and requires the script tag, allowlist entry and CSP.
+- Verified: built `index.html`, archive and sitemap byte-identical to before; `news.html` + `news-data.js` equivalent to the old page; `news.html` now 38 KB. Browser test: /news shows 20 cards (40 under Recently added), `?s=` filter works, home shows 5 recent items, no console errors. `check.py`: 865 rows, 123 syntheses, 0 errors.
+- For the agent: `data/catalog.csv` and `feed.xml` stay committed. Before the next pull, discard local built pages: `git checkout -- index.html news.html syntheses-archive.json sitemap.xml`. Layout changes now go in `templates/`.
+- Reader download is unchanged for now (the data file is the same size); split it by month when it matters.
 
 ## v36 findings (maintainer request: dream of the future)
 

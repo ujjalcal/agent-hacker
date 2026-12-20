@@ -21,6 +21,26 @@
   },
   {
     "published_date": "2026-12-20",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Wrangler Commands Span Workers to Artifacts",
+    "article_url": "https://developers.cloudflare.com/workers/wrangler/commands",
+    "summary": "Wrangler is Cloudflare's project CLI for creating, developing, deploying and managing Workers, with command groups for D1, KV, R2, Queues, Pages, Secrets Store, Artifacts and more. It reads project configuration, runs local development, uploads versions and manages bound resources through the Cloudflare API. Date not shown on the page; first seen 2026-12-20.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-20",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Wrangler Config Is Worker Source of Truth",
+    "article_url": "https://developers.cloudflare.com/workers/wrangler/configuration/",
+    "summary": "Cloudflare recommends wrangler.jsonc for new projects while wrangler.toml still works; some newer features are JSON-config only. The file names the Worker, entry point, compatibility date, routes, environments and bindings, and deploy can auto-provision KV, R2, D1 and Queues, writing resource IDs back locally. Date not shown on the page; first seen 2026-12-20.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-20",
     "filed_date": "2026-12-20T00:14",
     "org": "Others/Langchain",
     "doc_type": "Engineering",
@@ -2491,6 +2511,16 @@
   },
   {
     "published_date": "2026-12-14",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Cloudflare MCP Code Mode Covers Whole API",
+    "article_url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+    "summary": "Cloudflare's hosted API MCP server exposes search, execute, docs and whoami instead of 2,594 endpoint tools, cutting tool context to about 1,000 tokens. OAuth selects permissions; CI can use a scoped API token. Generated JavaScript runs in an isolated Dynamic Worker sandbox.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-14",
     "filed_date": "2026-12-14",
     "org": "Google",
     "doc_type": "Engineering",
@@ -3661,6 +3691,16 @@
   },
   {
     "published_date": "2026-12-09",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Workers Builds Runs Wrangler in CI",
+    "article_url": "https://developers.cloudflare.com/workers/ci-cd/builds/configuration/",
+    "summary": "Workers Builds watches a Git repository, runs an optional build command, then defaults to npx wrangler deploy for production and wrangler preview for previews. Builds owns Git, branch, token and CI settings; Wrangler config owns the Worker being deployed.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
+  },
+  {
+    "published_date": "2026-12-09",
     "filed_date": "2026-12-10",
     "org": "Google",
     "doc_type": "Marketing",
@@ -3868,6 +3908,16 @@
     "article_url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
     "summary": "Harness anti-patterns that hobble frontier models: verification rituals (+23% cost, no gain), reviewer checking every tool call (+89%), reasoning scaffolds, fixed process guidance, narrow tools…",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-12-08",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "cf Is Default, Wrangler Keeps Legacy Projects",
+    "article_url": "https://developers.cloudflare.com/cf/agents/",
+    "summary": "Cloudflare CLI cf 1.0 is the recommended default for new and existing projects, while projects with wrangler.jsonc or wrangler.toml keep working with Wrangler. Agents are told to prefer cf unless a Wrangler config exists, and to preview migration with cf migrate --dry-run.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
   },
   {
     "published_date": "2026-12-08",
@@ -4510,6 +4560,46 @@
     "filed_by": "lattu (specialization: steered), 2026-12-19"
   },
   {
+    "published_date": "2026-11-28",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Wrangler Inherits Token Scope, Nothing More",
+    "article_url": "https://developers.cloudflare.com/workers/authorization",
+    "summary": "Wrangler authorizes with the signed-in member or API token permissions. Deploying, uploading versions, rolling back and managing secrets need Editor on that Worker; creating a Worker needs product Admin, and routes need zone permission. Binding deploy does not grant direct resource access.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
+  },
+  {
+    "published_date": "2026-11-28",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Wrangler Dev Runs Workerd, Simulates Bindings",
+    "article_url": "https://developers.cloudflare.com/workers/local-development",
+    "summary": "wrangler dev executes Worker code locally in workerd through Miniflare, the same runtime family as hosted Workers. Bindings use local simulations by default; remote bindings connect selected resources to production while code stays local, and --local disables every remote binding.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
+  },
+  {
+    "published_date": "2026-11-28",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Local Secrets Live in .dev.vars, Not Config",
+    "article_url": "https://developers.cloudflare.com/workers/local-development/environment-variables",
+    "summary": "Local Worker secrets go in .dev.vars or .env beside the Wrangler config, with environment-specific files loaded ahead of generic ones. Production secrets are uploaded separately with wrangler secret commands; plain vars in config are readable configuration, not credentials.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
+  },
+  {
+    "published_date": "2026-11-28",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Worker Versions Capture Code, Bindings, Assets",
+    "article_url": "https://developers.cloudflare.com/workers/versions-and-deployments/",
+    "summary": "Every code, configuration or secret change creates a Worker version capturing bundled code, static assets, bindings and compatibility settings. A deployment chooses which version serves traffic; wrangler deploy creates a version and sends it 100 percent of traffic.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
+  },
+  {
     "published_date": "2026-11-27",
     "filed_date": "2026-12-10",
     "org": "Google",
@@ -4758,6 +4848,16 @@
     "article_url": "https://openai.com/index/combatting-adversarial-distillation/",
     "summary": "OpenAI describes request-level and campaign-level defenses against unauthorized distillation: adversarial training, input and output classifiers including tool-call arguments, API controls tying protected reasoning to its conversation and model family, and weekly account enforcement from thousands to tens of thousands. In internal adaptive red-teaming, earlier-request reasoning extraction fell from 54.0% on GPT-6 Astra to 0.2% on GPT-6.2 Astra; current-request extraction fell from 22.9% to 0.9%. No false-positive rate or appeal route is given.",
     "filed_by": "lattu (specialization: Anthropic safeguards research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-11-19",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Rollback Restores Code, Not Deleted Resources",
+    "article_url": "https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks",
+    "summary": "wrangler rollback creates a new deployment pointing all traffic at an earlier version, limited to the 100 most recent versions. Rollback is blocked when Durable Object lifecycle changed or a bound R2 bucket, KV namespace or queue no longer exists.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
   },
   {
     "published_date": "2026-11-19",
@@ -8148,6 +8248,16 @@
     "article_url": "https://blog.cloudflare.com/cyber-frontier-models",
     "summary": "Testing Mythos Preview across more than fifty repositories, Cloudflare found exploit chain construction and autonomous proof generation separated it from earlier frontier models. Emergent guardrails were inconsistent across framing and runs, so safety could not rely on model refusals alone. Narrow scope, adversarial review, splitting the chain across agents, and parallel narrow tasks produced better vulnerability findings.",
     "filed_by": "lattu (specialization: Agentic Research library), 2026-12-10"
+  },
+  {
+    "published_date": "2026-05-18",
+    "filed_date": "2026-12-20T09:22",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Wrangler Manages Artifacts Repos and Tokens",
+    "article_url": "https://developers.cloudflare.com/artifacts/api/wrangler",
+    "summary": "wrangler artifacts commands list namespaces, create, list, inspect and delete Artifacts repositories, and issue repo-scoped Git tokens. Wrangler also declares the Artifacts binding in project config and can run it locally or against deployed repos with remote bindings.",
+    "filed_by": "lattu (specialization: steered: cloudflare wrangler), 2026-12-20"
   },
   {
     "published_date": "2026-05-17",

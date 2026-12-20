@@ -1731,6 +1731,16 @@
   },
   {
     "published_date": "2026-12-15",
+    "filed_date": "2026-12-19T21:06",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Workflows Limits: 50,000 Concurrent, Waiting Excluded",
+    "article_url": "https://developers.cloudflare.com/workflows/reference/limits",
+    "summary": "Cloudflare Workflows Paid limits: 50,000 concurrent running instances, waiting or paused excluded, 10,000 steps default configurable to 25,000, 1GB persisted state per instance, 1MiB non-stream step result and event payload, 30 seconds CPU per step configurable to 5 minutes. Completed state retained 7 days by default, configurable to 30; a workflow can run indefinitely only within step and CPU limits.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-15",
     "filed_date": "2026-12-15T14:35",
     "org": "Others/GitHub",
     "doc_type": "GitHub",
@@ -4421,6 +4431,16 @@
   },
   {
     "published_date": "2026-11-13",
+    "filed_date": "2026-12-19T21:06",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Durable Object Limits: 10GB SQLite, Single Thread",
+    "article_url": "https://developers.cloudflare.com/durable-objects/platform/limits",
+    "summary": "SQLite-backed Durable Objects: unlimited objects, 10GB storage per object on Paid, 8MB key/value or row, 30 seconds CPU per request configurable to 5 minutes, soft limit about 1,000 requests per second per object. Scale is horizontal across objects; each object remains inherently single-threaded, so hot entities serialize and can overload.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-11-13",
     "filed_date": "2026-12-10",
     "org": "Meta",
     "doc_type": "Marketing",
@@ -7001,6 +7021,16 @@
   },
   {
     "published_date": "2026-06-25",
+    "filed_date": "2026-12-19T21:06",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Workflow Saga Rollbacks: Compensation Beside Each Step",
+    "article_url": "https://blog.cloudflare.com/rollbacks-for-workflows",
+    "summary": "Cloudflare Workflows saga rollbacks attach a compensating handler to each step.do(), run handlers in reverse step-start order on terminal failure, and include the failed step because it may have partially charged an external system. Durable step history records completion and rollback registration, but handlers and forward steps still need idempotency keys; compensation is a new operation, not undo.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
+    "published_date": "2026-06-25",
     "filed_date": "2026-12-10",
     "org": "Cursor",
     "doc_type": "Research",
@@ -7700,6 +7730,16 @@
     "filed_by": "lattu (specialization: planted defects research), 2026-12-15"
   },
   {
+    "published_date": "2026-05-01",
+    "filed_date": "2026-12-19T21:06",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Dynamic Workflows: Durable Execution Follows Tenant Code",
+    "article_url": "https://blog.cloudflare.com/dynamic-workflows",
+    "summary": "A roughly 300-line MIT library routes Workflow create and later run dispatch back to tenant-provided code in Dynamic Workers, so per-tenant or agent-written workflows survive sleeps, deploys and crashes. Workflows V2 allows 50,000 concurrent instances and 300 creations per second per account. Dynamic Workers was open beta on Workers Paid; tenant isolation remains platform responsibility.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
+  },
+  {
     "published_date": "2026-04-30",
     "filed_date": "2026-12-10",
     "org": "OpenAI",
@@ -7748,6 +7788,16 @@
     "article_url": "https://cognition.com/blog/multi-agents-working",
     "summary": "Parallel-writer swarms still fail: actions carry implicit decisions that conflict. What works: multiple agents contribute intelligence while writes stay single-threaded.",
     "filed_by": "lattu (specialization: practitioner-lab seeding — Cognition/Cursor/Stripe/Shopify), 2026-12-10"
+  },
+  {
+    "published_date": "2026-04-21",
+    "filed_date": "2026-12-19T21:06",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Cloudflare Queues: At Least Once, Dedupe Yourself",
+    "article_url": "https://developers.cloudflare.com/queues/reference/delivery-guarantees",
+    "summary": "Cloudflare Queues guarantees at-least-once delivery, meaning duplicates can occur. Cloudflare recommends a unique message ID used as database primary key or downstream idempotency key for email and payment APIs. Delivery durability does not make processing exactly once; consumer design carries deduplication.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
   },
   {
     "published_date": "2026-04-21",
@@ -7818,6 +7868,16 @@
     "article_url": "https://www.pi.website/blog/pi07",
     "summary": "Physical Intelligence reports pi0.7 matched specialist speed and robustness while following new language commands and recombining skills for unseen tasks. Diverse prompts carry language, speed and quality metadata, control labels, and visual subgoals, letting one model train on robot, human, and autonomous data. A zero-shot laundry result on an unseen bimanual robot matched expert teleoperators new to that robot.",
     "filed_by": "lattu (specialization: physical intelligence research), 2026-12-19"
+  },
+  {
+    "published_date": "2026-04-15",
+    "filed_date": "2026-12-19T21:06",
+    "org": "Others/Cloudflare",
+    "doc_type": "Engineering",
+    "tab_title": "Project Think Fibers: Checkpoint Before Eviction, Recover After",
+    "article_url": "https://blog.cloudflare.com/project-think",
+    "summary": "Cloudflare Agents SDK preview adds runFiber durable execution: register work in SQLite before it runs, checkpoint with stash(), recover via onFiberRecovered after eviction. Each agent is a Durable Object actor with private SQLite, zero compute hibernated, waking on request, WebSocket, alarm or email. Preview APIs may change; recovery still depends on developer checkpointing and idempotent side effects.",
+    "filed_by": "lattu (specialization: steered), 2026-12-19"
   },
   {
     "published_date": "2026-04-15",

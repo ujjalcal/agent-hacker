@@ -65,6 +65,15 @@
   "https://www.warp.dev/blog/next-hard-problems-software-engineering": "founder essay funnelling to product; fails Opinion gate, Others marketing-only",
   "https://www.citadelsecurities.com/careers/details/quantitative-ai-technical-staff/": "job posting, not an article",
   "https://www.deshaw.com/careers/applied-ai-engineer-5375": "job posting, not an article",
-  "https://www.instagram.com/p/DaLcSADkT5T/": "secondary funding summary; no primary announcement found, cited as unverified report"
+  "https://www.instagram.com/p/DaLcSADkT5T/": "secondary funding summary; no primary announcement found, cited as unverified report",
+  "https://docs.aws.amazon.com/step-functions/latest/dg/choosing-workflow-type.html": "product docs, comparison semantics",
+  "https://developers.cloudflare.com/d1/best-practices/read-replication/": "product docs, consistency model",
+  "https://developers.cloudflare.com/r2/reference/consistency": "product docs, consistency model",
+  "https://developers.cloudflare.com/kv/concepts/how-kv-works/": "product docs, consistency model",
+  "https://www.cloudflarestatus.com/incidents/5pe5mb9fefi8": "status incident record, Nov 2026",
+  "https://developers.cloudflare.com/agents/agent-class/durable-execution": "product docs, fibers and eviction",
+  "https://developers.cloudflare.com/durable-objects/best-practices/automatic-retries": "product docs, retry semantics",
+  "https://developers.cloudflare.com/durable-objects/api/storage-api": "product docs, storage and PITR",
+  "https://developers.cloudflare.com/workflows/reference/pricing/": "product docs, pricing"
  }
 }

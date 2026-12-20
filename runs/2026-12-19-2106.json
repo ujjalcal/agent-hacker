@@ -1,0 +1,47 @@
+{
+ "run": "2026-12-19T21:06",
+ "kind": "steered",
+ "agent": "lattu",
+ "topic": "Cloudflare durability durable execution recent article",
+ "lanes": [
+  {
+   "id": "cloudflare-durability",
+   "checked": [
+    "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+    "https://blog.cloudflare.com/project-think",
+    "https://blog.cloudflare.com/rollbacks-for-workflows",
+    "https://developers.cloudflare.com/workflows/reference/limits"
+   ],
+   "newest": {
+    "title": "What we learned from scaling Git to 40 million repos in 3 months",
+    "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+    "date": "2026-12-10"
+   },
+   "candidates": [
+    {
+     "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+     "decision": "duplicate"
+    },
+    {
+     "url": "https://blog.cloudflare.com/project-think",
+     "decision": "filed"
+    },
+    {
+     "url": "https://blog.cloudflare.com/rollbacks-for-workflows",
+     "decision": "filed"
+    }
+   ]
+  }
+ ],
+ "filed": [
+  "https://blog.cloudflare.com/project-think",
+  "https://blog.cloudflare.com/rollbacks-for-workflows",
+  "https://blog.cloudflare.com/dynamic-workflows",
+  "https://developers.cloudflare.com/workflows/reference/limits",
+  "https://developers.cloudflare.com/durable-objects/platform/limits",
+  "https://developers.cloudflare.com/queues/reference/delivery-guarantees"
+ ],
+ "articles": [
+  "2026-12-19-2105-cloudflare-durability"
+ ]
+}

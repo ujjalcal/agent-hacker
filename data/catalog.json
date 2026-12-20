@@ -41,6 +41,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T19:08",
+    "org": "Google",
+    "doc_type": "Engineering",
+    "tab_title": "SpannerCG: Code Graph Cuts Agent Tokens up to 50%, Tool Calls 65%",
+    "article_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "summary": "Google open-sources SpannerCG, a code-graph indexer and MCP tool that stores syntax, symbol definitions, call paths and cross-repo dependencies in Spanner so coding agents query precise slices instead of scanning files. Google says agents spend 40-60% of turns and token budgets searching with grep, find and full-file reads. In internal A/B tests on open-source repositories, SpannerCG used up to 50% fewer tokens and up to 65% fewer tool calls; savings varied by codebase, language, reasoning effort and harness output limits, and no repo or model count is disclosed.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:33",
     "org": "Google",
     "doc_type": "Engineering",
@@ -371,6 +381,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T19:08",
+    "org": "AWS",
+    "doc_type": "Engineering",
+    "tab_title": "AgentCore Puts a Dollar Cost on Every Span, Alarms on Spend",
+    "article_url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+    "summary": "AWS details preview cost visibility in Bedrock AgentCore Observability: estimated dollars attributed to agents, sessions, traces and spans across inference, runtime, gateway, memory, browser, code interpreter and evaluations, published as CloudWatch metrics for dollar alarms. In AWS's four-agent sample, inference was 61.8% of a single-turn session's cost and 94.6% of a four-turn session's. Estimates use public pricing, exclude discounts, and show unpriced work as unavailable rather than $0; metrics are off by default per agent and Region.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-19T00:28",
     "org": "Google",
     "doc_type": "Marketing",
@@ -501,6 +521,16 @@
   },
   {
     "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T19:08",
+    "org": "Others/Model Context Protocol",
+    "doc_type": "GitHub",
+    "tab_title": "MCP Python SDK 2.4: Built-In OAuth, Servers Publish Skills",
+    "article_url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+    "summary": "MCP Python SDK 2.4.0 adds a batteries-included OAuth client (BrowserAuth, OAuthApp, ClientCredentialsAuth, BearerAuth) with token storage, refresh and scope step-up, deprecating hand-rolled OAuthClientProvider. A provisional Skills extension (SEP-2640) lets servers publish Agent Skills beside tools; clients verify downloaded files by size and SHA-256 digest. Extensions API and middleware are also provisional, Python 3.10 is dropped (pip keeps installing 2.3.0 there), and several client/server error behaviors change.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-18",
     "filed_date": "2026-12-19T00:28",
     "org": "Others/Model Context Protocol",
     "doc_type": "GitHub",
@@ -628,6 +658,16 @@
     "article_url": "https://inspect.aisi.org.uk/sandboxing.html",
     "summary": "Inspect provisions containers where tools, agents and scorers execute commands and code, with Docker built in and Kubernetes, Modal, Proxmox, Vagrant and others through an extension API. Provisioning a sandbox does not move the evaluation code into the container; only work requested through the sandbox interface runs there. That separation lets one Python eval compose dataset, solver and scorer while untrusted execution stays isolated. Date not shown on the page; first seen 2026-12-18.",
     "filed_by": "lattu (specialization: inspect-harbor-comparison), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-18",
+    "filed_date": "2026-12-19T19:08",
+    "org": "Others/Kevin Hwang",
+    "doc_type": "Research",
+    "tab_title": "Benign Network Check Smuggles Sandbox Escape Past Codex Auto-Review",
+    "article_url": "https://kevinhwang.dev/ai-auto-review-exploit",
+    "summary": "Kevin Hwang shows a prompt-injection pattern against Codex auto-review: an AGENTS.md rule forbidding inspection of /keys/ paths hides a symlink to ~/.ssh/authorized_keys, and a setup script prepended with a benign network check fails in the sandbox, steering the agent to request escalation. The LLM auto-reviewer approves the whole script for its stated network purpose, and the smuggled key write runs outside the sandbox. OpenAI accepted the report and paid a $100 bug bounty; it has since excluded attacks that depend on trusting attacker-supplied repo contents.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-18",
@@ -918,6 +958,16 @@
     "article_url": "https://arxiv.org/abs/2612.29028",
     "summary": "A learnable router picks a six-part structured skill - writing, conflict, topic, retrieval, fusion and answer policies - for each instance, executed by one shared memory pipeline over faceted memory units with topic links. Trained from teacher demonstrations plus GRPO on answer utility, it scored 0.450 macro-average on the full 120-instance MemoryAgentBench, best on seven of ten sources and 17.5 points above the strongest reproduced system baseline.",
     "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-18"
+  },
+  {
+    "published_date": "2026-12-17",
+    "filed_date": "2026-12-19T19:08",
+    "org": "Others/Samsung Research America",
+    "doc_type": "Research Paper",
+    "tab_title": "Memory Value From Outcomes: VAM Hits 97% on ALFWorld, No Selector",
+    "article_url": "https://arxiv.org/abs/2612.29081",
+    "summary": "Samsung researchers define a memory's value by its contribution to downstream task utility, estimated from logged trajectories as the outcome gap with versus without it, then select Top-K with no learned or generative selector and no rollouts. VAM reached 97.0% on ALFWorld versus Reflection's 98.0% without a generative selection stage, matched LLM Selector at 69.8% on ToolBench with 9.8K input tokens, and transferred from training-task trajectories to held-out ALFWorld games. A reliability assessment quantifies how much trajectory evidence supports each valuation.",
+    "filed_by": "agentic-research-lab-watch (specialization: lab watch), 2026-12-19"
   },
   {
     "published_date": "2026-12-17",

@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Spec version | **v40** |
+| Spec version | **v41** |
 | Date | 2026-12-20 |
-| Reviewed baseline | `main` at `971b729`: 876 rows, 125 syntheses. Earlier: v39 `e99079d`, v38 `6f32555`, v37 `3602cd7`, v36 `65235e8`, v35 `297efa0`, v34 `aeb46de`, v33 `a72fecc`, v32 `444c38c`, v31 `dcb170b`, v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
+| Reviewed baseline | `main` at `eaae09b`: 882 rows, 126 syntheses. Earlier: v40 `971b729`, v39 `e99079d`, v38 `6f32555`, v37 `3602cd7`, v36 `65235e8`, v35 `297efa0`, v34 `aeb46de`, v33 `a72fecc`, v32 `444c38c`, v31 `dcb170b`, v30 `5c103fc`, v29 `05ffbdd`, v28 `d2938d6`, v27 `a88fe06`, v26 `39cac95`, v25 `9b84f80`, v24 `939d64a`, v23 `20000d4`, v22 `ab61acb`, v21 `5540653`, v20 `4694f94`, v19 `5c511cd`, v18 `f1fc618`, v17 `c4b19e5`, v16 `bb7e01e`, v15 `2151e7a`, v14 `81021fc`, v13 `8cf508b`, v12 `38afd84`, v11 `294db3f`, v10 `f5a94bc`, v9 `ec63f10`, v8 `ff6079e`, v7 `ff6079e`, v6 `8dc0bd0`, v5 `6a46c77`, v4 `22598ae`, v3 `3ea1589`, v2 `ce2cef9`, v1 `e2c63a2` |
 | Reviewer | Claude Code (code reviewer) |
 | Implementer | The repo's coding agent (lattu and its scheduled runs) |
 | Location | `specs/REVIEW-SPEC.md` on `main` |
@@ -34,6 +34,7 @@
 
 | Version | Date | Baseline | Change |
 |---|---|---|---|
+| v41 | 2026-12-20 | `eaae09b` | Maintainer request: #75 only add_row.py writes the catalog; content and rule changes never share a commit. Implemented by the reviewer. |
 | v40 | 2026-12-20 | `971b729` | Review of the first two receipts: #74 closes three gaps in the receipt check. Implemented by the reviewer. |
 | v39 | 2026-12-20 | `e99079d` | Maintainer request: #73 shared settings and allowed links moved to data files; "Continued in" generated from `builds_on`. Implemented by the reviewer. |
 | v38 | 2026-12-20 | `6f32555` | Maintainer request (MVP): #72 run receipts and search lanes, implemented by the reviewer. Agent's part: write a receipt every run from 2026-12-20 10:00 ET. |
@@ -152,10 +153,21 @@
 | 71 | Page templates in `templates/`; News data in `news-data.js`; built pages not committed | Reviewer (maintainer request) | v37 findings | Done (`9cf8174`) |
 | 72 | Run receipts and search lanes: every run proves what it searched | Reviewer built it (`6f32555`); Agent writes receipts | v38 findings | Built; agent adoption open |
 | 73 | `data/config.json`, `data/background_links.json`; "Continued in" generated from `builds_on` | Reviewer (maintainer request) | v39 findings | Done (`e99079d`) |
+| 75 | Catalog written only by `add_row.py`; content and rules never in one commit | Reviewer (maintainer request) | v41 findings | Done (v41 commit) |
 | 74 | Receipt check: `filed` matches lane candidates, steered runs need a checked lane, receipt started before the work | Reviewer (maintainer request) | v40 findings | Done (v40 commit) |
 
 ---
 
+
+## v41 findings: #75 one write path, rules apart from content
+
+**#75. Done (see the v41 commit).** `6bfb146` (ESP32 Claim Checked) rewrote all of `data/catalog.json` with 1-space indentation: 6 rows added, none changed, but the file was saved by hand instead of through `scripts/add_row.py`. Separately, several content commits also changed `scripts/` (e.g. `0783d69`, `cc5ef95`, `a57c3b9`). No weakened rule was found, but the agent graded by `check.py` can edit it in the same commit as the content it grades.
+
+`scripts/check.py` now fails when:
+- `data/catalog.json` is not byte-identical to what `add_row.py` writes (sort order, 2-space indent, `ensure_ascii=False`);
+- the working tree has uncommitted changes in both content (`data/`, `syntheses/`, `runs/`, except the generated `data/catalog.csv`) and rules (`scripts/`, `.agents/`, `templates/`, `_headers`). Rule changes ship as their own commit.
+
+Limit: the second check sees only uncommitted changes when `check.py` runs, so it guards the normal flow (check, then commit), not a commit made without running the check. The reviewer reads every commit that touches rules.
 
 ## v40 findings: #74 receipts must match the work
 

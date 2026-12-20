@@ -60,6 +60,9 @@ is not fuzzy: execute it whole, no quizzing.
    publishing. Rows or articles without a receipt, or a receipt dated
    after its work, fail the check.
 1. `python3 scripts/build.py --dist dist && python3 scripts/check.py`
+   (spec #75: rows go in only through `scripts/add_row.py`, never by
+   editing `data/catalog.json`; a run that changes content never edits
+   `scripts/`, `.agents/` or `templates/` in the same commit)
 2. Fix every error. Never push with errors.
 3. One batched commit and push to `main`.
 4. Verify https://news.ujjalb.com shows the change.

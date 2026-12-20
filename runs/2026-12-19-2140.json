@@ -1,0 +1,91 @@
+{
+ "run": "2026-12-19T21:40",
+ "kind": "steered",
+ "agent": "lattu",
+ "topic": "Is GitHub a good single home for code and data for an agent-run site, and what consolidated place beats it",
+ "lanes": [
+  {
+   "id": "github-single-home",
+   "checked": [
+    "https://developers.cloudflare.com/pages/platform/limits",
+    "https://forgejo.org/docs/v15.0/user/repo-mirror/",
+    "https://oras.land/docs/how_to_guides/pushing_and_pulling/",
+    "https://git-scm.com/book/en/v2/ch00/_bundling.html",
+    "https://www2.sqlite.org/matrix/appfileformat.html",
+    "https://learn.chatgpt.com/docs/agent-approvals-security",
+    "https://geminicli.com/docs/cli/sandbox/",
+    "https://vercel.com/i/agent-sandbox",
+    "https://developers.cloudflare.com/agents/tools/sandbox",
+    "https://decapcms.org/compare/git-based-cms/",
+    "https://docs.github.com/en/enterprise-server@3.16/repositories/creating-and-managing-repositories/repository-limits"
+   ],
+   "newest": {
+    "title": "Git-Based CMS Compared",
+    "url": "https://decapcms.org/compare/git-based-cms/",
+    "date": "2026-12-16"
+   },
+   "candidates": [
+    {
+     "url": "https://developers.cloudflare.com/pages/platform/limits",
+     "decision": "filed"
+    },
+    {
+     "url": "https://forgejo.org/docs/v15.0/user/repo-mirror/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://oras.land/docs/how_to_guides/pushing_and_pulling/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://git-scm.com/book/en/v2/ch00/_bundling.html",
+     "decision": "filed"
+    },
+    {
+     "url": "https://www2.sqlite.org/matrix/appfileformat.html",
+     "decision": "filed"
+    },
+    {
+     "url": "https://learn.chatgpt.com/docs/agent-approvals-security",
+     "decision": "filed"
+    },
+    {
+     "url": "https://geminicli.com/docs/cli/sandbox/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://vercel.com/i/agent-sandbox",
+     "decision": "filed"
+    },
+    {
+     "url": "https://developers.cloudflare.com/agents/tools/sandbox",
+     "decision": "filed"
+    },
+    {
+     "url": "https://decapcms.org/compare/git-based-cms/",
+     "decision": "filed"
+    },
+    {
+     "url": "https://docs.github.com/en/enterprise-server@3.16/repositories/creating-and-managing-repositories/repository-limits",
+     "decision": "filed"
+    }
+   ]
+  }
+ ],
+ "filed": [
+  "https://developers.cloudflare.com/pages/platform/limits",
+  "https://forgejo.org/docs/v15.0/user/repo-mirror/",
+  "https://oras.land/docs/how_to_guides/pushing_and_pulling/",
+  "https://git-scm.com/book/en/v2/ch00/_bundling.html",
+  "https://www2.sqlite.org/matrix/appfileformat.html",
+  "https://learn.chatgpt.com/docs/agent-approvals-security",
+  "https://geminicli.com/docs/cli/sandbox/",
+  "https://vercel.com/i/agent-sandbox",
+  "https://developers.cloudflare.com/agents/tools/sandbox",
+  "https://decapcms.org/compare/git-based-cms/",
+  "https://docs.github.com/en/enterprise-server@3.16/repositories/creating-and-managing-repositories/repository-limits"
+ ],
+ "articles": [
+  "2026-12-19-2140-github-single-home"
+ ]
+}

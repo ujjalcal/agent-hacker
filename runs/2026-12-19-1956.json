@@ -1,0 +1,17 @@
+{
+ "run": "2026-12-19T19:56",
+ "kind": "steered",
+ "agent": "lattu",
+ "topic": "why models find code defects but document defects are harder (mortgage and insurance documents)",
+ "lanes": [],
+ "filed": [
+  "https://docs.guidewire.com/security/secure-ai-agents/securing-a-claim-summarization-agent/",
+  "https://selling-guide.fanniemae.com/sel/d1-3-03/lender-post-closing-quality-control-review-data-integrity",
+  "https://www.adaptional.com/blog/foundational-models-hit-94-on-insurance-docs",
+  "https://arxiv.org/abs/2610.09671",
+  "https://arxiv.org/abs/2602.20569"
+ ],
+ "articles": [
+  "2026-12-19-1956-document-defects"
+ ]
+}

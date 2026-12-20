@@ -121,6 +121,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T19:56",
+    "org": "Others/Guidewire",
+    "doc_type": "Engineering",
+    "tab_title": "Claim Documents Are Untrusted Data, Not Instructions",
+    "article_url": "https://docs.guidewire.com/security/secure-ai-agents/securing-a-claim-summarization-agent/",
+    "summary": "Guidewire security guidance treats demand letters, medical reports, adjuster notes and uploaded PDFs as untrusted third-party content. Hidden text can attempt cross-document prompt injection, so defenses combine explicit data framing, sanitization, delimiter escaping, typed schemas, least-privilege tools and human approval for irreversible actions. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: document defects deep dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T11:13",
     "org": "Others/OpenClaw",
     "doc_type": "Engineering",
@@ -301,6 +311,16 @@
   },
   {
     "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T19:56",
+    "org": "Others/Fannie Mae",
+    "doc_type": "Engineering",
+    "tab_title": "Fannie Reverification: External Sources Decide Document Truth",
+    "article_url": "https://selling-guide.fanniemae.com/sel/d1-3-03/lender-post-closing-quality-control-review-data-integrity",
+    "summary": "Fannie Mae post-closing QC requires reverifying income, employment, tax returns, assets, credit, property and occupancy for full-file reviews. IRS transcripts, employers, financial institutions and a new tri-merge credit report supply ground truth outside the loan file; differing information triggers re-underwriting. The document bundle alone is not the oracle. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: document defects deep dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
     "filed_date": "2026-12-19T12:34",
     "org": "Anthropic",
     "doc_type": "Engineering",
@@ -338,6 +358,16 @@
     "article_url": "https://typesafe.ai/blog/jack-jill-jev-case-study",
     "summary": "Vendor customer story: Jack & Jill replaced Gemini 3.1 Flash Lite with Jev for 100% of initial candidate scoring within 10 days. On 150 live roles, winners kept were 94.6% vs 93.9% (not statistically significant), median role screening fell 20.3s to 10.3s, and cost fell $0.755 to $0.092 per 1,000 candidates; $500K yearly saving is projected, $265K at current volume. Date not shown on the page; first seen 2026-12-19.",
     "filed_by": "lattu (specialization: decision-model-use-cases), 2026-12-19"
+  },
+  {
+    "published_date": "2026-12-19",
+    "filed_date": "2026-12-19T19:56",
+    "org": "Others/Adaptional",
+    "doc_type": "Engineering",
+    "tab_title": "LossBench: Insurance Extraction Collapses on Long Documents",
+    "article_url": "https://www.adaptional.com/blog/foundational-models-hit-94-on-insurance-docs",
+    "summary": "Vendor benchmark over 1,000 insurance loss-run extraction tasks, from fewer than 10 to more than 400 claim rows. Frontier models reached 99-100% on small clean documents, but large-document accuracy fell to 36.4% for Claude Opus 4.5 and 51.6% for GPT-5.2; one 443-claim file had 82% precision and 22% recall. Omission, not false extraction, was the main failure. Date not shown on the page; first seen 2026-12-19.",
+    "filed_by": "lattu (specialization: document defects deep dive), 2026-12-19"
   },
   {
     "published_date": "2026-12-19",
@@ -5441,6 +5471,16 @@
   },
   {
     "published_date": "2026-10-07",
+    "filed_date": "2026-12-19T19:56",
+    "org": "Others/Fudan University",
+    "doc_type": "Research Paper",
+    "tab_title": "InsClaimBench: Local Rules 95.48%, Full Claim Chain Breaks",
+    "article_url": "https://arxiv.org/abs/2610.09671",
+    "summary": "Insurance adjudication benchmark: 3,780 cases, 375 families, 86,656 atomic rule judgments across auto, property and health claims. Six models reached 95.48% atomic-rule accuracy but only 36.90% rule-vector exact match; payout accuracy was 74.23-80.19% and joint decision-amount accuracy 47.54-73.15%. Correct local judgments can still compose into wrong payouts.",
+    "filed_by": "lattu (specialization: document defects deep dive), 2026-12-19"
+  },
+  {
+    "published_date": "2026-10-07",
     "filed_date": "2026-12-10",
     "org": "Others/Cloudflare",
     "doc_type": "Engineering",
@@ -8158,6 +8198,16 @@
     "article_url": "https://www.openhands.dev/blog/20260305-learning-to-verify-ai-generated-code",
     "summary": "A small trajectory-level critic scores conversation, tool calls, and actions for continue/stop/refine decisions and best-of-N selection. Critics trained only on benchmark traces are near-random on production outcomes (AUC ~0.45-0.48); production supervision reaches 0.69 with code survival vs 0.58 with PR merge. Training segments are annotated with 24 trace-observable rubric features, then a semi-supervised multi-task critic learns dense rubrics plus sparse outcomes. Critic-guided selection reached Best@8 73.8% vs 57.9% random, and early stopping averaged 1.35 attempts.",
     "filed_by": "lattu (specialization: harness seeding rows), 2026-12-10"
+  },
+  {
+    "published_date": "2026-02-24",
+    "filed_date": "2026-12-19T19:56",
+    "org": "Others/Duke University",
+    "doc_type": "Research Paper",
+    "tab_title": "AIForge-Doc: Forged Numbers Fool Detectors and GPT-4o",
+    "article_url": "https://arxiv.org/abs/2602.20569",
+    "summary": "Benchmark of 4,061 AI-inpainted receipt and form images across nine languages, with pixel masks for changed numeric fields. Zero-shot detectors degraded sharply: TruFor AUC 0.751, DocTamper 0.563 and GPT-4o judge 0.509, essentially chance. A clean-looking document is weak evidence that its numbers are authentic.",
+    "filed_by": "lattu (specialization: document defects deep dive), 2026-12-19"
   },
   {
     "published_date": "2026-02-24",

@@ -74,6 +74,13 @@
   "https://developers.cloudflare.com/agents/agent-class/durable-execution": "product docs, fibers and eviction",
   "https://developers.cloudflare.com/durable-objects/best-practices/automatic-retries": "product docs, retry semantics",
   "https://developers.cloudflare.com/durable-objects/api/storage-api": "product docs, storage and PITR",
-  "https://developers.cloudflare.com/workflows/reference/pricing/": "product docs, pricing"
+  "https://developers.cloudflare.com/workflows/reference/pricing/": "product docs, pricing",
+  "https://www.seeedstudio.com/xiao-selector": "product selector page, board variants and prices",
+  "https://www.seeedstudio.com/Seeed-XIAO-BLE-nRF52840-p-5201.html": "product page, Others marketing-only, board identification and price",
+  "https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html": "product page, Others marketing-only, board price and power figures",
+  "https://www.waveshare.com/esp32-s3-a7670e-4g.htm": "product page, Others marketing-only, cellular modem board specification",
+  "https://www.hackster.io/news/waveshare-launches-new-simcom-equipped-espressif-esp32-s3-boards-for-cellular-iot-projects-dab778a1e56b": "secondary launch coverage, cited only for current board prices",
+  "https://docs.espressif.com/projects/esp-jumpstart/en/latest/esp32/security.html": "product security documentation",
+  "https://monogoto.io/2026/05/12/softsim-for-nordic-nrf91/": "vendor SoftSIM explainer; Others marketing-only, cited for profile identity and starting price"
  }
 }
